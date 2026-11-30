@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-23T13:58:56.093783+00:00",
+    "generated_at": "2026-11-30T14:52:21.965572+00:00",
     "covers": {
         "lucky-luke": {
             "2": {
@@ -470,7 +470,7 @@
             },
             "27": {
                 "path": "/static/covers/asterix/027.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-27:-h-odysseia-toy-asterix-600x315.png"
+                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-27:-h-odysseia-toy-asterix-2-600x315.png"
             },
             "28": {
                 "path": "/static/covers/asterix/028.png",
@@ -599,9 +599,17 @@
         },
         "zelda": {},
         "dc-comics": {
+            "1": {
+                "path": "/static/covers/dc-comics/001.jpg",
+                "source": "https://covers.openlibrary.org/b/id/12926724-L.jpg"
+            },
             "2": {
                 "path": "/static/covers/dc-comics/002.jpg",
                 "source": "https://covers.openlibrary.org/b/id/15272201-L.jpg"
+            },
+            "3": {
+                "path": "/static/covers/dc-comics/003.jpg",
+                "source": "https://covers.openlibrary.org/b/id/798170-L.jpg"
             },
             "4": {
                 "path": "/static/covers/dc-comics/004.jpg",
@@ -619,9 +627,21 @@
                 "path": "/static/covers/dc-comics/008.jpg",
                 "source": "https://covers.openlibrary.org/b/id/7436710-L.jpg"
             },
+            "9": {
+                "path": "/static/covers/dc-comics/009.jpg",
+                "source": "https://covers.openlibrary.org/b/id/15270932-L.jpg"
+            },
+            "10": {
+                "path": "/static/covers/dc-comics/010.jpg",
+                "source": "https://covers.openlibrary.org/b/id/11883858-L.jpg"
+            },
             "13": {
                 "path": "/static/covers/dc-comics/013.jpg",
                 "source": "https://covers.openlibrary.org/b/id/12003556-L.jpg"
+            },
+            "14": {
+                "path": "/static/covers/dc-comics/014.jpg",
+                "source": "https://covers.openlibrary.org/b/id/14571320-L.jpg"
             },
             "15": {
                 "path": "/static/covers/dc-comics/015.jpg",
@@ -669,6 +689,10 @@
                 "path": "/static/covers/marvel/011.jpg",
                 "source": "https://covers.openlibrary.org/b/id/13714639-L.jpg"
             },
+            "13": {
+                "path": "/static/covers/marvel/013.jpg",
+                "source": "https://covers.openlibrary.org/b/id/536175-L.jpg"
+            },
             "14": {
                 "path": "/static/covers/marvel/014.jpg",
                 "source": "https://covers.openlibrary.org/b/id/10620718-L.jpg"
@@ -695,6 +719,14 @@
                 "path": "/static/covers/marvel-graphic-novel/006.jpg",
                 "source": "https://covers.openlibrary.org/b/id/12701222-L.jpg"
             },
+            "7": {
+                "path": "/static/covers/marvel-graphic-novel/007.jpg",
+                "source": "https://covers.openlibrary.org/b/id/7724418-L.jpg"
+            },
+            "8": {
+                "path": "/static/covers/marvel-graphic-novel/008.jpg",
+                "source": "https://covers.openlibrary.org/b/id/7386004-L.jpg"
+            },
             "9": {
                 "path": "/static/covers/marvel-graphic-novel/009.jpg",
                 "source": "https://covers.openlibrary.org/b/id/8459915-L.jpg"
@@ -705,7 +737,11 @@
             },
             "11": {
                 "path": "/static/covers/marvel-graphic-novel/011.jpg",
-                "source": "https://covers.openlibrary.org/b/id/15271645-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/536348-L.jpg"
+            },
+            "12": {
+                "path": "/static/covers/marvel-graphic-novel/012.jpg",
+                "source": "https://covers.openlibrary.org/b/id/4724932-L.jpg"
             },
             "13": {
                 "path": "/static/covers/marvel-graphic-novel/013.jpg",
@@ -715,13 +751,21 @@
                 "path": "/static/covers/marvel-graphic-novel/014.jpg",
                 "source": "https://covers.openlibrary.org/b/id/7591097-L.jpg"
             },
+            "15": {
+                "path": "/static/covers/marvel-graphic-novel/015.jpg",
+                "source": "https://covers.openlibrary.org/b/id/535896-L.jpg"
+            },
             "16": {
                 "path": "/static/covers/marvel-graphic-novel/016.jpg",
-                "source": "https://covers.openlibrary.org/b/id/12815864-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/9137150-L.jpg"
             },
             "17": {
                 "path": "/static/covers/marvel-graphic-novel/017.jpg",
                 "source": "https://covers.openlibrary.org/b/id/12625924-L.jpg"
+            },
+            "18": {
+                "path": "/static/covers/marvel-graphic-novel/018.jpg",
+                "source": "https://covers.openlibrary.org/b/id/726896-L.jpg"
             },
             "19": {
                 "path": "/static/covers/marvel-graphic-novel/019.jpg",
@@ -742,6 +786,10 @@
             "23": {
                 "path": "/static/covers/marvel-graphic-novel/023.jpg",
                 "source": "https://covers.openlibrary.org/b/id/6597315-L.jpg"
+            },
+            "24": {
+                "path": "/static/covers/marvel-graphic-novel/024.jpg",
+                "source": "https://covers.openlibrary.org/b/id/6289483-L.jpg"
             },
             "25": {
                 "path": "/static/covers/marvel-graphic-novel/025.jpg",
@@ -765,7 +813,15 @@
             },
             "30": {
                 "path": "/static/covers/marvel-graphic-novel/030.jpg",
-                "source": "https://covers.openlibrary.org/b/id/536175-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/7884139-L.jpg"
+            },
+            "31": {
+                "path": "/static/covers/marvel-graphic-novel/031.jpg",
+                "source": "https://covers.openlibrary.org/b/id/726896-L.jpg"
+            },
+            "32": {
+                "path": "/static/covers/marvel-graphic-novel/032.jpg",
+                "source": "https://covers.openlibrary.org/b/id/535949-L.jpg"
             },
             "33": {
                 "path": "/static/covers/marvel-graphic-novel/033.jpg",
@@ -797,7 +853,7 @@
             },
             "40": {
                 "path": "/static/covers/marvel-graphic-novel/040.jpg",
-                "source": "https://covers.openlibrary.org/b/id/13704947-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/6597315-L.jpg"
             },
             "41": {
                 "path": "/static/covers/marvel-graphic-novel/041.jpg",
@@ -823,6 +879,10 @@
                 "path": "/static/covers/marvel-graphic-novel/046.jpg",
                 "source": "https://covers.openlibrary.org/b/id/9934860-L.jpg"
             },
+            "47": {
+                "path": "/static/covers/marvel-graphic-novel/047.jpg",
+                "source": "https://covers.openlibrary.org/b/id/535513-L.jpg"
+            },
             "48": {
                 "path": "/static/covers/marvel-graphic-novel/048.jpg",
                 "source": "https://covers.openlibrary.org/b/id/7884139-L.jpg"
@@ -834,6 +894,14 @@
             "50": {
                 "path": "/static/covers/marvel-graphic-novel/050.jpg",
                 "source": "https://covers.openlibrary.org/b/id/6597315-L.jpg"
+            },
+            "51": {
+                "path": "/static/covers/marvel-graphic-novel/051.jpg",
+                "source": "https://covers.openlibrary.org/b/id/14484124-L.jpg"
+            },
+            "52": {
+                "path": "/static/covers/marvel-graphic-novel/052.jpg",
+                "source": "https://covers.openlibrary.org/b/id/6997116-L.jpg"
             },
             "53": {
                 "path": "/static/covers/marvel-graphic-novel/053.jpg",
@@ -865,19 +933,35 @@
             },
             "61": {
                 "path": "/static/covers/marvel-graphic-novel/061.jpg",
-                "source": "https://covers.openlibrary.org/b/id/6665765-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/8897470-L.jpg"
             },
             "62": {
                 "path": "/static/covers/marvel-graphic-novel/062.jpg",
                 "source": "https://covers.openlibrary.org/b/id/9136579-L.jpg"
             },
+            "63": {
+                "path": "/static/covers/marvel-graphic-novel/063.jpg",
+                "source": "https://covers.openlibrary.org/b/id/271478-L.jpg"
+            },
+            "64": {
+                "path": "/static/covers/marvel-graphic-novel/064.jpg",
+                "source": "https://covers.openlibrary.org/b/id/1464825-L.jpg"
+            },
             "65": {
                 "path": "/static/covers/marvel-graphic-novel/065.jpg",
                 "source": "https://covers.openlibrary.org/b/id/7688270-L.jpg"
             },
+            "66": {
+                "path": "/static/covers/marvel-graphic-novel/066.jpg",
+                "source": "https://covers.openlibrary.org/b/id/8459580-L.jpg"
+            },
             "67": {
                 "path": "/static/covers/marvel-graphic-novel/067.jpg",
                 "source": "https://covers.openlibrary.org/b/id/7483310-L.jpg"
+            },
+            "68": {
+                "path": "/static/covers/marvel-graphic-novel/068.jpg",
+                "source": "https://covers.openlibrary.org/b/id/726896-L.jpg"
             },
             "69": {
                 "path": "/static/covers/marvel-graphic-novel/069.jpg",
@@ -905,7 +989,7 @@
             },
             "75": {
                 "path": "/static/covers/marvel-graphic-novel/075.jpg",
-                "source": "https://covers.openlibrary.org/b/id/8812653-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/8796904-L.jpg"
             },
             "76": {
                 "path": "/static/covers/marvel-graphic-novel/076.jpg",
@@ -913,11 +997,15 @@
             },
             "77": {
                 "path": "/static/covers/marvel-graphic-novel/077.jpg",
-                "source": "https://covers.openlibrary.org/b/id/6310333-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/7884139-L.jpg"
             },
             "78": {
                 "path": "/static/covers/marvel-graphic-novel/078.jpg",
                 "source": "https://covers.openlibrary.org/b/id/7014709-L.jpg"
+            },
+            "79": {
+                "path": "/static/covers/marvel-graphic-novel/079.jpg",
+                "source": "https://covers.openlibrary.org/b/id/535736-L.jpg"
             },
             "80": {
                 "path": "/static/covers/marvel-graphic-novel/080.jpg",
@@ -967,6 +1055,10 @@
                 "path": "/static/covers/marvel-graphic-novel/095.jpg",
                 "source": "https://covers.openlibrary.org/b/id/9137150-L.jpg"
             },
+            "96": {
+                "path": "/static/covers/marvel-graphic-novel/096.jpg",
+                "source": "https://covers.openlibrary.org/b/id/6003100-L.jpg"
+            },
             "97": {
                 "path": "/static/covers/marvel-graphic-novel/097.jpg",
                 "source": "https://covers.openlibrary.org/b/id/7884139-L.jpg"
@@ -982,6 +1074,14 @@
             "100": {
                 "path": "/static/covers/marvel-graphic-novel/100.jpg",
                 "source": "https://covers.openlibrary.org/b/id/13192071-L.jpg"
+            },
+            "101": {
+                "path": "/static/covers/marvel-graphic-novel/101.jpg",
+                "source": "https://covers.openlibrary.org/b/id/12823909-L.jpg"
+            },
+            "102": {
+                "path": "/static/covers/marvel-graphic-novel/102.jpg",
+                "source": "https://covers.openlibrary.org/b/id/11354623-L.jpg"
             },
             "104": {
                 "path": "/static/covers/marvel-graphic-novel/104.jpg",
@@ -1007,9 +1107,17 @@
                 "path": "/static/covers/marvel-graphic-novel/109.jpg",
                 "source": "https://covers.openlibrary.org/b/id/8459958-L.jpg"
             },
+            "110": {
+                "path": "/static/covers/marvel-graphic-novel/110.jpg",
+                "source": "https://covers.openlibrary.org/b/id/11933227-L.jpg"
+            },
             "111": {
                 "path": "/static/covers/marvel-graphic-novel/111.jpg",
                 "source": "https://covers.openlibrary.org/b/id/8459928-L.jpg"
+            },
+            "112": {
+                "path": "/static/covers/marvel-graphic-novel/112.jpg",
+                "source": "https://covers.openlibrary.org/b/id/13793126-L.jpg"
             },
             "113": {
                 "path": "/static/covers/marvel-graphic-novel/113.jpg",
@@ -1037,7 +1145,7 @@
             },
             "120": {
                 "path": "/static/covers/marvel-graphic-novel/120.jpg",
-                "source": "https://covers.openlibrary.org/b/id/167629-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/36314-L.jpg"
             }
         }
     },
@@ -1346,23 +1454,7 @@
         ],
         "dc-comics": [
             {
-                "number": 1,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 3,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
                 "number": 5,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 9,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 10,
                 "reason": "Δεν βρέθηκε image URL"
             },
             {
@@ -1371,10 +1463,6 @@
             },
             {
                 "number": 12,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 14,
                 "reason": "Δεν βρέθηκε image URL"
             }
         ],
@@ -1390,10 +1478,6 @@
             {
                 "number": 12,
                 "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 13,
-                "reason": "Δεν βρέθηκε image URL"
             }
         ],
         "marvel-graphic-novel": [
@@ -1402,71 +1486,7 @@
                 "reason": "Δεν βρέθηκε image URL"
             },
             {
-                "number": 7,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 8,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 12,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 15,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 18,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 24,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 31,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 32,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 47,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 51,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 52,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
                 "number": 54,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 63,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 64,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 66,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 68,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 79,
                 "reason": "Δεν βρέθηκε image URL"
             },
             {
@@ -1486,27 +1506,7 @@
                 "reason": "Δεν βρέθηκε image URL"
             },
             {
-                "number": 96,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 101,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 102,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
                 "number": 103,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 110,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 112,
                 "reason": "Δεν βρέθηκε image URL"
             },
             {

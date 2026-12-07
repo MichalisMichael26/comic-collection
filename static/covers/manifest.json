@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-11-30T14:52:21.965572+00:00",
+    "generated_at": "2026-12-07T14:38:11.845870+00:00",
     "covers": {
         "lucky-luke": {
             "2": {
@@ -364,179 +364,71 @@
             }
         },
         "asterix": {
-            "1": {
-                "path": "/static/covers/asterix/001.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-01:-o-agwnas-twn-arxhgwn-1-600x315.png"
-            },
-            "2": {
-                "path": "/static/covers/asterix/002.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-02:-obelix-sia-600x315.png"
-            },
-            "3": {
-                "path": "/static/covers/asterix/003.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-03:-o-asterix-sthn-ispania-600x315.png"
-            },
-            "4": {
-                "path": "/static/covers/asterix/004.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-04:-o-asterix-kai-oi-got8oi-600x315.png"
-            },
-            "5": {
-                "path": "/static/covers/asterix/005.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-05:-asterix-kai-kleopatra-1-600x315.png"
-            },
-            "6": {
-                "path": "/static/covers/asterix/006.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-06:-h-dixonoia-1-600x315.png"
-            },
-            "7": {
-                "path": "/static/covers/asterix/007.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-07:-h-katoikia-twn-8ewn-600x315.png"
-            },
-            "8": {
-                "path": "/static/covers/asterix/008.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-08:-o-manths-600x315.png"
-            },
-            "9": {
-                "path": "/static/covers/asterix/009.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-09:-o-gyros-ths-galatias-600x315.png"
-            },
-            "10": {
-                "path": "/static/covers/asterix/010.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-10:-asterix-o-galaths-600x315.png"
-            },
             "11": {
                 "path": "/static/covers/asterix/011.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-11:-o-asterix-stoys-belgoys-2-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-11:-o-asterix-stoys-belgoys-2-600x315w.png"
             },
             "12": {
                 "path": "/static/covers/asterix/012.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-12:-o-asterix-sthn-korsikh-2-600x315.png"
-            },
-            "13": {
-                "path": "/static/covers/asterix/013.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-13:-o-asterix-monomaxos-600x315.png"
-            },
-            "14": {
-                "path": "/static/covers/asterix/014.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-14:-o-asterix-kai-oi-normandoi-1-600x315.png"
-            },
-            "15": {
-                "path": "/static/covers/asterix/015.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-15:-oi-dafnes-toy-kaisara-600x315.png"
-            },
-            "16": {
-                "path": "/static/covers/asterix/016.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-16:-to-xryso-drepani-600x315.png"
-            },
-            "17": {
-                "path": "/static/covers/asterix/017.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-17:-o-asterix-stoys-bretanoys-600x315.png"
-            },
-            "18": {
-                "path": "/static/covers/asterix/018.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-18:-o-asterix-kai-h-xytra-2-600x315.png"
-            },
-            "19": {
-                "path": "/static/covers/asterix/019.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-19:-h-aspida-ths-arbernhs-600x315.png"
-            },
-            "20": {
-                "path": "/static/covers/asterix/020.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-20:-o-asterix-stoys-elbetoys-2-600x315.png"
-            },
-            "21": {
-                "path": "/static/covers/asterix/021.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-21:-to-dwro-toy-kaisara-600x315.png"
-            },
-            "22": {
-                "path": "/static/covers/asterix/022.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-22:-rodo-kai-3ifos-600x315.png"
-            },
-            "23": {
-                "path": "/static/covers/asterix/023.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-23:-to-megalo-ta3idi-600x315.png"
-            },
-            "24": {
-                "path": "/static/covers/asterix/024.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-24:-o-asterix-legewnarios-600x315.png"
-            },
-            "25": {
-                "path": "/static/covers/asterix/025.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-25:-o-asterix-stoys-olympiakoys-agwnes-1-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-12:-o-asterix-sthn-korsikh-2-600x315w.png"
             },
             "26": {
                 "path": "/static/covers/asterix/026.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-26:-h-megalh-tafros-2-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-26:-h-megalh-tafros-2-600x315w.png"
             },
             "27": {
                 "path": "/static/covers/asterix/027.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-27:-h-odysseia-toy-asterix-2-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-27:-h-odysseia-toy-asterix-600x315w.png"
             },
             "28": {
                 "path": "/static/covers/asterix/028.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-28:-o-gios-toy-asterix-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-28:-o-gios-toy-asterix-600x315w.png"
             },
             "29": {
                 "path": "/static/covers/asterix/029.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-29-o-asterix-kai-h-xalalima-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-29-o-asterix-kai-h-xalalima-600x315w.png"
             },
             "30": {
                 "path": "/static/covers/asterix/030.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-30:-h-galera-toy-obelix-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-30:-h-galera-toy-obelix-600x315w.png"
             },
             "31": {
                 "path": "/static/covers/asterix/031.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-31:-o-asterix-kai-h-latrabiata-600x315.png"
-            },
-            "32": {
-                "path": "/static/covers/asterix/032.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-32:-o-asterix-kai-h-epistrofh-twn-galatwn-600x315.png"
-            },
-            "33": {
-                "path": "/static/covers/asterix/033.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-33:-kai-o-oyranos-epese-sto-kefali-toys-600x315.png"
-            },
-            "34": {
-                "path": "/static/covers/asterix/034.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-34:-ta-gene8lia-twn-asterix-kai-obelix-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-31:-o-asterix-kai-h-latrabiata-600x315w.png"
             },
             "35": {
                 "path": "/static/covers/asterix/035.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-35:-o-asterix-stoys-piktoys-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-35:-o-asterix-stoys-piktoys-600x315w.png"
             },
             "36": {
                 "path": "/static/covers/asterix/036.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-36:-o-papyros-toy-kaisara-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-36:-o-papyros-toy-kaisara-600x315w.png"
             },
             "37": {
                 "path": "/static/covers/asterix/037.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-37:-o-asterix-kai-o-yperitalikos-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-37:-o-asterix-kai-o-yperitalikos-600x315w.png"
             },
             "38": {
                 "path": "/static/covers/asterix/038.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-38:-h-korh-toy-bersinzetori3-600x315.png"
-            },
-            "39": {
-                "path": "/static/covers/asterix/039.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-39:-o-asterix-kai-o-grypas-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-38:-h-korh-toy-bersinzetori3-600x315w.png"
             },
             "40": {
                 "path": "/static/covers/asterix/040.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-40:-h-leykh-irida-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-40:-h-leykh-irida-600x315w.png"
             },
             "41": {
                 "path": "/static/covers/asterix/041.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/asterix-41:-o-asterix-sthn-loyzitania-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-41:-o-asterix-sthn-loyzitania-600x315w.png"
             }
         },
         "idefix": {
             "1": {
                 "path": "/static/covers/idefix/001.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/o-intefi3-kai-oi-anypotaktoi-1:-kanenas-oiktos-gia-toys-latinoys-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/o-intefi3-kai-oi-anypotaktoi-1:-kanenas-oiktos-gia-toys-latinoys-600x315w.png"
             },
             "2": {
                 "path": "/static/covers/idefix/002.png",
-                "source": "https://comicstrip.gr/image/cache/catalog/product/o-intefi3-kai-oi-anypotaktoi-2:-o-intefi3-kai-o-droyidhs-600x315.png"
+                "source": "https://comicstrip.gr/image/cache//catalog/product/o-intefi3-kai-oi-anypotaktoi-2:-o-intefi3-kai-o-droyidhs-600x315w.png"
             }
         },
         "iznogoud": {},
@@ -1157,7 +1049,116 @@
                 "source": "https://mamouthcomix-eshop.gr/wp-content/uploads/2022/07/%CE%BB%CE%BB-01.png"
             }
         ],
-        "asterix": [],
+        "asterix": [
+            {
+                "number": 1,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 2,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 3,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 4,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 5,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 6,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 7,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 8,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 9,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 10,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 13,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 14,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 15,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 16,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 17,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 18,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 19,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 20,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 21,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 22,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 23,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 24,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 25,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 32,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 33,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 34,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 39,
+                "reason": "Δεν βρέθηκε image URL"
+            }
+        ],
         "idefix": [],
         "iznogoud": [
             {

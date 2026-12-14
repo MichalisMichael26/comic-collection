@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-07T14:38:11.845870+00:00",
+    "generated_at": "2026-12-14T20:22:25.772049+00:00",
     "covers": {
         "lucky-luke": {
             "2": {
@@ -364,6 +364,14 @@
             }
         },
         "asterix": {
+            "1": {
+                "path": "/static/covers/asterix/001.png",
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-01:-o-agwnas-twn-arxhgwn-1-600x315w.png"
+            },
+            "5": {
+                "path": "/static/covers/asterix/005.png",
+                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-05:-asterix-kai-kleopatra-1-600x315w.png"
+            },
             "11": {
                 "path": "/static/covers/asterix/011.png",
                 "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-11:-o-asterix-stoys-belgoys-2-600x315w.png"
@@ -399,10 +407,6 @@
             "35": {
                 "path": "/static/covers/asterix/035.png",
                 "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-35:-o-asterix-stoys-piktoys-600x315w.png"
-            },
-            "36": {
-                "path": "/static/covers/asterix/036.png",
-                "source": "https://comicstrip.gr/image/cache//catalog/product/asterix-36:-o-papyros-toy-kaisara-600x315w.png"
             },
             "37": {
                 "path": "/static/covers/asterix/037.png",
@@ -461,7 +465,7 @@
                 "source": "https://d.scdn.gr/images/sku_main_images/037384/37384239/20220808155715_i_zoi_meta_epitomo.jpeg"
             },
             "7": {
-                "path": "/static/covers/arkas/007.jpg",
+                "path": "/static/covers/arkas/007.webp",
                 "source": "https://www.lifo.gr/sites/default/files/styles/max_1920x1920/public/articles/2021-01-21/show_businnes.jpg?itok=Rk5y6WFg"
             },
             "8": {
@@ -509,7 +513,7 @@
             },
             "6": {
                 "path": "/static/covers/dc-comics/006.jpg",
-                "source": "https://covers.openlibrary.org/b/id/749017-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/15568689-L.jpg"
             },
             "7": {
                 "path": "/static/covers/dc-comics/007.jpg",
@@ -661,7 +665,7 @@
             },
             "19": {
                 "path": "/static/covers/marvel-graphic-novel/019.jpg",
-                "source": "https://covers.openlibrary.org/b/id/6289483-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/15575974-L.jpg"
             },
             "20": {
                 "path": "/static/covers/marvel-graphic-novel/020.jpg",
@@ -977,7 +981,7 @@
             },
             "104": {
                 "path": "/static/covers/marvel-graphic-novel/104.jpg",
-                "source": "https://covers.openlibrary.org/b/id/13229807-L.jpg"
+                "source": "https://covers.openlibrary.org/b/id/15570137-L.jpg"
             },
             "105": {
                 "path": "/static/covers/marvel-graphic-novel/105.jpg",
@@ -1051,10 +1055,6 @@
         ],
         "asterix": [
             {
-                "number": 1,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
                 "number": 2,
                 "reason": "Δεν βρέθηκε image URL"
             },
@@ -1064,10 +1064,6 @@
             },
             {
                 "number": 4,
-                "reason": "Δεν βρέθηκε image URL"
-            },
-            {
-                "number": 5,
                 "reason": "Δεν βρέθηκε image URL"
             },
             {
@@ -1152,6 +1148,10 @@
             },
             {
                 "number": 34,
+                "reason": "Δεν βρέθηκε image URL"
+            },
+            {
+                "number": 36,
                 "reason": "Δεν βρέθηκε image URL"
             },
             {

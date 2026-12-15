@@ -31,6 +31,13 @@ def run():
                 assert page.locator("#tour-stage").count()==0
                 assert page.locator("#cw-book-thumbnails button").count()>=5
                 assert "Αστερίξ" not in page.locator("#cw-book-series").inner_text()
+                assert page.locator(".cu-portal").count()==6
+                page.locator('.cu-portal[data-universe="dc"]').click()
+                page.locator("#cu-world").wait_for(state="visible")
+                assert page.locator("#cu-world-title").inner_text()=="DC Universe"
+                assert page.locator(".cu-world-card").count()>0
+                page.locator('.cw-nav a[href="/"]').click()
+                page.locator("#cw-home-panel").wait_for(state="visible")
                 assert page.locator(".cw-royal-tile").count()==4
                 assert page.locator("#cw-hero-fan button").count()==4
                 assert page.locator("#cw-royal-covers button").count()==6

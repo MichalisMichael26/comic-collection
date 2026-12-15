@@ -1,46 +1,5 @@
 {
-  "saved": [
-    {
-      "series": "lucky-luke",
-      "number": "68",
-      "title": "O.K. Κοράλ",
-      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-68/",
-      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/LL-68.jpg",
-      "path": "lucky-luke/verified/68.jpg"
-    },
-    {
-      "series": "asterix",
-      "number": "36",
-      "title": "Ο Πάπυρος του Καίσαρα",
-      "source": "https://mamouthcomix.gr/product/asterix-36-papyros/",
-      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/10/Αστερίξ-36-Ο-Πάπυρος-Του-Καίσαρα.jpg",
-      "path": "asterix/verified/36.jpg"
-    },
-    {
-      "series": "asterix",
-      "number": "37",
-      "title": "Ο Αστερίξ και ο Υπεριταλικός",
-      "source": "https://mamouthcomix.gr/product/asterix-37/",
-      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/10/Asterix-37.jpg",
-      "path": "asterix/verified/37.jpg"
-    },
-    {
-      "series": "asterix",
-      "number": "38",
-      "title": "Η Κόρη του Βερσινζεντορίξ",
-      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%B9%CE%BE-38-%CE%B7-%CE%BA%CF%8C%CF%81%CE%B7-%CF%84%CE%BF%CF%85-%CE%B2%CE%B5%CF%81%CF%83%CE%B9%CE%BD%CE%B6%CE%B5%CE%BD%CF%84%CE%BF%CF%81%CE%AF%CE%BE/",
-      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2020/12/asterix-38-h-korh-tou-versinzetorix.jpg",
-      "path": "asterix/verified/38.jpg"
-    },
-    {
-      "series": "idefix",
-      "number": "1",
-      "title": "Κανένας οίκτος για τους Λατίνους",
-      "source": "https://mamouthcomix.gr/product/%CE%BF-%CE%B9%CE%BD%CF%84%CE%B5%CF%86%CE%AF%CE%BE-%CE%BA%CE%B1%CE%B9-%CE%BF%CE%B9-%CE%B1%CE%BD%CF%85%CF%80%CF%8C%CF%84%CE%B1%CE%BA%CF%84%CE%BF%CE%B9-01-%CE%BA%CE%B1%CE%BD%CE%AD%CE%BD%CE%B1%CF%82/",
-      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2024/09/Ιντεφίξ.jpg",
-      "path": "idefix/verified/1.jpg"
-    }
-  ],
+  "saved": [],
   "unresolved": [
     {
       "series": "arkas",
@@ -196,7 +155,7 @@
       "series": "dc-comics",
       "number": 5,
       "title": "Batman: Αποστολή Αυτοκτονίας",
-      "reason": "No exact edition source verified"
+      "reason": "403 Client Error: Forbidden for url: https://www.stefosartncomics.gr/product/batman-apostoli-autoktonias/"
     },
     {
       "series": "dc-comics",
@@ -214,7 +173,7 @@
       "series": "marvel",
       "number": 3,
       "title": "Thor: Η Εποχή του Κεραυνού",
-      "reason": "No exact edition source verified"
+      "reason": "not a portrait book cover"
     },
     {
       "series": "marvel",

@@ -48,7 +48,7 @@ def asia_transform(doc):
     img=((doc.get("images") or {}).get("jpg") or {}).get("image_url","")
     if not isinstance(img,str) or not img.startswith("https://cdn.myanimelist.net/"):img=""
     authors=doc.get("authors") or []
-    return {"id":mid,"title":str(doc.get("title",""))[:300],"original_title":str(doc.get("title_japanese") or "")[:300],"authors":[str(a.get("name",""))[:120] for a in authors[:8] if isinstance(a,dict)],"type":doc.get("type"),"volumes":doc.get("volumes"),"chapters":doc.get("chapters"),"status":doc.get("status"),"year":((doc.get("published") or {}).get("prop") or {}).get("from",{}).get("year"),"image":img,"source":"https://myanimelist.net/manga/"+str(mid)}
+    return {"id":mid,"title":str(doc.get("title",""))[:300],"original_title":str(doc.get("title_japanese") or "")[:300],"authors":[str(a.get("name",""))[:120] for a in authors[:8] if isinstance(a,dict)],"type":doc.get("type"),"volumes":doc.get("volumes"),"chapters":doc.get("chapters"),"status":doc.get("status"),"year":(((doc.get("published") or {}).get("prop") or {}).get("from") or {}).get("year"),"image":img,"source":"https://myanimelist.net/manga/"+str(mid)}
 def query_asia(q,kind,page):
     global ASIA_LAST
     k=("jikan",q,kind,page)

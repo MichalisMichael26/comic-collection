@@ -31,6 +31,7 @@ def run():
                 assert page.locator(".cw-registry-card").count()>=40
                 page.locator("#cw-registry-missing").click()
                 assert page.locator("#home-missing-only").get_attribute("aria-pressed")=="true"
+                page.locator("#home-results .cw-cover-placeholder").first.wait_for(state="visible")
                 assert page.locator("#home-results .cw-cover-placeholder").count()>0
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
@@ -48,6 +49,22 @@ def run():
                 page.locator("#cu-world").wait_for(state="visible")
                 assert page.locator("#cu-world-title").inner_text()=="DC Universe"
                 assert page.locator(".cu-world-card").count()>0
+                page.locator('.cw-nav a[href="/"]').click()
+                page.locator("#cw-home-panel").wait_for(state="visible")
+                page.route("**/api/asia-archive?*",lambda route:route.fulfill(json={"total":1,"limit":24,"has_next":False,"source":"MyAnimeList via Jikan","results":[{"id":123,"title":"Test Manhwa","type":"Manhwa","authors":["Creator"],"image":"","source":"https://myanimelist.net/manga/123"}]}))
+                page.locator(".cw-registry-card",has_text="Manhwa").first.click()
+                page.locator("#cu-world").wait_for(state="visible")
+                page.locator(".cu-world-card").first.wait_for(state="visible")
+                assert page.locator("#cu-search-form").is_visible()
+                assert page.locator(".cu-world-card .cw-cover-placeholder").count()==1
+                page.locator("#cu-search-input").fill("Test")
+                with page.expect_request(lambda r:"/api/asia-archive?" in r.url and "type=manhwa" in r.url and "q=Test" in r.url):
+                    page.locator('#cu-search-form button[type="submit"]').click()
+                page.locator(".cu-world-card").first.wait_for(state="visible")
+                page.locator(".cu-world-card").first.click()
+                assert page.locator("#cu-external").evaluate("(d)=>d.open")
+                page.locator("#cu-external-close").click()
+                page.unroute("**/api/asia-archive?*")
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
                 assert page.locator(".cw-royal-tile").count()==4

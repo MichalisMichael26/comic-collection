@@ -28,6 +28,9 @@ def run():
                     page.locator("#vault-search-close").click()
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
+                assert page.locator('link[href*="comic-geek.css"]').count()==1
+                assert page.locator(".cw-ink-panel img").count()==6
+                assert page.locator(".cw-showcase-label").is_visible()
                 assert page.locator('link[href*="comic-identity.css"]').count()==1
                 assert page.locator("#tour-stage").count()==0
                 assert page.locator("#cw-book-thumbnails button").count()>=5

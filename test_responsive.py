@@ -45,10 +45,12 @@ def run():
                 page.locator("#cw-feature-next").click()
                 assert page.locator("#cw-feature-dots button[aria-pressed=true]").count()==1
                 page.locator('.cw-nav a[data-home-view="catalog"]').click()
+                page.locator("#cw-catalog").wait_for(state="visible")
                 assert page.locator("#cw-catalog").is_visible()
                 assert not page.locator("#cw-home-panel").is_visible()
-                page.locator('.cw-nav a[aria-current="page"]').count()
+                assert page.locator('.cw-nav a[aria-current="page"]').count()==1
                 page.locator('.cw-nav a[href="/"]').click()
+                page.locator("#cw-home-panel").wait_for(state="visible")
                 assert page.locator("#cw-home-panel").is_visible()
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} home overflow")
                 page.goto("http://127.0.0.1:8765/museum?classic=1",wait_until="domcontentloaded")

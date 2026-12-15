@@ -212,7 +212,7 @@ def save(comic, src, source, seen):
         raise ValueError("image too large")
     with Image.open(BytesIO(r.content)) as im:
         w, h = im.size
-        if w < 150 or h < 200 or w / h > 1.35:
+        if w < 150 or h < 200 or w / h > (1.55 if comic["series"] == "arkas" else 1.35):
             raise ValueError("not a portrait book cover")
         im.load()
         im = im.convert("RGB")
@@ -233,6 +233,49 @@ def save(comic, src, source, seen):
     seen[digest] = (series,n)
     return {"series":series,"number":n,"title":comic["title"],"source":source,"image_url":src,"path":str(dest.relative_to(ROOT))}
 
+# Exact title pages independently matched to catalog entries.
+# The same title may exist in several editions; do not infer an ISBN from a generic title.
+EXACT_PAGES = {
+    ("arkas",2): ["https://biblionet.gr/lifer-173732"],
+    ("arkas",3): ["https://biblionet.gr/chamiles-ptiseis-221676"],
+    ("arkas",4): ["https://www.biblionet.gr/kastrato-epitomo-540794"],
+    ("arkas",6): ["https://www.biblionet.gr/peiramatozoa-265778"],
+    ("arkas",10): ["https://biblionet.gr/επικίνδυνα-νερά-επίτομο-295958"],
+    ("asterix",40): ["https://mamouthcomix.gr/product/αστερίξ-40-η-λευκή-ίιρδα/"],
+    ("asterix",41): ["https://mamouthcomix-eshop.gr/product/αστερίξ-41-ο-αστερίξ-στην-λουζιτανία/","https://www.comixadiko.gr/asterix-41-o-asterix-sti-loyzitania"],
+    ("iznogoud",2): ["https://www.biblionet.gr/οι-συνωμοσιες-του-μεγαλου-βεζιρη-ιζνογκουντ-199459","https://bibliography.gr/books/oi-synwmosies-tou-megalou-bezirh-iznogkount"],
+}
+def canonical_title(s):
+    # A publisher spelling variant in Asterix 40 is documented on the product page.
+    return norm(s).replace("ιιρδα","ιριδα").replace("λουσιτανια","λουζιτανια")
+def exact_catalog_page(comic, address):
+    soup,url = page(address)
+    h1 = soup.select_one("h1.product_title, h1")
+    if not h1:
+        return None
+    expected = canonical_title(comic["title"])
+    actual = canonical_title(h1.get_text(" ",strip=True))
+    if not title_match(expected,actual):
+        return None
+    host = urlsplit(url).hostname or ""
+    if host.endswith("biblionet.gr"):
+        for tag in soup.select("img"):
+            alt=norm(tag.get("alt",""))
+            src=tag.get("src") or tag.get("data-src")
+            if src and "/assets/images/books/" in src and title_match(expected,alt):
+                return urljoin(url,src),url
+        return None
+    return (src,url) if (src:=product_image(soup,url)) else None
+
+def exact_candidates(comic):
+    for url in EXACT_PAGES.get((comic["series"],comic["number"]),[]):
+        try:
+            candidate=exact_catalog_page(comic,url)
+            if candidate:
+                yield candidate
+        except (requests.RequestException,ValueError) as e:
+            print("Exact source unavailable",url,str(e))
+
 def main():
     report = {"saved": [], "unresolved": []}
     seen = {}
@@ -251,6 +294,19 @@ def main():
         if status == "publisher" or (status == "available" and s != "marvel-graphic-novel"):
             continue
         try:
+            # Try independent bibliographic or exact publisher pages before the legacy sources.
+            repaired = False
+            for candidate in exact_candidates(c):
+                try:
+                    record = save(c,*candidate,seen)
+                    report["saved"].append(record)
+                    print("SAVED",s,n,c["title"])
+                    repaired = True
+                    break
+                except (requests.RequestException,ValueError,OSError) as e:
+                    print("Cover download failed",str(e))
+            if repaired:
+                continue
             if s in SERIES and str(n).isdigit():
                 candidate = mamouth(c)
             elif s == "marvel-graphic-novel":

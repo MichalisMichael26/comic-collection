@@ -1,3 +1,4 @@
+{% from 'vault_icons.html' import ico %}
 <!DOCTYPE html>
 <html lang="el">
 
@@ -614,7 +615,7 @@
     ==================================================== -->
 
     <div class="hero vault-hero">
-<div class="vault-hero-copy"><span class="vault-overline">MM APPS STUDIO / COLLECTOR HQ</span><h1>Το δικό σου<br><em>Comic Universe.</em></h1><p>Κάθε τεύχος, κάθε ιστορία, κάθε κόσμος. Όλα στο προσωπικό σου αρχείο.</p><div class="vault-hero-actions"><a class="vault-primary" href="#universes">▦ Εξερεύνησε τη συλλογή</a><a class="vault-secondary" href="/missing">♡ Βρες όσα σου λείπουν</a></div></div>
+<div class="vault-hero-copy"><span class="vault-overline">MM APPS STUDIO / COLLECTOR HQ</span><h1>Το δικό σου<br><em>Comic Universe.</em></h1><p>Κάθε τεύχος, κάθε ιστορία, κάθε κόσμος. Όλα στο προσωπικό σου αρχείο.</p><div class="vault-hero-actions"><a class="vault-primary" href="#universes">{{ ico('grid') }} Εξερεύνησε τη συλλογή</a><a class="vault-secondary" href="/missing">{{ ico('heart') }} Βρες όσα σου λείπουν</a></div></div>
 <div class="vault-hero-art" aria-label="Εξώφυλλα από τη συλλογή σου">{% for slug in ['lucky-luke','asterix','marvel-graphic-novel','zelda','dc-comics'] %}{% set items=all_comics|selectattr('series','equalto',slug)|selectattr('image')|list %}{% if items %}<a href="/category/{{ slug }}" aria-label="{{ items[0].series_name }}"><img src="{{ items[0].image }}" alt="{{ items[0].title }}"></a>{% endif %}{% endfor %}</div></div>
 
 
@@ -631,7 +632,7 @@
 
             <div class="stat-icon">
 
-                📚
+                {{ ico('books') }}
 
             </div>
 
@@ -659,7 +660,7 @@
 
             <div class="stat-icon">
 
-                ✅
+                {{ ico('check') }}
 
             </div>
 
@@ -688,7 +689,7 @@
 
             <div class="stat-icon">
 
-                ❤️
+                {{ ico('heart') }}
 
             </div>
 
@@ -716,7 +717,7 @@
 
             <div class="stat-icon">
 
-                🔁
+                {{ ico('copy') }}
 
             </div>
 
@@ -745,7 +746,7 @@
          CATEGORIES
     ==================================================== -->
 
-    <div class="vault-dashboard-panels"><section class="vault-panel"><div class="vault-panel-head"><h2>◈ Collection Quest</h2><a href="#universes">Όλες οι σειρές ›</a></div><p>Η πρόοδος του προσωπικού σου multiverse.</p><div class="vault-quest"><div class="vault-meter"><span id="vault-progress" style="width:0%"></span></div><small id="vault-pct">—</small></div><div id="vault-series-progress"></div></section><section class="vault-panel"><div class="vault-panel-head"><h2>⚡ Quick Actions</h2></div><div class="vault-quick"><button type="button" id="vault-quick-search">⌕ <span><b>Αναζήτηση τεύχους</b><small>Σε όλο το multiverse</small></span>›</button><a href="/missing">♡ <span><b>Μου λείπουν</b><small>Το επόμενο απόκτημα</small></span>›</a><a href="/cover-quality">◈ <span><b>Cover Quality</b><small>Έλεγχος εικόνων</small></span>›</a><button type="button" onclick="ComicStore.backup()">↓ <span><b>Αντίγραφο ασφαλείας</b><small>Εξαγωγή συλλογής JSON</small></span>›</button></div></section><section class="vault-panel"><div class="vault-panel-head"><h2>◷ Πρόσφατες επισκέψεις</h2></div><div id="vault-recent"></div></section></div><div class="section-title" id="universes">💥 COMIC UNIVERSES</div><div class="categories">
+    <div class="vault-dashboard-panels"><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('target') }} Collection Quest</h2><a href="#universes">Όλες οι σειρές ›</a></div><p>Η πρόοδος του προσωπικού σου multiverse.</p><div class="vault-quest"><div class="vault-meter"><span id="vault-progress" style="width:0%"></span></div><small id="vault-pct">—</small></div><div id="vault-series-progress"></div></section><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('zap') }} Quick Actions</h2></div><div class="vault-quick"><button type="button" id="vault-quick-search">{{ ico('search') }} <span><b>Αναζήτηση τεύχους</b><small>Σε όλο το multiverse</small></span>›</button><a href="/missing">{{ ico('heart') }} <span><b>Μου λείπουν</b><small>Το επόμενο απόκτημα</small></span>›</a><a href="/cover-quality">{{ ico('quality') }} <span><b>Cover Quality</b><small>Έλεγχος εικόνων</small></span>›</a><button type="button" onclick="ComicStore.backup()">{{ ico('download') }} <span><b>Αντίγραφο ασφαλείας</b><small>Εξαγωγή συλλογής JSON</small></span>›</button></div></section><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('clock') }} Πρόσφατες επισκέψεις</h2></div><div id="vault-recent"></div></section></div><div class="section-title" id="universes">{{ ico('layers') }} COMIC UNIVERSES</div><div class="categories">
 
 
         {% for category in categories %}
@@ -760,72 +761,7 @@
                 data-total="{{ all_comics|selectattr('series', 'equalto', category.slug)|list|length }}"
             >
 
-                {% set available=all_comics|selectattr('series','equalto',category.slug)|selectattr('image')|list %}{% if available %}<div class="vault-universe-cover"><img src="{{ available[0].image }}" alt="{{ available[0].title }}" loading="lazy"></div>{% endif %}<div class="category-icon">
-
-
-                    {% if category.slug == "arkas" %}
-
-                        💬
-
-
-                    {% elif category.slug == "lucky-luke" %}
-
-                        🤠
-
-
-                    {% elif category.slug == "asterix" %}
-
-                        🛡️
-
-
-                    {% elif category.slug == "idefix" %}
-
-                        🐾
-
-
-                    {% elif category.slug == "iznogoud" %}
-
-                        👑
-
-
-                    {% elif category.slug == "rantanplan" %}
-
-                        🐾
-
-
-                    {% elif category.slug == "sherlock-holmes" %}
-
-                        🔎
-
-
-                    {% elif category.slug == "zelda" %}
-
-                        ⚔️
-
-
-                    {% elif category.slug == "dc-comics" %}
-
-                        🦇
-
-
-                    {% elif category.slug == "marvel" %}
-
-                        💥
-
-
-                    {% elif category.slug == "marvel-graphic-novel" %}
-
-                        📕
-
-
-                    {% else %}
-
-                        📖
-
-                    {% endif %}
-
-
-                </div>
+                {% set available=all_comics|selectattr('series','equalto',category.slug)|selectattr('image')|list %}{% if available %}<div class="vault-universe-cover"><img src="{{ available[0].image }}" alt="{{ available[0].title }}" loading="lazy"></div>{% endif %}<div class="category-icon">{% set series_icons={'arkas':'pen','lucky-luke':'hat','asterix':'shield','idefix':'paw','iznogoud':'crown','rantanplan':'dog','sherlock-holmes':'search','zelda':'sword','dc-comics':'bat','marvel':'star','marvel-graphic-novel':'layers'} %}{{ ico(series_icons.get(category.slug,'book')) }}</div>
 
 
                 <div class="category-name">

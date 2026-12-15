@@ -1,3 +1,4 @@
+{% from 'vault_icons.html' import ico %}
 <!DOCTYPE html>
 <html lang="el">
 
@@ -474,7 +475,7 @@
 
         <h1>
 
-            ❤️ Μου λείπουν
+            {{ ico('heart') }} Μου λείπουν
 
         </h1>
 
@@ -552,7 +553,7 @@
 
                                     <div class="no-cover-icon">
 
-                                        📖
+                                        {{ ico('book') }}
 
                                     </div>
 
@@ -593,7 +594,7 @@
 
                             <div class="wishlist-badge">
 
-                                ❤️ WISHLIST
+                                {{ ico('heart') }} WISHLIST
 
                             </div>
 
@@ -615,7 +616,7 @@
                 id="complete-{{ group.category.slug }}"
             >
 
-                ✅ Έχεις ολοκληρώσει αυτή την κατηγορία!
+                {{ ico('check') }} Έχεις ολοκληρώσει αυτή την κατηγορία!
 
             </div>
 

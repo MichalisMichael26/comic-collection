@@ -110,3 +110,16 @@ html[data-vault-theme] body.vault-dashboard .hero.vault-hero .vault-overline{col
 html[data-vault-theme] body.vault-dashboard .hero.vault-hero::after{background:radial-gradient(#ffffff24 1px,transparent 1px)!important;background-size:9px 9px!important;opacity:.5}
 html[data-vault-theme] body.vault-dashboard .hero.vault-hero .vault-secondary{color:#fff!important;background:#202650!important;border-color:#9c9bce!important}
 html[data-vault-theme] body.vault-dashboard .hero.vault-hero .vault-primary{color:#28223c!important}
+
+/* Consistent illustrated SVG icon language; no platform-dependent emoji. */
+.vault-ico{width:20px;height:20px;display:inline-block;vertical-align:-.2em;flex:none;color:inherit}
+.vault-nav-icon{display:inline-flex;align-items:center;justify-content:center}.vault-nav-icon .vault-ico{width:21px;height:21px}
+.vault-dashboard .stat-icon .vault-ico{width:28px;height:28px;color:var(--series-color,#809ac2)}
+.vault-dashboard .category-icon .vault-ico{width:25px;height:25px;color:var(--series-color,#809ac2)}
+.vault-dashboard .vault-panel h2,.vault-dashboard .section-title,.vault-dialog-head strong{display:flex;align-items:center;gap:8px}
+.vault-hero-actions .vault-ico,.vault-quick .vault-ico,.vault-global-search .vault-ico{width:18px;height:18px}
+.vault-primary,.vault-secondary,.comic-button{display:inline-flex!important;align-items:center;justify-content:center;gap:6px}
+.comic-button .vault-ico,.mini-stat .vault-ico,.wishlist-badge .vault-ico{width:15px;height:15px}
+.no-cover-icon .vault-ico{width:32px;height:32px}
+.vault-quick .vault-ico{color:var(--v-cyan)}.vault-global-search>span:first-child{display:inline-flex;align-items:center}
+.vault-top-actions .vault-ico,.vault-menu-toggle .vault-ico{width:20px;height:20px}

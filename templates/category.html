@@ -1,3 +1,4 @@
+{% from 'vault_icons.html' import ico %}
 <!DOCTYPE html>
 <html lang="el">
 
@@ -880,28 +881,28 @@
                     <div class="mini-stats">
 
                         <div class="mini-stat">
-                            📚 Σύνολο:
+                            {{ ico('books') }} Σύνολο:
                             <span id="totalCount">
                                 {{ comics|length }}
                             </span>
                         </div>
 
                         <div class="mini-stat">
-                            ✅ Έχω:
+                            {{ ico('check') }} Έχω:
                             <span id="ownedCount">
                                 0
                             </span>
                         </div>
 
                         <div class="mini-stat">
-                            ❤️ Wishlist:
+                            {{ ico('heart') }} Wishlist:
                             <span id="wishlistCount">
                                 0
                             </span>
                         </div>
 
                         <div class="mini-stat">
-                            🔁 Διπλά:
+                            {{ ico('copy') }} Διπλά:
                             <span id="duplicateCount">
                                 0
                             </span>
@@ -966,7 +967,7 @@
 
 
 
-    <div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="⌕ Αναζήτηση στη σειρά"><select id="vault-status" aria-label="Κατάσταση"><option value="">Όλα</option><option value="owned">Έχω</option><option value="missing">Μου λείπουν</option><option value="wishlist">Wishlist</option><option value="duplicate">Διπλά</option><option value="nocover">Χωρίς εξώφυλλο</option></select><select id="vault-sort" aria-label="Ταξινόμηση"><option value="asc">Αριθμός ↑</option><option value="desc">Αριθμός ↓</option><option value="title">Τίτλος Α–Ω</option></select><button id="vault-compact" class="vault-control" type="button">▦ Πλέγμα</button><output id="vault-shown"></output></div><section class="comic-grid">
+    <div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="Αναζήτηση στη σειρά"><select id="vault-status" aria-label="Κατάσταση"><option value="">Όλα</option><option value="owned">Έχω</option><option value="missing">Μου λείπουν</option><option value="wishlist">Wishlist</option><option value="duplicate">Διπλά</option><option value="nocover">Χωρίς εξώφυλλο</option></select><select id="vault-sort" aria-label="Ταξινόμηση"><option value="asc">Αριθμός ↑</option><option value="desc">Αριθμός ↓</option><option value="title">Τίτλος Α–Ω</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} Πλέγμα</button><output id="vault-shown"></output></div><section class="comic-grid">
 
         {% for comic in comics %}
 
@@ -1030,7 +1031,7 @@
                         class="comic-button owned-button"
                         data-action="owned"
                     >
-                        ✅ ΕΧΩ
+                        {{ ico('check') }} ΕΧΩ
                     </button>
 
                     <button
@@ -1038,7 +1039,7 @@
                         class="comic-button wishlist-button"
                         data-action="wishlist"
                     >
-                        ❤️ WISHLIST
+                        {{ ico('heart') }} WISHLIST
                     </button>
 
                     <button
@@ -1046,7 +1047,7 @@
                         class="comic-button duplicate-button"
                         data-action="duplicate"
                     >
-                        🔁 ΔΙΠΛΟ
+                        {{ ico('copy') }} ΔΙΠΛΟ
                     </button>
 
                 </div>
@@ -1090,31 +1091,31 @@ const defaultCollection = {
 
 const themeInfo = {
     "asterix": {
-        chip: "🛡️ ΓΑΛΑΤΙΚΗ ΣΥΛΛΟΓΗ",
+        chip: "ΓΑΛΑΤΙΚΗ ΣΥΛΛΟΓΗ",
         subtitle: "Από το μικρό ανυπότακτο χωριό μέχρι τη Ρώμη — όλη η δύναμη του Αστερίξ στη συλλογή σου."
     },
     "lucky-luke": {
-        chip: "🤠 WESTERN MODE",
+        chip: "WESTERN MODE",
         subtitle: "Ο άνθρωπος που πυροβολεί πιο γρήγορα από τη σκιά του — και τα τεύχη του όλα μαζεμένα."
     },
     "idefix": {
-        chip: "🐶 ΜΙΚΡΟΙ ΑΝΥΠΟΤΑΚΤΟΙ",
+        chip: "ΜΙΚΡΟΙ ΑΝΥΠΟΤΑΚΤΟΙ",
         subtitle: "Ο Ιντεφίξ και η παρέα του σε πιο ανάλαφρο, φωτεινό comic mood."
     },
     "iznogoud": {
-        chip: "👑 ΒΕΖΙΡΗΣ MODE",
+        chip: "ΒΕΖΙΡΗΣ MODE",
         subtitle: "Θέλω να γίνω χαλίφης στη θέση του χαλίφη — και να έχω όλα τα τεύχη."
     },
     "rantanplan": {
-        chip: "🐾 WILD WEST CHAOS",
+        chip: "WILD WEST CHAOS",
         subtitle: "Το πιο αδέξιο σκυλί της Δύσης, με western comic ατμόσφαιρα."
     },
     "sherlock-holmes": {
-        chip: "🕵️ DETECTIVE FILE",
+        chip: "DETECTIVE FILE",
         subtitle: "Μυστήριο, έρευνα και σκοτεινό comic vibe — όλα τα τεύχη σε μία σελίδα."
     },
     "arkas": {
-        chip: "✒️ ΑΡΚΑΣ UNIVERSE",
+        chip: "ΑΡΚΑΣ UNIVERSE",
         subtitle: "Σατιρικό, αιχμηρό και ξεχωριστό — ο Αρκάς με δική του ταυτότητα."
     }
 };

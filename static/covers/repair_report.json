@@ -1,17 +1,44 @@
 {
-  "saved": [],
+  "saved": [
+    {
+      "series": "arkas",
+      "number": "9",
+      "title": "Οι Συνομήλικοι",
+      "source": "https://www.comixadiko.gr/oi-synomilikoi-epitomo",
+      "image_url": "https://www.comixadiko.gr/image/catalog/Comics/patakis/14563.jpg",
+      "path": "arkas/verified/9.jpg"
+    },
+    {
+      "series": "arkas",
+      "number": "18",
+      "title": "Ναπολέων και Ασημίνα",
+      "source": "https://www.booksite.gr/books/logotexnia/napoleon-kai-asimina-epitomo.html",
+      "image_url": "https://www.booksite.gr/images/thumbnails/460/460/detailed/447/13998.jpg.jpg",
+      "path": "arkas/verified/18.jpg"
+    },
+    {
+      "series": "arkas",
+      "number": "20",
+      "title": "Τα Μαύρα",
+      "source": "https://www.biblionet.gr/%CF%84%CE%B1-%CE%BC%CE%B1%CF%8D%CF%81%CE%B1-%CE%B5%CF%80%CE%AF%CF%84%CE%BF%CE%BC%CE%BF-305039",
+      "image_url": "https://www.biblionet.gr/assets/images/books/book_305039/15787.jpg",
+      "path": "arkas/verified/20.jpg"
+    },
+    {
+      "series": "arkas",
+      "number": "23",
+      "title": "Θηρία Ενήμερα",
+      "source": "https://v2.bibliography.gr/books/thhria-enhmera",
+      "image_url": "https://v2.bibliography.gr/uploads/book/uploaded_cover/200168/b203362.jpg",
+      "path": "arkas/verified/23.jpg"
+    }
+  ],
   "unresolved": [
     {
       "series": "arkas",
       "number": 7,
       "title": "Show Business",
       "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
-      "number": 9,
-      "title": "Οι Συνομήλικοι",
-      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/wp-content/uploads/2026/03/14563-265x375.jpg"
     },
     {
       "series": "arkas",
@@ -51,26 +78,8 @@
     },
     {
       "series": "arkas",
-      "number": 18,
-      "title": "Ναπολέων και Ασημίνα",
-      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/wp-content/uploads/2026/03/13998-265x375.jpg"
-    },
-    {
-      "series": "arkas",
-      "number": 20,
-      "title": "Τα Μαύρα",
-      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/wp-content/uploads/2026/10/15787-261x375.jpg"
-    },
-    {
-      "series": "arkas",
       "number": 22,
       "title": "Ζώα Πολιτικά",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
-      "number": 23,
-      "title": "Θηρία Ενήμερα",
       "reason": "No exact edition source verified"
     },
     {

@@ -29,6 +29,13 @@ def run():
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
                 assert page.locator("#tour-stage").count()==0
+                page.locator("#cw-book-next").click()
+                assert page.locator("#cw-book-title").inner_text()
+                page.locator("#cw-book-flip").click()
+                assert "rotateY(156deg)" in page.locator("#cw-book").get_attribute("style")
+                page.locator("#cw-book-open").click()
+                assert page.locator("#home-exhibit").evaluate("(d)=>d.open")
+                page.locator("#home-close").click()
                 page.locator("#home-feature-open").click()
                 assert page.locator("#home-exhibit").evaluate("(d)=>d.open")
                 page.locator("#home-zoom-in").click()

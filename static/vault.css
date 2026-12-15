@@ -26,3 +26,5 @@ html[data-vault-theme=light] .cover,html[data-vault-theme=light] .comic-cover,ht
 html[data-vault-theme=light] .stat-total{--series-color:#4b88d9}html[data-vault-theme=light] .stat-owned{--series-color:#49a887}html[data-vault-theme=light] .stat-missing{--series-color:#e26c70}html[data-vault-theme=light] .stat-duplicate{--series-color:#a27ad5}
 html[data-vault-theme=light] .vault-logo{color:#243b63!important}html[data-vault-theme=light] .vault-accent{color:#b36513}
 html[data-vault-theme=light] .vault-dialog::backdrop{background:#23345166}
+
+.vault-logo{display:flex;align-items:center;gap:10px;line-height:1}.vault-studio-logo{display:block;width:72px;height:54px;object-fit:contain;border-radius:7px;flex-shrink:0}.vault-app-name{white-space:nowrap;letter-spacing:-.7px}.vault-logo .vault-app-name{color:inherit;margin:0}@media(max-width:850px){.vault-studio-logo{width:53px;height:40px}.vault-logo{gap:6px;font-size:17px}}@media(max-width:360px){.vault-studio-logo{width:44px;height:33px}.vault-logo{font-size:15px}}

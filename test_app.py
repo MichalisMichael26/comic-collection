@@ -20,6 +20,17 @@ class ComicTests(unittest.TestCase):
                 self.assertEqual(bool(c["image"]),bool(info["path"]))
                 if info["path"]:
                     self.assertTrue(info["path"].is_file())
+    def test_catalog_api(self):
+        r=self.client.get("/api/catalog")
+        self.assertEqual(r.status_code,200)
+        comics=r.get_json()
+        self.assertEqual(len(comics),len({(c["series"],str(c["number"])) for c in comics}))
+        self.assertTrue(all(c["title"] and c["series_name"] for c in comics))
+    def test_vault_shell(self):
+        for url in ("/","/missing","/cover-quality","/category/arkas"):
+            response=self.client.get(url)
+            self.assertIn(b"vault-sidebar",response.data)
+            self.assertIn(b"vault.js",response.data)
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

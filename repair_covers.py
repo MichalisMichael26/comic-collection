@@ -124,6 +124,37 @@ PAT_DIRECT = {
     11: "9786180715576-malli-me-malli-epitomo",
     17: "9789601685250-o-profitis",
 }
+@lru_cache(maxsize=1)
+def alternate_arkas_catalog():
+    # Greek bookshop's author listing; only use unambiguous exact series/volume titles.
+    found = {}
+    for url in ("https://epohishop.gr/syggrafeas/arkas/","https://epohishop.gr/syggrafeas/arkas/page/2/","https://epohishop.gr/syggrafeas/arkas/page/3/"):
+        try:
+            soup, base = page(url)
+            for product in soup.select("li.product"):
+                label = product.select_one("h2, h3, .woocommerce-loop-product__title")
+                link = product.select_one("a[href]")
+                if label and link:
+                    found[label.get_text(" ",strip=True)] = urljoin(base,link["href"])
+        except requests.RequestException:
+            continue
+    return found
+
+def exact_product(comic, url):
+    soup, url = page(url)
+    label = soup.select_one("h1.product_title, h1")
+    if not label or not title_match(comic["title"],label.get_text(" ",strip=True)):
+        return None
+    img = product_image(soup,url)
+    return (img,url) if img else None
+
+def arkas_alternate(comic):
+    expected=title_tokens(comic["title"])
+    matches={url for label,url in alternate_arkas_catalog().items() if title_tokens(label)==expected}
+    if len(matches)==1:
+        return exact_product(comic,next(iter(matches)))
+    return None
+
 def patakis(comic, catalog):
     expected = title_tokens(comic["title"])
     image = PAT_IMAGES.get(int(comic["number"]))
@@ -227,7 +258,11 @@ def main():
             elif s == "zelda":
                 candidate = zelda(c)
             elif s == "arkas":
-                candidate = patakis(c,catalog)
+                candidate = arkas_alternate(c) or patakis(c,catalog)
+            elif (s,n) == ("dc-comics",5):
+                candidate = exact_product(c,"https://www.stefosartncomics.gr/product/batman-apostoli-autoktonias/")
+            elif (s,n) == ("marvel",3):
+                candidate = exact_product(c,"https://comicstrip.gr/el-gr/comics/yperhrwika/thor%3A-h-epoxh-toy-keraynoy")
             else:
                 candidate = None
             if not candidate:

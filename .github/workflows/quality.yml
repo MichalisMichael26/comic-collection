@@ -1,0 +1,20 @@
+name: Comic Vault UI and code checks
+on:
+  push:
+    branches: [main]
+    paths: ['app.py','templates/**','static/*.js','static/*.css','test_app.py','.github/workflows/quality.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v test_app.py
+      - run: node --check static/vault.js
+      - run: node test_collection.cjs

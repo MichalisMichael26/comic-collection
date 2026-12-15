@@ -37,6 +37,13 @@ class ComicTests(unittest.TestCase):
         self.assertIn(b"collector-detail",response.data)
         self.assertIn(b"collector-shelf",response.data)
         self.assertEqual(self.client.get("/static/collector.js").status_code,200)
+    def test_interactive_pages(self):
+        for url,control in [("/",b"universe-search"),("/category/arkas",b"series-random"),("/missing",b"hunt-mode"),("/cover-quality",b"quality-gallery")]:
+            response=self.client.get(url)
+            self.assertEqual(response.status_code,200)
+            self.assertIn(control,response.data)
+            self.assertIn(b"vault-interactions.js",response.data)
+        self.assertEqual(self.client.get("/static/vault-interactions.js").status_code,200)
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

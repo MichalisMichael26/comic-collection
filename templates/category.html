@@ -802,11 +802,12 @@
 
 <link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
 <script defer src="{{ url_for('static', filename='collector.js') }}"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}"></script>
 </head>
 
 
 <body
-    class="theme-{{ category.slug }}"
+    class="theme-{{ category.slug }} vault-series-page"
     data-category-slug="{{ category.slug }}"
 >
 
@@ -816,10 +817,10 @@
 
 
 <main class="container"><a class="vault-back" href="/">← Όλες οι σειρές</a><br>
-    <a href="/cover-quality" style="display:inline-block;background:#ffd60a;border:3px solid #111;padding:10px 15px;font-weight:900;color:#111;text-decoration:none;margin-bottom:20px">Έλεγχος εξωφύλλων</a>
+    
 
 
-    <section class="title-box">
+    <section class="title-box series-hero"><div class="series-hero-label">COMIC UNIVERSES / SERIES ARCHIVE</div>
 
         <div class="title-grid">
 
@@ -881,33 +882,33 @@
 
                     <div class="mini-stats">
 
-                        <div class="mini-stat">
+                        <button type="button" class="mini-stat" data-series-filter="">
                             {{ ico('books') }} Σύνολο:
                             <span id="totalCount">
                                 {{ comics|length }}
                             </span>
-                        </div>
+                        </button>
 
-                        <div class="mini-stat">
+                        <button type="button" class="mini-stat" data-series-filter="owned">
                             {{ ico('check') }} Έχω:
                             <span id="ownedCount">
                                 0
                             </span>
-                        </div>
+                        </button>
 
-                        <div class="mini-stat">
+                        <button type="button" class="mini-stat" data-series-filter="wishlist">
                             {{ ico('heart') }} Wishlist:
                             <span id="wishlistCount">
                                 0
                             </span>
-                        </div>
+                        </button>
 
-                        <div class="mini-stat">
+                        <button type="button" class="mini-stat" data-series-filter="duplicate">
                             {{ ico('copy') }} Διπλά:
                             <span id="duplicateCount">
                                 0
                             </span>
-                        </div>
+                        </button>
 
                     </div>
 
@@ -916,59 +917,11 @@
             </div>
 
 
-            <div class="hero-covers">
-
-                {% if comics|length > 0 and comics[0].image %}
-                    <div class="hero-cover">
-                        <img
-                            src="{{ comics[0].image }}"
-                            alt="{{ comics[0].title }}"
-                        >
-                    </div>
-                {% else %}
-                    <div class="hero-cover empty">
-                        NO COVER
-                    </div>
-                {% endif %}
-
-
-                {% if comics|length > 1 and comics[1].image %}
-                    <div class="hero-cover">
-                        <img
-                            src="{{ comics[1].image }}"
-                            alt="{{ comics[1].title }}"
-                        >
-                    </div>
-                {% else %}
-                    <div class="hero-cover empty">
-                        {{ category.name }}
-                    </div>
-                {% endif %}
-
-
-                {% if comics|length > 2 and comics[2].image %}
-                    <div class="hero-cover">
-                        <img
-                            src="{{ comics[2].image }}"
-                            alt="{{ comics[2].title }}"
-                        >
-                    </div>
-                {% else %}
-                    <div class="hero-cover empty">
-                        COMIC
-                    </div>
-                {% endif %}
-
-            </div>
-
-
-        </div>
-
-    </section>
+            <div class="hero-covers series-hero-art">{% set images=comics|selectattr('image')|list %}{% for comic in images[:3] %}<button type="button" class="series-cover-link" data-jump-comic="{{ comic.number }}" aria-label="Προβολή {{ comic.title }}"><img src="{{ comic.image }}" alt="{{ comic.title }}"></button>{% else %}<div class="hero-cover empty">{{ ico('book') }}</div>{% endfor %}</div></div></section>
 
 
 
-    <div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="Αναζήτηση στη σειρά"><select id="vault-status" aria-label="Κατάσταση"><option value="">Όλα</option><option value="owned">Έχω</option><option value="missing">Μου λείπουν</option><option value="wishlist">Wishlist</option><option value="duplicate">Διπλά</option><option value="read">Διαβασμένα</option><option value="unread">Αδιάβαστα (δικά μου)</option><option value="favorite">Αγαπημένα</option><option value="nocover">Χωρίς εξώφυλλο</option></select><select id="vault-sort" aria-label="Ταξινόμηση"><option value="asc">Αριθμός ↑</option><option value="desc">Αριθμός ↓</option><option value="title">Τίτλος Α–Ω</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} Πλέγμα</button><button id="collector-shelf" class="vault-control" type="button" aria-pressed="false">{{ ico('books') }} Ράφι</button><output id="vault-shown"></output></div><section class="comic-grid">
+    <div class="series-actions"><button type="button" class="vault-primary" data-series-filter="missing">{{ ico('target') }} Αναζήτησε τα επόμενα τεύχη</button><button type="button" class="vault-control" data-series-filter="unread">{{ ico('book') }} Αδιάβαστα</button><button type="button" class="vault-control" data-series-filter="favorite">{{ ico('heart') }} Αγαπημένα</button><button type="button" class="vault-control" id="series-random">{{ ico('zap') }} Τυχαία επιλογή</button><a class="vault-control" href="/cover-quality?series={{ category.slug }}">{{ ico('quality') }} Εξώφυλλα</a></div><div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="Αναζήτηση στη σειρά"><select id="vault-status" aria-label="Κατάσταση"><option value="">Όλα</option><option value="owned">Έχω</option><option value="missing">Μου λείπουν</option><option value="wishlist">Wishlist</option><option value="duplicate">Διπλά</option><option value="read">Διαβασμένα</option><option value="unread">Αδιάβαστα (δικά μου)</option><option value="favorite">Αγαπημένα</option><option value="nocover">Χωρίς εξώφυλλο</option></select><select id="vault-sort" aria-label="Ταξινόμηση"><option value="asc">Αριθμός ↑</option><option value="desc">Αριθμός ↓</option><option value="title">Τίτλος Α–Ω</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} Πλέγμα</button><button id="collector-shelf" class="vault-control" type="button" aria-pressed="false">{{ ico('books') }} Ράφι</button><button id="series-list" class="vault-control" type="button" aria-pressed="false">{{ ico('layers') }} Λίστα</button><button id="series-reset" class="vault-control" type="button">{{ ico('close') }} Καθαρισμός</button><output id="vault-shown"></output></div><section class="comic-grid">
 
         {% for comic in comics %}
 
@@ -1059,8 +1012,7 @@
 
         {% endfor %}
 
-    </section>
-
+    </section><p id="series-empty" class="vault-panel" hidden>Δεν υπάρχουν τεύχη που να ταιριάζουν στα φίλτρα.</p>
 
 </main>
 

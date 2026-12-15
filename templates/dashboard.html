@@ -590,6 +590,7 @@
 
 <link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
 <script defer src="{{ url_for('static', filename='collector.js') }}"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}"></script>
 </head>
 
 
@@ -627,8 +628,7 @@
     <div class="stats">
 
 
-        <div
-            class="stat-card stat-total"
+        <button type="button" data-catalog-mode="all" class="stat-card stat-total"
         >
 
             <div class="stat-icon">
@@ -652,11 +652,10 @@
 
             </div>
 
-        </div>
+        </button>
 
 
-        <div
-            class="stat-card stat-owned"
+        <button type="button" data-catalog-mode="owned" class="stat-card stat-owned"
         >
 
             <div class="stat-icon">
@@ -680,7 +679,7 @@
 
             </div>
 
-        </div>
+        </button>
 
 
         <a
@@ -712,8 +711,7 @@
         </a>
 
 
-        <div
-            class="stat-card stat-duplicate"
+        <button type="button" data-catalog-mode="duplicate" class="stat-card stat-duplicate"
         >
 
             <div class="stat-icon">
@@ -737,7 +735,7 @@
 
             </div>
 
-        </div>
+        </button>
 
 
     </div>
@@ -747,7 +745,7 @@
          CATEGORIES
     ==================================================== -->
 
-    <div class="vault-dashboard-panels"><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('target') }} Collection Quest</h2><a href="#universes">Όλες οι σειρές ›</a></div><p>Η πρόοδος του προσωπικού σου multiverse.</p><div class="vault-quest"><div class="vault-meter"><span id="vault-progress" style="width:0%"></span></div><small id="vault-pct">—</small></div><div id="vault-series-progress"></div></section><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('zap') }} Quick Actions</h2></div><div class="vault-quick"><button type="button" id="vault-quick-search">{{ ico('search') }} <span><b>Αναζήτηση τεύχους</b><small>Σε όλο το multiverse</small></span>›</button><a href="/missing">{{ ico('heart') }} <span><b>Μου λείπουν</b><small>Το επόμενο απόκτημα</small></span>›</a><a href="/cover-quality">{{ ico('quality') }} <span><b>Cover Quality</b><small>Έλεγχος εικόνων</small></span>›</a><button type="button" onclick="ComicStore.backup()">{{ ico('download') }} <span><b>Αντίγραφο ασφαλείας</b><small>Εξαγωγή συλλογής JSON</small></span>›</button></div></section><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('clock') }} Πρόσφατες επισκέψεις</h2></div><div id="vault-recent"></div></section></div><section class="vault-panel collector-panel" id="collector-hub"><div class="vault-panel-head"><h2>{{ ico('star') }} Collector HQ</h2><button class="vault-control" id="collector-random" type="button">{{ ico('book') }} Τυχαίο κόμικ</button></div><div id="collector-rank"></div><div class="collector-tabs" role="group" aria-label="Στατιστικά συλλογής"><button type="button" data-collector-tab="achievements" aria-pressed="true">Achievements</button><button type="button" data-collector-tab="reading" aria-pressed="false">Reading Tracker</button><button type="button" data-collector-tab="timeline" aria-pressed="false">Timeline</button><button type="button" data-collector-tab="hunt" aria-pressed="false">Comic Hunt</button></div><div id="collector-content" aria-live="polite"></div></section><div class="section-title" id="universes">{{ ico('layers') }} COMIC UNIVERSES</div><div class="categories">
+    <div class="vault-dashboard-panels"><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('target') }} Collection Quest</h2><a href="#universes">Όλες οι σειρές ›</a></div><p>Η πρόοδος του προσωπικού σου multiverse.</p><div class="vault-quest"><div class="vault-meter"><span id="vault-progress" style="width:0%"></span></div><small id="vault-pct">—</small></div><div id="vault-series-progress"></div></section><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('zap') }} Quick Actions</h2></div><div class="vault-quick"><button type="button" id="vault-quick-search">{{ ico('search') }} <span><b>Αναζήτηση τεύχους</b><small>Σε όλο το multiverse</small></span>›</button><a href="/missing">{{ ico('heart') }} <span><b>Μου λείπουν</b><small>Το επόμενο απόκτημα</small></span>›</a><a href="/cover-quality">{{ ico('quality') }} <span><b>Cover Quality</b><small>Έλεγχος εικόνων</small></span>›</a><button type="button" onclick="ComicStore.backup()">{{ ico('download') }} <span><b>Αντίγραφο ασφαλείας</b><small>Εξαγωγή συλλογής JSON</small></span>›</button></div></section><section class="vault-panel"><div class="vault-panel-head"><h2>{{ ico('clock') }} Πρόσφατες επισκέψεις</h2></div><div id="vault-recent"></div></section></div><section class="vault-panel collector-panel" id="collector-hub"><div class="vault-panel-head"><h2>{{ ico('star') }} Collector HQ</h2><button class="vault-control" id="collector-random" type="button">{{ ico('book') }} Τυχαίο κόμικ</button></div><div id="collector-rank"></div><div class="collector-tabs" role="group" aria-label="Στατιστικά συλλογής"><button type="button" data-collector-tab="achievements" aria-pressed="true">Achievements</button><button type="button" data-collector-tab="reading" aria-pressed="false">Reading Tracker</button><button type="button" data-collector-tab="timeline" aria-pressed="false">Timeline</button><button type="button" data-collector-tab="hunt" aria-pressed="false">Comic Hunt</button></div><div id="collector-content" aria-live="polite"></div></section><div class="section-title" id="universes">{{ ico('layers') }} COMIC UNIVERSES</div><div class="vault-toolbar universe-toolbar"><input id="universe-search" type="search" placeholder="Αναζήτηση κόσμου..." aria-label="Αναζήτηση σειράς"><select id="universe-sort" aria-label="Ταξινόμηση σειρών"><option value="default">Αρχική σειρά</option><option value="progress">Πιο κοντά στην ολοκλήρωση</option><option value="name">Όνομα Α–Ω</option></select><output id="universe-count"></output></div><div class="categories">
 
 
         {% for category in categories %}

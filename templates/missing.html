@@ -459,10 +459,11 @@
     </style>
 
 <link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}"></script>
 </head>
 
 
-<body>
+<body class="vault-missing-page">
 
 
 {% include 'vault_nav.html' %}
@@ -471,21 +472,7 @@
 <div class="container">
 
 
-    <div class="hero">
-
-        <h1>
-
-            {{ ico('heart') }} Μου λείπουν
-
-        </h1>
-
-        <p>
-
-            Όλα τα κόμικς που λείπουν από τη συλλογή μου, ανά κατηγορία.
-
-        </p>
-
-    </div>
+    <section class="hero missing-hero"><div><span class="vault-overline">COLLECTOR HQ / COMIC HUNT</span><h1>Το επόμενο απόκτημα.</h1><p>Βρες τα τεύχη που σου λείπουν και ενημέρωσε τη συλλογή σου άμεσα.</p><div class="hunt-stats"><button class="hunt-stat" data-hunt-mode="all" type="button"><strong id="hunt-total">—</strong>Όλα όσα λείπουν</button><button class="hunt-stat" data-hunt-mode="wish" type="button"><strong id="hunt-wish">—</strong>Wishlist</button><button class="hunt-stat" data-hunt-mode="nocover" type="button"><strong id="hunt-nocover">—</strong>Χωρίς εξώφυλλο</button></div></div><div class="hunt-art" aria-hidden="true">{{ ico('target') }}</div></section><div class="vault-toolbar"><input id="hunt-query" type="search" placeholder="Αναζήτηση τίτλου ή τεύχους" aria-label="Αναζήτηση ελλείψεων"><select id="hunt-series" aria-label="Σειρά"><option value="">Όλες οι σειρές</option>{% for c in categories %}<option value="{{ c.slug }}">{{ c.name }}</option>{% endfor %}</select><select id="hunt-mode" aria-label="Φίλτρο"><option value="all">Όσα λείπουν</option><option value="wish">Wishlist</option><option value="nocover">Χωρίς εξώφυλλο</option></select><button type="button" class="vault-control" id="hunt-reset">Καθαρισμός</button><button type="button" class="vault-control" id="hunt-export">{{ ico('download') }} Λίστα CSV</button><output id="hunt-shown"></output></div><div id="hunt-empty" class="vault-panel" hidden>Δεν υπάρχουν τεύχη που ταιριάζουν στα φίλτρα.</div>
 
 
     {% for group in groups %}
@@ -592,7 +579,7 @@
                             </div>
 
 
-                            <div class="wishlist-badge">
+                            <div class="hunt-card-actions"><button type="button" class="vault-control" data-hunt-action="acquire">{{ ico('check') }} Το απέκτησα</button><button type="button" class="vault-control" data-hunt-action="wish" aria-pressed="false">{{ ico('heart') }} Wishlist</button><a class="hunt-detail-link" href="/category/{{ group.category.slug }}#comic-{{ comic.number }}">Πληροφορίες ›</a></div><div class="wishlist-badge">
 
                                 {{ ico('heart') }} WISHLIST
 
@@ -845,7 +832,7 @@ document.addEventListener('error',function(e){
   parent.appendChild(label);
 },true);
 document.addEventListener('click',function(e){
-  const img=e.target.closest('.cover img, .hero-cover img');
+  const img=e.target.closest('.comic-cover img, .cover img, .hero-cover img');
   if(!img||!img.naturalWidth)return;
   const dialog=document.createElement('dialog');
   dialog.style.cssText='max-width:95vw;max-height:95vh;padding:8px;border:3px solid #111';

@@ -34,6 +34,22 @@ def run():
                 page.locator(".museum-card").first.click()
                 assert page.locator("#museum-exhibit").evaluate("(d)=>d.open")
                 page.locator("#museum-close").click()
+                page.goto("http://127.0.0.1:8765/museum/world-archive",wait_until="domcontentloaded")
+                page.wait_for_selector(".atlas-country-shape")
+                assert page.locator(".atlas-country-shape").count()>150
+                page.locator("#atlas-zoom-in").click()
+                assert page.locator("#atlas-scale").inner_text()!="100%"
+                page.locator("#atlas-home").click()
+                assert page.locator("#atlas-scale").inner_text()=="100%"
+                page.locator("#atlas-country").select_option("JPN")
+                assert "Manga" in page.locator("#atlas-title").inner_text()
+                page.route("**/api/asia-archive?*",lambda route:route.fulfill(json={"total":1,"limit":24,"has_next":False,"results":[{"title":"Test Manga","authors":["Creator"],"type":"Manga","source":"https://myanimelist.net/manga/1","image":"","volumes":3}]}))
+                page.locator("#atlas-explore").click()
+                page.locator(".archive-result").first.click()
+                assert page.locator("#archive-exhibit").evaluate("(d)=>d.open")
+                assert page.locator("#archive-exhibit-title").inner_text()=="Test Manga"
+                page.locator("#archive-close").click()
+                if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} archive overflow")
                 page.close()
             browser.close()
             if errors:raise AssertionError("\n".join(errors))

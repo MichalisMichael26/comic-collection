@@ -28,3 +28,31 @@ html[data-vault-theme=light] .vault-logo{color:#243b63!important}html[data-vault
 html[data-vault-theme=light] .vault-dialog::backdrop{background:#23345166}
 
 .vault-logo{display:flex;align-items:center;gap:10px;line-height:1}.vault-studio-logo{display:block;width:72px;height:54px;object-fit:contain;border-radius:7px;flex-shrink:0}.vault-app-name{white-space:nowrap;letter-spacing:-.7px}.vault-logo .vault-app-name{color:inherit;margin:0}@media(max-width:850px){.vault-studio-logo{width:53px;height:40px}.vault-logo{gap:6px;font-size:17px}}@media(max-width:360px){.vault-studio-logo{width:44px;height:33px}.vault-logo{font-size:15px}}
+
+/* NumisWorld-inspired collector shell: a dedicated brand in the sidebar,
+   a light workspace, page breadcrumbs and a compact action bar. */
+:root{--v-side:264px;--v-top:76px}
+body{padding-top:calc(var(--v-top) + 10px)!important}
+.vault-top{left:var(--v-side);height:var(--v-top);justify-content:space-between;padding:12px 30px}
+.vault-sidebar{top:0;padding:24px 16px 16px;gap:4px;z-index:1110}
+.vault-sidebar .vault-side-brand{padding:0 6px 19px;display:flex;gap:12px;align-items:center;border:0;border-bottom:1px solid #ffffff32;border-radius:0;margin-bottom:8px;transform:none!important}
+.vault-brandmark{width:55px;height:55px;flex:none;border:1px solid #e6c997aa;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#191312}
+.vault-brandmark img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.vault-brandtext{min-width:0;display:block}.vault-brandtext b{display:block;font:600 24px Georgia,serif;letter-spacing:-.7px;white-space:nowrap}.vault-brandtext small{display:block;font-size:11px;font-weight:400;margin-top:4px}
+.vault-heading,.vault-top-actions{display:flex;align-items:center;gap:12px;min-width:0}.vault-page-heading{min-width:0}.vault-page-heading small{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--v-muted);margin-bottom:3px}.vault-page-heading strong{font-size:17px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.vault-top-back{text-decoration:none;white-space:nowrap}.vault-top .vault-control{min-height:40px}
+.vault-sidebar .vault-nav-text{flex:1;min-width:0;line-height:1.25}.vault-nav-text small{display:block;font-size:10px;font-weight:400;opacity:.78;margin-top:3px}.vault-sidebar a[data-vault-nav]{padding:10px 11px;gap:11px;font-size:13px;font-weight:500;min-height:39px}.vault-nav-label{font-size:10px;padding:12px 10px 5px}
+.vault-sidebar-footer{border-top:1px solid #ffffff32;font-size:12px;letter-spacing:0;padding:14px 6px 0}.vault-sidebar-footer p{margin:5px 0 8px;line-height:1.45}
+html[data-vault-theme=light]{--v-bg:#f5f4ef;--v-panel:#fff;--v-panel2:#edf2f8;--v-text:#26334a;--v-muted:#66758a;--v-border:#dce1e8;--v-yellow:#a66b14;--v-cyan:#35699c}
+html[data-vault-theme=light] body{background:#f5f4ef!important}
+html[data-vault-theme=light] .vault-sidebar{background:linear-gradient(155deg,#365a86,#557da8);border-right:0;color:white}
+html[data-vault-theme=light] .vault-sidebar .vault-side-brand{color:#fff}.vault-sidebar .vault-side-brand:hover{background:transparent}
+html[data-vault-theme=light] .vault-brandtext small,html[data-vault-theme=light] .vault-sidebar-footer,html[data-vault-theme=light] .vault-sidebar-footer small,html[data-vault-theme=light] .vault-sidebar .vault-nav-label{color:#d5e4f6}
+html[data-vault-theme=light] .vault-sidebar a[data-vault-nav]{color:#eaf1fa}html[data-vault-theme=light] .vault-sidebar a[data-vault-nav]:hover{background:#ffffff16;color:white}html[data-vault-theme=light] .vault-sidebar a[aria-current=page]{background:#ffffff21;border:1px solid #ffffff48;border-left:3px solid #ffe2a1;color:#fff4d6}html[data-vault-theme=light] .vault-nav-arrow{color:#d2e0ee}
+html[data-vault-theme=light] .vault-top{background:#fffffff5;border-bottom:1px solid var(--v-border);box-shadow:none;backdrop-filter:blur(12px)}
+html[data-vault-theme=light] .hero,html[data-vault-theme=light] .title-box{background:linear-gradient(125deg,#fffdfa,#e9f1fb)!important;border:1px solid #d5deeb!important}
+html[data-vault-theme=light] .hero:after,html[data-vault-theme=light] .title-box:after{opacity:.6}
+html[data-vault-theme=light] .category-card,html[data-vault-theme=light] .comic-card,html[data-vault-theme=light] .stat-card{box-shadow:0 3px 14px #253b5710!important}
+html[data-vault-theme=dark] .vault-sidebar .vault-side-brand{color:var(--v-text)}
+.vault-toolbar{top:calc(var(--v-top) + 8px)}
+@media(max-width:850px){:root{--v-top:66px}.vault-top{left:0;padding:8px 12px}.vault-sidebar{top:0;width:min(264px,85vw);padding-top:20px}.vault-scrim{inset:0}.vault-heading,.vault-top-actions{gap:6px}.vault-page-heading small{font-size:9px;letter-spacing:0}.vault-page-heading strong{font-size:15px}.vault-top-back span{display:none}.vault-top .vault-control{padding:8px;min-height:36px}.vault-top-actions{flex-shrink:0}}
+@media(max-width:380px){.vault-page-heading small{display:none}.vault-page-heading strong{font-size:13px}.vault-top-back{display:none}}

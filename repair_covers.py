@@ -16,7 +16,7 @@ from cover_quality import ROOT, inspect_cover, key, BAD_SOURCE
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "Mozilla/5.0 (compatible; ComicVaultCoverAudit/1.0)", "Accept-Language": "el,en;q=0.8"})
 PUBLISHER = "https://mamouthcomix.gr/product/"
-SERIES = {"lucky-luke": "λούκυ-λουκ", "rantanplan": "ραντανπλάν", "iznogoud": "ιζνογκούντ"}
+SERIES = {"lucky-luke": "λούκυ-λουκ", "rantanplan": "ραντανπλάν", "iznogoud": "ιζνογκούντ", "asterix": "αστερίξ"}
 ZELDA = {1:"9781421589596", 2:"9781421589602", 3:"9781421589619", 4:"9781421589626"}
 PAT = "https://www.patakis.gr/person/person-16239/"
 REPORT = ROOT / "repair_report.json"
@@ -65,6 +65,8 @@ def mamouth(comic):
     suffix = re.split(r'[-–—]', label, maxsplit=1)[-1]
     if not title_match(comic['title'], suffix):
         return None
+    # WooCommerce product pages often expose square cover canvases.
+    # Prefer the exact product image rather than a general page image.
     src = product_image(soup, url)
     return (src, url) if src else None
 
@@ -78,8 +80,33 @@ def patakis_catalog():
             result.append((label, urljoin(base, a["href"])))
     return result
 
+PAT_DIRECT = {
+    2: "9789601697765-o-isovitis-epitomo",
+    3: "9789601623238-chamiles-ptiseis-epitomo",
+    4: "9786180704518-kastrato-epitomo",
+    9: "9786180705638-oi-synomilikoi-epitomo",
+    10: "9786180710168-epikindyna-nera-epitomo",
+    11: "9786180715576-malli-me-malli-epitomo",
+    17: "9789601685250-o-profitis",
+}
 def patakis(comic, catalog):
     expected = title_tokens(comic["title"])
+    direct = PAT_DIRECT.get(int(comic["number"]))
+    if direct:
+        soup, url = page("https://www.patakis.gr/books/" + direct + "/")
+        h1 = soup.select_one("h1")
+        if not h1 or title_tokens(h1.get_text(" ", strip=True)) != expected:
+            return None
+        isbn = direct.split("-")[0]
+        for tag in soup.select("img"):
+            alt = tag.get("alt", "")
+            src = tag.get("data-src") or tag.get("src") or ""
+            if src and (isbn in src or title_tokens(alt) == expected) and not BAD_SOURCE.search(src):
+                return urljoin(url, src), url
+        src = product_image(soup, url)
+        if src:
+            return src, url
+        return ("https://covers.openlibrary.org/b/isbn/" + isbn + "-L.jpg?default=false", "ISBN " + isbn)
     urls = {url for label, url in catalog if title_tokens(label) == expected}
     if len(urls) != 1:
         return None
@@ -112,7 +139,7 @@ def save(comic, src, source, seen):
         raise ValueError("image too large")
     with Image.open(BytesIO(r.content)) as im:
         w, h = im.size
-        if w < 150 or h < 200 or w / h > 1.15:
+        if w < 150 or h < 200 or w / h > 1.35:
             raise ValueError("not a portrait book cover")
         im.load()
         im = im.convert("RGB")

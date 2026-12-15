@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [repair_covers.py]
+    paths: [repair_covers.py, release_tracker.py, release_catalog.py]
   schedule:
     - cron: "0 4 * * 1"
 permissions:
@@ -26,6 +26,8 @@ jobs:
           python -m compileall -q .
           python -m unittest -v test_app.py
           node test_collection.cjs
+      - name: Discover new Greek releases
+        run: python release_tracker.py
       - name: Repair covers with exact sources
         run: python repair_covers.py
       - name: Check application
@@ -42,8 +44,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add static/covers/
+          git add static/covers/ new_releases.json release_report.json
           if ! git diff --cached --quiet; then
-            git commit -m "Save publisher-matched comic covers"
+            git commit -m "Save Greek release catalogue and publisher-matched covers"
+            git pull --rebase origin main
             git push
           fi

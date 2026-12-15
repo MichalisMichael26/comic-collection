@@ -4,3 +4,5 @@ requests==2.32.3
 beautifulsoup4==4.12.3
 certifi>=2026.10.19
 Pillow>=11.3,<13
+
+psycopg[binary]>=3.2,<4

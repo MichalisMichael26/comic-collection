@@ -1,5 +1,8 @@
 from flask import Flask, render_template, url_for, jsonify
 from pathlib import Path
+import json
+from release_catalog import load_releases
+from cloud_sync import install_sync
 from cover_quality import inspect_cover
 
 
@@ -68,6 +71,7 @@ from marvel_graphic_novel_data import (
 # ============================================================
 
 app = Flask(__name__)
+install_sync(app)
 
 
 # ============================================================
@@ -415,7 +419,7 @@ def get_marvel_graphic_novels():
 # GET COMICS
 # ============================================================
 
-def get_comics(
+def get_base_comics(
     slug
 ):
 
@@ -495,6 +499,23 @@ def get_comics(
 # ============================================================
 # ALL COMICS
 # ============================================================
+
+def get_comics(slug):
+    comics=get_base_comics(slug)
+    ids={str(c["number"]) for c in comics}
+    for release in load_releases():
+        if release["series"]==slug and str(release["number"]) not in ids:
+            comics.extend(build_comics([dict(release,owned=False)],slug))
+            ids.add(str(release["number"]))
+    return comics
+
+@app.route("/api/releases")
+def release_status():
+    try:
+        report=json.loads((Path(__file__).parent/"release_report.json").read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        report={"checked_at":None,"sources":{},"added":[],"review":[]}
+    return jsonify({"report":report,"releases":load_releases()})
 
 def get_all_comics():
 

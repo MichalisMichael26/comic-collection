@@ -1,1 +1,29 @@
-{"checked_at":null,"sources":{},"added":[],"review":[]}
+{
+  "checked_at": "2026-12-15T07:25:12.910997+00:00",
+  "sources": {
+    "asterix": {
+      "status": "ok",
+      "products": 9
+    },
+    "lucky-luke": {
+      "status": "ok",
+      "products": 9
+    },
+    "rantanplan": {
+      "status": "ok",
+      "products": 9
+    },
+    "idefix": {
+      "status": "ok",
+      "products": 1
+    },
+    "arkas": {
+      "status": "error",
+      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/person/person-16239/"
+    }
+  },
+  "added": [],
+  "review": [],
+  "arkas_seen": [],
+  "arkas_initialized": false
+}

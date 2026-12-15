@@ -100,3 +100,13 @@ html[data-vault-theme=dark] .vault-sidebar a[aria-current=page]{background:linea
 @media(min-width:851px) and (max-width:1150px){.vault-dashboard-panels{grid-template-columns:1fr 1fr}.vault-dashboard-panels>.vault-panel:last-child{grid-column:1/-1}}
 @media(max-width:850px){:root{--v-top:112px}.vault-topbrand img{width:90px;height:40px}.vault-topbrand>span{font-size:25px}.vault-dashboard .vault-hero{grid-template-columns:1fr;padding:22px!important;min-height:0}.vault-hero-art{min-height:130px;margin:12px 0 0}.vault-hero-art a{max-width:95px}.vault-dashboard-panels{grid-template-columns:1fr 1fr}.vault-dashboard-panels>.vault-panel:last-child{grid-column:1/-1}}
 @media(max-width:520px){.vault-topbrand img{width:74px;height:34px}.vault-topbrand>span{font-size:21px}.vault-dashboard-panels{grid-template-columns:1fr}.vault-dashboard .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px}.vault-dashboard .stat-card{padding:12px;min-height:95px}.vault-dashboard .stat-number{font-size:28px!important}.vault-dashboard .categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.vault-dashboard .category-card{grid-template-columns:42px minmax(0,1fr);gap:3px 7px;padding:8px!important;min-height:106px}.vault-universe-cover img{width:42px;height:64px}.vault-dashboard .category-name{font-size:12px!important}.vault-dashboard .category-card .vault-count{font-size:10px}.vault-dashboard .vault-hero h1{letter-spacing:-1px}}
+
+/* Keep the dashboard hero readable in both themes; override the generic light hero. */
+html[data-vault-theme] body.vault-dashboard .hero.vault-hero{background:radial-gradient(ellipse at 92% 70%,#9651c0,#252b60 65%,#21294f)!important;color:#fff!important;border-color:#6f65b5!important}
+html[data-vault-theme] body.vault-dashboard .hero.vault-hero h1{color:#fff!important}
+html[data-vault-theme] body.vault-dashboard .hero.vault-hero h1 em{color:#ffde86!important}
+html[data-vault-theme] body.vault-dashboard .hero.vault-hero p{color:#f0edff!important}
+html[data-vault-theme] body.vault-dashboard .hero.vault-hero .vault-overline{color:#ffdd85!important}
+html[data-vault-theme] body.vault-dashboard .hero.vault-hero::after{background:radial-gradient(#ffffff24 1px,transparent 1px)!important;background-size:9px 9px!important;opacity:.5}
+html[data-vault-theme] body.vault-dashboard .hero.vault-hero .vault-secondary{color:#fff!important;background:#202650!important;border-color:#9c9bce!important}
+html[data-vault-theme] body.vault-dashboard .hero.vault-hero .vault-primary{color:#28223c!important}

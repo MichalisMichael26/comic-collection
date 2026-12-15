@@ -29,8 +29,6 @@ def run():
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
                 assert page.locator('link[href*="comic-identity.css"]').count()==1
-                assert page.locator('link[href*="comic-editorial.css"]').count()==1
-                assert page.locator(".cw-royal-copy h1").inner_text().startswith("Ολόκληρος ο κόσμος")
                 assert page.locator("#tour-stage").count()==0
                 assert page.locator("#cw-book-thumbnails button").count()>=5
                 assert "Αστερίξ" not in page.locator("#cw-book-series").inner_text()

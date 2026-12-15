@@ -857,6 +857,7 @@
 
 
 <main class="container">
+    <a href="/cover-quality" style="display:inline-block;background:#ffd60a;border:3px solid #111;padding:10px 15px;font-weight:900;color:#111;text-decoration:none;margin-bottom:20px">Έλεγχος εξωφύλλων</a>
 
 
     <section class="title-box">
@@ -1749,6 +1750,30 @@ document.addEventListener(
 </script>
 
 
+<script>
+document.addEventListener('error',function(e){
+  const img=e.target;
+  if(img.tagName!=='IMG')return;
+  const parent=img.parentElement;
+  if(!parent)return;
+  img.hidden=true;
+  const label=document.createElement('span');
+  label.textContent='Δεν φορτώθηκε το εξώφυλλο';
+  label.style.cssText='display:block;text-align:center;padding:12px;font-weight:bold';
+  parent.appendChild(label);
+},true);
+document.addEventListener('click',function(e){
+  const img=e.target.closest('.cover img, .hero-cover img');
+  if(!img||!img.naturalWidth)return;
+  const dialog=document.createElement('dialog');
+  dialog.style.cssText='max-width:95vw;max-height:95vh;padding:8px;border:3px solid #111';
+  const picture=new Image();picture.src=img.src;picture.alt=img.alt;
+  picture.style.cssText='display:block;max-width:85vw;max-height:82vh;object-fit:contain';
+  const close=document.createElement('button');close.textContent='Κλείσιμο';
+  close.onclick=()=>dialog.close();dialog.append(close,picture);
+  dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
+});
+</script>
 </body>
 
 </html>

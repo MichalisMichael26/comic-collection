@@ -1,0 +1,84 @@
+"""Read-only cover audit. Never modifies collection ownership or source images."""
+from collections import defaultdict
+from functools import lru_cache
+from hashlib import sha256
+from pathlib import Path
+import json
+import re
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent / "static" / "covers"
+EXTENSIONS = (".jpg", ".jpeg", ".png", ".webp", ".gif")
+BAD_SOURCE = re.compile(r"(?:^|[/_.-])(logo|placeholder|no[-_]?image|no[-_]?cover|favicon|banner)(?:[/_.?-]|$)", re.I)
+
+def key(number):
+    try:
+        return str(int(number))
+    except (ValueError, TypeError):
+        return str(number).upper()
+
+def candidates(series, number):
+    n = key(number)
+    names = [f"{int(n):03d}", f"{int(n):02d}", n] if n.isdigit() else [n.lower(), n]
+    return list(dict.fromkeys(p for name in names for ext in EXTENSIONS
+                              if (p := ROOT / series / (name + ext)).is_file()))
+
+@lru_cache(maxsize=1)
+def inventory():
+    try:
+        manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8")).get("covers", {})
+    except (OSError, ValueError):
+        manifest = {}
+    files = {}
+    groups = defaultdict(list)
+    for folder in ROOT.iterdir():
+        if not folder.is_dir():
+            continue
+        for p in folder.iterdir():
+            if p.suffix.lower() not in EXTENSIONS or not p.is_file():
+                continue
+            n = key(p.stem)
+            try:
+                raw = p.read_bytes()
+                digest = sha256(raw).hexdigest()
+                with Image.open(p) as im:
+                    w, h = im.size
+                    im.verify()
+                valid = w >= 100 and h >= 120
+            except Exception:
+                digest, valid = "", False
+            files[p] = (digest, valid)
+            if valid:
+                groups[(folder.name, digest)].append(n)
+    return manifest, files, {k: set(v) for k, v in groups.items()}
+
+def inspect_cover(series, number):
+    manifest, files, hashes = inventory()
+    n = key(number)
+    entry = manifest.get(series, {}).get(n, {})
+    # A repaired publisher image is stored separately so existing files remain untouched.
+    repair = ROOT / series / "verified" / (n.lower() + ".jpg")
+    if repair.is_file():
+        try:
+            with Image.open(repair) as im:
+                w,h = im.size
+                im.verify()
+            if w >= 100 and h >= 120:
+                return {"status": "publisher", "reason": "Πηγή εκδότη / ISBN", "path": repair}
+        except Exception:
+            pass
+    paths = candidates(series, number)
+    if not paths:
+        return {"status": "missing", "reason": "Δεν υπάρχει αρχείο", "path": None}
+    chosen = paths[0]
+    digest, valid = files.get(chosen, ("", False))
+    if not valid:
+        return {"status": "invalid", "reason": "Μη έγκυρο ή πολύ μικρό αρχείο", "path": None}
+    if BAD_SOURCE.search(entry.get("source") or ""):
+        return {"status": "invalid", "reason": "Λογότυπο ή άσχετη εικόνα πηγής", "path": None}
+    if len(hashes.get((series, digest), set())) > 1:
+        return {"status": "duplicate", "reason": "Ίδια εικόνα σε διαφορετικά τεύχη", "path": None}
+    conflict = len({files.get(p, ("", False))[0] for p in paths}) > 1
+    return {"status": "review" if conflict else "available",
+            "reason": "Διαφορετικά αρχεία για το ίδιο τεύχος" if conflict else "Υπάρχει αρχείο — εκκρεμεί οπτική ταυτοποίηση",
+            "path": chosen}

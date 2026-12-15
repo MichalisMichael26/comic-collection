@@ -1,5 +1,6 @@
 from flask import Flask, render_template, url_for
 from pathlib import Path
+from cover_quality import inspect_cover
 
 
 # ============================================================
@@ -195,97 +196,10 @@ ASTERIX_TITLES = [
 # ΤΟΠΙΚΟ COVER
 # ============================================================
 
-def get_local_cover(
-    series,
-    number,
-):
-
-    folder = (
-        Path(app.static_folder)
-        / "covers"
-        / series
-    )
-
-    # --------------------------------------------------------
-    # SPECIAL
-    # --------------------------------------------------------
-
-    if str(number).upper() == "SPECIAL":
-
-        filename_bases = [
-            "special",
-            "SPECIAL",
-        ]
-
-    else:
-
-        try:
-
-            int_number = int(
-                number
-            )
-
-            # Υποστηρίζουμε:
-            #
-            # 001.jpg  -> νέα μορφή
-            # 01.jpg   -> παλιά μορφή
-            # 1.jpg    -> fallback
-
-            filename_bases = [
-                f"{int_number:03d}",
-                f"{int_number:02d}",
-                str(int_number),
-            ]
-
-        except Exception:
-
-            filename_bases = [
-                str(number)
-            ]
-
-    # --------------------------------------------------------
-    # ΠΙΘΑΝΑ IMAGE FORMATS
-    # --------------------------------------------------------
-
-    extensions = [
-        ".jpg",
-        ".jpeg",
-        ".png",
-        ".webp",
-        ".gif",
-    ]
-
-    # --------------------------------------------------------
-    # ΕΛΕΓΧΟΣ ΑΡΧΕΙΩΝ
-    # --------------------------------------------------------
-
-    for filename_base in filename_bases:
-
-        for extension in extensions:
-
-            filename = (
-                filename_base
-                + extension
-            )
-
-            full_path = (
-                folder
-                / filename
-            )
-
-            if full_path.exists():
-
-                return url_for(
-                    "static",
-                    filename=(
-                        f"covers/"
-                        f"{series}/"
-                        f"{filename}"
-                    ),
-                )
-
-    # Δεν υπάρχει local cover.
-
+def get_local_cover(series, number):
+    result = inspect_cover(series, number)
+    if result["path"]:
+        return url_for("static", filename="covers/" + result["path"].relative_to(Path(app.static_folder) / "covers").as_posix())
     return ""
 
 
@@ -756,6 +670,22 @@ def category(
         categories=
             categories,
     )
+
+
+# ============================================================
+# COVER QUALITY CENTER
+# ============================================================
+
+@app.route("/cover-quality")
+def cover_quality():
+    rows = []
+    counts = {}
+    for comic in get_all_comics():
+        result = inspect_cover(comic["series"], comic["number"])
+        row = dict(comic, status=result["status"], reason=result["reason"])
+        rows.append(row)
+        counts[row["status"]] = counts.get(row["status"], 0) + 1
+    return render_template("cover_quality.html", rows=rows, counts=counts, categories=categories)
 
 
 # ============================================================

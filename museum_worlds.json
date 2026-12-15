@@ -1,0 +1,79 @@
+{
+  "arkas": {
+    "theme": "satire",
+    "label": "Ελληνική σάτιρα",
+    "description": "Ένας κόσμος χιούμορ, σαρκασμού και καθημερινών αντιφάσεων, από τον Κόκκορα και τις Χαμηλές Πτήσεις μέχρι τους νεότερους ήρωες.",
+    "source": "https://arkas.gr/",
+    "source_label": "Επίσημος ιστότοπος Αρκά"
+  },
+  "lucky-luke": {
+    "theme": "western",
+    "label": "Άγρια Δύση",
+    "description": "Η Άγρια Δύση μέσα από τις περιπέτειες του μοναχικού καουμπόη, των Ντάλτον και των απρόσμενων συντρόφων του.",
+    "source": "",
+    "source_label": ""
+  },
+  "asterix": {
+    "theme": "gaul",
+    "label": "Γαλατικό έπος",
+    "description": "Το ανυπότακτο γαλατικό χωριό, ο Αστερίξ και ο Οβελίξ, σε ταξίδια γεμάτα χιούμορ, δράση και ιστορικές αναφορές.",
+    "source": "",
+    "source_label": ""
+  },
+  "idefix": {
+    "theme": "forest",
+    "label": "Μικροί ανυπότακτοι",
+    "description": "Ο Ιντεφίξ και οι φίλοι του σε περιπέτειες με πρωταγωνιστές τα ζώα.",
+    "source": "",
+    "source_label": ""
+  },
+  "iznogoud": {
+    "theme": "palace",
+    "label": "Ανατολίτικη σάτιρα",
+    "description": "Οι διαρκείς μηχανορραφίες του μεγάλου βεζίρη που θέλει να πάρει τη θέση του χαλίφη.",
+    "source": "",
+    "source_label": ""
+  },
+  "rantanplan": {
+    "theme": "western",
+    "label": "Western κωμωδία",
+    "description": "Οι ξεκαρδιστικές περιπέτειες του αδέξιου σκύλου της Άγριας Δύσης.",
+    "source": "",
+    "source_label": ""
+  },
+  "sherlock-holmes": {
+    "theme": "mystery",
+    "label": "Μυστήριο",
+    "description": "Αστυνομικές ιστορίες, αινίγματα και έρευνες από τον κόσμο του Σέρλοκ Χολμς.",
+    "source": "",
+    "source_label": ""
+  },
+  "zelda": {
+    "theme": "forest",
+    "label": "Fantasy & manga",
+    "description": "Ταξίδια, θρύλοι και περιπέτειες στον κόσμο του The Legend of Zelda.",
+    "source": "",
+    "source_label": ""
+  },
+  "dc-comics": {
+    "theme": "hero",
+    "label": "Υπερήρωες",
+    "description": "Εξερεύνησε τις ιστορίες και τους ήρωες του σύμπαντος DC μέσα από τις διαθέσιμες εκδόσεις.",
+    "source": "",
+    "source_label": ""
+  },
+  "marvel": {
+    "theme": "marvel",
+    "label": "Υπερήρωες",
+    "description": "Οι περιπέτειες των ηρώων του Marvel και οι ιδιαίτερες ιστορίες τους.",
+    "source": "",
+    "source_label": ""
+  },
+  "marvel-graphic-novel": {
+    "theme": "marvel",
+    "label": "Graphic novels",
+    "description": "Μια ξεχωριστή αίθουσα αφιερωμένη στις καταχωρισμένες εκδόσεις της συλλογής Marvel Graphic Novels.",
+    "source": "",
+    "source_label": ""
+  }
+}

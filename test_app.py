@@ -48,6 +48,20 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(self.client.get("/api/releases").status_code,200)
         self.assertEqual(self.client.get("/api/sync/status").status_code,200)
         self.assertIn(b"release-status",self.client.get("/").data)
+    def test_public_museum_is_read_only(self):
+        for url in ("/museum","/museum/asterix"):
+            r=self.client.get(url)
+            self.assertEqual(r.status_code,200)
+            self.assertIn(b"museum-results",r.data)
+            self.assertNotIn(b"collection-store.js",r.data)
+            self.assertNotIn(b"cloud-sync.js",r.data)
+            self.assertNotIn(b'"owned"',r.data)
+        self.assertEqual(self.client.get("/museum/not-a-series").status_code,404)
+        rows=self.client.get("/api/museum").get_json()
+        self.assertTrue(rows)
+        allowed={"series","series_name","number","title","image","cover_status","isbn","source","new"}
+        self.assertTrue(all(set(c)==allowed for c in rows))
+        self.assertEqual(self.client.post("/api/museum",json={}).status_code,405)
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

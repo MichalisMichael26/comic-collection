@@ -617,7 +617,7 @@
     ==================================================== -->
 
     <div class="hero vault-hero">
-<div class="vault-hero-copy"><span class="vault-overline">MM APPS STUDIO / COLLECTOR HQ</span><h1>Το δικό σου<br><em>Comic Universe.</em></h1><p>Κάθε τεύχος, κάθε ιστορία, κάθε κόσμος. Όλα στο προσωπικό σου αρχείο.</p><div class="vault-hero-actions"><a class="vault-primary" href="#universes">{{ ico('grid') }} Εξερεύνησε τη συλλογή</a><a class="vault-secondary" href="/missing">{{ ico('heart') }} Βρες όσα σου λείπουν</a></div></div>
+<div class="vault-hero-copy"><span class="vault-overline">MM APPS STUDIO / COLLECTOR HQ</span><h1>Το δικό σου<br><em>Comic Universe.</em></h1><p>Κάθε τεύχος, κάθε ιστορία, κάθε κόσμος. Όλα στο προσωπικό σου αρχείο.</p><div class="vault-hero-actions"><a class="vault-primary" href="#universes">{{ ico('grid') }} Εξερεύνησε τη συλλογή</a><a class="vault-secondary" href="/museum">{{ ico('book') }} Comic Museum</a><a class="vault-secondary" href="/missing">{{ ico('heart') }} Βρες όσα σου λείπουν</a></div></div>
 <div class="vault-hero-art" aria-label="Εξώφυλλα από τη συλλογή σου">{% for slug in ['lucky-luke','asterix','marvel-graphic-novel','zelda','dc-comics'] %}{% set items=all_comics|selectattr('series','equalto',slug)|selectattr('image')|list %}{% if items %}<a href="/category/{{ slug }}" aria-label="{{ items[0].series_name }}"><img src="{{ items[0].image }}" alt="{{ items[0].title }}"></a>{% endif %}{% endfor %}</div></div>
 
 

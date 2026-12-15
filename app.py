@@ -1,8 +1,9 @@
-from flask import Flask, render_template, url_for, jsonify
+from flask import Flask, render_template, url_for, jsonify, abort
 from pathlib import Path
 import json
 from release_catalog import load_releases
 from cloud_sync import install_sync
+from vault_access import install_vault_access
 from cover_quality import inspect_cover
 
 
@@ -72,6 +73,7 @@ from marvel_graphic_novel_data import (
 
 app = Flask(__name__)
 install_sync(app)
+install_vault_access(app)
 
 
 # ============================================================
@@ -696,6 +698,38 @@ def category(
 # ============================================================
 # COVER QUALITY CENTER
 # ============================================================
+
+# Public museum: explicit allowlist; never pass collection ownership or browser records.
+MUSEUM_META = json.loads((Path(__file__).parent / "museum_worlds.json").read_text(encoding="utf-8"))
+
+def museum_catalog():
+    release_ids={(r["series"],str(r["number"])):r for r in load_releases()}
+    result=[]
+    for c in get_all_comics():
+        row={k:c[k] for k in ("series","series_name","number","title","image")}
+        row["cover_status"]=inspect_cover(c["series"],c["number"])["status"]
+        release=release_ids.get((c["series"],str(c["number"])),{})
+        row["isbn"]=release.get("isbn","")
+        row["source"]=release.get("source","")
+        row["new"]=bool(release)
+        result.append(row)
+    return result
+
+@app.get("/museum")
+@app.get("/museum/<slug>")
+def museum(slug=None):
+    if slug is not None and slug not in MUSEUM_META:
+        abort(404)
+    comics=museum_catalog()
+    worlds=[]
+    for c in categories:
+        items=[x for x in comics if x["series"]==c["slug"]]
+        worlds.append(dict(c, **MUSEUM_META[c["slug"]], total=len(items), covers=sum(bool(x["image"]) for x in items), samples=[x for x in items if x["image"]][:3]))
+    return render_template("museum.html", worlds=worlds, comics=comics, selected=slug, total=len(comics), available=sum(bool(c["image"]) for c in comics))
+
+@app.get("/api/museum")
+def museum_api():
+    return jsonify(museum_catalog())
 
 @app.route("/api/catalog")
 def catalog_api():

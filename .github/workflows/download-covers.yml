@@ -21,6 +21,11 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Test application and collection storage
+        run: |
+          python -m compileall -q .
+          python -m unittest -v test_app.py
+          node test_collection.cjs
       - name: Repair covers with exact sources
         run: python repair_covers.py
       - name: Check application

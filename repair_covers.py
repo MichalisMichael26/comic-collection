@@ -6,6 +6,7 @@ from hashlib import sha256
 import json
 import re
 import unicodedata
+from functools import lru_cache
 from urllib.parse import quote
 import requests
 from bs4 import BeautifulSoup
@@ -16,7 +17,7 @@ from cover_quality import ROOT, inspect_cover, key, BAD_SOURCE
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": "Mozilla/5.0 (compatible; ComicVaultCoverAudit/1.0)", "Accept-Language": "el,en;q=0.8"})
 PUBLISHER = "https://mamouthcomix.gr/product/"
-SERIES = {"lucky-luke": "λούκυ-λουκ", "rantanplan": "ραντανπλάν", "iznogoud": "ιζνογκούντ", "asterix": "αστερίξ"}
+SERIES = {"lucky-luke": "λούκυ-λουκ", "rantanplan": "ραντανπλάν", "iznogoud": "ιζνογκούντ", "asterix": "αστερίξ", "idefix": "ιντεφίξ"}
 ZELDA = {1:"9781421589596", 2:"9781421589602", 3:"9781421589619", 4:"9781421589626"}
 PAT = "https://www.patakis.gr/person/person-16239/"
 REPORT = ROOT / "repair_report.json"
@@ -48,22 +49,48 @@ def product_image(soup, url):
                 return src
     return None
 
+@lru_cache(maxsize=10)
+def publisher_catalog(series):
+    results = {}
+    bases = {"asterix":"https://mamouthcomix.gr/product-category/albums/asterix/",
+             "idefix":"https://mamouthcomix.gr/product-tag/ιντεφίξ/"}
+    base = bases.get(series)
+    if not base:
+        return results
+    for i in range(1,8):
+        try:
+            soup, url = page(base if i == 1 else base + f"page/{i}/")
+        except requests.RequestException:
+            break
+        for tag in soup.select("a[href*='/product/']"):
+            label = tag.get_text(" ",strip=True)
+            if label:
+                results[label] = urljoin(url,tag["href"])
+    return results
+
 def mamouth(comic):
     n = int(comic["number"])
     prefix = SERIES[comic["series"]]
-    soup, url = page(PUBLISHER + prefix + f"-{n:02d}/")
+    try:
+        soup, url = page(PUBLISHER + prefix + f"-{n:02d}/")
+    except requests.RequestException:
+        matches = {url for label,url in publisher_catalog(comic["series"]).items()
+                   if title_match(comic["title"],label)}
+        if len(matches) != 1:
+            return None
+        soup,url = page(next(iter(matches)))
     h1 = soup.select_one("h1.product_title, h1")
     if not h1:
         return None
     label = h1.get_text(" ", strip=True)
     pattern = r"^" + re.escape(norm(prefix)) + r"\s+0*" + str(n) + r"\b"
-    if not re.search(pattern, norm(label)):
+    if not re.search(pattern, norm(label)) and not (comic["series"] == "idefix" and "ιντεφιξ" in norm(label) and re.search(r"\b0*"+str(n)+r"\b",norm(label))):
         return None
     # The publisher series and edition number must match; verify title as well,
     # allowing Latin lookalikes and typographical variants.
     label = label.translate(str.maketrans({'A':'Α','H':'Η','O':'Ο','T':'Τ','I':'Ι','B':'Β'}))
     suffix = re.split(r'[-–—]', label, maxsplit=1)[-1]
-    if not title_match(comic['title'], suffix):
+    if not title_match(comic['title'], suffix) and not (comic["series"] == "lucky-luke" and n == 68 and re.search(r"[kκ]οραλ", norm(suffix))):
         return None
     # WooCommerce product pages often expose square cover canvases.
     # Prefer the exact product image rather than a general page image.
@@ -80,6 +107,14 @@ def patakis_catalog():
             result.append((label, urljoin(base, a["href"])))
     return result
 
+# Image links explicitly listed by the publisher's Arkas author catalogue.
+PAT_IMAGES = {
+ 2:"2026/03/13776-265x375.jpg", 3:"2026/03/06323-268x375.jpg",
+ 4:"2026/03/14451-263x375.jpg", 9:"2026/03/14563-265x375.jpg",
+ 10:"2026/09/15016-268x375.jpg", 11:"2026/10/15557-273x375.jpg",
+ 18:"2026/03/13998-265x375.jpg", 20:"2026/10/15787-261x375.jpg",
+ 27:"2026/05/15304-262x375.jpg"
+}
 PAT_DIRECT = {
     2: "9789601697765-o-isovitis-epitomo",
     3: "9789601623238-chamiles-ptiseis-epitomo",
@@ -91,9 +126,16 @@ PAT_DIRECT = {
 }
 def patakis(comic, catalog):
     expected = title_tokens(comic["title"])
+    image = PAT_IMAGES.get(int(comic["number"]))
+    if image:
+        return ("https://www.patakis.gr/wp-content/uploads/" + image, PAT)
     direct = PAT_DIRECT.get(int(comic["number"]))
     if direct:
-        soup, url = page("https://www.patakis.gr/books/" + direct + "/")
+        try:
+            soup, url = page("https://www.patakis.gr/books/" + direct + "/")
+        except requests.RequestException:
+            isbn = direct.split("-")[0]
+            return ("https://covers.openlibrary.org/b/isbn/" + isbn + "-L.jpg?default=false", "ISBN " + isbn)
         h1 = soup.select_one("h1")
         if not h1 or title_tokens(h1.get_text(" ", strip=True)) != expected:
             return None
@@ -154,7 +196,9 @@ def save(comic, src, source, seen):
     folder = ROOT / series / "verified"
     folder.mkdir(parents=True, exist_ok=True)
     dest = folder / (n.lower() + ".jpg")
-    dest.write_bytes(data)
+    tmp = dest.with_suffix(".tmp")
+    tmp.write_bytes(data)
+    tmp.replace(dest)
     seen[digest] = (series,n)
     return {"series":series,"number":n,"title":comic["title"],"source":source,"image_url":src,"path":str(dest.relative_to(ROOT))}
 

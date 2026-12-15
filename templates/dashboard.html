@@ -633,7 +633,7 @@
 ======================================================== -->
 
 <div class="container">
-    <a href="/cover-quality" style="display:inline-block;background:#ffd60a;border:3px solid #111;padding:12px 18px;font-weight:900;color:#111;text-decoration:none;margin-bottom:20px">🖼 COVER QUALITY CENTER</a>
+    <a href="/cover-quality" style="display:inline-block;background:#ffd60a;border:3px solid #111;padding:12px 18px;font-weight:900;color:#111;text-decoration:none;margin-bottom:20px">🖼 COVER QUALITY CENTER</a> <button type="button" onclick="ComicStore.backup()" style="background:white;border:3px solid #111;padding:12px 18px;font-weight:900;cursor:pointer">Εξαγωγή συλλογής (JSON)</button>
 
 
     <!-- ====================================================
@@ -895,6 +895,7 @@
      COLLECTION DATA
 ======================================================== -->
 
+<script src="{{ url_for('static', filename='collection-store.js') }}"></script>
 <script>
 
 
@@ -934,80 +935,7 @@ const defaultCollection = {
    LOAD COLLECTION
 ========================================================== */
 
-function getCollection() {
-
-
-    let collection = {};
-
-
-    const saved =
-        localStorage.getItem(
-            "comicCollection"
-        );
-
-
-    if (saved) {
-
-        try {
-
-            collection =
-                JSON.parse(saved);
-
-        }
-
-        catch {
-
-            collection = {};
-
-        }
-
-    }
-
-
-    /*
-       Προσθέτουμε νέα comics χωρίς
-       να πειράζουμε όσα έχει ήδη
-       αποθηκεύσει ο χρήστης.
-    */
-
-    Object.entries(
-        defaultCollection
-    ).forEach(
-
-        function(
-            [key, defaults]
-        ) {
-
-            if (
-                collection[key]
-                === undefined
-            ) {
-
-                collection[key] = {
-                    ...defaults
-                };
-
-            }
-
-        }
-
-    );
-
-
-    localStorage.setItem(
-
-        "comicCollection",
-
-        JSON.stringify(
-            collection
-        )
-
-    );
-
-
-    return collection;
-
-}
+function getCollection(){ return ComicStore.merge(defaultCollection); }
 
 
 /* ==========================================================

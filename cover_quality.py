@@ -31,7 +31,7 @@ def inventory():
         manifest = {}
     files = {}
     groups = defaultdict(list)
-    for folder in ROOT.iterdir():
+    for folder in ROOT.iterdir() if ROOT.is_dir() else ():
         if not folder.is_dir():
             continue
         for p in folder.iterdir():
@@ -44,6 +44,8 @@ def inventory():
                 with Image.open(p) as im:
                     w, h = im.size
                     im.verify()
+                with Image.open(p) as im:
+                    im.load()
                 valid = w >= 100 and h >= 120
             except Exception:
                 digest, valid = "", False

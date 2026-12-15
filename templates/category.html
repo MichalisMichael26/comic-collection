@@ -1107,6 +1107,7 @@
 
 
 
+<script src="{{ url_for('static', filename='collection-store.js') }}"></script>
 <script>
 
 
@@ -1163,229 +1164,19 @@ const themeInfo = {
 
 
 
-function loadCollection() {
-
-    try {
-
-        const raw =
-            localStorage.getItem(
-                STORAGE_KEY
-            );
-
-        if (!raw) {
-            return {};
-        }
-
-        const parsed =
-            JSON.parse(raw);
-
-        if (
-            typeof parsed !== "object"
-            ||
-            parsed === null
-            ||
-            Array.isArray(parsed)
-        ) {
-            return {};
-        }
-
-        return parsed;
-
-    }
-
-    catch (error) {
-        return {};
-    }
-
-}
+function loadCollection(){ return ComicStore.load(); }
 
 
 
-function saveCollection(collection) {
-
-    try {
-
-        localStorage.setItem(
-            STORAGE_KEY,
-            JSON.stringify(collection)
-        );
-
-    }
-
-    catch (error) {}
-
-}
+function saveCollection(collection){ return ComicStore.save(collection); }
 
 
 
-function normalizeItem(raw, defaultOwned = false) {
-
-    const result = {
-        owned: Boolean(defaultOwned),
-        wishlist: false,
-        duplicate: false
-    };
-
-
-    if (raw === undefined || raw === null) {
-        return result;
-    }
-
-
-    if (typeof raw === "boolean") {
-        result.owned = raw;
-        return result;
-    }
-
-
-    if (typeof raw === "string") {
-
-        const value =
-            raw.toLowerCase().trim();
-
-        if (
-            value === "owned"
-            || value === "have"
-            || value === "εχω"
-            || value === "true"
-        ) {
-            result.owned = true;
-        }
-
-        else if (
-            value === "wishlist"
-            || value === "wish"
-        ) {
-            result.wishlist = true;
-            result.owned = false;
-        }
-
-        else if (
-            value === "duplicate"
-            || value === "double"
-        ) {
-            result.duplicate = true;
-            result.owned = true;
-        }
-
-        return result;
-    }
-
-
-    if (Array.isArray(raw)) {
-
-        const values =
-            raw.map(
-                item => String(item).toLowerCase()
-            );
-
-        if (values.includes("wishlist")) {
-            result.wishlist = true;
-        }
-
-        if (
-            values.includes("owned")
-            || values.includes("have")
-        ) {
-            result.owned = true;
-        }
-
-        if (
-            values.includes("duplicate")
-            || values.includes("double")
-        ) {
-            result.duplicate = true;
-            result.owned = true;
-        }
-
-        if (result.wishlist) {
-            result.owned = false;
-            result.duplicate = false;
-        }
-
-        return result;
-    }
-
-
-    if (typeof raw === "object") {
-
-        if (raw.owned !== undefined) {
-            result.owned = Boolean(raw.owned);
-        }
-        else if (raw.have !== undefined) {
-            result.owned = Boolean(raw.have);
-        }
-        else if (raw.has !== undefined) {
-            result.owned = Boolean(raw.has);
-        }
-
-        if (raw.wishlist !== undefined) {
-            result.wishlist = Boolean(raw.wishlist);
-        }
-        else if (raw.wish !== undefined) {
-            result.wishlist = Boolean(raw.wish);
-        }
-
-        if (raw.duplicate !== undefined) {
-            result.duplicate = Boolean(raw.duplicate);
-        }
-        else if (raw.double !== undefined) {
-            result.duplicate = Boolean(raw.double);
-        }
-        else if (raw.duplicates !== undefined) {
-            result.duplicate = Boolean(raw.duplicates);
-        }
-    }
-
-
-    if (result.duplicate) {
-        result.owned = true;
-        result.wishlist = false;
-    }
-
-    else if (result.wishlist) {
-        result.owned = false;
-        result.duplicate = false;
-    }
-
-    return result;
-}
+function normalizeItem(raw, defaultOwned = false){ return ComicStore.normalize(raw, defaultOwned); }
 
 
 
-function migrateCollection() {
-
-    const collection =
-        loadCollection();
-
-    Object.keys(collection).forEach(
-        key => {
-            collection[key] =
-                normalizeItem(collection[key], false);
-        }
-    );
-
-    Object.keys(defaultCollection).forEach(
-        key => {
-
-            const defaultItem =
-                defaultCollection[key];
-
-            if (collection[key] === undefined) {
-                collection[key] =
-                    normalizeItem(null, defaultItem.owned);
-            }
-
-            else {
-                collection[key] =
-                    normalizeItem(collection[key], defaultItem.owned);
-            }
-
-        }
-    );
-
-    saveCollection(collection);
-}
+function migrateCollection(){ return ComicStore.merge(defaultCollection); }
 
 
 
@@ -1756,7 +1547,7 @@ document.addEventListener('error',function(e){
   if(img.tagName!=='IMG')return;
   const parent=img.parentElement;
   if(!parent)return;
-  img.hidden=true;
+  img.style.display="none";
   const label=document.createElement('span');
   label.textContent='Δεν φορτώθηκε το εξώφυλλο';
   label.style.cssText='display:block;text-align:center;padding:12px;font-weight:bold';

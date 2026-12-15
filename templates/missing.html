@@ -656,6 +656,7 @@
 </div>
 
 
+<script src="{{ url_for('static', filename='collection-store.js') }}"></script>
 <script>
 
 
@@ -691,74 +692,7 @@ const defaultCollection = {
 };
 
 
-function getCollection() {
-
-
-    let collection = {};
-
-
-    const saved =
-        localStorage.getItem(
-            "comicCollection"
-        );
-
-
-    if (saved) {
-
-        try {
-
-            collection =
-                JSON.parse(saved);
-
-        }
-
-        catch {
-
-            collection = {};
-
-        }
-
-    }
-
-
-    Object.entries(
-        defaultCollection
-    ).forEach(
-
-        function(
-            [key, defaults]
-        ) {
-
-            if (
-                collection[key]
-                === undefined
-            ) {
-
-                collection[key] = {
-                    ...defaults
-                };
-
-            }
-
-        }
-
-    );
-
-
-    localStorage.setItem(
-
-        "comicCollection",
-
-        JSON.stringify(
-            collection
-        )
-
-    );
-
-
-    return collection;
-
-}
+function getCollection(){ return ComicStore.merge(defaultCollection); }
 
 
 function updateMissing() {
@@ -930,7 +864,7 @@ document.addEventListener('error',function(e){
   if(img.tagName!=='IMG')return;
   const parent=img.parentElement;
   if(!parent)return;
-  img.hidden=true;
+  img.style.display="none";
   const label=document.createElement('span');
   label.textContent='Δεν φορτώθηκε το εξώφυλλο';
   label.style.cssText='display:block;text-align:center;padding:12px;font-weight:bold';

@@ -1,0 +1,27 @@
+import unittest
+from app import app, categories, get_all_comics
+from cover_quality import inspect_cover, key
+class ComicTests(unittest.TestCase):
+    def setUp(self):
+        self.client=app.test_client()
+    def test_routes(self):
+        for url in ["/","/missing","/cover-quality"]+["/category/"+c["slug"] for c in categories]:
+            with self.subTest(url=url):
+                self.assertEqual(self.client.get(url).status_code,200)
+        self.assertEqual(self.client.get("/category/nonexistent").status_code,404)
+    def test_catalog(self):
+        with app.test_request_context():
+            comics=get_all_comics()
+            ids=[(c["series"],key(c["number"])) for c in comics]
+            self.assertEqual(len(ids),len(set(ids)))
+            self.assertTrue(all(c["title"] and isinstance(c["owned"],bool) for c in comics))
+            for c in comics:
+                info=inspect_cover(c["series"],c["number"])
+                self.assertEqual(bool(c["image"]),bool(info["path"]))
+                if info["path"]:
+                    self.assertTrue(info["path"].is_file())
+    def test_key(self):
+        self.assertEqual(key("001"),"1")
+        self.assertEqual(key("special"),"SPECIAL")
+if __name__=="__main__":
+    unittest.main()

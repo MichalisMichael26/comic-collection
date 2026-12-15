@@ -5,10 +5,19 @@ class ComicTests(unittest.TestCase):
     def setUp(self):
         self.client=app.test_client()
     def test_routes(self):
-        for url in ["/","/missing","/cover-quality"]+["/category/"+c["slug"] for c in categories]:
+        for url in ["/","/vault","/missing","/cover-quality"]+["/category/"+c["slug"] for c in categories]:
             with self.subTest(url=url):
                 self.assertEqual(self.client.get(url).status_code,200)
         self.assertEqual(self.client.get("/category/nonexistent").status_code,404)
+    def test_public_home(self):
+        r=self.client.get("/")
+        self.assertEqual(r.status_code,200)
+        self.assertIn(b"comic-home",r.data)
+        self.assertIn(b'href="/museum"',r.data)
+        self.assertIn(b'href="/vault"',r.data)
+        self.assertNotIn(b"museum-3d.mjs",r.data)
+        self.assertNotIn(b"collection-store.js",r.data)
+        self.assertNotIn(b'"owned"',r.data)
     def test_catalog(self):
         with app.test_request_context():
             comics=get_all_comics()
@@ -27,18 +36,18 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(len(comics),len({(c["series"],str(c["number"])) for c in comics}))
         self.assertTrue(all(c["title"] and c["series_name"] for c in comics))
     def test_vault_shell(self):
-        for url in ("/","/missing","/cover-quality","/category/arkas"):
+        for url in ("/vault","/missing","/cover-quality","/category/arkas"):
             response=self.client.get(url)
             self.assertIn(b"vault-sidebar",response.data)
             self.assertIn(b"vault.js",response.data)
     def test_collector_controls(self):
-        self.assertIn(b"collector-hub",self.client.get("/").data)
+        self.assertIn(b"collector-hub",self.client.get("/vault").data)
         response=self.client.get("/category/arkas")
         self.assertIn(b"collector-detail",response.data)
         self.assertIn(b"collector-shelf",response.data)
         self.assertEqual(self.client.get("/static/collector.js").status_code,200)
     def test_interactive_pages(self):
-        for url,control in [("/",b"universe-search"),("/category/arkas",b"series-random"),("/missing",b"hunt-mode"),("/cover-quality",b"quality-gallery")]:
+        for url,control in [("/vault",b"universe-search"),("/category/arkas",b"series-random"),("/missing",b"hunt-mode"),("/cover-quality",b"quality-gallery")]:
             response=self.client.get(url)
             self.assertEqual(response.status_code,200)
             self.assertIn(control,response.data)
@@ -47,7 +56,7 @@ class ComicTests(unittest.TestCase):
     def test_automation_routes(self):
         self.assertEqual(self.client.get("/api/releases").status_code,200)
         self.assertEqual(self.client.get("/api/sync/status").status_code,200)
-        self.assertIn(b"release-status",self.client.get("/").data)
+        self.assertIn(b"release-status",self.client.get("/vault").data)
     def test_public_museum_is_read_only(self):
         for url in ("/museum","/museum/asterix"):
             r=self.client.get(url)

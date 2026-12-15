@@ -16,7 +16,7 @@ def install_vault_access(app):
             return redirect(url_for("vault_login"))
     @app.route("/vault-login",methods=["GET","POST"])
     def vault_login():
-        if not configured:return redirect("/")
+        if not configured:return redirect("/vault")
         error=None
         if request.method=="POST":
             # Never log submitted credentials.
@@ -26,9 +26,9 @@ def install_vault_access(app):
             else:
                 session.clear()
                 session["comic_vault_authenticated"]=True
-                return redirect("/")
+                return redirect("/vault")
         return render_template("vault_login.html",error=error)
     @app.post("/vault-logout")
     def vault_logout():
         if configured:session.clear()
-        return redirect("/museum")
+        return redirect("/")

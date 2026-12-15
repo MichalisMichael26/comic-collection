@@ -1,6 +1,6 @@
 {% from 'vault_icons.html' import ico %}
 <!doctype html><html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Cover Quality Center</title><link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='vault.js') }}"></script><script defer src="{{ url_for('static', filename='vault-interactions.js') }}"></script></head><body class="vault-quality-page">
-{% include 'vault_nav.html' %}<main class="vault-quality-table"><a class="vault-back" href="/">← Dashboard</a>
+{% include 'vault_nav.html' %}<main class="vault-quality-table"><a class="vault-back" href="/vault">← Dashboard</a>
 {% set labels={'publisher':'Πηγή εκδότη / ISBN','available':'Διαθέσιμο — μη ελεγμένο','review':'Προς έλεγχο','missing':'Χωρίς αρχείο','invalid':'Μη έγκυρο','duplicate':'Διπλότυπο'} %}
 <section class="quality-hero"><span class="vault-overline">COLLECTOR HQ / IMAGE LAB</span><h1>{{ ico('quality') }} Cover Quality Center</h1><p>Έλεγξε κάθε εξώφυλλο, σύγκρινε εκδόσεις και εντόπισε τις εκκρεμότητες.</p><small>Ο τεχνικός έλεγχος δεν πιστοποιεί από μόνος του τη σωστή έκδοση.</small></section>
 <div class="quality-stats"><button type="button" data-quality-status="" aria-pressed="true"><strong>{{ rows|length }}</strong>Σύνολο</button>{% for s,label in labels.items() %}<button type="button" data-quality-status="{{ s }}" aria-pressed="false"><strong>{{ counts.get(s,0) }}</strong>{{ label }}</button>{% endfor %}</div>

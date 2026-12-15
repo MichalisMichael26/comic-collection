@@ -583,7 +583,7 @@ def get_comic_groups():
 # DASHBOARD
 # ============================================================
 
-@app.route("/")
+@app.route("/vault")
 def dashboard():
 
     all_comics = (
@@ -716,6 +716,17 @@ def museum_catalog():
         row["new"]=bool(release)
         result.append(row)
     return result
+
+@app.get("/")
+def home():
+    comics=museum_catalog()
+    with_covers=[c for c in comics if c["image"]]
+    featured=next((c for c in with_covers if c["series"]=="asterix" and c["cover_status"]=="publisher"), with_covers[0] if with_covers else None)
+    worlds=[]
+    for category in categories:
+        items=[c for c in comics if c["series"]==category["slug"]]
+        worlds.append({"slug":category["slug"],"name":category["name"],"count":len(items),"sample":next((c for c in items if c["image"]),None)})
+    return render_template("comic_home.html",comics=comics,worlds=worlds,featured=featured,total=len(comics),available=len(with_covers))
 
 @app.get("/museum")
 @app.get("/museum/<slug>")

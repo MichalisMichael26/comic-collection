@@ -13,7 +13,7 @@ def run():
             errors=[]
             for w,h in [(320,640),(360,800),(390,844),(768,1024),(820,1180),(1024,768),(844,390),(1440,900)]:
                 page=browser.new_page(viewport={"width":w,"height":h},device_scale_factor=1,has_touch=w<=1100)
-                for path in ["/","/category/arkas","/missing","/cover-quality"]:
+                for path in ["/vault","/category/arkas","/missing","/cover-quality"]:
                     page.goto("http://127.0.0.1:8765"+path,wait_until="domcontentloaded")
                     page.wait_for_timeout(250)
                     layout=page.evaluate("""() => ({vw:innerWidth, width:document.documentElement.scrollWidth, header:document.querySelector('.vault-top').getBoundingClientRect().right})""")
@@ -26,6 +26,13 @@ def run():
                     page.locator("#vault-search-button").click()
                     assert page.locator("#vault-search").evaluate("(d)=>d.open")
                     page.locator("#vault-search-close").click()
+                page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
+                assert page.locator("#comic-home").count()==1
+                assert page.locator("#tour-stage").count()==0
+                page.locator("#home-feature-open").click()
+                assert page.locator("#home-exhibit").evaluate("(d)=>d.open")
+                page.locator("#home-close").click()
+                if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} home overflow")
                 page.goto("http://127.0.0.1:8765/museum?classic=1",wait_until="domcontentloaded")
                 page.wait_for_timeout(200)
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} museum overflow")

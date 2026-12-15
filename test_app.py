@@ -62,6 +62,16 @@ class ComicTests(unittest.TestCase):
         allowed={"series","series_name","number","title","image","cover_status","isbn","source","new"}
         self.assertTrue(all(set(c)==allowed for c in rows))
         self.assertEqual(self.client.post("/api/museum",json={}).status_code,405)
+    def test_world_archive(self):
+        from unittest.mock import patch
+        from world_archive import transform
+        self.assertEqual(self.client.get("/museum/world-archive").status_code,200)
+        self.assertEqual(self.client.get("/api/world-archive?q=x").status_code,400)
+        row=transform({"key":"/works/OL123W","title":"Test","cover_i":123})
+        self.assertEqual(row["source"],"https://openlibrary.org/works/OL123W")
+        self.assertIsNone(transform({"key":"https://example.com","title":"X"}))
+        with patch("world_archive.query_archive",return_value={"total":1,"results":[row],"page":1,"limit":24}):
+            self.assertEqual(self.client.get("/api/world-archive?q=Batman").get_json()["total"],1)
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

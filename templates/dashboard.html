@@ -587,6 +587,7 @@
 
     </style>
 
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
 </head>
 
 
@@ -597,35 +598,7 @@
      NAV
 ======================================================== -->
 
-<nav>
-
-    <div class="logo">
-
-        ⚡ COMIC VAULT
-
-    </div>
-
-
-    <a href="/">
-
-        🏠 Dashboard
-
-    </a>
-
-
-    {% for category in categories %}
-
-        <a
-            href="/category/{{ category.slug }}"
-        >
-
-            {{ category.name }}
-
-        </a>
-
-    {% endfor %}
-
-</nav>
+{% include 'vault_nav.html' %}
 
 
 <!-- ========================================================
@@ -784,7 +757,7 @@
          CATEGORIES
     ==================================================== -->
 
-    <div class="section-title">
+    <div class="vault-quest"><strong>◆ COLLECTION QUEST</strong><div class="vault-meter"><span id="vault-progress" style="width:0%"></span></div><small id="vault-pct">—</small></div><div class="section-title">
 
         💥 COMIC UNIVERSES
 
@@ -803,6 +776,7 @@
                     category-{{ category.slug }}
                 "
                 href="/category/{{ category.slug }}"
+                data-total="{{ all_comics|selectattr('series', 'equalto', category.slug)|list|length }}"
             >
 
                 <div class="category-icon">

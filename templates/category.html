@@ -799,6 +799,7 @@
 
     </style>
 
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
 </head>
 
 
@@ -808,55 +809,11 @@
 >
 
 
-<nav class="navbar">
-
-    <div class="navbar-inner">
-
-        <a
-            href="/"
-            class="brand"
-        >
-            💥 COMIC COLLECTION
-        </a>
-
-
-        <div class="menu">
-
-            <a href="/">
-                🏠 Dashboard
-            </a>
-
-
-            {% for item in categories %}
-
-                <a
-                    href="/category/{{ item.slug }}"
-                    {% if item.slug == category.slug %}
-                    class="active"
-                    {% endif %}
-                >
-                    {{ item.name }}
-                </a>
-
-            {% endfor %}
-
-
-            <a
-                href="/missing"
-                class="missing-link"
-            >
-                ❤️ Μου λείπουν
-            </a>
-
-        </div>
-
-    </div>
-
-</nav>
+{% include 'vault_nav.html' %}
 
 
 
-<main class="container">
+<main class="container"><a class="vault-back" href="/">← Όλες οι σειρές</a><br>
     <a href="/cover-quality" style="display:inline-block;background:#ffd60a;border:3px solid #111;padding:10px 15px;font-weight:900;color:#111;text-decoration:none;margin-bottom:20px">Έλεγχος εξωφύλλων</a>
 
 
@@ -1009,7 +966,7 @@
 
 
 
-    <section class="comic-grid">
+    <div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="⌕ Αναζήτηση στη σειρά"><select id="vault-status" aria-label="Κατάσταση"><option value="">Όλα</option><option value="owned">Έχω</option><option value="missing">Μου λείπουν</option><option value="wishlist">Wishlist</option><option value="duplicate">Διπλά</option><option value="nocover">Χωρίς εξώφυλλο</option></select><select id="vault-sort" aria-label="Ταξινόμηση"><option value="asc">Αριθμός ↑</option><option value="desc">Αριθμός ↓</option><option value="title">Τίτλος Α–Ω</option></select><button id="vault-compact" class="vault-control" type="button">▦ Πλέγμα</button><output id="vault-shown"></output></div><section class="comic-grid">
 
         {% for comic in comics %}
 

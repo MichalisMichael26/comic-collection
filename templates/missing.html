@@ -457,41 +457,14 @@
 
     </style>
 
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
 </head>
 
 
 <body>
 
 
-<nav>
-
-    <div class="logo">
-
-        ⚡ COMIC VAULT
-
-    </div>
-
-
-    <a href="/">
-
-        🏠 Dashboard
-
-    </a>
-
-
-    {% for category in categories %}
-
-        <a
-            href="/category/{{ category.slug }}"
-        >
-
-            {{ category.name }}
-
-        </a>
-
-    {% endfor %}
-
-</nav>
+{% include 'vault_nav.html' %}
 
 
 <div class="container">

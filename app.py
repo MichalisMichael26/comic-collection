@@ -1,4 +1,4 @@
-from flask import Flask, render_template, url_for
+from flask import Flask, render_template, url_for, jsonify
 from pathlib import Path
 from cover_quality import inspect_cover
 
@@ -675,6 +675,11 @@ def category(
 # ============================================================
 # COVER QUALITY CENTER
 # ============================================================
+
+@app.route("/api/catalog")
+def catalog_api():
+    return jsonify([{k:c[k] for k in ("series","series_name","number","title","image")} for c in get_all_comics()])
+
 
 @app.route("/cover-quality")
 def cover_quality():

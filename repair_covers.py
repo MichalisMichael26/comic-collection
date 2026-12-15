@@ -1,0 +1,156 @@
+"""Conservative cover repair: exact publisher pages / ISBNs, no generic search."""
+from io import BytesIO
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+from hashlib import sha256
+import json
+import re
+import unicodedata
+import requests
+from bs4 import BeautifulSoup
+from PIL import Image
+from app import app, get_all_comics
+from cover_quality import ROOT, inspect_cover, key, BAD_SOURCE
+
+SESSION = requests.Session()
+SESSION.headers.update({"User-Agent": "Mozilla/5.0 (compatible; ComicVaultCoverAudit/1.0)", "Accept-Language": "el,en;q=0.8"})
+PUBLISHER = "https://mamouthcomix.gr/product/"
+SERIES = {"lucky-luke": "λούκυ-λουκ", "rantanplan": "ραντανπλάν", "iznogoud": "ιζνογκούντ"}
+ZELDA = {1:"9781421589596", 2:"9781421589602", 3:"9781421589619", 4:"9781421589626"}
+PAT = "https://www.patakis.gr/person/person-16239/"
+REPORT = ROOT / "repair_report.json"
+
+def norm(s):
+    s = ''.join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-zα-ω0-9]+", " ", s).strip()
+
+def title_tokens(s):
+    return set(norm(s).split()) - {"ο","η","το","οι","τα","του","της","των","και","για","στο","στη","στον","στην","σε","τον","την","επιτομο","αρκα","the","a"}
+
+def title_match(expected, actual):
+    e, a = title_tokens(expected), title_tokens(actual)
+    return bool(e) and e <= a and len(a - e) <= 5
+
+def page(url):
+    r = SESSION.get(url, timeout=18)
+    r.raise_for_status()
+    return BeautifulSoup(r.text, "html.parser"), r.url
+
+def product_image(soup, url):
+    for selector, attr in [('img.wp-post-image','data-large_image'),('img.wp-post-image','src'),('.woocommerce-product-gallery__image a','href'),('meta[property="og:image"]','content')]:
+        tag = soup.select_one(selector)
+        src = tag.get(attr) if tag else None
+        if src:
+            src = urljoin(url, src)
+            if not BAD_SOURCE.search(src):
+                return src
+    return None
+
+def mamouth(comic):
+    n = int(comic["number"])
+    prefix = SERIES[comic["series"]]
+    soup, url = page(PUBLISHER + prefix + f"-{n:02d}/")
+    h1 = soup.select_one("h1.product_title, h1")
+    if not h1:
+        return None
+    label = h1.get_text(" ", strip=True)
+    pattern = r"^" + re.escape(norm(prefix)) + r"\s+0*" + str(n) + r"\b"
+    if not re.search(pattern, norm(label)) or not title_match(comic["title"], label):
+        return None
+    src = product_image(soup, url)
+    return (src, url) if src else None
+
+def patakis_catalog():
+    soup, base = page(PAT)
+    result = []
+    for a in soup.select('a[href*="/books/"]'):
+        img = a.find("img")
+        label = a.get_text(" ", strip=True) or (img.get("alt", "") if img else "")
+        if label:
+            result.append((label, urljoin(base, a["href"])))
+    return result
+
+def patakis(comic, catalog):
+    expected = title_tokens(comic["title"])
+    urls = {url for label, url in catalog if title_tokens(label) == expected}
+    if len(urls) != 1:
+        return None
+    soup, url = page(next(iter(urls)))
+    h1 = soup.select_one("h1")
+    if not h1 or title_tokens(h1.get_text(" ", strip=True)) != expected:
+        return None
+    src = product_image(soup, url)
+    return (src, url) if src else None
+
+def zelda(comic):
+    isbn = ZELDA[int(comic["number"])]
+    # Open Library ISBN endpoint matches the requested edition, not a title search.
+    return ("https://covers.openlibrary.org/b/isbn/" + isbn + "-L.jpg?default=false", "ISBN " + isbn)
+
+def save(comic, src, source, seen):
+    if urlsplit(src).scheme != "https" or BAD_SOURCE.search(src):
+        raise ValueError("unsuitable source")
+    r = SESSION.get(src, timeout=25)
+    r.raise_for_status()
+    if len(r.content) > 15_000_000:
+        raise ValueError("image too large")
+    with Image.open(BytesIO(r.content)) as im:
+        w, h = im.size
+        if w < 150 or h < 200 or w / h > 1.15:
+            raise ValueError("not a portrait book cover")
+        im.load()
+        im = im.convert("RGB")
+        im.thumbnail((1000, 1400))
+        out = BytesIO()
+        im.save(out, format="JPEG", quality=92)
+    data = out.getvalue()
+    digest = sha256(data).hexdigest()
+    series, n = comic["series"], key(comic["number"])
+    if digest in seen and seen[digest] != (series,n):
+        raise ValueError("duplicate image for another issue")
+    folder = ROOT / series / "verified"
+    folder.mkdir(parents=True, exist_ok=True)
+    dest = folder / (n.lower() + ".jpg")
+    dest.write_bytes(data)
+    seen[digest] = (series,n)
+    return {"series":series,"number":n,"title":comic["title"],"source":source,"image_url":src,"path":str(dest.relative_to(ROOT))}
+
+def main():
+    report = {"saved": [], "unresolved": []}
+    seen = {}
+    for p in ROOT.glob("*/verified/*.jpg"):
+        seen[sha256(p.read_bytes()).hexdigest()] = (p.parent.parent.name, key(p.stem))
+    try:
+        catalog = patakis_catalog()
+    except Exception as e:
+        print("Patakis:",e)
+        catalog = []
+    with app.test_request_context():
+        comics = get_all_comics()
+    for c in comics:
+        s,n = c["series"],c["number"]
+        status = inspect_cover(s,n)["status"]
+        if status in ("publisher","available"):
+            continue
+        try:
+            if s in SERIES and str(n).isdigit():
+                candidate = mamouth(c)
+            elif s == "zelda":
+                candidate = zelda(c)
+            elif s == "arkas":
+                candidate = patakis(c,catalog)
+            else:
+                candidate = None
+            if not candidate:
+                raise ValueError("No exact edition source verified")
+            record = save(c,*candidate,seen)
+            report["saved"].append(record)
+            print("SAVED",s,n,c["title"])
+        except Exception as e:
+            report["unresolved"].append({"series":s,"number":n,"title":c["title"],"reason":str(e)})
+            print("UNRESOLVED",s,n,str(e))
+    REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+    print("New covers:",len(report["saved"]),"Unresolved:",len(report["unresolved"]))
+
+if __name__ == "__main__":
+    main()

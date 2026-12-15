@@ -6,6 +6,7 @@ from hashlib import sha256
 import json
 import re
 import unicodedata
+from urllib.parse import quote
 import requests
 from bs4 import BeautifulSoup
 from PIL import Image
@@ -22,10 +23,11 @@ REPORT = ROOT / "repair_report.json"
 
 def norm(s):
     s = ''.join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+    s = s.replace("ς", "σ")
     return re.sub(r"[^a-zα-ω0-9]+", " ", s).strip()
 
 def title_tokens(s):
-    return set(norm(s).split()) - {"ο","η","το","οι","τα","του","της","των","και","για","στο","στη","στον","στην","σε","τον","την","επιτομο","αρκα","the","a"}
+    return set(norm(s).split()) - {"ο","η","το","οι","τα","του","τησ","των","και","για","στο","στη","στον","στην","σε","τον","την","επιτομο","αρκα","αρκασ","the","a","h","o","to"}
 
 def title_match(expected, actual):
     e, a = title_tokens(expected), title_tokens(actual)
@@ -37,7 +39,7 @@ def page(url):
     return BeautifulSoup(r.text, "html.parser"), r.url
 
 def product_image(soup, url):
-    for selector, attr in [('img.wp-post-image','data-large_image'),('img.wp-post-image','src'),('.woocommerce-product-gallery__image a','href'),('meta[property="og:image"]','content')]:
+    for selector, attr in [('.woocommerce-product-gallery__image a','href'),('.images img','data-large_image'),('.images img','src'),('img.wp-post-image','data-large_image'),('img.wp-post-image','src'),('.woocommerce-product-gallery__image a','href'),('meta[property="og:image"]','content')]:
         tag = soup.select_one(selector)
         src = tag.get(attr) if tag else None
         if src:
@@ -55,7 +57,13 @@ def mamouth(comic):
         return None
     label = h1.get_text(" ", strip=True)
     pattern = r"^" + re.escape(norm(prefix)) + r"\s+0*" + str(n) + r"\b"
-    if not re.search(pattern, norm(label)) or not title_match(comic["title"], label):
+    if not re.search(pattern, norm(label)):
+        return None
+    # The publisher series and edition number must match; verify title as well,
+    # allowing Latin lookalikes and typographical variants.
+    label = label.translate(str.maketrans({'A':'Α','H':'Η','O':'Ο','T':'Τ','I':'Ι','B':'Β'}))
+    suffix = re.split(r'[-–—]', label, maxsplit=1)[-1]
+    if not title_match(comic['title'], suffix):
         return None
     src = product_image(soup, url)
     return (src, url) if src else None
@@ -82,6 +90,14 @@ def patakis(comic, catalog):
     src = product_image(soup, url)
     return (src, url) if src else None
 
+# Release order documented by GreekComics, series 5394. Keep application IDs unchanged.
+HACHETTE_TOPIC = "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/"
+HACHETTE_NUMBERS = {49: 60, 59: 49, 60: 59}
+def hachette(comic):
+    n = HACHETTE_NUMBERS.get(int(comic["number"]), int(comic["number"]))
+    image = f"5300/5394/MARVELGRAPHICNOVELS_{n:04d}.jpg"
+    return ("https://www.greekcomics.gr/forums/chimage.php?image=" + quote(image, safe=""), HACHETTE_TOPIC + f" (release {n})")
+
 def zelda(comic):
     isbn = ZELDA[int(comic["number"])]
     # Open Library ISBN endpoint matches the requested edition, not a title search.
@@ -90,7 +106,7 @@ def zelda(comic):
 def save(comic, src, source, seen):
     if urlsplit(src).scheme != "https" or BAD_SOURCE.search(src):
         raise ValueError("unsuitable source")
-    r = SESSION.get(src, timeout=25)
+    r = SESSION.get(src, timeout=25, headers={"Referer": "https://www.greekcomics.gr/forums/" if "greekcomics.gr" in src else source if source.startswith("https://") else "https://openlibrary.org/"})
     r.raise_for_status()
     if len(r.content) > 15_000_000:
         raise ValueError("image too large")
@@ -130,11 +146,13 @@ def main():
     for c in comics:
         s,n = c["series"],c["number"]
         status = inspect_cover(s,n)["status"]
-        if status in ("publisher","available"):
+        if status == "publisher" or (status == "available" and s != "marvel-graphic-novel"):
             continue
         try:
             if s in SERIES and str(n).isdigit():
                 candidate = mamouth(c)
+            elif s == "marvel-graphic-novel":
+                candidate = hachette(c)
             elif s == "zelda":
                 candidate = zelda(c)
             elif s == "arkas":
@@ -146,6 +164,9 @@ def main():
             record = save(c,*candidate,seen)
             report["saved"].append(record)
             print("SAVED",s,n,c["title"])
+            if s == "marvel-graphic-novel":
+                import time
+                time.sleep(0.35)
         except Exception as e:
             report["unresolved"].append({"series":s,"number":n,"title":c["title"],"reason":str(e)})
             print("UNRESOLVED",s,n,str(e))

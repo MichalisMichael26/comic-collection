@@ -1,964 +1,364 @@
 {
   "saved": [
     {
-      "series": "marvel-graphic-novel",
-      "number": "1",
-      "title": "Amazing Spider-Man: Η Επιστροφή - Coming Home",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 1)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0001.jpg",
-      "path": "marvel-graphic-novel/verified/1.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "2",
-      "title": "Iron Man: Extremis",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 2)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0002.jpg",
-      "path": "marvel-graphic-novel/verified/2.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "3",
-      "title": "New Avengers: Απόδραση - Breakout",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 3)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0003.jpg",
-      "path": "marvel-graphic-novel/verified/3.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "4",
-      "title": "Captain America: Εκτός Χρόνου - Out of Time",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 4)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0004.jpg",
-      "path": "marvel-graphic-novel/verified/4.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "5",
-      "title": "Deadpool: Ο Πόλεμος του Γουέιντ Γουίλσον - Wade Wilson's War",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 5)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0005.jpg",
-      "path": "marvel-graphic-novel/verified/5.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "6",
-      "title": "X-Men: Το Χάρισμα - Astonishing X-Men: Gifted",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 6)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0006.jpg",
-      "path": "marvel-graphic-novel/verified/6.jpg"
+      "title": "Καλάμιτυ Τζέην",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-06/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/LL-06.jpg",
+      "path": "lucky-luke/verified/6.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "7",
-      "title": "Thor: Αναγέννηση - Thor: Reborn",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 7)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0007.jpg",
-      "path": "marvel-graphic-novel/verified/7.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "8",
-      "title": "Hulk: Σιωπηλές Κραυγές - Silent Screams",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 8)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0008.jpg",
-      "path": "marvel-graphic-novel/verified/8.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "9",
-      "title": "Guardians of the Galaxy: Κοσμικοί Εκδικητές - Cosmic Avengers",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 9)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0009.jpg",
-      "path": "marvel-graphic-novel/verified/9.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "10",
-      "title": "Spider-Man: Η Γέννηση του Βένομ - Birth of Venom",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 10)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0010.jpg",
-      "path": "marvel-graphic-novel/verified/10.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "11",
-      "title": "Captain America: Στρατιώτης του Χειμώνα - Winter Soldier",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 11)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0011.jpg",
-      "path": "marvel-graphic-novel/verified/11.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "12",
-      "title": "Fantastic Four: Ασύλληπτη Παγίδα - Unthinkable",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 12)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0012.jpg",
-      "path": "marvel-graphic-novel/verified/12.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "13",
-      "title": "Wolverine",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 13)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0013.jpg",
-      "path": "marvel-graphic-novel/verified/13.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "14",
-      "title": "Daredevil: Αναγέννηση - Born Again",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 14)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0014.jpg",
-      "path": "marvel-graphic-novel/verified/14.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "15",
-      "title": "She-Hulk: Μια Μοναδική Ηρωίδα - Single Green Female",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 15)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0015.jpg",
-      "path": "marvel-graphic-novel/verified/15.jpg"
+      "title": "Νταίηζυ Τάουν",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-15/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/LL-15.jpg",
+      "path": "lucky-luke/verified/15.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "16",
-      "title": "Doctor Strange: Άγνωστοι Τόποι, Άγνωστοι Καιροί",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 16)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0016.jpg",
-      "path": "marvel-graphic-novel/verified/16.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "17",
-      "title": "The Incredible Hulk: Πλανήτης Χαλκ, Μέρος Πρώτο",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 17)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0017.jpg",
-      "path": "marvel-graphic-novel/verified/17.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "18",
-      "title": "Captain Britain: Ένας Παράλογος Κόσμος - A Crooked World",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 18)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0018.jpg",
-      "path": "marvel-graphic-novel/verified/18.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "19",
-      "title": "Avengers: Μάχη στο Χρόνο, Μέρος Πρώτο - Avengers Forever Part 1",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 19)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0019.jpg",
-      "path": "marvel-graphic-novel/verified/19.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "20",
-      "title": "The Amazing Spider-Man: Το Τελευταίο Κυνήγι του Κρέιβεν",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 20)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0020.jpg",
-      "path": "marvel-graphic-novel/verified/20.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "21",
-      "title": "The Incredible Hulk: Πλανήτης Χαλκ, Μέρος Δεύτερο",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 21)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0021.jpg",
-      "path": "marvel-graphic-novel/verified/21.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "22",
-      "title": "New X-Men: Ε Όπως Εξάλειψη - E is for Extinction",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 22)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0022.jpg",
-      "path": "marvel-graphic-novel/verified/22.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "23",
-      "title": "Μυστικός Πόλεμος - Secret War",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 23)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0023.jpg",
-      "path": "marvel-graphic-novel/verified/23.jpg"
+      "title": "Κάνυον απάτσι",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-23/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/LL-23.jpg",
+      "path": "lucky-luke/verified/23.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "24",
-      "title": "Avengers: Μάχη στο Χρόνο, Μέρος Δεύτερο - Avengers Forever Part 2",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 24)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0024.jpg",
-      "path": "marvel-graphic-novel/verified/24.jpg"
+      "title": "Στη σκιά των Ντέρικ",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-24/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/LL-24.jpg",
+      "path": "lucky-luke/verified/24.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "25",
-      "title": "Captain America: Νέο Καθεστώς - A New Deal",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 25)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0025.jpg",
-      "path": "marvel-graphic-novel/verified/25.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "26",
-      "title": "Marvels",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 26)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0026.jpg",
-      "path": "marvel-graphic-novel/verified/26.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "27",
-      "title": "Avengers: Διάλυση - Avengers Disassembled",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 27)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0027.jpg",
-      "path": "marvel-graphic-novel/verified/27.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "28",
-      "title": "The Punisher: Η Επιστροφή, Μέρος Πρώτο - Welcome Back Frank Part 1",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 28)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0028.jpg",
-      "path": "marvel-graphic-novel/verified/28.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "29",
-      "title": "Ultimate Spider-Man: Δύναμη και Ευθύνη - Power and Responsibility",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 29)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0029.jpg",
-      "path": "marvel-graphic-novel/verified/29.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "30",
-      "title": "Marvel Super Heroes: Μυστικοί Πόλεμοι, Μέρος Πρώτο",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 30)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0030.jpg",
-      "path": "marvel-graphic-novel/verified/30.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "31",
-      "title": "The Mighty Thor: Αναζητώντας τους Θεούς - In Search of the Gods",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 31)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0031.jpg",
-      "path": "marvel-graphic-novel/verified/31.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "32",
-      "title": "Astonishing X-Men: Κίνδυνος - Dangerous",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 32)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0032.jpg",
-      "path": "marvel-graphic-novel/verified/32.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "33",
-      "title": "The Punisher: Η Επιστροφή, Μέρος Δεύτερο - Welcome Back Frank Part 2",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 33)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0033.jpg",
-      "path": "marvel-graphic-novel/verified/33.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "34",
-      "title": "Fantastic Four: Απόλυτη Δράση - Authoritative Action",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 34)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0034.jpg",
-      "path": "marvel-graphic-novel/verified/34.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "35",
-      "title": "Fallen Son: Ο Θάνατος του Captain America",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 35)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0035.jpg",
-      "path": "marvel-graphic-novel/verified/35.jpg"
+      "title": "Ο Αυτοκράτωρ Σμιθ",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-35/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/LL-35.jpg",
+      "path": "lucky-luke/verified/35.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "36",
-      "title": "Marvel Super Heroes: Μυστικοί Πόλεμοι, Μέρος Δεύτερο",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 36)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0036.jpg",
-      "path": "marvel-graphic-novel/verified/36.jpg"
+      "title": "Η κληρονομιά του Ραντανπλάν",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-36/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/LL-36.jpg",
+      "path": "lucky-luke/verified/36.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "37",
-      "title": "Iron Man: Δαίμονας στο Μπουκάλι - Demon in a Bottle",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 37)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0037.jpg",
-      "path": "marvel-graphic-novel/verified/37.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "38",
-      "title": "The Ultimates: Υπεράνθρωποι - Super-Human",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 38)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0038.jpg",
-      "path": "marvel-graphic-novel/verified/38.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "39",
-      "title": "Spider-Man: Blue",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 39)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0039.jpg",
-      "path": "marvel-graphic-novel/verified/39.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "40",
-      "title": "X-Men: Αυτοκρατορική Εισβολή - New X-Men: Imperial",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 40)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0040.jpg",
-      "path": "marvel-graphic-novel/verified/40.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "41",
-      "title": "Οίκος του Μ - House of M",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 41)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0041.jpg",
-      "path": "marvel-graphic-novel/verified/41.jpg"
+      "title": "Το καταραμένο ράντσο",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-41/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/LL-41.jpg",
+      "path": "lucky-luke/verified/41.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "42",
-      "title": "Wolverine: Η Αρχή - Origin",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 42)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0042.jpg",
-      "path": "marvel-graphic-novel/verified/42.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "43",
-      "title": "The Ultimates: Εθνική Ασφάλεια - Homeland Security",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 43)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0043.jpg",
-      "path": "marvel-graphic-novel/verified/43.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "44",
-      "title": "Thor: Ο Τελευταίος Βίκινγκ - The Last Viking",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 44)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0044.jpg",
-      "path": "marvel-graphic-novel/verified/44.jpg"
+      "title": "Συναγερμός στους γαλαζοπόδαρους",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-44/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/LL-44.jpg",
+      "path": "lucky-luke/verified/44.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "45",
-      "title": "Η Επιστροφή του Θάνος - The Thanos Imperative",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 45)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0045.jpg",
-      "path": "marvel-graphic-novel/verified/45.jpg"
+      "title": "Φιλ Ντέφερ «ο θεριστής»",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-45/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/LL-45.jpg",
+      "path": "lucky-luke/verified/45.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "46",
-      "title": "Spider-Gwen: Καταζητούμενη; - Most Wanted?",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 46)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0046.jpg",
-      "path": "marvel-graphic-novel/verified/46.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "47",
-      "title": "Daredevil: Φύλακας Δαίμονας - Guardian Devil",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 47)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0047.jpg",
-      "path": "marvel-graphic-novel/verified/47.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "48",
-      "title": "Amazing Spider-Man: Revelations and Until The Stars Turn Cold",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 48)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0048.jpg",
-      "path": "marvel-graphic-novel/verified/48.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "49",
-      "title": "Eternals",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 60)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0060.jpg",
-      "path": "marvel-graphic-novel/verified/49.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "50",
-      "title": "Fantastic Four: The End",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 50)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0050.jpg",
-      "path": "marvel-graphic-novel/verified/50.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "51",
-      "title": "Jessica Jones: Uncaged",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 51)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0051.jpg",
-      "path": "marvel-graphic-novel/verified/51.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "52",
-      "title": "The Uncanny X-Men: Second Genesis",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 52)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0052.jpg",
-      "path": "marvel-graphic-novel/verified/52.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "53",
-      "title": "Ghost Rider: Road to Damnation",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 53)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0053.jpg",
-      "path": "marvel-graphic-novel/verified/53.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "54",
-      "title": "The Avengers: Birth of Ultron",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 54)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0054.jpg",
-      "path": "marvel-graphic-novel/verified/54.jpg"
+      "title": "Τα ξαδέρφια των Ντάλτον",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-54/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/LL-54.jpg",
+      "path": "lucky-luke/verified/54.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "55",
-      "title": "Marvel Zombies",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 55)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0055.jpg",
-      "path": "marvel-graphic-novel/verified/55.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "56",
-      "title": "Marvel Knights Spider-Man Vol. 1: Down Among The Dead Men",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 56)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0056.jpg",
-      "path": "marvel-graphic-novel/verified/56.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "57",
-      "title": "Secret Avengers Vol. 1: Mission to Mars",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 57)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0057.jpg",
-      "path": "marvel-graphic-novel/verified/57.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "58",
-      "title": "Fantastic Four: The Coming of Galactus",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 58)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0058.jpg",
-      "path": "marvel-graphic-novel/verified/58.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "59",
-      "title": "Marvel Origins: The 60s",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 49)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0049.jpg",
-      "path": "marvel-graphic-novel/verified/59.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "60",
-      "title": "Marvel Knights Spider-Man Vol. 2: Venomous",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 59)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0059.jpg",
-      "path": "marvel-graphic-novel/verified/60.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "61",
-      "title": "Black Panther: Ποιος Είναι ο Μαύρος Πάνθηρας;",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 61)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0061.jpg",
-      "path": "marvel-graphic-novel/verified/61.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "62",
-      "title": "Captain America & The Falcon: Μυστική Αυτοκρατορία",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 62)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0062.jpg",
-      "path": "marvel-graphic-novel/verified/62.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "63",
-      "title": "Wolverine: Όπλο X",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 63)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0063.jpg",
-      "path": "marvel-graphic-novel/verified/63.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "64",
-      "title": "Marvel 1602",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 64)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0064.jpg",
-      "path": "marvel-graphic-novel/verified/64.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "65",
-      "title": "Deadpool: Οι Μυστικά Μυστικοί Πόλεμοι",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 65)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0065.jpg",
-      "path": "marvel-graphic-novel/verified/65.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "66",
-      "title": "Hulk: Παγκόσμιος Εχθρός - World War Hulk",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 66)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0066.jpg",
-      "path": "marvel-graphic-novel/verified/66.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
+      "series": "lucky-luke",
       "number": "67",
-      "title": "Captain Britain and MI13: Η Επίθεση των Βαμπίρ",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 67)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0067.jpg",
-      "path": "marvel-graphic-novel/verified/67.jpg"
+      "title": "Παντρεύεται ο Λούκυ;",
+      "source": "https://mamouthcomix.gr/product/%CE%BB%CE%BF%CF%8D%CE%BA%CF%85-%CE%BB%CE%BF%CF%85%CE%BA-67/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/LL-67.jpg",
+      "path": "lucky-luke/verified/67.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "68",
-      "title": "Captain America: Ο Εκλεκτός - The Chosen",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 68)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0068.jpg",
-      "path": "marvel-graphic-novel/verified/68.jpg"
+      "series": "asterix",
+      "number": "1",
+      "title": "Ο Αγώνας των Αρχηγών",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-01/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-01.jpg",
+      "path": "asterix/verified/1.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "69",
-      "title": "Wolverine: Ο Γέρος Λόγκαν - Old Man Logan",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 69)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0069.jpg",
-      "path": "marvel-graphic-novel/verified/69.jpg"
+      "series": "asterix",
+      "number": "5",
+      "title": "Αστερίξ και Κλεοπάτρα",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-05/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-05.jpg",
+      "path": "asterix/verified/5.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "70",
-      "title": "Μυστική Εισβολή - Secret Invasion",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 70)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0070.jpg",
-      "path": "marvel-graphic-novel/verified/70.jpg"
+      "series": "asterix",
+      "number": "11",
+      "title": "Ο Αστερίξ στους Βέλγους",
+      "source": "https://mamouthcomix.gr/product/%ce%b1%cf%83%cf%84%ce%b5%cf%81%ce%af%ce%be-11-%ce%bf-%ce%b1%cf%83%cf%84%ce%b5%cf%81%ce%af%ce%be-%cf%83%cf%84%ce%bf%cf%85%cf%82-%ce%b2%ce%ad%ce%bb%ce%b3%ce%bf%cf%85%cf%82/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-11.jpg",
+      "path": "asterix/verified/11.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "71",
-      "title": "Doctor Strange: Ο Όρκος - The Oath",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 71)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0071.jpg",
-      "path": "marvel-graphic-novel/verified/71.jpg"
+      "series": "asterix",
+      "number": "12",
+      "title": "Ο Αστερίξ στην Κορσική",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-12/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-12.jpg",
+      "path": "asterix/verified/12.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "72",
-      "title": "Thunderbolts: Έμπιστα Τέρατα - Faith in Monsters",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 72)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0072.jpg",
-      "path": "marvel-graphic-novel/verified/72.jpg"
+      "series": "asterix",
+      "number": "26",
+      "title": "Η Μεγάλη Τάφρος",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-26/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-26.jpg",
+      "path": "asterix/verified/26.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "73",
-      "title": "Venom",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 73)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0073.jpg",
-      "path": "marvel-graphic-novel/verified/73.jpg"
+      "series": "asterix",
+      "number": "27",
+      "title": "Η Οδύσσεια του Αστερίξ",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-27/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-27.jpg",
+      "path": "asterix/verified/27.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "74",
-      "title": "Ο Γιος του Μ - Son of M",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 74)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0074.jpg",
-      "path": "marvel-graphic-novel/verified/74.jpg"
+      "series": "asterix",
+      "number": "28",
+      "title": "Ο Γιος του Αστερίξ",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-28/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-28.jpg",
+      "path": "asterix/verified/28.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "75",
-      "title": "Avengers: Επανένωση",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 75)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0075.jpg",
-      "path": "marvel-graphic-novel/verified/75.jpg"
+      "series": "asterix",
+      "number": "29",
+      "title": "Ο Αστερίξ και η Χαλαλίμα",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-29/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-29.jpg",
+      "path": "asterix/verified/29.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "76",
-      "title": "X-Men: Το Λυκόφως των Μεταλλαγμένων",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 76)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0076.jpg",
-      "path": "marvel-graphic-novel/verified/76.jpg"
+      "series": "asterix",
+      "number": "30",
+      "title": "Η Γαλέρα του Οβελίξ",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-30/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-30.jpg",
+      "path": "asterix/verified/30.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "77",
-      "title": "Το Βασίλειο της Σκιάς - Shadowland",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 77)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0077.jpg",
-      "path": "marvel-graphic-novel/verified/77.jpg"
+      "series": "asterix",
+      "number": "31",
+      "title": "Ο Αστερίξ και η Λατραβιάτα",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-31/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/Asterix-31.jpg",
+      "path": "asterix/verified/31.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "78",
-      "title": "Iron Man: The Tragedy and the Triumph",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 78)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0078.jpg",
-      "path": "marvel-graphic-novel/verified/78.jpg"
+      "series": "asterix",
+      "number": "35",
+      "title": "Ο Αστερίξ στους Πίκτους",
+      "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-35/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/Asterix-35.jpg",
+      "path": "asterix/verified/35.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "79",
-      "title": "X-Men: Schism",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 79)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0079.jpg",
-      "path": "marvel-graphic-novel/verified/79.jpg"
+      "series": "iznogoud",
+      "number": "15",
+      "title": "Ο Ιζνογκούντ επιτέλους Χαλίφης",
+      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-15/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-15.jpg",
+      "path": "iznogoud/verified/15.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "80",
-      "title": "The Life and Death of Captain Marvel Part 1",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 80)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0080.jpg",
-      "path": "marvel-graphic-novel/verified/80.jpg"
+      "series": "iznogoud",
+      "number": "16",
+      "title": "Ο Ιζνογκούντ και οι γυναίκες",
+      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-16/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-16.jpg",
+      "path": "iznogoud/verified/16.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "81",
-      "title": "The Life and Death of Captain Marvel Part 2",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 81)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0081.jpg",
-      "path": "marvel-graphic-novel/verified/81.jpg"
+      "series": "iznogoud",
+      "number": "17",
+      "title": "Η επέτειος του Ιζνογκούντ",
+      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-17/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-17.jpg",
+      "path": "iznogoud/verified/17.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "82",
-      "title": "Ultimate Death of Spider-Man",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 82)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0082.jpg",
-      "path": "marvel-graphic-novel/verified/82.jpg"
+      "series": "iznogoud",
+      "number": "18",
+      "title": "Τα παιδικά χρόνια του Ιζνογκούντ",
+      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-18/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-18.jpg",
+      "path": "iznogoud/verified/18.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "83",
-      "title": "Thor: Tales of Asgard",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 83)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0083.jpg",
-      "path": "marvel-graphic-novel/verified/83.jpg"
+      "series": "iznogoud",
+      "number": "19",
+      "title": "Η παγίδα της σειρήνας",
+      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-19/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-19.jpg",
+      "path": "iznogoud/verified/19.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "84",
-      "title": "Siege",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 84)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0084.jpg",
-      "path": "marvel-graphic-novel/verified/84.jpg"
+      "series": "iznogoud",
+      "number": "20",
+      "title": "Οι επιστροφές του Ιζνογκούντ",
+      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-20/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-20.jpg",
+      "path": "iznogoud/verified/20.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "85",
-      "title": "The Incredible Hulk: The Monster Unleashed",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 85)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0085.jpg",
-      "path": "marvel-graphic-novel/verified/85.jpg"
+      "series": "iznogoud",
+      "number": "21",
+      "title": "Οι εφιάλτες του Ιζνογκούντ - Τόμος 1",
+      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-21/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-21.jpg",
+      "path": "iznogoud/verified/21.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "86",
-      "title": "Nick Fury: Agent of S.H.I.E.L.D. Part 1",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 86)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0086.jpg",
-      "path": "marvel-graphic-novel/verified/86.jpg"
+      "series": "rantanplan",
+      "number": "1",
+      "title": "Η Μασκώτ",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-01/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-01.jpg",
+      "path": "rantanplan/verified/1.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "87",
-      "title": "Nick Fury: Agent of S.H.I.E.L.D. Part 2",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 87)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0087.jpg",
-      "path": "marvel-graphic-novel/verified/87.jpg"
+      "series": "rantanplan",
+      "number": "2",
+      "title": "Ο Νονός",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-02/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-02.jpg",
+      "path": "rantanplan/verified/2.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "88",
-      "title": "Avengers: The Children's Crusade",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 88)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0088.jpg",
-      "path": "marvel-graphic-novel/verified/88.jpg"
+      "series": "rantanplan",
+      "number": "3",
+      "title": "Ο Ραντανπλάν Όμηρος",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-03/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-03.jpg",
+      "path": "rantanplan/verified/3.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "89",
-      "title": "Daredevil: Marked for Murder",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 89)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0089.jpg",
-      "path": "marvel-graphic-novel/verified/89.jpg"
+      "series": "rantanplan",
+      "number": "4",
+      "title": "Ο Κλόουν",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-04/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-04.jpg",
+      "path": "rantanplan/verified/4.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "90",
-      "title": "The Amazing Spider-Man: Spider-Man No More",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 90)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0090.jpg",
-      "path": "marvel-graphic-novel/verified/90.jpg"
+      "series": "rantanplan",
+      "number": "5",
+      "title": "Ο Φυγάς",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-05/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-05.jpg",
+      "path": "rantanplan/verified/5.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "91",
-      "title": "The Mighty Thor: Ragnarok",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 91)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0091.jpg",
-      "path": "marvel-graphic-novel/verified/91.jpg"
+      "series": "rantanplan",
+      "number": "6",
+      "title": "Ο Αγγελιοφόρος",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-06/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-06.jpg",
+      "path": "rantanplan/verified/6.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "92",
-      "title": "Iron Fist: The Search for Colleen Wing",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 92)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0092.jpg",
-      "path": "marvel-graphic-novel/verified/92.jpg"
+      "series": "rantanplan",
+      "number": "7",
+      "title": "Ο Ατσίδας",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-07/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-07.jpg",
+      "path": "rantanplan/verified/7.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "93",
-      "title": "X-Men: In the Shadow of Sauron",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 93)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0093.jpg",
-      "path": "marvel-graphic-novel/verified/93.jpg"
+      "series": "rantanplan",
+      "number": "8",
+      "title": "Οι Εγκέφαλοι",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-08/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-08.jpg",
+      "path": "rantanplan/verified/8.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "94",
-      "title": "Hulk: Scorched Earth",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 94)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0094.jpg",
-      "path": "marvel-graphic-novel/verified/94.jpg"
+      "series": "rantanplan",
+      "number": "9",
+      "title": "Το Σπίρτο",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-09/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-09.jpg",
+      "path": "rantanplan/verified/9.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "95",
-      "title": "Doctor Strange: A Separate Reality",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 95)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0095.jpg",
-      "path": "marvel-graphic-novel/verified/95.jpg"
+      "series": "rantanplan",
+      "number": "10",
+      "title": "Ο Καταφερτζής",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-10/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-10.jpg",
+      "path": "rantanplan/verified/10.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "96",
-      "title": "Silver Surfer: Origins",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 96)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0096.jpg",
-      "path": "marvel-graphic-novel/verified/96.jpg"
+      "series": "rantanplan",
+      "number": "11",
+      "title": "Η Καμήλα",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-11/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-11.jpg",
+      "path": "rantanplan/verified/11.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "97",
-      "title": "Spider-Island Part 1",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 97)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0097.jpg",
-      "path": "marvel-graphic-novel/verified/97.jpg"
+      "series": "rantanplan",
+      "number": "12",
+      "title": "Το Ξεφτέρι",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-12/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-12.jpg",
+      "path": "rantanplan/verified/12.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "98",
-      "title": "Spider-Island Part 2",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 98)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0098.jpg",
-      "path": "marvel-graphic-novel/verified/98.jpg"
+      "series": "rantanplan",
+      "number": "13",
+      "title": "Το Μεγάλο Ταξίδι",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-13/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-13.jpg",
+      "path": "rantanplan/verified/13.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "99",
-      "title": "Black Panther: Panther's Rage",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 99)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0099.jpg",
-      "path": "marvel-graphic-novel/verified/99.jpg"
+      "series": "rantanplan",
+      "number": "14",
+      "title": "Η Πεντάμορφη και το Τέρας",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-14/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-14.jpg",
+      "path": "rantanplan/verified/14.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "100",
-      "title": "Marvel Horror",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 100)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0100.jpg",
-      "path": "marvel-graphic-novel/verified/100.jpg"
+      "series": "rantanplan",
+      "number": "15",
+      "title": "Ο Τσίφτης",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-15/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-15.jpg",
+      "path": "rantanplan/verified/15.jpg"
     },
     {
-      "series": "marvel-graphic-novel",
-      "number": "101",
-      "title": "Fantastic Four: Doomsday",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 101)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0101.jpg",
-      "path": "marvel-graphic-novel/verified/101.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "102",
-      "title": "The Amazing Spider-Man: Death of the Stacys",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 102)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0102.jpg",
-      "path": "marvel-graphic-novel/verified/102.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "103",
-      "title": "Daredevil: Sound and Fury",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 103)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0103.jpg",
-      "path": "marvel-graphic-novel/verified/103.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "104",
-      "title": "The Avengers: The Korvac Saga",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 104)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0104.jpg",
-      "path": "marvel-graphic-novel/verified/104.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "105",
-      "title": "Iron Man: The Beginning of the End",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 105)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0105.jpg",
-      "path": "marvel-graphic-novel/verified/105.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "106",
-      "title": "Uncanny Avengers: The Red Shadow",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 106)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0106.jpg",
-      "path": "marvel-graphic-novel/verified/106.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "107",
-      "title": "Hawkeye: My Life as a Weapon",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 107)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0107.jpg",
-      "path": "marvel-graphic-novel/verified/107.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "108",
-      "title": "All-New Ghost Rider: Engines of Vengeance",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 108)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0108.jpg",
-      "path": "marvel-graphic-novel/verified/108.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "109",
-      "title": "Avengers: Avengers World",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 109)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0109.jpg",
-      "path": "marvel-graphic-novel/verified/109.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "110",
-      "title": "Silver Surfer: New Dawn",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 110)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0110.jpg",
-      "path": "marvel-graphic-novel/verified/110.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "111",
-      "title": "New Avengers: Everything Dies",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 111)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0111.jpg",
-      "path": "marvel-graphic-novel/verified/111.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "112",
-      "title": "Superior Spider-Man: My Own Worst Enemy",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 112)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0112.jpg",
-      "path": "marvel-graphic-novel/verified/112.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "113",
-      "title": "Thor: God of Thunder - The God Butcher",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 113)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0113.jpg",
-      "path": "marvel-graphic-novel/verified/113.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "114",
-      "title": "Infinity Vol. 1",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 114)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0114.jpg",
-      "path": "marvel-graphic-novel/verified/114.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "115",
-      "title": "Infinity Vol. 2",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 115)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0115.jpg",
-      "path": "marvel-graphic-novel/verified/115.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "116",
-      "title": "Young Avengers: Style > Substance",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 116)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0116.jpg",
-      "path": "marvel-graphic-novel/verified/116.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "117",
-      "title": "Death of Wolverine",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 117)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0117.jpg",
-      "path": "marvel-graphic-novel/verified/117.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "118",
-      "title": "Rocket Raccoon: A Chasing Tail",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 118)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0118.jpg",
-      "path": "marvel-graphic-novel/verified/118.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "119",
-      "title": "The Amazing Spider-Man: Spider-Verse",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 119)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0119.jpg",
-      "path": "marvel-graphic-novel/verified/119.jpg"
-    },
-    {
-      "series": "marvel-graphic-novel",
-      "number": "120",
-      "title": "Civil War",
-      "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 120)",
-      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0120.jpg",
-      "path": "marvel-graphic-novel/verified/120.jpg"
+      "series": "rantanplan",
+      "number": "16",
+      "title": "Τα Χριστούγεννα του Ραντανπλάν",
+      "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-16/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-16.jpg",
+      "path": "rantanplan/verified/16.jpg"
     }
   ],
   "unresolved": [
@@ -966,19 +366,19 @@
       "series": "arkas",
       "number": 2,
       "title": "Ο Ισοβίτης",
-      "reason": "No exact edition source verified"
+      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/books/9789601697765-o-isovitis-epitomo/"
     },
     {
       "series": "arkas",
       "number": 3,
       "title": "Χαμηλές Πτήσεις",
-      "reason": "No exact edition source verified"
+      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/books/9789601623238-chamiles-ptiseis-epitomo/"
     },
     {
       "series": "arkas",
       "number": 4,
       "title": "Καστράτο",
-      "reason": "No exact edition source verified"
+      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/books/9786180704518-kastrato-epitomo/"
     },
     {
       "series": "arkas",
@@ -996,19 +396,19 @@
       "series": "arkas",
       "number": 9,
       "title": "Οι Συνομήλικοι",
-      "reason": "No exact edition source verified"
+      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/books/9786180705638-oi-synomilikoi-epitomo/"
     },
     {
       "series": "arkas",
       "number": 10,
       "title": "Επικίνδυνα Νερά",
-      "reason": "No exact edition source verified"
+      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/books/9786180710168-epikindyna-nera-epitomo/"
     },
     {
       "series": "arkas",
       "number": 11,
       "title": "Μαλλί με Μαλλί",
-      "reason": "No exact edition source verified"
+      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/books/9786180715576-malli-me-malli-epitomo/"
     },
     {
       "series": "arkas",
@@ -1038,7 +438,7 @@
       "series": "arkas",
       "number": 17,
       "title": "Ο Προφήτης",
-      "reason": "No exact edition source verified"
+      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/books/9789601685250-o-profitis/"
     },
     {
       "series": "arkas",
@@ -1090,159 +490,27 @@
     },
     {
       "series": "lucky-luke",
-      "number": 6,
-      "title": "Καλάμιτυ Τζέην",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 15,
-      "title": "Νταίηζυ Τάουν",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 23,
-      "title": "Κάνυον απάτσι",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 24,
-      "title": "Στη σκιά των Ντέρικ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 35,
-      "title": "Ο Αυτοκράτωρ Σμιθ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 36,
-      "title": "Η κληρονομιά του Ραντανπλάν",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 41,
-      "title": "Το καταραμένο ράντσο",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 44,
-      "title": "Συναγερμός στους γαλαζοπόδαρους",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 45,
-      "title": "Φιλ Ντέφερ «ο θεριστής»",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 54,
-      "title": "Τα ξαδέρφια των Ντάλτον",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
-      "number": 67,
-      "title": "Παντρεύεται ο Λούκυ;",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "lucky-luke",
       "number": 68,
       "title": "O.K. Κοράλ",
       "reason": "No exact edition source verified"
     },
     {
       "series": "asterix",
-      "number": 1,
-      "title": "Ο Αγώνας των Αρχηγών",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 5,
-      "title": "Αστερίξ και Κλεοπάτρα",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 11,
-      "title": "Ο Αστερίξ στους Βέλγους",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 12,
-      "title": "Ο Αστερίξ στην Κορσική",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 26,
-      "title": "Η Μεγάλη Τάφρος",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 27,
-      "title": "Η Οδύσσεια του Αστερίξ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 28,
-      "title": "Ο Γιος του Αστερίξ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 29,
-      "title": "Ο Αστερίξ και η Χαλαλίμα",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 30,
-      "title": "Η Γαλέρα του Οβελίξ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 31,
-      "title": "Ο Αστερίξ και η Λατραβιάτα",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
-      "number": 35,
-      "title": "Ο Αστερίξ στους Πίκτους",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "asterix",
       "number": 36,
       "title": "Ο Πάπυρος του Καίσαρα",
-      "reason": "No exact edition source verified"
+      "reason": "404 Client Error: Not Found for url: https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-36/"
     },
     {
       "series": "asterix",
       "number": 37,
       "title": "Ο Αστερίξ και ο Υπεριταλικός",
-      "reason": "No exact edition source verified"
+      "reason": "404 Client Error: Not Found for url: https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-37/"
     },
     {
       "series": "asterix",
       "number": 38,
       "title": "Η Κόρη του Βερσινζεντορίξ",
-      "reason": "No exact edition source verified"
+      "reason": "404 Client Error: Not Found for url: https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-38/"
     },
     {
       "series": "asterix",
@@ -1254,7 +522,7 @@
       "series": "asterix",
       "number": 41,
       "title": "Ο Αστερίξ στην Λουζιτανία",
-      "reason": "No exact edition source verified"
+      "reason": "404 Client Error: Not Found for url: https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-41/"
     },
     {
       "series": "idefix",
@@ -1272,144 +540,6 @@
       "series": "iznogoud",
       "number": 2,
       "title": "Οι συνωμοσίες του μεγάλου Βεζίρη Ιζνογκούντ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "iznogoud",
-      "number": 15,
-      "title": "Ο Ιζνογκούντ επιτέλους Χαλίφης",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "iznogoud",
-      "number": 16,
-      "title": "Ο Ιζνογκούντ και οι γυναίκες",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "iznogoud",
-      "number": 17,
-      "title": "Η επέτειος του Ιζνογκούντ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "iznogoud",
-      "number": 18,
-      "title": "Τα παιδικά χρόνια του Ιζνογκούντ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "iznogoud",
-      "number": 19,
-      "title": "Η παγίδα της σειρήνας",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "iznogoud",
-      "number": 20,
-      "title": "Οι επιστροφές του Ιζνογκούντ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "iznogoud",
-      "number": 21,
-      "title": "Οι εφιάλτες του Ιζνογκούντ - Τόμος 1",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 1,
-      "title": "Η Μασκώτ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 2,
-      "title": "Ο Νονός",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 3,
-      "title": "Ο Ραντανπλάν Όμηρος",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 4,
-      "title": "Ο Κλόουν",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 5,
-      "title": "Ο Φυγάς",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 6,
-      "title": "Ο Αγγελιοφόρος",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 7,
-      "title": "Ο Ατσίδας",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 8,
-      "title": "Οι Εγκέφαλοι",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 9,
-      "title": "Το Σπίρτο",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 10,
-      "title": "Ο Καταφερτζής",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 11,
-      "title": "Η Καμήλα",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 12,
-      "title": "Το Ξεφτέρι",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 13,
-      "title": "Το Μεγάλο Ταξίδι",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 14,
-      "title": "Η Πεντάμορφη και το Τέρας",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 15,
-      "title": "Ο Τσίφτης",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "rantanplan",
-      "number": 16,
-      "title": "Τα Χριστούγεννα του Ραντανπλάν",
       "reason": "No exact edition source verified"
     },
     {

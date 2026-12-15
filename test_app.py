@@ -72,6 +72,16 @@ class ComicTests(unittest.TestCase):
         self.assertIsNone(transform({"key":"https://example.com","title":"X"}))
         with patch("world_archive.query_archive",return_value={"total":1,"results":[row],"page":1,"limit":24}):
             self.assertEqual(self.client.get("/api/world-archive?q=Batman").get_json()["total"],1)
+    def test_asia_archive(self):
+        from unittest.mock import patch
+        from world_archive import asia_transform
+        self.assertEqual(self.client.get("/api/asia-archive?type=novel").status_code,400)
+        row=asia_transform({"mal_id":123,"type":"Manga","title":"Test","published":{}})
+        self.assertEqual(row["source"],"https://myanimelist.net/manga/123")
+        self.assertIsNone(asia_transform({"mal_id":123,"type":"Manga","explicit_genres":[{}]}))
+        with patch("world_archive.query_asia",return_value={"total":1,"results":[row],"page":1,"limit":24}):
+            self.assertEqual(self.client.get("/api/asia-archive?type=manga").get_json()["total"],1)
+        self.assertIn(b"comic-atlas",self.client.get("/museum/world-archive").data)
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

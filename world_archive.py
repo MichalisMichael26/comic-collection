@@ -8,7 +8,7 @@ from flask import request, jsonify, render_template
 CACHE=OrderedDict()
 LOCK=Lock()
 LAST=0.0
-LANGUAGES={"","gre","eng","fre","ger","ita","spa","jpn"}
+LANGUAGES={"","gre","eng","fre","ger","ita","spa","jpn","kor","chi","por","dut"}
 FIELDS="key,title,author_name,first_publish_year,edition_count,cover_i,language"
 def transform(doc):
     key=doc.get("key","")
@@ -21,7 +21,7 @@ def query_archive(q,lang,page):
     # Search within comics and graphic novels, not the entire book catalogue.
     safe=re.sub(r'[^\w\s\-]'," ",q,flags=re.UNICODE).strip()
     if not safe:raise ValueError("empty query")
-    search='('+ ' OR '.join(['subject:comics','subject:"graphic novels"','subject:manga','subject:"comic books"'])+') AND ('+safe+')'
+    search='('+ ' OR '.join(['subject:comics','subject:"graphic novels"','subject:manga','subject:manhwa','subject:manhua','subject:"comic books"'])+') AND ('+safe+')'
     if lang:search+=" AND language:"+lang
     k=(search,page)
     with LOCK:
@@ -39,6 +39,39 @@ def query_archive(q,lang,page):
         CACHE[k]=(monotonic(),result)
         while len(CACHE)>128:CACHE.popitem(last=False)
     return result
+ASIA_TYPES={"manga","manhwa","manhua"}
+ASIA_LAST=0.0
+def asia_transform(doc):
+    mid=doc.get("mal_id")
+    if type(mid) is not int or mid<=0 or str(doc.get("type","")).lower() not in ASIA_TYPES:return None
+    if doc.get("explicit_genres"):return None
+    img=((doc.get("images") or {}).get("jpg") or {}).get("image_url","")
+    if not isinstance(img,str) or not img.startswith("https://cdn.myanimelist.net/"):img=""
+    authors=doc.get("authors") or []
+    return {"id":mid,"title":str(doc.get("title",""))[:300],"original_title":str(doc.get("title_japanese") or "")[:300],"authors":[str(a.get("name",""))[:120] for a in authors[:8] if isinstance(a,dict)],"type":doc.get("type"),"volumes":doc.get("volumes"),"chapters":doc.get("chapters"),"status":doc.get("status"),"year":((doc.get("published") or {}).get("prop") or {}).get("from",{}).get("year"),"image":img,"source":"https://myanimelist.net/manga/"+str(mid)}
+def query_asia(q,kind,page):
+    global ASIA_LAST
+    k=("jikan",q,kind,page)
+    with LOCK:
+        now=monotonic()
+        if k in CACHE and now-CACHE[k][0]<900:
+            CACHE.move_to_end(k);return CACHE[k][1]
+        if now-ASIA_LAST<1.1:raise RuntimeError("rate")
+        ASIA_LAST=now
+    params={"type":kind,"page":page,"limit":24,"sfw":"true"}
+    if q:params["q"]=q
+    else:params.update(order_by="members",sort="desc")
+    r=requests.get("https://api.jikan.moe/v4/manga",params=params,timeout=(4,9))
+    if r.status_code==429:raise RuntimeError("rate")
+    r.raise_for_status()
+    payload=r.json()
+    rows=[row for doc in payload.get("data",[]) if (row:=asia_transform(doc)) and row["title"]]
+    pagination=payload.get("pagination",{})
+    result={"total":int((pagination.get("items") or {}).get("total",0)),"page":page,"limit":24,"results":rows,"source":"MyAnimeList via Jikan","record_type":"series","has_next":bool(pagination.get("has_next_page"))}
+    with LOCK:
+        CACHE[k]=(monotonic(),result)
+        while len(CACHE)>128:CACHE.popitem(last=False)
+    return result
 def install_world_archive(app):
     @app.get("/museum/world-archive")
     def world_archive():return render_template("world_archive.html")
@@ -52,3 +85,14 @@ def install_world_archive(app):
         try:return jsonify(query_archive(q,lang,page))
         except RuntimeError:return jsonify({"error":"rate_limited"}),429
         except (requests.RequestException,ValueError,TypeError):return jsonify({"error":"source_unavailable"}),503
+
+    @app.get("/api/asia-archive")
+    def asia_archive_api():
+        q=request.args.get("q","").strip();kind=request.args.get("type","manga")
+        try:page=int(request.args.get("page","1"))
+        except ValueError:page=0
+        if len(q)>120 or (q and len(q)<2) or kind not in ASIA_TYPES or not 1<=page<=100:
+            return jsonify({"error":"invalid_query"}),400
+        try:return jsonify(query_asia(q,kind,page))
+        except RuntimeError:return jsonify({"error":"rate_limited"}),429
+        except (requests.RequestException,ValueError,TypeError,AttributeError):return jsonify({"error":"source_unavailable"}),503

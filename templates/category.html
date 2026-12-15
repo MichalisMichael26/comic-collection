@@ -801,6 +801,7 @@
     </style>
 
 <link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
+<script defer src="{{ url_for('static', filename='collector.js') }}"></script>
 </head>
 
 
@@ -967,7 +968,7 @@
 
 
 
-    <div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="Αναζήτηση στη σειρά"><select id="vault-status" aria-label="Κατάσταση"><option value="">Όλα</option><option value="owned">Έχω</option><option value="missing">Μου λείπουν</option><option value="wishlist">Wishlist</option><option value="duplicate">Διπλά</option><option value="nocover">Χωρίς εξώφυλλο</option></select><select id="vault-sort" aria-label="Ταξινόμηση"><option value="asc">Αριθμός ↑</option><option value="desc">Αριθμός ↓</option><option value="title">Τίτλος Α–Ω</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} Πλέγμα</button><output id="vault-shown"></output></div><section class="comic-grid">
+    <div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="Αναζήτηση στη σειρά"><select id="vault-status" aria-label="Κατάσταση"><option value="">Όλα</option><option value="owned">Έχω</option><option value="missing">Μου λείπουν</option><option value="wishlist">Wishlist</option><option value="duplicate">Διπλά</option><option value="read">Διαβασμένα</option><option value="unread">Αδιάβαστα (δικά μου)</option><option value="favorite">Αγαπημένα</option><option value="nocover">Χωρίς εξώφυλλο</option></select><select id="vault-sort" aria-label="Ταξινόμηση"><option value="asc">Αριθμός ↑</option><option value="desc">Αριθμός ↓</option><option value="title">Τίτλος Α–Ω</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} Πλέγμα</button><button id="collector-shelf" class="vault-control" type="button" aria-pressed="false">{{ ico('books') }} Ράφι</button><output id="vault-shown"></output></div><section class="comic-grid">
 
         {% for comic in comics %}
 
@@ -1024,7 +1025,7 @@
                 </h2>
 
 
-                <div class="buttons">
+                <button class="collector-detail" type="button">{{ ico('book') }} Πληροφορίες τεύχους</button><div class="buttons">
 
                     <button
                         type="button"

@@ -31,6 +31,12 @@ class ComicTests(unittest.TestCase):
             response=self.client.get(url)
             self.assertIn(b"vault-sidebar",response.data)
             self.assertIn(b"vault.js",response.data)
+    def test_collector_controls(self):
+        self.assertIn(b"collector-hub",self.client.get("/").data)
+        response=self.client.get("/category/arkas")
+        self.assertIn(b"collector-detail",response.data)
+        self.assertIn(b"collector-shelf",response.data)
+        self.assertEqual(self.client.get("/static/collector.js").status_code,200)
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

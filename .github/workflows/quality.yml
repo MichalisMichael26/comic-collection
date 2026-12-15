@@ -17,4 +17,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m unittest -v test_app.py
       - run: node --check static/vault.js
+      - run: node --check static/collector.js
       - run: node test_collection.cjs

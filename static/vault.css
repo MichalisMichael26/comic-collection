@@ -56,3 +56,31 @@ html[data-vault-theme=dark] .vault-sidebar .vault-side-brand{color:var(--v-text)
 .vault-toolbar{top:calc(var(--v-top) + 8px)}
 @media(max-width:850px){:root{--v-top:66px}.vault-top{left:0;padding:8px 12px}.vault-sidebar{top:0;width:min(264px,85vw);padding-top:20px}.vault-scrim{inset:0}.vault-heading,.vault-top-actions{gap:6px}.vault-page-heading small{font-size:9px;letter-spacing:0}.vault-page-heading strong{font-size:15px}.vault-top-back span{display:none}.vault-top .vault-control{padding:8px;min-height:36px}.vault-top-actions{flex-shrink:0}}
 @media(max-width:380px){.vault-page-heading small{display:none}.vault-page-heading strong{font-size:13px}.vault-top-back{display:none}}
+
+/* Exact NumisWorld metallic brand geometry, with a bright comic workspace. */
+:root{--v-side:238px;--v-top:83px}
+.vault-top.vault-metal-header{left:0;right:0;min-height:83px;height:83px;gap:18px;padding:13px 22px;background:linear-gradient(115deg,#231a12,#15130f 50%,#251c15)!important;border-bottom:1px solid #765637!important;color:#f4eee6;box-shadow:0 6px 24px #0002;backdrop-filter:none;z-index:1130;box-sizing:border-box}
+.vault-metal-header .vault-heading{flex-shrink:0;gap:10px}
+.vault-topbrand{display:flex;align-items:center;gap:14px;flex-shrink:0;cursor:pointer;text-decoration:none!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important}
+.vault-topbrand img{display:block;width:105px;height:53px;object-fit:contain;mix-blend-mode:screen;flex:none}
+.vault-topbrand>span{display:block;border-left:1px solid #b59c8177;padding-left:14px;font-size:clamp(22px,2.4vw,36px);font-weight:300;letter-spacing:-1.6px;color:#e5ded4;white-space:nowrap;line-height:1.15}
+.vault-topbrand strong{font-weight:750;color:#fff4e3}
+.vault-global-search{display:flex;align-items:center;gap:8px;max-width:510px;flex:1;min-width:100px;border:1px solid #8e6e4c;border-radius:12px;padding:11px 12px;background:#1a1713;color:#e9dfd1;text-align:left;cursor:pointer;font:inherit}
+.vault-global-search .vault-search-placeholder{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#c0b3a5}
+.vault-global-search kbd{font-size:11px;padding:3px 6px;border:1px solid #594d40;border-radius:4px;color:#cbbbaa;white-space:nowrap}
+.vault-global-search:hover{border-color:#e5b97a}
+.vault-metal-header .vault-control,.vault-metal-header .vault-menu-toggle{background:#342a21;color:#f5e9d8;border:1px solid #74583b;text-decoration:none;min-height:40px;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.vault-metal-header .vault-menu-toggle{display:none}
+.vault-metal-header .vault-top-missing{background:linear-gradient(180deg,#f7d8a2,#b77e39);color:#21150b;border:1px solid #f4cb90;white-space:nowrap}
+.vault-sidebar{top:var(--v-top);padding:24px 12px 16px;z-index:1110}
+html[data-vault-theme=light] .vault-sidebar{background:linear-gradient(155deg,#fffdfa,#f2e7d6);border-right:1px solid #d5c6b0;color:#493b2c}
+html[data-vault-theme=light] .vault-sidebar a[data-vault-nav]{color:#493b2c}
+html[data-vault-theme=light] .vault-sidebar a[data-vault-nav]:hover{background:#e8d8c0;color:#342617}
+html[data-vault-theme=light] .vault-sidebar a[aria-current=page]{background:linear-gradient(110deg,#f5dfb8,#f7ead5);border:1px solid #cba66f;border-left:3px solid #ac7735;color:#563816;box-shadow:inset 0 0 10px #d5b38133}
+html[data-vault-theme=light] .vault-sidebar-footer,html[data-vault-theme=light] .vault-sidebar-footer small,html[data-vault-theme=light] .vault-sidebar .vault-nav-label,html[data-vault-theme=light] .vault-nav-arrow{color:#79634b}
+html[data-vault-theme=light] .vault-sidebar-footer{border-color:#d5c6b0}
+html[data-vault-theme=dark] .vault-sidebar{background:radial-gradient(ellipse at bottom left,#704b26 0,#241a11 22%,#17130f 59%);border-right:1px solid #604831}
+html[data-vault-theme=dark] .vault-sidebar a[aria-current=page]{background:linear-gradient(110deg,#5b391c,#33241a);border:1px solid #e6b778;color:#fff4e0}
+.vault-scrim{inset:var(--v-top) 0 0}
+@media(max-width:850px){:root{--v-top:112px}.vault-top.vault-metal-header{height:var(--v-top);min-height:var(--v-top);padding:9px 12px;gap:8px;flex-wrap:wrap}.vault-metal-header .vault-menu-toggle{display:inline-flex}.vault-topbrand{gap:8px}.vault-topbrand img{width:77px;height:41px}.vault-topbrand>span{font-size:25px;padding-left:9px;letter-spacing:-.7px}.vault-global-search{max-width:none;flex-basis:100%;order:3;padding:7px 10px}.vault-sidebar{top:0;z-index:1150}.vault-scrim{inset:0;z-index:1140}.vault-metal-header .vault-top-missing span{display:none}.vault-metal-header .vault-top-actions{margin-left:auto}}
+@media(max-width:420px){.vault-topbrand img{width:62px;height:33px}.vault-topbrand>span{font-size:21px}.vault-global-search kbd{display:none}.vault-metal-header .vault-top-actions{gap:5px}}

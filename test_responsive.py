@@ -31,6 +31,9 @@ def run():
                 assert page.locator("#tour-stage").count()==0
                 assert page.locator("#cw-book-thumbnails button").count()>=5
                 assert "Αστερίξ" not in page.locator("#cw-book-series").inner_text()
+                assert page.locator(".cw-royal-tile").count()==4
+                assert page.locator("#cw-hero-fan button").count()==4
+                assert page.locator("#cw-royal-covers button").count()==6
                 page.locator("#cw-book-next").click()
                 assert page.locator("#cw-book-title").inner_text()
                 page.locator("#cw-book-flip").click()

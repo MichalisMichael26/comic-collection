@@ -29,6 +29,17 @@ def run():
                 page.goto("http://127.0.0.1:8765/museum",wait_until="domcontentloaded")
                 page.wait_for_timeout(200)
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} museum overflow")
+                page.route("**/api/world-archive?*",lambda route:route.fulfill(json={"total":0,"limit":24,"results":[]}))
+                page.locator("#tour-directory button",has_text="European Comics").click()
+                assert "European Comics" in page.locator("#tour-title").inner_text()
+                page.locator(".tour-frame").first.click()
+                assert page.locator("#museum-exhibit").evaluate("(d)=>d.open")
+                page.locator("#museum-close").click()
+                page.locator("#tour-next").click()
+                assert "2 /" in page.locator("#tour-progress").inner_text()
+                page.locator("#tour-lobby").click()
+                assert page.locator(".tour-portal").count()==4
+                page.unroute("**/api/world-archive?*")
                 page.locator('[data-world="asterix"]').click()
                 assert page.locator("#museum-series").input_value()=="asterix"
                 page.locator(".museum-card").first.click()

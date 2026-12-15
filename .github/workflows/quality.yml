@@ -20,6 +20,7 @@ jobs:
       - run: node --check static/collector.js
       - run: node --check static/cloud-sync.js
       - run: node --check static/museum.js
+      - run: node --check static/museum-tour.js
       - run: node --check static/world-archive.js
       - run: node --check static/comic-atlas.js
       - run: python -m unittest -v test_automation.py

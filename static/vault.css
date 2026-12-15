@@ -135,3 +135,118 @@ html[data-vault-theme] .vault-missing-page .missing-hero{display:grid;grid-templ
 @media(max-width:600px){.series-hero-art{margin-top:15px}.series-cover-link{max-width:95px}.vault-series-page .series-hero{padding:16px!important}.vault-missing-page .missing-hero{grid-template-columns:1fr!important;padding:16px!important}.hunt-art{display:none}.hunt-stat{min-width:80px;padding:8px}.vault-missing-page .comics-grid,.quality-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.quality-list{grid-template-columns:1fr}.quality-preview{height:125px}.vault-missing-page .series-section{padding:10px!important}.quality-info{padding:8px}.quality-info h2{font-size:13px}}
 
 .release-panel{margin-bottom:20px}.release-panel a{overflow-wrap:anywhere}#sync-dialog{display:block}#sync-dialog:not([open]){display:none}#sync-dialog>button,#sync-dialog>input{margin:8px 0;display:block;width:100%;box-sizing:border-box}#sync-dialog>p{font-size:13px;color:var(--v-muted)}@media(max-width:600px){#vault-sync span{display:none}}
+
+/* Adaptive touch layout — desktop design remains unchanged above 1100px. */
+*,*::before,*::after{box-sizing:border-box}
+.vault-topbrand,.vault-heading,.vault-top-actions,.vault-global-search{min-width:0}
+.vault-topbrand img{max-width:100%}
+.vault-dialog{box-sizing:border-box;max-width:calc(100vw - 24px);max-height:85dvh;overflow:auto;overscroll-behavior:contain}
+.vault-dialog-head{gap:10px}.vault-dialog-head strong{min-width:0;overflow-wrap:anywhere}
+.vault-dialog-head button{flex-shrink:0}
+.vault-dialog img{max-width:100%}
+.vault-sidebar{overscroll-behavior:contain;overflow-y:auto}
+.vault-mobile-close{display:none}
+.vault-toolbar>*{min-width:0}
+.vault-toolbar output{white-space:normal}
+.vault-dashboard .vault-panel,.vault-dashboard-panels>*,.comic-card,.category-card,.quality-card,.series-section,.title-grid>*,.hero-covers,.progress-panel{min-width:0}
+.comic-title,.category-name,.quality-info h2,.vault-panel h2,.series-title h2{overflow-wrap:anywhere}
+.vault-back:focus-visible,.vault-control:focus-visible,.vault-topbrand:focus-visible,.comic-button:focus-visible,.collector-detail:focus-visible{outline:2px solid var(--v-cyan);outline-offset:3px}
+@media(max-width:1100px){
+ :root{--v-top:calc(116px + env(safe-area-inset-top,0px))}
+ body{padding:var(--v-top) 0 0!important;min-width:0}
+ body>.container,body>main.container,body>main{width:100%;max-width:100%!important;padding:16px clamp(12px,2.4vw,25px) calc(35px + env(safe-area-inset-bottom,0px))!important}
+ .vault-top.vault-metal-header{height:var(--v-top)!important;min-height:var(--v-top)!important;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:48px 44px;gap:6px 8px;padding:calc(8px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right,0px)) 8px max(12px,env(safe-area-inset-left,0px));align-content:center}
+ .vault-metal-header .vault-heading{grid-column:1;grid-row:1;display:flex;align-items:center;gap:8px;min-width:0}
+ .vault-metal-header .vault-menu-toggle{display:inline-flex!important;min-width:44px;width:44px;height:44px;padding:0!important;flex:none}
+ .vault-topbrand{gap:8px;flex:0 1 auto}.vault-topbrand img{width:90px;height:42px;object-fit:contain}.vault-topbrand>span{font-size:clamp(18px,3vw,27px);padding-left:7px;letter-spacing:-.7px;white-space:nowrap}
+ .vault-metal-header .vault-top-actions{grid-column:2;grid-row:1;display:flex;gap:5px;margin:0;align-items:center}
+ .vault-metal-header .vault-top-actions .vault-control{min-width:44px;min-height:44px;padding:8px!important}
+ .vault-metal-header .vault-top-actions .vault-control>span{display:none!important}
+ .vault-global-search{grid-row:2;grid-column:1/-1;width:100%;max-width:none;min-height:44px;max-height:44px;padding:8px 12px}
+ .vault-global-search kbd{display:none}
+ .vault-sidebar{position:fixed;top:0;bottom:0;left:0;z-index:1150;width:min(320px,88vw);padding:calc(10px + env(safe-area-inset-top,0px)) 12px calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-105%);visibility:hidden;transition:transform .22s,visibility .22s}
+ .vault-sidebar.is-open{visibility:visible;transform:translateX(0)}
+ .vault-sidebar a[data-vault-nav]{min-height:48px;padding:11px 12px;font-size:14px}
+ .vault-mobile-close{display:flex;justify-content:space-between;align-items:center;min-height:44px;margin:0 0 8px}
+ .vault-mobile-close button{width:44px;min-height:44px;display:grid;place-items:center}
+ .vault-scrim{inset:0;z-index:1140;height:100dvh}
+ body.vault-menu-open{overflow:hidden}
+ .vault-toolbar{position:relative;top:auto;display:flex;gap:8px;padding:10px;align-items:center}
+ .vault-toolbar input,.vault-toolbar select{min-height:44px;font-size:16px;flex:1 1 155px;max-width:100%;width:auto}
+ .vault-toolbar input[type=search]{flex:1 1 100%;width:100%}
+ .vault-toolbar button,.series-actions button,.series-actions a,.collector-tabs button,.vault-quick>a,.vault-quick>button{min-height:44px}
+ .vault-toolbar output{flex-basis:100%}
+ .vault-dashboard .vault-hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);padding:22px!important;min-height:0}
+ .vault-dashboard .vault-hero h1{font-size:clamp(30px,5vw,47px)!important}
+ .vault-hero-art{min-height:140px;padding:10px;overflow:visible}
+ .vault-dashboard-panels{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vault-dashboard-panels>.vault-panel:last-child{grid-column:1/-1}
+ .vault-dashboard .categories{grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:12px}
+ .vault-series-page .title-grid{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:16px}
+ .vault-series-page .mini-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .vault-series-page .mini-stat{min-height:44px;padding:8px;white-space:normal}
+ .vault-series-page .comic-grid{grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:12px}
+ .vault-series-page .comic-card .buttons{display:grid;grid-template-columns:1fr;gap:6px}
+ .vault-series-page .comic-button,.collector-detail,.hunt-card-actions button{min-height:44px;font-size:12px!important;white-space:normal}
+ .vault-compact .comic-grid,.collector-shelf-mode .comic-grid{grid-template-columns:repeat(auto-fill,minmax(min(155px,100%),1fr))!important}
+ .series-list-mode .comic-grid{grid-template-columns:1fr!important}
+ .series-list-mode .comic-card .buttons{display:flex;flex-wrap:wrap}
+ .comic-grid,.comic-card,.section-title{scroll-margin-top:calc(var(--v-top) + 12px)}
+ .vault-missing-page .comics-grid,.quality-gallery{grid-template-columns:repeat(auto-fill,minmax(min(185px,100%),1fr));gap:10px}
+ .quality-gallery.quality-list{grid-template-columns:1fr}
+ .quality-links a,.hunt-detail-link,.collector-link{min-height:44px;display:inline-flex;align-items:center;padding:8px 0}
+ .collector-link{display:flex}
+ .vault-dialog{width:min(650px,calc(100vw - 20px));max-height:calc(100dvh - 26px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));padding:14px}
+ .vault-dialog button,.vault-dialog input,.vault-dialog select,.vault-dialog textarea{min-height:44px;font-size:16px}
+ .vault-dialog input[type=checkbox]{min-height:0;width:20px;height:20px}
+ .vault-dialog .collector-form{min-width:0}
+ .vault-toast{bottom:calc(12px + env(safe-area-inset-bottom,0px));right:10px;max-width:calc(100vw - 20px)}
+ .vault-toast button{min-height:44px}
+}
+@media(max-width:650px){
+ .vault-dashboard .vault-hero,.vault-series-page .title-grid{grid-template-columns:minmax(0,1fr)}
+ .vault-dashboard .vault-hero{padding:18px!important}
+ .vault-hero-art{min-height:110px;margin:0;max-width:100%}
+ .vault-hero-art a{max-width:95px}
+ .vault-dashboard-panels{grid-template-columns:minmax(0,1fr)}
+ .vault-dashboard .stats{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px}
+ .vault-dashboard .stat-card{padding:12px!important;min-height:100px}
+ .vault-dashboard .stat-number{font-size:28px!important}
+ .vault-dashboard .categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .vault-dashboard .category-card{grid-template-columns:42px minmax(0,1fr);padding:9px!important;min-height:110px;gap:4px 7px}
+ .vault-universe-cover img{width:42px;height:65px}
+ .vault-dashboard .category-name{font-size:13px!important}
+ .vault-series-page .comic-grid,.vault-missing-page .comics-grid,.quality-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .vault-series-page .comic-card .cover,.vault-missing-page .comic-cover{height:auto!important;min-height:0!important;aspect-ratio:2/3}
+ .vault-series-page .comic-card .cover img,.vault-missing-page .comic-cover img{width:100%;height:100%;max-height:none;object-fit:contain!important}
+ .vault-series-page .comic-info,.vault-missing-page .comic-info{padding:9px!important}
+ .vault-series-page .comic-title,.vault-missing-page .comic-title{font-size:14px!important;min-height:0}
+ .vault-compact .comic-grid,.collector-shelf-mode .comic-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ .series-list-mode .comic-grid{grid-template-columns:1fr!important}
+ .series-list-mode .comic-card .cover{height:130px!important;aspect-ratio:auto}
+ .quality-gallery.quality-list{grid-template-columns:1fr}
+ .vault-dialog .collector-detail-layout{grid-template-columns:1fr}
+ .vault-dialog .collector-detail-cover{max-height:180px}
+ .collector-tabs button{flex:1 1 42%;min-width:0}
+ .series-actions>*{flex:1 1 42%;justify-content:center;text-align:center}
+}
+@media(max-width:390px){
+ .vault-top.vault-metal-header{padding-left:8px;padding-right:8px;gap:6px}
+ .vault-metal-header .vault-heading{gap:5px}
+ .vault-topbrand{gap:5px}
+ .vault-topbrand img{width:48px;height:36px}
+ .vault-topbrand>span{font-size:17px;padding-left:4px}
+ .vault-metal-header .vault-top-actions{gap:3px}
+ .vault-dashboard .category-card{grid-template-columns:34px minmax(0,1fr);padding:7px!important}
+ .vault-universe-cover img{width:34px;height:52px}
+ .vault-dashboard .category-name{font-size:12px!important}
+}
+@media(max-width:350px){
+ .vault-topbrand>span{font-size:15px;letter-spacing:-.8px}
+ .vault-topbrand img{width:38px;height:30px}
+ .vault-metal-header .vault-top-actions .vault-control{min-width:40px;padding:6px!important}
+ .vault-metal-header .vault-menu-toggle{min-width:40px;width:40px}
+ .vault-dashboard .categories,.vault-series-page .comic-grid,.vault-missing-page .comics-grid,.quality-gallery{grid-template-columns:1fr}
+}
+@media(pointer:coarse){.vault-sidebar a:hover,.comic-card:hover,.category-card:hover,.stat-card:hover,.quality-card:hover{transform:none!important}.vault-control,.comic-button,.collector-detail{-webkit-tap-highlight-color:#bc8b4530;touch-action:manipulation}}
+@media(max-height:500px) and (orientation:landscape) and (max-width:1100px){:root{--v-top:calc(64px + env(safe-area-inset-top,0px))}.vault-top.vault-metal-header{grid-template-columns:minmax(0,1fr) minmax(100px,.8fr) auto;grid-template-rows:44px}.vault-metal-header .vault-heading{grid-column:1;grid-row:1}.vault-global-search{grid-column:2;grid-row:1}.vault-metal-header .vault-top-actions{grid-column:3;grid-row:1}.vault-topbrand img{width:58px}.vault-topbrand>span{font-size:18px}}

@@ -2,7 +2,7 @@ name: Comic Vault UI and code checks
 on:
   push:
     branches: [main]
-    paths: ['app.py','templates/**','static/*.js','static/*.css','test_app.py','.github/workflows/quality.yml']
+    paths: ['app.py','templates/**','static/*.js','static/*.css','test_app.py','test_responsive.py','.github/workflows/quality.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,3 +22,6 @@ jobs:
       - run: python -m unittest -v test_automation.py
       - run: node --check static/vault-interactions.js
       - run: node test_collection.cjs
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python test_responsive.py

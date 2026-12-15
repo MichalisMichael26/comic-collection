@@ -26,7 +26,7 @@ def run():
                     page.locator("#vault-search-button").click()
                     assert page.locator("#vault-search").evaluate("(d)=>d.open")
                     page.locator("#vault-search-close").click()
-                page.goto("http://127.0.0.1:8765/museum",wait_until="domcontentloaded")
+                page.goto("http://127.0.0.1:8765/museum?classic=1",wait_until="domcontentloaded")
                 page.wait_for_timeout(200)
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} museum overflow")
                 page.route("**/api/world-archive?*",lambda route:route.fulfill(json={"total":0,"limit":24,"results":[]}))

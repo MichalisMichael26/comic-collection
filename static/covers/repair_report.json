@@ -1,0 +1,842 @@
+{
+  "saved": [
+    {
+      "series": "zelda",
+      "number": "1",
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "source": "ISBN 9781421589596",
+      "image_url": "https://covers.openlibrary.org/b/isbn/9781421589596-L.jpg?default=false",
+      "path": "zelda/verified/1.jpg"
+    },
+    {
+      "series": "zelda",
+      "number": "2",
+      "title": "The Legend of Zelda: Oracle of Seasons / Oracle of Ages",
+      "source": "ISBN 9781421589602",
+      "image_url": "https://covers.openlibrary.org/b/isbn/9781421589602-L.jpg?default=false",
+      "path": "zelda/verified/2.jpg"
+    },
+    {
+      "series": "zelda",
+      "number": "3",
+      "title": "The Legend of Zelda: Majora's Mask / A Link to the Past",
+      "source": "ISBN 9781421589619",
+      "image_url": "https://covers.openlibrary.org/b/isbn/9781421589619-L.jpg?default=false",
+      "path": "zelda/verified/3.jpg"
+    },
+    {
+      "series": "zelda",
+      "number": "4",
+      "title": "The Legend of Zelda: The Minish Cap / Phantom Hourglass",
+      "source": "ISBN 9781421589626",
+      "image_url": "https://covers.openlibrary.org/b/isbn/9781421589626-L.jpg?default=false",
+      "path": "zelda/verified/4.jpg"
+    }
+  ],
+  "unresolved": [
+    {
+      "series": "arkas",
+      "number": 2,
+      "title": "Ο Ισοβίτης",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 3,
+      "title": "Χαμηλές Πτήσεις",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 4,
+      "title": "Καστράτο",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 6,
+      "title": "Πειραματόζωα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 7,
+      "title": "Show Business",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 9,
+      "title": "Οι Συνομήλικοι",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 10,
+      "title": "Επικίνδυνα Νερά",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 11,
+      "title": "Μαλλί με Μαλλί",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 13,
+      "title": "Ο Παντελής και το Λιοντάρι",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 14,
+      "title": "Χίλιες Κυριακές",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 15,
+      "title": "Μετά την Καταστροφή",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 16,
+      "title": "Το Μικρό και το Μεγάλο",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 17,
+      "title": "Ο Προφήτης",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 18,
+      "title": "Ναπολέων και Ασημίνα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 20,
+      "title": "Τα Μαύρα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 22,
+      "title": "Ζώα Πολιτικά",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 23,
+      "title": "Θηρία Ενήμερα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 24,
+      "title": "Η Ρόζα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 25,
+      "title": "Ο Ιεροεξεταστής του Αρκά",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 26,
+      "title": "Θανασάκης",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "arkas",
+      "number": 27,
+      "title": "Ο Θεός αγαπάει τα χρυσόψαρα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 6,
+      "title": "Καλάμιτυ Τζέην",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 15,
+      "title": "Νταίηζυ Τάουν",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 23,
+      "title": "Κάνυον απάτσι",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 24,
+      "title": "Στη σκιά των Ντέρικ",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 35,
+      "title": "Ο Αυτοκράτωρ Σμιθ",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 36,
+      "title": "Η κληρονομιά του Ραντανπλάν",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 41,
+      "title": "Το καταραμένο ράντσο",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 44,
+      "title": "Συναγερμός στους γαλαζοπόδαρους",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 45,
+      "title": "Φιλ Ντέφερ «ο θεριστής»",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 54,
+      "title": "Τα ξαδέρφια των Ντάλτον",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 67,
+      "title": "Παντρεύεται ο Λούκυ;",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "lucky-luke",
+      "number": 68,
+      "title": "O.K. Κοράλ",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 1,
+      "title": "Ο Αγώνας των Αρχηγών",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 5,
+      "title": "Αστερίξ και Κλεοπάτρα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 11,
+      "title": "Ο Αστερίξ στους Βέλγους",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 12,
+      "title": "Ο Αστερίξ στην Κορσική",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 26,
+      "title": "Η Μεγάλη Τάφρος",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 27,
+      "title": "Η Οδύσσεια του Αστερίξ",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 28,
+      "title": "Ο Γιος του Αστερίξ",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 29,
+      "title": "Ο Αστερίξ και η Χαλαλίμα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 30,
+      "title": "Η Γαλέρα του Οβελίξ",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 31,
+      "title": "Ο Αστερίξ και η Λατραβιάτα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 35,
+      "title": "Ο Αστερίξ στους Πίκτους",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 36,
+      "title": "Ο Πάπυρος του Καίσαρα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 37,
+      "title": "Ο Αστερίξ και ο Υπεριταλικός",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 38,
+      "title": "Η Κόρη του Βερσινζεντορίξ",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 40,
+      "title": "Η Λευκή Ίριδα",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "asterix",
+      "number": 41,
+      "title": "Ο Αστερίξ στην Λουζιτανία",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "idefix",
+      "number": 1,
+      "title": "Κανένας οίκτος για τους Λατίνους",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "idefix",
+      "number": 2,
+      "title": "Ο Ιντεφίξ και ο Δρουίδης",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "iznogoud",
+      "number": 2,
+      "title": "Οι συνωμοσίες του μεγάλου Βεζίρη Ιζνογκούντ",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "iznogoud",
+      "number": 15,
+      "title": "Ο Ιζνογκούντ επιτέλους Χαλίφης",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "iznogoud",
+      "number": 16,
+      "title": "Ο Ιζνογκούντ και οι γυναίκες",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "iznogoud",
+      "number": 17,
+      "title": "Η επέτειος του Ιζνογκούντ",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "iznogoud",
+      "number": 18,
+      "title": "Τα παιδικά χρόνια του Ιζνογκούντ",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "iznogoud",
+      "number": 19,
+      "title": "Η παγίδα της σειρήνας",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "iznogoud",
+      "number": 20,
+      "title": "Οι επιστροφές του Ιζνογκούντ",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "iznogoud",
+      "number": 21,
+      "title": "Οι εφιάλτες του Ιζνογκούντ - Τόμος 1",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 1,
+      "title": "Η Μασκώτ",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 2,
+      "title": "Ο Νονός",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 3,
+      "title": "Ο Ραντανπλάν Όμηρος",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 4,
+      "title": "Ο Κλόουν",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 5,
+      "title": "Ο Φυγάς",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 6,
+      "title": "Ο Αγγελιοφόρος",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 7,
+      "title": "Ο Ατσίδας",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 8,
+      "title": "Οι Εγκέφαλοι",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 9,
+      "title": "Το Σπίρτο",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 10,
+      "title": "Ο Καταφερτζής",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 11,
+      "title": "Η Καμήλα",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 12,
+      "title": "Το Ξεφτέρι",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 13,
+      "title": "Το Μεγάλο Ταξίδι",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 14,
+      "title": "Η Πεντάμορφη και το Τέρας",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 15,
+      "title": "Ο Τσίφτης",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "rantanplan",
+      "number": 16,
+      "title": "Τα Χριστούγεννα του Ραντανπλάν",
+      "reason": "not a portrait book cover"
+    },
+    {
+      "series": "dc-comics",
+      "number": 5,
+      "title": "Batman: Αποστολή Αυτοκτονίας",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "dc-comics",
+      "number": 11,
+      "title": "Wonder Woman: The Hiketeia",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "dc-comics",
+      "number": 12,
+      "title": "Strange Adventures",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel",
+      "number": 3,
+      "title": "Thor: Η Εποχή του Κεραυνού",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel",
+      "number": 7,
+      "title": "Wolverine: Old Man Logan",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel",
+      "number": 12,
+      "title": "Amazing Spider-Man: Red Goblin",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 1,
+      "title": "Amazing Spider-Man: Η Επιστροφή - Coming Home",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 5,
+      "title": "Deadpool: Ο Πόλεμος του Γουέιντ Γουίλσον - Wade Wilson's War",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 8,
+      "title": "Hulk: Σιωπηλές Κραυγές - Silent Screams",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 12,
+      "title": "Fantastic Four: Ασύλληπτη Παγίδα - Unthinkable",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 16,
+      "title": "Doctor Strange: Άγνωστοι Τόποι, Άγνωστοι Καιροί",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 17,
+      "title": "The Incredible Hulk: Πλανήτης Χαλκ, Μέρος Πρώτο",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 18,
+      "title": "Captain Britain: Ένας Παράλογος Κόσμος - A Crooked World",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 19,
+      "title": "Avengers: Μάχη στο Χρόνο, Μέρος Πρώτο - Avengers Forever Part 1",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 21,
+      "title": "The Incredible Hulk: Πλανήτης Χαλκ, Μέρος Δεύτερο",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 23,
+      "title": "Μυστικός Πόλεμος - Secret War",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 28,
+      "title": "The Punisher: Η Επιστροφή, Μέρος Πρώτο - Welcome Back Frank Part 1",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 29,
+      "title": "Ultimate Spider-Man: Δύναμη και Ευθύνη - Power and Responsibility",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 30,
+      "title": "Marvel Super Heroes: Μυστικοί Πόλεμοι, Μέρος Πρώτο",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 31,
+      "title": "The Mighty Thor: Αναζητώντας τους Θεούς - In Search of the Gods",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 33,
+      "title": "The Punisher: Η Επιστροφή, Μέρος Δεύτερο - Welcome Back Frank Part 2",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 34,
+      "title": "Fantastic Four: Απόλυτη Δράση - Authoritative Action",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 36,
+      "title": "Marvel Super Heroes: Μυστικοί Πόλεμοι, Μέρος Δεύτερο",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 38,
+      "title": "The Ultimates: Υπεράνθρωποι - Super-Human",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 39,
+      "title": "Spider-Man: Blue",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 40,
+      "title": "X-Men: Αυτοκρατορική Εισβολή - New X-Men: Imperial",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 41,
+      "title": "Οίκος του Μ - House of M",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 48,
+      "title": "Amazing Spider-Man: Revelations and Until The Stars Turn Cold",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 49,
+      "title": "Eternals",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 50,
+      "title": "Fantastic Four: The End",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 54,
+      "title": "The Avengers: Birth of Ultron",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 57,
+      "title": "Secret Avengers Vol. 1: Mission to Mars",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 59,
+      "title": "Marvel Origins: The 60s",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 61,
+      "title": "Black Panther: Ποιος Είναι ο Μαύρος Πάνθηρας;",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 68,
+      "title": "Captain America: Ο Εκλεκτός - The Chosen",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 70,
+      "title": "Μυστική Εισβολή - Secret Invasion",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 74,
+      "title": "Ο Γιος του Μ - Son of M",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 77,
+      "title": "Το Βασίλειο της Σκιάς - Shadowland",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 80,
+      "title": "The Life and Death of Captain Marvel Part 1",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 81,
+      "title": "The Life and Death of Captain Marvel Part 2",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 82,
+      "title": "Ultimate Death of Spider-Man",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 85,
+      "title": "The Incredible Hulk: The Monster Unleashed",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 86,
+      "title": "Nick Fury: Agent of S.H.I.E.L.D. Part 1",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 87,
+      "title": "Nick Fury: Agent of S.H.I.E.L.D. Part 2",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 89,
+      "title": "Daredevil: Marked for Murder",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 90,
+      "title": "The Amazing Spider-Man: Spider-Man No More",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 92,
+      "title": "Iron Fist: The Search for Colleen Wing",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 93,
+      "title": "X-Men: In the Shadow of Sauron",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 94,
+      "title": "Hulk: Scorched Earth",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 95,
+      "title": "Doctor Strange: A Separate Reality",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 97,
+      "title": "Spider-Island Part 1",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 98,
+      "title": "Spider-Island Part 2",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 99,
+      "title": "Black Panther: Panther's Rage",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 103,
+      "title": "Daredevil: Sound and Fury",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 104,
+      "title": "The Avengers: The Korvac Saga",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 105,
+      "title": "Iron Man: The Beginning of the End",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 114,
+      "title": "Infinity Vol. 1",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 115,
+      "title": "Infinity Vol. 2",
+      "reason": "No exact edition source verified"
+    },
+    {
+      "series": "marvel-graphic-novel",
+      "number": 118,
+      "title": "Rocket Raccoon: A Chasing Tail",
+      "reason": "No exact edition source verified"
+    }
+  ]
+}

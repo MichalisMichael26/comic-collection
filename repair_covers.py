@@ -21,6 +21,7 @@ SERIES = {"lucky-luke": "λούκυ-λουκ", "rantanplan": "ραντανπλά
 ZELDA = {1:"9781421589596", 2:"9781421589602", 3:"9781421589619", 4:"9781421589626"}
 PAT = "https://www.patakis.gr/person/person-16239/"
 REPORT = ROOT / "repair_report.json"
+SOURCES = ROOT / "repair_sources.json"
 
 def norm(s):
     s = ''.join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
@@ -236,6 +237,17 @@ def save(comic, src, source, seen):
 # Exact title pages independently matched to catalog entries.
 # The same title may exist in several editions; do not infer an ISBN from a generic title.
 EXACT_PAGES = {
+    ("arkas",9): ["https://www.comixadiko.gr/oi-synomilikoi-epitomo","https://www.patakis.gr/books/9786180705638-oi-synomilikoi-epitomo/","https://www.public.gr/product/comics/greek-comics/arkas/oi-sunomilikoi-epitomo/1836714"],
+    ("arkas",11): ["https://bookpoint.gr/book/1340116","https://www.patakis.gr/books/9786180715576-malli-me-malli-epitomo/","https://www.public.gr/product/comics/greek-comics/arkas/malli-me-malli-epitomo/2089213"],
+    ("arkas",13): ["https://bookpoint.gr/book/1054736/Ο-Παντελής-και-το-λιοντάρι.html","https://www.public.gr/product/comics/greek-comics/arkas/o-pantelis-kai-to-liontari/0726866","https://www.bookworld.gr/gr/book/bkid/124732/o-pantelis-kai-to-liontari"],
+    ("arkas",18): ["https://www.booksite.gr/books/logotexnia/napoleon-kai-asimina-epitomo.html"],
+    ("arkas",20): ["https://www.biblionet.gr/τα-μαύρα-επίτομο-305039","https://bookpoint.gr/book/1346182"],
+    ("arkas",22): ["https://www.public.gr/product/comics/greek-comics/arkas/zoa-politika/1130771"],
+    ("arkas",23): ["https://v2.bibliography.gr/books/thhria-enhmera"],
+    ("arkas",27): ["https://www.patakis.gr/books/9786180713046-o-theos-agapaei-ta-chrysopsara/","https://bookpoint.gr/book/1335733","https://www.public.gr/product/comics/greek-comics/arkas/o-theos-agapaei-ta-xrusopsara/2036345"],
+    ("dc-comics",5): ["https://anubis.gr/product/batman-apostoli-aytoktonias/"],
+    ("dc-comics",11): ["https://anubis.gr/product/wonder-woman-iketia/","https://bookpoint.gr/book/1235297/Wonder-Woman-Ικετεία.html","https://www.public.gr/product/comics/greek-comics/super-hero/wonder-woman-iketeia/1241193"],
+
     ("arkas",2): ["https://biblionet.gr/lifer-173732"],
     ("arkas",3): ["https://biblionet.gr/chamiles-ptiseis-221676"],
     ("arkas",4): ["https://www.biblionet.gr/kastrato-epitomo-540794"],
@@ -255,6 +267,11 @@ def exact_catalog_page(comic, address):
         return None
     expected = canonical_title(comic["title"])
     actual = canonical_title(h1.get_text(" ",strip=True))
+    # The Greek Anubis publication uses the translated subtitle.
+    if (comic["series"], comic["number"]) == ("dc-comics",11):
+        expected = "wonder woman ικετεια"
+    if comic["series"] == "arkas" and title_tokens(expected) != title_tokens(actual):
+        return None
     if not title_match(expected,actual):
         return None
     host = urlsplit(url).hostname or ""
@@ -265,6 +282,12 @@ def exact_catalog_page(comic, address):
             if src and "/assets/images/books/" in src and title_match(expected,alt):
                 return urljoin(url,src),url
         return None
+    # Prefer explicitly labelled cover images from bibliographic records.
+    for tag in soup.select("img"):
+        alt=tag.get("alt","")
+        src=tag.get("data-src") or tag.get("src")
+        if src and title_match(expected,alt) and not BAD_SOURCE.search(src):
+            return urljoin(url,src),url
     return (src,url) if (src:=product_image(soup,url)) else None
 
 def exact_candidates(comic):
@@ -278,6 +301,17 @@ def exact_candidates(comic):
 
 def main():
     report = {"saved": [], "unresolved": []}
+    try:
+        sources=json.loads(SOURCES.read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        sources={}
+    # Preserve previously recorded provenance between scheduled runs.
+    try:
+        previous=json.loads(REPORT.read_text(encoding="utf-8"))
+        for rec in previous.get("saved",[]):
+            sources.setdefault(rec["series"]+"/"+str(rec["number"]),rec)
+    except (OSError,ValueError,KeyError,TypeError):
+        pass
     seen = {}
     for p in ROOT.glob("*/verified/*.jpg"):
         seen[sha256(p.read_bytes()).hexdigest()] = (p.parent.parent.name, key(p.stem))
@@ -332,6 +366,9 @@ def main():
         except Exception as e:
             report["unresolved"].append({"series":s,"number":n,"title":c["title"],"reason":str(e)})
             print("UNRESOLVED",s,n,str(e))
+    for rec in report["saved"]:
+        sources[rec["series"]+"/"+str(rec["number"])]=rec
+    SOURCES.write_text(json.dumps(sources,ensure_ascii=False,indent=2),encoding="utf-8")
     REPORT.write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     print("New covers:",len(report["saved"]),"Unresolved:",len(report["unresolved"]))
 

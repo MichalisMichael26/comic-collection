@@ -705,6 +705,10 @@ def category(
 MUSEUM_META = json.loads((Path(__file__).parent / "museum_worlds.json").read_text(encoding="utf-8"))
 
 def museum_catalog():
+    try:
+        provenance=json.loads((Path(app.static_folder)/"covers"/"repair_sources.json").read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        provenance={}
     release_ids={(r["series"],str(r["number"])):r for r in load_releases()}
     result=[]
     for c in get_all_comics():
@@ -712,7 +716,8 @@ def museum_catalog():
         row["cover_status"]=inspect_cover(c["series"],c["number"])["status"]
         release=release_ids.get((c["series"],str(c["number"])),{})
         row["isbn"]=release.get("isbn","")
-        row["source"]=release.get("source","")
+        repair=provenance.get(c["series"]+"/"+str(c["number"]),{}) if row["cover_status"]=="publisher" else {}
+        row["source"]=repair.get("source") or release.get("source","")
         row["new"]=bool(release)
         result.append(row)
     return result

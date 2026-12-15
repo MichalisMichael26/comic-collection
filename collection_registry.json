@@ -1,0 +1,305 @@
+{
+  "local_groups": {
+    "arkas": "Greek Comics",
+    "lucky-luke": "European Comics",
+    "asterix": "European Comics",
+    "idefix": "European Comics",
+    "iznogoud": "European Comics",
+    "rantanplan": "European Comics",
+    "sherlock-holmes": "European Comics",
+    "zelda": "Manga",
+    "dc-comics": "DC",
+    "marvel": "Marvel",
+    "marvel-graphic-novel": "Marvel"
+  },
+  "external": [
+    {
+      "id": "archive-disney-mickey",
+      "name": "Mickey Mouse",
+      "group": "Disney",
+      "query": "Mickey Mouse comics",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-disney-donald",
+      "name": "Donald Duck",
+      "group": "Disney",
+      "query": "Donald Duck comics",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-disney-scrooge",
+      "name": "Uncle Scrooge",
+      "group": "Disney",
+      "query": "Uncle Scrooge",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-tintin",
+      "name": "Tintin",
+      "group": "European Comics",
+      "query": "Tintin",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-spirou",
+      "name": "Spirou & Fantasio",
+      "group": "European Comics",
+      "query": "Spirou Fantasio",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-smurfs",
+      "name": "The Smurfs",
+      "group": "European Comics",
+      "query": "Smurfs",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-blueberry",
+      "name": "Blueberry",
+      "group": "European Comics",
+      "query": "Blueberry comics",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-corto-maltese",
+      "name": "Corto Maltese",
+      "group": "European Comics",
+      "query": "Corto Maltese",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-manga-one-piece",
+      "name": "One Piece",
+      "group": "Manga",
+      "query": "One Piece",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manga-dragon-ball",
+      "name": "Dragon Ball",
+      "group": "Manga",
+      "query": "Dragon Ball",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manga-naruto",
+      "name": "Naruto",
+      "group": "Manga",
+      "query": "Naruto",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manga-demon-slayer",
+      "name": "Demon Slayer",
+      "group": "Manga",
+      "query": "Kimetsu no Yaiba",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manga-attack-on-titan",
+      "name": "Attack on Titan",
+      "group": "Manga",
+      "query": "Shingeki no Kyojin",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manhwa",
+      "name": "Manhwa",
+      "group": "Asian Comics",
+      "query": "",
+      "asia": "manhwa",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manhua",
+      "name": "Manhua",
+      "group": "Asian Comics",
+      "query": "",
+      "asia": "manhua",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manga",
+      "name": "Manga",
+      "group": "Asian Comics",
+      "query": "",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-graphic-novels",
+      "name": "Graphic Novels",
+      "group": "Graphic Novels",
+      "query": "graphic novels",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-mikros-iros",
+      "name": "Μικρός Ήρως",
+      "group": "Greek Comics",
+      "query": "Μικρός Ήρως",
+      "asia": "",
+      "lang": "gre",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-mikros-serifis",
+      "name": "Μικρός Σερίφης",
+      "group": "Greek Comics",
+      "query": "Μικρός Σερίφης",
+      "asia": "",
+      "lang": "gre",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-spiderman",
+      "name": "Spider-Man",
+      "group": "Marvel",
+      "query": "Spider-Man",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-xmen",
+      "name": "X-Men",
+      "group": "Marvel",
+      "query": "X-Men",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-avengers",
+      "name": "Avengers",
+      "group": "Marvel",
+      "query": "Avengers",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-fantastic-four",
+      "name": "Fantastic Four",
+      "group": "Marvel",
+      "query": "Fantastic Four",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-batman",
+      "name": "Batman",
+      "group": "DC",
+      "query": "Batman",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-superman",
+      "name": "Superman",
+      "group": "DC",
+      "query": "Superman",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-wonder-woman",
+      "name": "Wonder Woman",
+      "group": "DC",
+      "query": "Wonder Woman",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-flash",
+      "name": "The Flash",
+      "group": "DC",
+      "query": "Flash comics",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-independent",
+      "name": "Independent Comics",
+      "group": "Independent",
+      "query": "independent comics",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-archie",
+      "name": "Archie Comics",
+      "group": "American Comics",
+      "query": "Archie Comics",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-garfield",
+      "name": "Garfield",
+      "group": "Comic Strips",
+      "query": "Garfield",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-peanuts",
+      "name": "Peanuts",
+      "group": "Comic Strips",
+      "query": "Peanuts Charles Schulz",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-calvin-hobbes",
+      "name": "Calvin and Hobbes",
+      "group": "Comic Strips",
+      "query": "Calvin and Hobbes",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    }
+  ]
+}

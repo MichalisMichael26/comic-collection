@@ -717,6 +717,21 @@ def museum_catalog():
         result.append(row)
     return result
 
+def collection_registry(comics):
+    config=json.loads((Path(__file__).parent/"collection_registry.json").read_text(encoding="utf-8"))
+    rows=[]
+    for category in categories:
+        slug=category["slug"]
+        items=[c for c in comics if c["series"]==slug]
+        covers=[c for c in items if c["image"]]
+        rows.append({"id":slug,"name":category["name"],"group":config["local_groups"].get(slug,"Other Comics"),"mode":"local","count":len(items),"covers":len(covers),"missing":len(items)-len(covers),"verified":sum(c["cover_status"]=="publisher" for c in items),"sample":next(iter(covers),None)})
+    rows.extend(dict(r,mode="external") for r in config["external"])
+    return rows
+
+@app.get("/api/collections")
+def collections_api():
+    return jsonify(collection_registry(museum_catalog()))
+
 @app.get("/")
 def home():
     comics=museum_catalog()
@@ -724,7 +739,7 @@ def home():
     # One representative per series, alternating American, Japanese and European comics.
     spotlight_order=("marvel-graphic-novel","dc-comics","zelda","lucky-luke","marvel","arkas","asterix","sherlock-holmes","idefix","iznogoud","rantanplan")
     spotlight=[]
-    for slug in spotlight_order:
+    for slug in dict.fromkeys((*spotlight_order,*(c["slug"] for c in categories))):
         candidates=[c for c in with_covers if c["series"]==slug]
         if candidates:
             spotlight.append(next((c for c in candidates if c["cover_status"]=="publisher"),candidates[0]))
@@ -733,7 +748,7 @@ def home():
     for category in categories:
         items=[c for c in comics if c["series"]==category["slug"]]
         worlds.append({"slug":category["slug"],"name":category["name"],"count":len(items),"sample":next((c for c in items if c["image"]),None)})
-    return render_template("comic_home.html",comics=comics,worlds=worlds,featured=featured,spotlight=spotlight,total=len(comics),available=len(with_covers))
+    return render_template("comic_home.html",comics=comics,worlds=worlds,featured=featured,spotlight=spotlight,total=len(comics),available=len(with_covers),registry=collection_registry(comics),verified=sum(c["cover_status"]=="publisher" for c in comics))
 
 @app.get("/museum")
 @app.get("/museum/<slug>")

@@ -28,6 +28,12 @@ def run():
                     page.locator("#vault-search-close").click()
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
+                assert page.locator(".cw-registry-card").count()>=40
+                page.locator("#cw-registry-missing").click()
+                assert page.locator("#home-missing-only").get_attribute("aria-pressed")=="true"
+                assert page.locator("#home-results .cw-cover-placeholder").count()>0
+                page.locator('.cw-nav a[href="/"]').click()
+                page.locator("#cw-home-panel").wait_for(state="visible")
                 assert page.locator('link[href*="comic-geek.css"]').count()==1
                 assert page.locator(".cw-ink-panel img").count()==6
                 assert page.locator(".cw-showcase-label").is_visible()

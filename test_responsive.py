@@ -31,7 +31,18 @@ def run():
                 assert page.locator("#tour-stage").count()==0
                 page.locator("#home-feature-open").click()
                 assert page.locator("#home-exhibit").evaluate("(d)=>d.open")
+                page.locator("#home-zoom-in").click()
+                assert page.locator("#home-zoom-value").inner_text()=="125%"
+                page.locator("#home-zoom-reset").click()
                 page.locator("#home-close").click()
+                page.locator("#cw-feature-next").click()
+                assert page.locator("#cw-feature-dots button[aria-pressed=true]").count()==1
+                page.locator('.cw-nav a[data-home-view="catalog"]').click()
+                assert page.locator("#cw-catalog").is_visible()
+                assert not page.locator("#cw-home-panel").is_visible()
+                page.locator('.cw-nav a[aria-current="page"]').count()
+                page.locator('.cw-nav a[href="/"]').click()
+                assert page.locator("#cw-home-panel").is_visible()
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} home overflow")
                 page.goto("http://127.0.0.1:8765/museum?classic=1",wait_until="domcontentloaded")
                 page.wait_for_timeout(200)

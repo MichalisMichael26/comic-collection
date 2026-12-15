@@ -1,0 +1,54 @@
+/* COMICWORLD — single brand system. Artwork can vary; the interface never changes identity. */
+:root{--cw-navy:#172c48;--cw-deep:#10223a;--cw-blue:#25496c;--cw-gold:#b38b4e;--cw-gold-light:#f2d89e;--cw-paper:#f5f2eb;--cw-surface:#fffdf9;--cw-ink:#22354b;--cw-muted:#5b6878;--cw-border:#d8d0c0;--cw-radius:14px;--cw-shadow:0 5px 18px #172c480e;--cw-display:Georgia,'Times New Roman',serif;--cw-font:Arial,Helvetica,sans-serif;--paper:var(--cw-paper);--ink:var(--cw-ink);--muted:var(--cw-muted);--line:var(--cw-border);--gold:var(--cw-gold);--panel:var(--cw-surface)}
+body.comic-home-page,body.museum-page{background:var(--cw-paper);color:var(--cw-ink);font:15px/1.5 var(--cw-font)}
+body.comic-home-page .museum-main,body.museum-page .museum-main{max-width:1450px;padding-top:22px}
+.cw-header,.vault-top.vault-metal-header{background:linear-gradient(110deg,var(--cw-deep),var(--cw-navy) 70%,#1d3b5c)!important;border-bottom:2px solid var(--cw-gold)!important;box-shadow:0 4px 14px #10223a26!important}
+.cw-header .museum-brand>span,.vault-topbrand>span{font-family:var(--cw-display)!important;color:var(--cw-gold-light)!important;letter-spacing:-.7px!important}
+.cw-header .museum-brand b,.vault-topbrand strong{color:var(--cw-gold-light)!important}.vault-topbrand small{display:block;font:600 9px/1.4 var(--cw-font);letter-spacing:1.1px;color:#dfc38d}
+.cw-nav a{color:#e4e9f2!important;border:1px solid transparent!important;box-shadow:none!important;border-radius:9px}
+.cw-nav a[aria-current=page]{color:#fff0c8!important;background:#f2d89e12!important;border-color:#c3a16a66!important;box-shadow:inset 0 -2px var(--cw-gold)!important}
+.cw-nav a:hover{background:#ffffff0b!important}
+.cw-medallion,.cw-nav a[aria-current=page] .cw-medallion,.cw-nav a:hover .cw-medallion{background:linear-gradient(145deg,#34577c,#182e4a)!important;border-color:var(--cw-gold)!important;box-shadow:inset 0 1px #e3c78c33,0 3px 8px #0003!important}
+.cw-nav a[aria-current=page] .cw-medallion{background:linear-gradient(145deg,#f5dba5,#bd9251)!important}.cw-nav a[aria-current=page] .cw-medallion svg{color:var(--cw-deep)!important}
+.museum-primary,.cw-login{background:linear-gradient(145deg,#f2d89e,#d5ae6a)!important;color:#26364b!important;border:1px solid #b58c4d!important;border-radius:9px!important;box-shadow:0 2px 6px #172c4814;text-shadow:none}
+.museum-secondary,.museum-filters button,.museum-dialog-nav button,.tour-button,.tour-quality-label,.archive-display-tools button{border-color:var(--cw-border)!important;border-radius:9px!important;background:var(--cw-surface)!important;color:var(--cw-ink)!important}
+.museum-hero .museum-secondary,.cu-world-banner .museum-secondary{background:#ffffff12!important;border-color:#e1c38a99!important;color:#fff4db!important}
+.museum-hero,.comic-home-page .cw-hero[data-universe],.cu-world-banner{background:radial-gradient(ellipse at 78% 40%,#37618a 0%,var(--cw-blue) 30%,var(--cw-navy) 66%,var(--cw-deep))!important;border:1px solid var(--cw-gold)!important;border-radius:var(--cw-radius)!important;box-shadow:var(--cw-shadow)!important}
+.museum-hero h1,.comic-home-page .cw-hero h1,.cu-world-banner h2,.tour-heading h1{font-family:var(--cw-display)!important;font-weight:600;letter-spacing:-.8px;line-height:1.08}
+.museum-hero h1{font-size:clamp(34px,4.4vw,61px)}.museum-hero em,.tour-heading em{color:var(--cw-gold-light)}.tour-heading em{color:#9b753d}
+.museum-section-head h2,.cu-section-heading h2,.cw-royal-heading h2,.cu-discovery h2,.cw-feature h2,.museum-login h1{font-family:var(--cw-display)!important;font-weight:600;color:var(--cw-ink)!important;letter-spacing:-.3px}
+.museum-kicker,.cw-breadcrumb{color:#8e6a36;letter-spacing:1.25px}.museum-hero .museum-kicker,.cu-world-banner .museum-kicker{color:var(--cw-gold-light)!important}
+.cu-current,.cu-current #cu-current-sub{color:#e3eaf5}.cu-indicator{background:var(--cw-gold-light);box-shadow:none}
+.cu-scenery .cu-illustration{opacity:.35!important;filter:saturate(.6);mask-image:linear-gradient(90deg,transparent,#000 38%)}
+.cw-grand-hall{opacity:.28!important}.cw-book-front{box-shadow:0 0 8px #e8c98688,0 12px 25px #0e1c32aa!important}
+.cu-quick-worlds{background:var(--cw-surface)!important;border:1px solid var(--cw-border)!important;border-radius:var(--cw-radius)!important;color:var(--cw-muted)!important;box-shadow:var(--cw-shadow)}
+.cu-quick-worlds>span{color:#8e6a36}.cu-quick-worlds .cu-quick[data-universe]{background:var(--cw-surface)!important;border:1px solid var(--cw-border)!important;color:var(--cw-ink)!important;font-weight:700}
+.cu-quick-worlds .cu-quick:hover,.cu-quick-worlds .cu-quick:focus-visible{background:#f1e7d2!important;border-color:var(--cw-gold)!important;box-shadow:none!important}
+.cu-portal,.cw-royal-tile{background:var(--cw-surface)!important;border:1px solid var(--cw-border)!important;border-radius:var(--cw-radius)!important;box-shadow:var(--cw-shadow)!important;color:var(--cw-ink)!important}
+.cu-portal{min-height:0;display:flex;flex-direction:column;text-align:left}.cu-portal-art{position:relative;inset:auto;height:180px;width:100%;flex:none;background:radial-gradient(ellipse at 67% 38%,var(--a),var(--b) 40%,var(--c) 79%)}
+.cu-portal-art:after{background:linear-gradient(0deg,#10223a33,transparent 65%)!important}.cu-portal-copy{padding:14px 16px 16px!important;width:100%}.cu-portal h3{font:600 clamp(20px,2.1vw,27px)/1.12 var(--cw-display);color:var(--cw-ink)!important}
+.cu-portal-num,.cu-portal-go,.cw-royal-tile>small,.cw-royal-tile>span{color:#8c6835!important}.cu-portal-copy small,.cw-royal-tile>p{color:var(--cw-muted)!important}
+.cw-royal-tile>strong{color:var(--cw-ink)!important;font-family:var(--cw-display)}.cw-tile-art{border-bottom:1px solid var(--cw-border);height:140px}
+.cw-royal-tile:hover,.cu-portal:hover,.cu-portal:focus-visible,.museum-card:hover,.cu-world-card:hover{border-color:var(--cw-gold)!important;box-shadow:0 7px 20px #172c481a!important;transform:translateY(-3px)}
+.cw-metrics,.cw-feature,.cw-royal-featured,.cu-discovery>div,.cw-world,.museum-world,.museum-card,.cu-world-card,.museum-filters,.atlas-map,.atlas-info,.museum-login,.museum-dialog,.tour-directory,.tour-quality-label{background:var(--cw-surface)!important;border-color:var(--cw-border)!important;box-shadow:var(--cw-shadow)!important;border-radius:var(--cw-radius)!important}
+.cw-metrics a{border-right-color:var(--cw-border)!important}.cw-metrics strong{color:var(--cw-ink)!important}.cw-metrics small{color:var(--cw-muted)!important}
+.cw-metrics a>span{background:#eee5d3!important;color:#946d35!important}.museum-card-art,.cu-world-card-art,#cw-royal-covers img{background:#ece8e1!important}
+#cw-royal-covers button{border-color:var(--cw-border)!important;color:var(--cw-ink)!important;background:var(--cw-surface)!important}
+.cu-world-art .cu-illustration{opacity:.35!important;filter:saturate(.65)}
+.museum-footer{border-color:var(--cw-border)!important;color:var(--cw-muted)!important}
+.tour-stage{border-color:var(--cw-gold)!important;border-radius:var(--cw-radius) var(--cw-radius) 0 0!important}.tour-heading{padding:18px 20px;background:var(--cw-surface);border:1px solid var(--cw-border);border-radius:var(--cw-radius);box-shadow:var(--cw-shadow)}.tour-heading h1{color:var(--cw-ink)}
+#home-exhibit,#cu-external,#museum-exhibit,#archive-exhibit,#museum-kiosk{background:var(--cw-surface)!important;color:var(--cw-ink)!important;border-color:var(--cw-gold)!important;border-radius:var(--cw-radius)!important}
+/* Collector tools retain their functional sidebar and optional dark mode, with the same brand system. */
+html[data-vault-theme=light]{--v-bg:var(--cw-paper);--v-panel:var(--cw-surface);--v-panel2:#ece7df;--v-text:var(--cw-ink);--v-muted:var(--cw-muted);--v-border:var(--cw-border);--v-yellow:#8c6835;--v-cyan:#315c83}
+html[data-vault-theme=dark]{--v-bg:#101f33;--v-panel:#1b304a;--v-panel2:#253d58;--v-text:#f2ede1;--v-muted:#c0ccdb;--v-border:#43566d;--v-yellow:#f2d89e;--v-cyan:#a3c4e5}
+html[data-vault-theme=light] body[class*="vault-"]{background:var(--cw-paper)!important}
+html[data-vault-theme=light] .vault-sidebar{background:var(--cw-surface)!important;border-color:var(--cw-border)!important}
+.vault-top.vault-metal-header .vault-control,.vault-top.vault-metal-header .vault-menu-toggle,.vault-global-search{background:#ffffff10!important;border:1px solid #d5b47c55!important;color:#f2e7d0!important}.vault-global-search kbd,.vault-search-placeholder{color:#e4e7ed!important}
+.vault-sidebar a[aria-current=page]{border-left-color:var(--cw-gold)!important}.vault-sidebar a{border-radius:9px}
+html[data-vault-theme=light] :is(.vault-dashboard,.vault-series-page,.vault-missing-page,.vault-quality-page) :is(.hero,.title-box,.quality-hero){background:linear-gradient(120deg,var(--cw-deep),var(--cw-blue))!important;color:#fff4db!important;border-color:var(--cw-gold)!important}
+html[data-vault-theme=light] :is(.hero,.title-box,.quality-hero) h1{color:#fff4db!important;font-family:var(--cw-display)!important}
+html[data-vault-theme=light] :is(.hero,.title-box,.quality-hero) :is(p,.hero-subtitle,small){color:#e2e8ef!important}
+html[data-vault-theme=light] .vault-overline{color:#9a753d}.vault-topbrand{min-width:0}.vault-topbrand>span{white-space:nowrap}
+@media(max-width:850px){.cu-portal-art{height:150px}.tour-heading{padding:14px}.cw-tile-art{height:125px}}
+@media(max-width:520px){.cu-portal-art{height:125px}.cu-portal-copy{padding:10px!important}.cu-portal h3{font-size:18px}.cw-tile-art{height:112px}.cu-quick-worlds .cu-quick{font-size:10px}.vault-topbrand small{display:none}.vault-topbrand>span{font-size:16px!important}}
+@media(max-width:350px){.vault-topbrand>span{font-size:14px!important}}

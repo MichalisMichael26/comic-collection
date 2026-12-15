@@ -15,6 +15,8 @@ class ComicTests(unittest.TestCase):
         self.assertIn(b"comic-home",r.data)
         self.assertIn(b'href="/museum"',r.data)
         self.assertIn(b'href="/vault"',r.data)
+        self.assertIn(b'id="home-spotlight"',r.data)
+        self.assertIn(b'id="cw-book-thumbnails"',r.data)
         self.assertNotIn(b"museum-3d.mjs",r.data)
         self.assertNotIn(b"collection-store.js",r.data)
         self.assertNotIn(b'"owned"',r.data)

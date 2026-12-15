@@ -32,6 +32,8 @@ def run():
                 assert page.locator("#cw-book-thumbnails button").count()>=5
                 assert "Αστερίξ" not in page.locator("#cw-book-series").inner_text()
                 assert page.locator(".cu-portal").count()==6
+                assert page.locator("#cu-quick-worlds button").count()==6
+                assert page.locator(".cu-portal .cu-illustration svg").count()==6
                 page.locator('.cu-portal[data-universe="dc"]').click()
                 page.locator("#cu-world").wait_for(state="visible")
                 assert page.locator("#cu-world-title").inner_text()=="DC Universe"

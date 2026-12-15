@@ -39,6 +39,14 @@ def run():
                 assert "2 /" in page.locator("#tour-progress").inner_text()
                 page.locator("#tour-lobby").click()
                 assert page.locator(".tour-portal").count()==4
+                page.locator("#tour-terminal").click()
+                assert page.locator("#museum-kiosk").evaluate("(d)=>d.open")
+                page.locator("[data-kiosk-room=\"8\"]").click()
+                assert "History & Heritage" in page.locator("#tour-title").inner_text()
+                page.locator(".tour-frame").first.click()
+                assert "Max und Moritz" in page.locator("#museum-exhibit-title").inner_text()
+                page.locator("#museum-close").click()
+                page.locator("#tour-lobby").click()
                 page.unroute("**/api/world-archive?*")
                 page.locator('[data-world="asterix"]').click()
                 assert page.locator("#museum-series").input_value()=="asterix"

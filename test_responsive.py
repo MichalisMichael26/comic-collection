@@ -67,6 +67,23 @@ def run():
                 page.unroute("**/api/asia-archive?*")
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
+                page.locator('.cw-nav a[data-home-view="lab"]').click()
+                page.locator("#cw-lab").wait_for(state="visible")
+                assert page.locator(".cl-shelf-book").count()==12
+                page.locator(".cl-pick").nth(0).click()
+                page.locator(".cl-pick").nth(1).click()
+                page.locator('[data-cl-tab="compare"]').click()
+                assert page.locator(".cl-comparison-art").count()==2
+                page.locator('[data-cl-tab="quiz"]').click()
+                page.locator("#cl-quiz-start").click()
+                assert page.locator(".cl-answer").count()>=2
+                page.locator(".cl-answer").first.click()
+                assert page.locator("#cl-quiz-next").is_visible()
+                page.locator("#cl-quiz-next").click()
+                assert "2 /" in page.locator("#cl-quiz-step").inner_text()
+                if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} lab overflow")
+                page.locator('.cw-nav a[href="/"]').click()
+                page.locator("#cw-home-panel").wait_for(state="visible")
                 assert page.locator(".cw-royal-tile").count()==4
                 assert page.locator("#cw-hero-fan button").count()==4
                 assert page.locator("#cw-royal-covers button").count()==6

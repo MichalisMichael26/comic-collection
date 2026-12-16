@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [repair_covers.py, release_tracker.py, release_catalog.py]
+    paths: [repair_covers.py, release_tracker.py, release_catalog.py, cover_quality.py, '.github/workflows/download-covers.yml']
   schedule:
     - cron: "0 4 * * 1"
 permissions:
@@ -16,6 +16,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Refresh main after acquiring repair queue
+        run: git pull --ff-only origin main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -40,6 +45,16 @@ jobs:
               assert r.status_code==200,(p,r.status_code)
           print('All smoke tests passed')
           PY
+      - name: Preserve recovery outputs before publishing
+        uses: actions/upload-artifact@v4
+        with:
+          name: cover-repair-results
+          retention-days: 7
+          path: |
+            static/covers/repair_report.json
+            static/covers/repair_sources.json
+            new_releases.json
+            release_report.json
       - name: Save repaired covers
         run: |
           git config user.name "github-actions[bot]"
@@ -48,5 +63,5 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "Save Greek release catalogue and publisher-matched covers"
             git pull --rebase origin main
-            git push
+            git push origin HEAD:main
           fi

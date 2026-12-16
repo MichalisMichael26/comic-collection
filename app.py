@@ -6,6 +6,7 @@ from cloud_sync import install_sync
 from vault_access import install_vault_access
 from world_archive import install_world_archive
 from cover_quality import inspect_cover
+from catalog_feedback import install_catalog_feedback
 
 
 # ============================================================
@@ -75,6 +76,7 @@ from marvel_graphic_novel_data import (
 app = Flask(__name__)
 install_sync(app)
 install_vault_access(app)
+install_catalog_feedback(app)
 install_world_archive(app)
 
 

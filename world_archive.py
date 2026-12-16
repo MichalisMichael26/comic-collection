@@ -4,6 +4,8 @@ from threading import Lock
 from time import monotonic
 import re
 import requests
+import global_database
+import logging
 from flask import request, jsonify, render_template
 CACHE=OrderedDict()
 LOCK=Lock()
@@ -87,12 +89,22 @@ def resilient_lookup(provider, args, lookup):
             if cached and monotonic() - cached[0] <= LAST_GOOD_TTL:
                 LAST_GOOD.move_to_end(cache_key)
                 return {**cached[1], "stale": True, "cache_age_seconds": int(monotonic() - cached[0])}
+        try:
+            stored=global_database.load_search(provider,args)
+            if stored is not None:
+                return stored
+        except Exception:
+            logging.getLogger(__name__).warning("Persistent public archive cache unavailable")
         raise
     with LOCK:
         LAST_GOOD[cache_key] = (monotonic(), result)
         LAST_GOOD.move_to_end(cache_key)
         while len(LAST_GOOD) > 256:
             LAST_GOOD.popitem(last=False)
+    try:
+        global_database.store_search(provider,args,result)
+    except Exception:
+        logging.getLogger(__name__).warning("Persistent public archive cache write unavailable")
     return {**result, "stale": False}
 
 def install_world_archive(app):

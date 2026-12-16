@@ -3,6 +3,7 @@ from collections import defaultdict
 from functools import lru_cache
 from hashlib import sha256
 from pathlib import Path
+from urllib.parse import urlparse
 import json
 import re
 from PIL import Image
@@ -54,6 +55,23 @@ def inventory():
                 groups[(folder.name, digest)].append(n)
     return manifest, files, {k: set(v) for k, v in groups.items()}
 
+@lru_cache(maxsize=1)
+def repair_sources():
+    try:
+        data=json.loads((ROOT / "repair_sources.json").read_text(encoding="utf-8"))
+        return data if isinstance(data,dict) else {}
+    except (OSError,ValueError):
+        return {}
+
+def has_recorded_source(series,n,path):
+    record=repair_sources().get(series+"/"+n,{})
+    if not isinstance(record,dict):
+        return False
+    source=urlparse(str(record.get("source") or ""))
+    return (source.scheme in ("http","https") and bool(source.netloc)
+            and record.get("path")==path.relative_to(ROOT).as_posix()
+            and not BAD_SOURCE.search(str(record.get("image_url") or "")))
+
 def inspect_cover(series, number):
     manifest, files, hashes = inventory()
     n = key(number)
@@ -66,7 +84,9 @@ def inspect_cover(series, number):
                 w,h = im.size
                 im.verify()
             if w >= 100 and h >= 120:
-                return {"status": "publisher", "reason": "Πηγή εκδότη / ISBN", "path": repair}
+                if has_recorded_source(series,n,repair):
+                    return {"status": "publisher", "reason": "Καταγεγραμμένη πηγή — εκκρεμεί οπτική ταυτοποίηση", "path": repair}
+                return {"status": "available", "reason": "Υπάρχει αρχείο — δεν έχει καταγραφεί η πηγή της συγκεκριμένης εικόνας", "path": repair}
         except Exception:
             pass
     paths = candidates(series, number)

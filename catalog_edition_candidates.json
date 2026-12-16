@@ -1,0 +1,83 @@
+{
+  "note": "Bibliographic candidates only. Do not equate title matches with verified edition, image ownership or copyright permission.",
+  "checked_on": "2026-12-16",
+  "candidates": {
+    "arkas/11": [
+      {
+        "isbn": "9786180715576",
+        "publisher": "Πατάκη",
+        "source": "https://www.patakis.gr/books/9786180715576-malli-me-malli-epitomo/",
+        "title": "Μαλλί με μαλλί (επίτομο)"
+      }
+    ],
+    "arkas/13": [
+      {
+        "isbn": "9789603295136",
+        "source": "https://www.public.gr/product/comics/greek-comics/arkas/o-pantelis-kai-to-liontari/0726866",
+        "title": "Ο Παντελής και το λιοντάρι"
+      }
+    ],
+    "arkas/17": [
+      {
+        "isbn": "9789601685250",
+        "publisher": "Πατάκη",
+        "source": "https://www.patakis.gr/books/9789601685250-o-profitis/",
+        "title": "Ο Προφήτης"
+      },
+      {
+        "isbn": "9789603295822",
+        "publisher": "Γράμματα",
+        "source": "https://www.public.gr/product/comics/greek-comics/arkas/o-profitis/1188835",
+        "title": "Ο Προφήτης"
+      }
+    ],
+    "arkas/22": [
+      {
+        "isbn": "9789603295709",
+        "source": "https://www.public.gr/product/comics/greek-comics/arkas/zoa-politika/1130771",
+        "title": "Ζώα πολιτικά"
+      }
+    ],
+    "arkas/27": [
+      {
+        "isbn": "9786180713046",
+        "publisher": "Πατάκη",
+        "source": "https://www.patakis.gr/books/9786180713046-o-theos-agapaei-ta-chrysopsara/",
+        "title": "Ο Θεός αγαπάει τα χρυσόψαρα"
+      }
+    ],
+    "iznogoud/2": [
+      {
+        "isbn": "9789603212386",
+        "publisher": "Μαμούθ Comix",
+        "source": "https://www.biblionet.gr/οι-συνωμοσιες-του-μεγαλου-βεζιρη-ιζνογκουντ-199459",
+        "title": "Οι συνωμοσίες του μεγάλου βεζίρη Ιζνογκούντ"
+      }
+    ],
+    "dc-comics/5": [
+      {
+        "isbn": "9789606230493",
+        "publisher": "Anubis",
+        "source": "https://anubis.gr/product/batman-apostoli-aytoktonias/",
+        "title": "Batman: Αποστολή Αυτοκτονίας"
+      }
+    ],
+    "marvel/3": [
+      {
+        "isbn": "9789604970339",
+        "publisher": "Anubis",
+        "source": "https://v2.bibliography.gr/books/thor-h-epoxh-tou-keraunou",
+        "title": "Thor: Η εποχή του κεραυνού"
+      }
+    ],
+    "marvel/7": [
+      {
+        "isbn": "9780785131724",
+        "publisher": "Marvel Comics",
+        "source": "https://www.public.gr/product/comics/foreign-comics-and-manga/wolverine-old-man-logan-old-man-logan/0532319",
+        "title": "Wolverine: Old Man Logan",
+        "language": "eng"
+      }
+    ]
+  }
+}

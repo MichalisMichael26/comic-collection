@@ -1,17 +1,44 @@
 {
-  "saved": [],
+  "saved": [
+    {
+      "series": "arkas",
+      "number": "11",
+      "title": "Μαλλί με Μαλλί",
+      "source": "https://zafeiriou.gr/el/Comics/187102-arkas--malli-me-malli--epitomo-.html",
+      "image_url": "https://zafeiriou.gr/625689-large_default/arkas--malli-me-malli--epitomo-.jpg",
+      "path": "arkas/verified/11.jpg"
+    },
+    {
+      "series": "arkas",
+      "number": "17",
+      "title": "Ο Προφήτης",
+      "source": "https://www.comixadiko.gr/o-profitis",
+      "image_url": "https://www.comixadiko.gr/image/catalog/Comics/patakis/profitis.jpg",
+      "path": "arkas/verified/17.jpg"
+    },
+    {
+      "series": "arkas",
+      "number": "27",
+      "title": "Ο Θεός αγαπάει τα χρυσόψαρα",
+      "source": "https://www.booksite.gr/books/logotexnia/o-theos-agapaei-ta-xrusopsara.html",
+      "image_url": "https://www.booksite.gr/images/thumbnails/460/460/detailed/15377/15304.jpg.jpg",
+      "path": "arkas/verified/27.jpg"
+    },
+    {
+      "series": "marvel",
+      "number": "3",
+      "title": "Thor: Η Εποχή του Κεραυνού",
+      "source": "https://biblionet.gr/thor:-%CE%B7-%CE%B5%CF%80%CE%BF%CF%87%CE%B7-%CF%84%CE%BF%CF%85-%CE%BA%CE%B5%CF%81%CE%B1%CF%85%CE%BD%CE%BF%CF%85-324275",
+      "image_url": "https://biblionet.gr/assets/images/books/book_164953/164953.jpg",
+      "path": "marvel/verified/3.jpg"
+    }
+  ],
   "unresolved": [
     {
       "series": "arkas",
       "number": 7,
       "title": "Show Business",
       "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
-      "number": 11,
-      "title": "Μαλλί με Μαλλί",
-      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/wp-content/uploads/2026/10/15557-273x375.jpg"
     },
     {
       "series": "arkas",
@@ -39,12 +66,6 @@
     },
     {
       "series": "arkas",
-      "number": 17,
-      "title": "Ο Προφήτης",
-      "reason": "404 Client Error: Not Found for url: https://covers.openlibrary.org/b/isbn/9789601685250-L.jpg?default=false"
-    },
-    {
-      "series": "arkas",
       "number": 22,
       "title": "Ζώα Πολιτικά",
       "reason": "No exact edition source verified"
@@ -66,12 +87,6 @@
       "number": 26,
       "title": "Θανασάκης",
       "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
-      "number": 27,
-      "title": "Ο Θεός αγαπάει τα χρυσόψαρα",
-      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/wp-content/uploads/2026/05/15304-262x375.jpg"
     },
     {
       "series": "idefix",
@@ -102,12 +117,6 @@
       "number": 12,
       "title": "Strange Adventures",
       "reason": "No exact edition source verified"
-    },
-    {
-      "series": "marvel",
-      "number": 3,
-      "title": "Thor: Η Εποχή του Κεραυνού",
-      "reason": "not a portrait book cover"
     },
     {
       "series": "marvel",

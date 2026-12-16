@@ -30,5 +30,37 @@
     "source": "https://v2.bibliography.gr/books/thhria-enhmera",
     "image_url": "https://v2.bibliography.gr/uploads/book/uploaded_cover/200168/b203362.jpg",
     "path": "arkas/verified/23.jpg"
+  },
+  "arkas/11": {
+    "series": "arkas",
+    "number": "11",
+    "title": "Μαλλί με Μαλλί",
+    "source": "https://zafeiriou.gr/el/Comics/187102-arkas--malli-me-malli--epitomo-.html",
+    "image_url": "https://zafeiriou.gr/625689-large_default/arkas--malli-me-malli--epitomo-.jpg",
+    "path": "arkas/verified/11.jpg"
+  },
+  "arkas/17": {
+    "series": "arkas",
+    "number": "17",
+    "title": "Ο Προφήτης",
+    "source": "https://www.comixadiko.gr/o-profitis",
+    "image_url": "https://www.comixadiko.gr/image/catalog/Comics/patakis/profitis.jpg",
+    "path": "arkas/verified/17.jpg"
+  },
+  "arkas/27": {
+    "series": "arkas",
+    "number": "27",
+    "title": "Ο Θεός αγαπάει τα χρυσόψαρα",
+    "source": "https://www.booksite.gr/books/logotexnia/o-theos-agapaei-ta-xrusopsara.html",
+    "image_url": "https://www.booksite.gr/images/thumbnails/460/460/detailed/15377/15304.jpg.jpg",
+    "path": "arkas/verified/27.jpg"
+  },
+  "marvel/3": {
+    "series": "marvel",
+    "number": "3",
+    "title": "Thor: Η Εποχή του Κεραυνού",
+    "source": "https://biblionet.gr/thor:-%CE%B7-%CE%B5%CF%80%CE%BF%CF%87%CE%B7-%CF%84%CE%BF%CF%85-%CE%BA%CE%B5%CF%81%CE%B1%CF%85%CE%BD%CE%BF%CF%85-324275",
+    "image_url": "https://biblionet.gr/assets/images/books/book_164953/164953.jpg",
+    "path": "marvel/verified/3.jpg"
   }
 }

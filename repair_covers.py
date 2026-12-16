@@ -276,6 +276,10 @@ def exact_catalog_page(comic, address):
     # The Greek Anubis publication uses the translated subtitle.
     if (comic["series"], comic["number"]) == ("dc-comics",11):
         expected = "wonder woman ικετεια"
+    # Explicitly documented Greek title of the collected Show Business edition.
+    if (comic["series"], comic["number"]) == ("arkas",7) and address.endswith("/1025599"):
+        expected = "σοου μπιζνεσ"
+        actual = actual.replace("μικρο σχημα","").strip()
     if comic["series"] == "arkas" and title_tokens(expected) != title_tokens(actual):
         return None
     if not title_match(expected,actual):
@@ -299,6 +303,9 @@ def exact_catalog_page(comic, address):
 # Additional bibliographic pages with matching titles and known ISBNs.
 # Candidates still pass title and image validation before import.
 ADDITIONAL_PAGES = {
+    ("arkas",7): ["https://www.public.gr/product/comics/greek-comics/arkas/soou-mpiznes-epitomo-mikro-sxima/1025599"],
+    ("idefix",2): ["https://mamouthcomix-eshop.gr/en/product/ο-ιντεφίξ-και-οι-ανυπότακτοι-02-ο-ιντεφί/","https://www.public.gr/product/comics/greek-comics/european-classics/o-intefiks-kai-oi-anupotaktoi-02-o-intefiks-kai-o-drouidis/2033099"],
+    ("dc-comics",11): ["https://comicstrip.gr/el-gr/comics/yperhrwika/wonder-woman%3A-iketeia"],
     ("arkas",13): ["https://www.malliaris.gr/Ο-ΠΑΝΤΕΛΗΣ-ΚΑΙ-ΤΟ-ΛΙΟΝΤΑΡΙ-978-960-329-513-6//&sh=2"],
     ("marvel",12): ["https://biblionet.gr/the-amazing-spider-man:-red-goblin-501465","https://comicstrip.gr/el-gr/comics/yperhrwika/amazing-spider-man%3A-red-goblin","https://www.efantasy.gr/el/προϊόντα/comics/182520-εικονογραφημένος-τόμος-the-amazing-spider-man-red-goblin-ελληνική-έκδοση"],
     ("arkas",14): ["https://lemoni.gr/bookshop/157427_χίλιες-κυριακές.htm","https://readers.gr/book/emdpm-chilies-kyriakes"],

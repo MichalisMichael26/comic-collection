@@ -153,6 +153,13 @@ class ComicTests(unittest.TestCase):
         self.assertNotEqual(cache_key("books",("x","eng",1)),cache_key("asia",("x","eng",1)))
         with patch.dict("os.environ",{"COMIC_DATABASE_URL":""}):
             self.assertEqual(database_status(),{"configured":False,"connected":False})
+    def test_reject_generic_cover_source(self):
+        from cover_quality import BAD_SOURCE
+        for url in ("https://example.com/assets/images/placeholders/blank_page_cover.jpg",
+                    "https://example.com/blank-cover.jpg",
+                    "https://example.com/no-image.png"):
+            self.assertIsNotNone(BAD_SOURCE.search(url))
+        self.assertIsNone(BAD_SOURCE.search("https://example.com/books/9789603212386.jpg"))
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

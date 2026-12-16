@@ -72,6 +72,29 @@ def query_asia(q,kind,page):
         CACHE[k]=(monotonic(),result)
         while len(CACHE)>128:CACHE.popitem(last=False)
     return result
+# A bounded last-known-good cache keeps previously visited searches usable
+# during upstream outages. Never misrepresent cached data as live results.
+LAST_GOOD = OrderedDict()
+LAST_GOOD_TTL = 86400
+
+def resilient_lookup(provider, args, lookup):
+    cache_key = (provider, *args)
+    try:
+        result = lookup(*args)
+    except (RuntimeError, requests.RequestException, ValueError, TypeError, AttributeError):
+        with LOCK:
+            cached = LAST_GOOD.get(cache_key)
+            if cached and monotonic() - cached[0] <= LAST_GOOD_TTL:
+                LAST_GOOD.move_to_end(cache_key)
+                return {**cached[1], "stale": True, "cache_age_seconds": int(monotonic() - cached[0])}
+        raise
+    with LOCK:
+        LAST_GOOD[cache_key] = (monotonic(), result)
+        LAST_GOOD.move_to_end(cache_key)
+        while len(LAST_GOOD) > 256:
+            LAST_GOOD.popitem(last=False)
+    return {**result, "stale": False}
+
 def install_world_archive(app):
     @app.get("/museum/world-archive")
     def world_archive():return render_template("world_archive.html")
@@ -82,7 +105,7 @@ def install_world_archive(app):
         except ValueError:page=0
         if not 2<=len(q)<=120 or lang not in LANGUAGES or not 1<=page<=100:
             return jsonify({"error":"invalid_query"}),400
-        try:return jsonify(query_archive(q,lang,page))
+        try:return jsonify(resilient_lookup('books',(q,lang,page),query_archive))
         except RuntimeError:return jsonify({"error":"rate_limited"}),429
         except (requests.RequestException,ValueError,TypeError):return jsonify({"error":"source_unavailable"}),503
 
@@ -93,6 +116,6 @@ def install_world_archive(app):
         except ValueError:page=0
         if len(q)>120 or (q and len(q)<2) or kind not in ASIA_TYPES or not 1<=page<=100:
             return jsonify({"error":"invalid_query"}),400
-        try:return jsonify(query_asia(q,kind,page))
+        try:return jsonify(resilient_lookup('asia',(q,kind,page),query_asia))
         except RuntimeError:return jsonify({"error":"rate_limited"}),429
         except (requests.RequestException,ValueError,TypeError,AttributeError):return jsonify({"error":"source_unavailable"}),503

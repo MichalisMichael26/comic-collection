@@ -80,7 +80,13 @@ def mamouth(comic):
         if len(matches) != 1:
             return None
         soup,url = page(next(iter(matches)))
+    host = urlsplit(url).hostname or ""
     h1 = soup.select_one("h1.product_title, h1")
+    if host in {"www.malliaris.gr","malliaris.gr"}:
+        # This catalogue uses an h2 product title. Accept only the matching heading.
+        matching = [h for h in soup.select("h2") if title_tokens(canonical_title(h.get_text(" ",strip=True))) == title_tokens(canonical_title(comic["title"]))]
+        if matching:
+            h1 = matching[0]
     if not h1:
         return None
     label = h1.get_text(" ", strip=True)
@@ -259,7 +265,7 @@ EXACT_PAGES = {
 }
 def canonical_title(s):
     # A publisher spelling variant in Asterix 40 is documented on the product page.
-    return norm(s).replace("ιιρδα","ιριδα").replace("λουσιτανια","λουζιτανια")
+    return norm(s).replace("ιιρδα","ιριδα").replace("λουσιτανια","λουζιτανια").replace("spider man","spiderman")
 def exact_catalog_page(comic, address):
     soup,url = page(address)
     h1 = soup.select_one("h1.product_title, h1")
@@ -293,6 +299,8 @@ def exact_catalog_page(comic, address):
 # Additional bibliographic pages with matching titles and known ISBNs.
 # Candidates still pass title and image validation before import.
 ADDITIONAL_PAGES = {
+    ("arkas",13): ["https://www.malliaris.gr/Ο-ΠΑΝΤΕΛΗΣ-ΚΑΙ-ΤΟ-ΛΙΟΝΤΑΡΙ-978-960-329-513-6//&sh=2"],
+    ("marvel",12): ["https://biblionet.gr/the-amazing-spider-man:-red-goblin-501465","https://comicstrip.gr/el-gr/comics/yperhrwika/amazing-spider-man%3A-red-goblin","https://www.efantasy.gr/el/προϊόντα/comics/182520-εικονογραφημένος-τόμος-the-amazing-spider-man-red-goblin-ελληνική-έκδοση"],
     ("arkas",14): ["https://lemoni.gr/bookshop/157427_χίλιες-κυριακές.htm","https://readers.gr/book/emdpm-chilies-kyriakes"],
     ("arkas",15): ["https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],
     ("arkas",22): ["https://www.politeianet.gr/el/products/9789603295709-arkas-grammata-zoa-politika","https://www.malliaris.gr/ΖΩΑ-ΠΟΛΙΤΙΚΑ-978-960-329-570-9"],

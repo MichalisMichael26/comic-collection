@@ -77,6 +77,46 @@
         "source": "https://www.public.gr/product/comics/foreign-comics-and-manga/wolverine-old-man-logan-old-man-logan/0532319",
         "title": "Wolverine: Old Man Logan",
         "language": "eng"
+      },
+      {
+        "title": "Wolverine: Old Man Logan",
+        "isbn": "9780785131724",
+        "publisher": "Marvel",
+        "language": "eng",
+        "source": "https://prhcomics.com/book/?isbn=9780785131724",
+        "note": "2010 collected edition; exact copy not confirmed"
+      }
+    ],
+    "dc-comics/12": [
+      {
+        "title": "Strange Adventures",
+        "isbn": "9781779512031",
+        "publisher": "DC Comics",
+        "language": "eng",
+        "format": "hardcover",
+        "source": "https://prhcomics.com/book/?isbn=9781779512031",
+        "note": "2021 collected edition; exact copy not confirmed"
+      }
+    ],
+    "arkas/24": [
+      {
+        "title": "Η Ρόζα του Αρκά",
+        "source": "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-1/",
+        "note": "Series-level entry; individual volume or box set must be identified before assigning an edition cover."
+      }
+    ],
+    "arkas/25": [
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά",
+        "source": "https://www.patakis.gr/person/person-16239/",
+        "note": "Series-level entry; individual volume or box set must be identified before assigning an edition cover."
+      }
+    ],
+    "arkas/26": [
+      {
+        "title": "Θανασάκης του Αρκά",
+        "source": "https://www.patakis.gr/person/person-16239/",
+        "note": "Series-level entry; individual volume or box set must be identified before assigning an edition cover."
       }
     ]
   }

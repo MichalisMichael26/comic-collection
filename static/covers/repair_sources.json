@@ -70,5 +70,13 @@
     "source": "https://www.efantasy.gr/el/%CF%80%CF%81%CE%BF%CF%8A%CF%8C%CE%BD%CF%84%CE%B1/comics/182520-%CE%B5%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%B7%CE%BC%CE%AD%CE%BD%CE%BF%CF%82-%CF%84%CF%8C%CE%BC%CE%BF%CF%82-the-amazing-spider-man-red-goblin-%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AE-%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7",
     "image_url": "https://static.efantasy.gr/products/182520/182520-0-0000-eikonografimenos-tomos-the-amazing-spider-man-red-goblin-elliniki-ekdosi.jpg",
     "path": "marvel/verified/12.jpg"
+  },
+  "dc-comics/11": {
+    "series": "dc-comics",
+    "number": "11",
+    "title": "Wonder Woman: The Hiketeia",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wonder-woman%3A-iketeia",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wonder-woman:-iketeia.png",
+    "path": "dc-comics/verified/11.jpg"
   }
 }

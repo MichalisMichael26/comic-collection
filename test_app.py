@@ -121,6 +121,15 @@ class ComicTests(unittest.TestCase):
             self.assertEqual(self.client.get("/report?title=Test").status_code,200)
             self.assertEqual(self.client.post("/api/catalog-feedback",json=report).status_code,503)
         self.assertEqual(self.client.get("/api/catalog-feedback/review").status_code,403)
+    def test_global_database_public_scope(self):
+        from unittest.mock import patch
+        from global_database import public_rows, cache_key, database_status
+        rows=public_rows([{"series":"asterix","title":"Test","number":1,"owned":True,"notes":"private"}])
+        self.assertEqual(rows,[{"series":"asterix","title":"Test","number":1}])
+        self.assertNotEqual(cache_key("books",("x","eng",1)),cache_key("books",("x","eng",2)))
+        self.assertNotEqual(cache_key("books",("x","eng",1)),cache_key("asia",("x","eng",1)))
+        with patch.dict("os.environ",{"COMIC_DATABASE_URL":""}):
+            self.assertEqual(database_status(),{"configured":False,"connected":False})
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

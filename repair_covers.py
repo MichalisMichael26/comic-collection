@@ -290,8 +290,18 @@ def exact_catalog_page(comic, address):
             return urljoin(url,src),url
     return (src,url) if (src:=product_image(soup,url)) else None
 
+# Additional bibliographic pages with matching titles and known ISBNs.
+# Candidates still pass title and image validation before import.
+ADDITIONAL_PAGES = {
+    ("arkas",11): ["https://www.politeianet.gr/el/products/9786180715576-malli-me-malli","https://zafeiriou.gr/el/Comics/187102-arkas--malli-me-malli--epitomo-.html"],
+    ("arkas",17): ["https://www.comixadiko.gr/o-profitis"],
+    ("arkas",27): ["https://www.booksite.gr/books/logotexnia/o-theos-agapaei-ta-xrusopsara.html","https://zafeiriou.gr/el/Comics/182204-o-theos-agapaei-ta-chrusopsara.html"],
+    ("iznogoud",2): ["https://www.comixadiko.gr/iznogkoynt-02-oi-synomosies-toy-megaloy-veziri-iznogkoynt"],
+    ("marvel",3): ["https://biblionet.gr/thor:-η-εποχη-του-κεραυνου-324275"],
+}
+
 def exact_candidates(comic):
-    for url in EXACT_PAGES.get((comic["series"],comic["number"]),[]):
+    for url in ADDITIONAL_PAGES.get((comic["series"],comic["number"]),[])+EXACT_PAGES.get((comic["series"],comic["number"]),[]):
         try:
             candidate=exact_catalog_page(comic,url)
             if candidate:

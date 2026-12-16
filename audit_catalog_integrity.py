@@ -14,6 +14,16 @@ def audit():
             sources = {}
     except (OSError, ValueError):
         sources = {}
+    try:
+        manifest=json.loads((ROOT / "manifest.json").read_text(encoding="utf-8")).get("covers",{})
+    except (OSError,ValueError,AttributeError):
+        manifest={}
+    try:
+        candidates=json.loads((ROOT.parent.parent / "catalog_edition_candidates.json").read_text(encoding="utf-8")).get("candidates",{})
+    except (OSError,ValueError,AttributeError):
+        candidates={}
+    provenance_counts=Counter()
+    edition_rows=[]
     with app.test_request_context():
         comics = get_all_comics()
     counts = Counter()
@@ -31,9 +41,26 @@ def audit():
         counts[info["status"]] += 1
         series_counts[series][info["status"]] += 1
         path = info["path"]
+        row={"id":ident,"title":c["title"],"status":info["status"],"edition_candidates":candidates.get(ident,[])}
+        edition_rows.append(row)
         if not path:
+            provenance_counts["no_image"]+=1
             issues.append({"id": ident, "issue": info["status"], "title": c["title"]})
             continue
+        row["path"]=path.relative_to(ROOT).as_posix()
+        recorded=sources.get(ident,{})
+        legacy=manifest.get(series,{}).get(number,{})
+        matched=None
+        if isinstance(recorded,dict) and recorded.get("path")==row["path"]:
+            matched=recorded.get("source")
+        elif isinstance(legacy,dict) and legacy.get("path")=="/static/covers/"+row["path"]:
+            matched=legacy.get("source")
+        parsed=urlparse(str(matched or ""))
+        if parsed.scheme in ("https","http") and parsed.netloc:
+            row["recorded_source"]=matched
+            provenance_counts["matching_file_source"]+=1
+        else:
+            provenance_counts["no_matching_file_source"]+=1
         try:
             groups[sha256(path.read_bytes()).hexdigest()].append(ident)
         except OSError:
@@ -52,6 +79,8 @@ def audit():
     shared = [sorted(set(values)) for values in groups.values() if len(set(values)) > 1]
     return {"catalog_entries": len(comics), "cover_status_counts": dict(sorted(counts.items())),
             "series_cover_status_counts": {k:dict(sorted(v.items())) for k,v in sorted(series_counts.items())},
+            "provenance_counts":dict(sorted(provenance_counts.items())),
+            "edition_review_rows":edition_rows,
             "shared_image_candidates": sorted(shared), "review_items": issues,
             "note": "Shared images may be legitimate editions. Review manually; no files or ownership records are changed."}
 

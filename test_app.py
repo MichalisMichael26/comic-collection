@@ -31,6 +31,19 @@ class ComicTests(unittest.TestCase):
                 self.assertEqual(bool(c["image"]),bool(info["path"]))
                 if info["path"]:
                     self.assertTrue(info["path"].is_file())
+    def test_every_local_cover_is_served(self):
+        rows=self.client.get("/api/museum").get_json()
+        self.assertTrue(rows)
+        urls={row["image"] for row in rows if row["image"]}
+        self.assertTrue(urls)
+        for url in sorted(urls):
+            with self.subTest(cover=url):
+                self.assertTrue(url.startswith("/static/covers/"))
+                response=self.client.head(url)
+                self.assertEqual(response.status_code,200)
+                self.assertTrue(response.mimetype.startswith("image/"))
+                self.assertGreater(response.content_length or 0,0)
+                response.close()
     def test_catalog_api(self):
         r=self.client.get("/api/catalog")
         self.assertEqual(r.status_code,200)

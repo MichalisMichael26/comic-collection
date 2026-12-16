@@ -2,7 +2,7 @@ name: Comic Vault UI and code checks
 on:
   push:
     branches: [main]
-    paths: ['app.py','vault_access.py','world_archive.py','museum_worlds.json','templates/**','static/*.js','static/*.mjs','static/*.css','static/atlas-countries.json','test_app.py','test_responsive.py','.github/workflows/quality.yml']
+    paths: ['app.py','vault_access.py','world_archive.py','museum_worlds.json','templates/**','static/*.js','static/*.mjs','static/*.css','static/atlas-countries.json','test_app.py','test_responsive.py','audit_catalog_integrity.py','cover_quality.py','static/covers/**','.github/workflows/quality.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,6 +16,13 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python -m unittest -v test_app.py
+      - run: python audit_catalog_integrity.py > catalog-integrity.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-integrity
+          path: catalog-integrity.json
+      - run: node --check static/comic-lab.js
+      - run: node --check static/comic-universe.js
       - run: node --check static/vault.js
       - run: node --check static/collector.js
       - run: node --check static/cloud-sync.js

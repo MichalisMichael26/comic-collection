@@ -303,10 +303,12 @@ def exact_catalog_page(comic, address):
 # Additional bibliographic pages with matching titles and known ISBNs.
 # Candidates still pass title and image validation before import.
 ADDITIONAL_PAGES = {
+    ("marvel",7): ["https://prhcomics.com/book/?isbn=9780785131724","https://www.penguinrandomhouse.com/books/692801/wolverine-old-man-logan-by-mark-millar/9780785131724/"],
+    ("dc-comics",12): ["https://prhcomics.com/book/?isbn=9781779512031","https://www.dc.com/graphic-novels/strange-adventures"],
     ("arkas",7): ["https://www.public.gr/product/comics/greek-comics/arkas/soou-mpiznes-epitomo-mikro-sxima/1025599"],
     ("idefix",2): ["https://mamouthcomix-eshop.gr/en/product/ο-ιντεφίξ-και-οι-ανυπότακτοι-02-ο-ιντεφί/","https://www.public.gr/product/comics/greek-comics/european-classics/o-intefiks-kai-oi-anupotaktoi-02-o-intefiks-kai-o-drouidis/2033099"],
     ("dc-comics",11): ["https://comicstrip.gr/el-gr/comics/yperhrwika/wonder-woman%3A-iketeia"],
-    ("arkas",13): ["https://www.malliaris.gr/Ο-ΠΑΝΤΕΛΗΣ-ΚΑΙ-ΤΟ-ΛΙΟΝΤΑΡΙ-978-960-329-513-6//&sh=2"],
+    ("arkas",13): ["https://www.politeianet.gr/el/products/9789603295136-arkas-grammata-o-padelhs-kai-to-liodari","https://www.malliaris.gr/Ο-ΠΑΝΤΕΛΗΣ-ΚΑΙ-ΤΟ-ΛΙΟΝΤΑΡΙ-978-960-329-513-6"],
     ("marvel",12): ["https://biblionet.gr/the-amazing-spider-man:-red-goblin-501465","https://comicstrip.gr/el-gr/comics/yperhrwika/amazing-spider-man%3A-red-goblin","https://www.efantasy.gr/el/προϊόντα/comics/182520-εικονογραφημένος-τόμος-the-amazing-spider-man-red-goblin-ελληνική-έκδοση"],
     ("arkas",14): ["https://lemoni.gr/bookshop/157427_χίλιες-κυριακές.htm","https://readers.gr/book/emdpm-chilies-kyriakes"],
     ("arkas",15): ["https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],

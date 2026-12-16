@@ -62,5 +62,13 @@
     "source": "https://biblionet.gr/thor:-%CE%B7-%CE%B5%CF%80%CE%BF%CF%87%CE%B7-%CF%84%CE%BF%CF%85-%CE%BA%CE%B5%CF%81%CE%B1%CF%85%CE%BD%CE%BF%CF%85-324275",
     "image_url": "https://biblionet.gr/assets/images/books/book_164953/164953.jpg",
     "path": "marvel/verified/3.jpg"
+  },
+  "marvel/12": {
+    "series": "marvel",
+    "number": "12",
+    "title": "Amazing Spider-Man: Red Goblin",
+    "source": "https://www.efantasy.gr/el/%CF%80%CF%81%CE%BF%CF%8A%CF%8C%CE%BD%CF%84%CE%B1/comics/182520-%CE%B5%CE%B9%CE%BA%CE%BF%CE%BD%CE%BF%CE%B3%CF%81%CE%B1%CF%86%CE%B7%CE%BC%CE%AD%CE%BD%CE%BF%CF%82-%CF%84%CF%8C%CE%BC%CE%BF%CF%82-the-amazing-spider-man-red-goblin-%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CE%AE-%CE%AD%CE%BA%CE%B4%CE%BF%CF%83%CE%B7",
+    "image_url": "https://static.efantasy.gr/products/182520/182520-0-0000-eikonografimenos-tomos-the-amazing-spider-man-red-goblin-elliniki-ekdosi.jpg",
+    "path": "marvel/verified/12.jpg"
   }
 }

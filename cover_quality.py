@@ -10,7 +10,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent / "static" / "covers"
 EXTENSIONS = (".jpg", ".jpeg", ".png", ".webp", ".gif")
-BAD_SOURCE = re.compile(r"(?:^|[/_.-])(logo|placeholder|no[-_]?image|no[-_]?cover|favicon|banner)(?:[/_.?-]|$)", re.I)
+BAD_SOURCE = re.compile(r"(?:^|[/_.-])(logo|placeholders?|blank[-_]?page[-_]?cover|blank[-_]?cover|no[-_]?image|no[-_]?cover|favicon|banner)(?:[/_.?-]|$)", re.I)
 
 def key(number):
     try:

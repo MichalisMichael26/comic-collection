@@ -238,14 +238,14 @@ def save(comic, src, source, seen):
 # The same title may exist in several editions; do not infer an ISBN from a generic title.
 EXACT_PAGES = {
     ("arkas",9): ["https://www.comixadiko.gr/oi-synomilikoi-epitomo","https://www.patakis.gr/books/9786180705638-oi-synomilikoi-epitomo/","https://www.public.gr/product/comics/greek-comics/arkas/oi-sunomilikoi-epitomo/1836714"],
-    ("arkas",11): ["https://bookpoint.gr/book/1340116","https://www.patakis.gr/books/9786180715576-malli-me-malli-epitomo/","https://www.public.gr/product/comics/greek-comics/arkas/malli-me-malli-epitomo/2089213"],
-    ("arkas",13): ["https://bookpoint.gr/book/1054736/Ο-Παντελής-και-το-λιοντάρι.html","https://www.public.gr/product/comics/greek-comics/arkas/o-pantelis-kai-to-liontari/0726866","https://www.bookworld.gr/gr/book/bkid/124732/o-pantelis-kai-to-liontari"],
+    ("arkas",11): ["https://arkas.gr/product/αρκασ-μαλλί-με-μαλλί/","https://bookpoint.gr/book/1340116","https://www.patakis.gr/books/9786180715576-malli-me-malli-epitomo/","https://www.public.gr/product/comics/greek-comics/arkas/malli-me-malli-epitomo/2089213"],
+    ("arkas",13): ["https://www.bibliography.gr/books/o-pantelhs-kai-to-liontari","https://bookpoint.gr/book/1054736/Ο-Παντελής-και-το-λιοντάρι.html","https://www.public.gr/product/comics/greek-comics/arkas/o-pantelis-kai-to-liontari/0726866","https://www.bookworld.gr/gr/book/bkid/124732/o-pantelis-kai-to-liontari"],
     ("arkas",18): ["https://www.booksite.gr/books/logotexnia/napoleon-kai-asimina-epitomo.html"],
     ("arkas",20): ["https://www.biblionet.gr/τα-μαύρα-επίτομο-305039","https://bookpoint.gr/book/1346182"],
     ("arkas",22): ["https://www.public.gr/product/comics/greek-comics/arkas/zoa-politika/1130771"],
     ("arkas",23): ["https://v2.bibliography.gr/books/thhria-enhmera"],
     ("arkas",27): ["https://www.patakis.gr/books/9786180713046-o-theos-agapaei-ta-chrysopsara/","https://bookpoint.gr/book/1335733","https://www.public.gr/product/comics/greek-comics/arkas/o-theos-agapaei-ta-xrusopsara/2036345"],
-    ("dc-comics",5): ["https://anubis.gr/product/batman-apostoli-aytoktonias/"],
+    ("dc-comics",5): ["https://anubis.gr/product/batman-apostoli-aytoktonias/","https://www.public.gr/product/comics/greek-comics/super-hero/batman-apostoli-autoktonias/1301481"],
     ("dc-comics",11): ["https://anubis.gr/product/wonder-woman-iketia/","https://bookpoint.gr/book/1235297/Wonder-Woman-Ικετεία.html","https://www.public.gr/product/comics/greek-comics/super-hero/wonder-woman-iketeia/1241193"],
 
     ("arkas",2): ["https://biblionet.gr/lifer-173732"],
@@ -324,7 +324,11 @@ def main():
         comics = get_all_comics()
     for c in comics:
         s,n = c["series"],c["number"]
-        status = inspect_cover(s,n)["status"]
+        info = inspect_cover(s,n)
+        status = info["status"]
+        # Preserve repaired files lacking provenance for manual review; do not overwrite them automatically.
+        if status == "available" and info["path"] and info["path"].parent.name == "verified":
+            continue
         if status == "publisher" or (status == "available" and s != "marvel-graphic-novel"):
             continue
         try:

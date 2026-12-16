@@ -110,6 +110,17 @@ class ComicTests(unittest.TestCase):
             self.assertEqual(cached["results"],payload["results"])
             with self.assertRaises(requests.ConnectionError):
                 resilient_lookup("books",("other","eng",1),unavailable)
+    def test_catalogue_feedback(self):
+        from unittest.mock import patch
+        from catalog_feedback import validate_report
+        report={"title":"Test","kind":"cover","details":"Incorrect cover shown","source":"https://example.org/edition"}
+        self.assertIsNotNone(validate_report(report))
+        self.assertIsNone(validate_report(dict(report,source="javascript:alert(1)")))
+        self.assertIsNone(validate_report(dict(report,details="short")))
+        with patch.dict("os.environ",{"COMIC_DATABASE_URL":""}):
+            self.assertEqual(self.client.get("/report?title=Test").status_code,200)
+            self.assertEqual(self.client.post("/api/catalog-feedback",json=report).status_code,503)
+        self.assertEqual(self.client.get("/api/catalog-feedback/review").status_code,403)
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

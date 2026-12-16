@@ -93,6 +93,23 @@ class ComicTests(unittest.TestCase):
         with patch("world_archive.query_asia",return_value={"total":1,"results":[row],"page":1,"limit":24}):
             self.assertEqual(self.client.get("/api/asia-archive?type=manga").get_json()["total"],1)
         self.assertIn(b"comic-atlas",self.client.get("/museum/world-archive").data)
+    def test_archive_last_known_good(self):
+        from unittest.mock import patch
+        from collections import OrderedDict
+        import requests
+        from world_archive import resilient_lookup
+        args=("Batman","eng",1)
+        payload={"total":1,"results":[{"id":"test"}]}
+        with patch("world_archive.LAST_GOOD",OrderedDict()):
+            fresh=resilient_lookup("books",args,lambda *a:payload)
+            self.assertFalse(fresh["stale"])
+            def unavailable(*a):
+                raise requests.ConnectionError("offline")
+            cached=resilient_lookup("books",args,unavailable)
+            self.assertTrue(cached["stale"])
+            self.assertEqual(cached["results"],payload["results"])
+            with self.assertRaises(requests.ConnectionError):
+                resilient_lookup("books",("other","eng",1),unavailable)
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")

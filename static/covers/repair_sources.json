@@ -78,5 +78,21 @@
     "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wonder-woman%3A-iketeia",
     "image_url": "https://comicstrip.gr/image//catalog/product/wonder-woman:-iketeia.png",
     "path": "dc-comics/verified/11.jpg"
+  },
+  "dc-comics/12": {
+    "series": "dc-comics",
+    "number": "12",
+    "title": "Strange Adventures",
+    "source": "https://prhcomics.com/book/?isbn=9781779512031",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779523082?width=180",
+    "path": "dc-comics/verified/12.jpg"
+  },
+  "marvel/7": {
+    "series": "marvel",
+    "number": "7",
+    "title": "Wolverine: Old Man Logan",
+    "source": "https://prhcomics.com/book/?isbn=9780785131724",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302965587?width=180",
+    "path": "marvel/verified/7.jpg"
   }
 }

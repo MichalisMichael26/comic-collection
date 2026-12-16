@@ -17,6 +17,7 @@ def audit():
     with app.test_request_context():
         comics = get_all_comics()
     counts = Counter()
+    series_counts = defaultdict(Counter)
     groups = defaultdict(list)
     issues = []
     ids = set()
@@ -28,6 +29,7 @@ def audit():
         ids.add(ident)
         info = inspect_cover(series, number)
         counts[info["status"]] += 1
+        series_counts[series][info["status"]] += 1
         path = info["path"]
         if not path:
             issues.append({"id": ident, "issue": info["status"], "title": c["title"]})
@@ -36,7 +38,9 @@ def audit():
             groups[sha256(path.read_bytes()).hexdigest()].append(ident)
         except OSError:
             issues.append({"id": ident, "issue": "unreadable_file"})
-        if info["status"] == "publisher":
+        if info["status"] in ("available", "review"):
+            issues.append({"id": ident, "issue": "edition_visual_review", "title": c["title"], "path": path.relative_to(ROOT).as_posix()})
+        if path.parent.name == "verified":
             record = sources.get(ident, {})
             if not isinstance(record, dict):
                 record = {}
@@ -47,6 +51,7 @@ def audit():
                 issues.append({"id": ident, "issue": "missing_or_mismatched_source_path"})
     shared = [sorted(set(values)) for values in groups.values() if len(set(values)) > 1]
     return {"catalog_entries": len(comics), "cover_status_counts": dict(sorted(counts.items())),
+            "series_cover_status_counts": {k:dict(sorted(v.items())) for k,v in sorted(series_counts.items())},
             "shared_image_candidates": sorted(shared), "review_items": issues,
             "note": "Shared images may be legitimate editions. Review manually; no files or ownership records are changed."}
 

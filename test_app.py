@@ -31,6 +31,16 @@ class ComicTests(unittest.TestCase):
                 self.assertEqual(bool(c["image"]),bool(info["path"]))
                 if info["path"]:
                     self.assertTrue(info["path"].is_file())
+    def test_source_label_requires_matching_provenance(self):
+        from cover_quality import ROOT,has_recorded_source
+        from urllib.parse import urlparse
+        rows=self.client.get("/api/museum").get_json()
+        for row in rows:
+            if row["cover_status"]=="publisher":
+                with self.subTest(title=row["title"]):
+                    path=ROOT.parent.parent / urlparse(row["image"]).path.lstrip("/")
+                    self.assertTrue(has_recorded_source(row["series"],key(row["number"]),path))
+                    self.assertTrue(row["source"])
     def test_every_local_cover_is_served(self):
         rows=self.client.get("/api/museum").get_json()
         self.assertTrue(rows)

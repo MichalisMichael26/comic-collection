@@ -293,10 +293,15 @@ def exact_catalog_page(comic, address):
 # Additional bibliographic pages with matching titles and known ISBNs.
 # Candidates still pass title and image validation before import.
 ADDITIONAL_PAGES = {
+    ("arkas",14): ["https://lemoni.gr/bookshop/157427_χίλιες-κυριακές.htm","https://readers.gr/book/emdpm-chilies-kyriakes"],
+    ("arkas",15): ["https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],
+    ("arkas",22): ["https://www.politeianet.gr/el/products/9789603295709-arkas-grammata-zoa-politika","https://www.malliaris.gr/ΖΩΑ-ΠΟΛΙΤΙΚΑ-978-960-329-570-9"],
+    ("dc-comics",5): ["https://shopflix.gr/p/SF-00519112/batman-apostoli-aytoktonias"],
+
     ("arkas",11): ["https://www.politeianet.gr/el/products/9786180715576-malli-me-malli","https://zafeiriou.gr/el/Comics/187102-arkas--malli-me-malli--epitomo-.html"],
     ("arkas",17): ["https://www.comixadiko.gr/o-profitis"],
     ("arkas",27): ["https://www.booksite.gr/books/logotexnia/o-theos-agapaei-ta-xrusopsara.html","https://zafeiriou.gr/el/Comics/182204-o-theos-agapaei-ta-chrusopsara.html"],
-    ("iznogoud",2): ["https://www.comixadiko.gr/iznogkoynt-02-oi-synomosies-toy-megaloy-veziri-iznogkoynt"],
+    ("iznogoud",2): ["https://www.bibliohora.gr/41/1/Είδος/Βιβλίο-Κόμικς/99880/Οι-συνωμοσίες-του-μεγάλου-βεζίρη-Ιζνογκούντ/","https://www.comixadiko.gr/iznogkoynt-02-oi-synomosies-toy-megaloy-veziri-iznogkoynt"],
     ("marvel",3): ["https://biblionet.gr/thor:-η-εποχη-του-κεραυνου-324275"],
 }
 

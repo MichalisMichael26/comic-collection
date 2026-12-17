@@ -32,3 +32,6 @@ The immersive VR-style museum must NOT be the homepage or required navigation. T
 
 ## Homepage readability and language
 Preserve the large central cover and keep its caption, arrows and all text outside the artwork bounds at every viewport. English is the default homepage interface, with an explicit EN/EL choice. Preserve original bibliographic titles and actual printed cover languages rather than inventing translated editions. The homepage is not the VR menu.
+
+## ComicVerse visual identity
+Use the original orbit/open-comic emblem in gold and ivory on midnight navy. Consistent mark and ComicVerse wordmark across public and collector screens; no borrowed superhero logo. Browser/favicon, search metadata, and social preview use the same mark. Maintain stable public image URLs and accessible alt text.

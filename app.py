@@ -7,6 +7,7 @@ from vault_access import install_vault_access
 from world_archive import install_world_archive
 from cover_quality import inspect_cover
 from catalog_feedback import install_catalog_feedback
+from brand_assets import install_brand
 
 
 # ============================================================
@@ -74,6 +75,7 @@ from marvel_graphic_novel_data import (
 # ============================================================
 
 app = Flask(__name__)
+install_brand(app)
 install_sync(app)
 install_vault_access(app)
 install_catalog_feedback(app)

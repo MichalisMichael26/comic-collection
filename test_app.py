@@ -25,6 +25,21 @@ class ComicTests(unittest.TestCase):
         self.assertNotIn(b"museum-3d.mjs",r.data)
         self.assertNotIn(b"collection-store.js",r.data)
         self.assertNotIn(b'"owned"',r.data)
+    def test_brand_assets(self):
+        from PIL import Image
+        from io import BytesIO
+        for name,size in [("icon-96",(96,96)),("icon-180",(180,180)),("icon-512",(512,512)),("social",(1200,630))]:
+            r=self.client.get("/brand/"+name+".png")
+            self.assertEqual(r.status_code,200)
+            self.assertEqual(r.mimetype,"image/png")
+            self.assertEqual(Image.open(BytesIO(r.data)).size,size)
+        self.assertEqual(self.client.get("/favicon.ico").status_code,200)
+        self.assertEqual(self.client.get("/brand/unknown.png").status_code,404)
+        self.assertIn(b"comicverse-mark.svg",self.client.get("/").data)
+        self.assertIn(b"og:image",self.client.get("/").data)
+        self.assertIn(b"application/ld+json",self.client.get("/").data)
+        self.assertIn(b"/sitemap.xml",self.client.get("/robots.txt").data)
+        self.assertIn(b"/museum/legends",self.client.get("/sitemap.xml").data)
     def test_editorial_main(self):
         r=self.client.get("/")
         self.assertEqual(r.status_code,200)

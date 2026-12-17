@@ -22,7 +22,7 @@ REQUEST_TIMES = deque()
 LOCK = RLock()
 
 COUNTRIES = {
-    "ar", "au", "be", "br", "ca", "cn", "de", "es", "fr", "gb",
+    "ar", "au", "be", "br", "ca", "cn", "cy", "de", "es", "fr", "gb",
     "gr", "in", "it", "jp", "kr", "mx", "nl", "pt", "us", "za",
 }
 LANGUAGES = {"de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pt", "zh"}

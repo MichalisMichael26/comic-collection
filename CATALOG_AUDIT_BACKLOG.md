@@ -106,3 +106,8 @@ The safe repair workflow successfully source-matched 84 additional selected-cove
 ## Bibliographic reference expansion — 2026-12-17
 
 Added 77 volume-number/title reference candidates for the Greek Hachette/Anubis Marvel Graphic Novel Collection, using the GreekComics catalogue thread that documents the 120-volume Greek series. These are secondary bibliographic references only: they do not supply individual ISBNs and do not verify the currently selected cover image or a specific printing. Added additional ISBN-level edition candidates for Lucky Luke #1 and #6, Iznogoud #1, #8 and #30, and Rantanplan #17. Enriched existing Patakis Arkas dossiers with publisher-confirmed first-publication month, page count, format, dimensions and creator data for Isovitis, Low Flights, Kastrato and Epikindyna Nera. No cover-source status was upgraded by these bibliography-only additions.
+
+
+## Marvel Hachette issue-level metadata — 2026-12-17
+
+Added detailed issue-level reference metadata for Greek collection volumes 2–15 (where included in the audited missing-source queue) and 19, 20, 22, 24–27: original title, collected story material where stated, writer, artist, original story year, Greek release date, series publisher, language, binding, page count and dimensions. These are secondary bibliography records from the GreekComics release list; they do not prove exact cover-to-copy identity or ISBN. The remaining selected volumes in the 77-item review queue still need the same metadata enrichment and visual cover/source verification.

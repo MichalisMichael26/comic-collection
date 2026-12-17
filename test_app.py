@@ -269,6 +269,24 @@ class ComicTests(unittest.TestCase):
                 if candidate.get("isbn"):
                     self.assertEqual(len(candidate["isbn"]),13)
 
+    def test_marvel_hachette_references_expose_issue_metadata(self):
+        for number in (2,3,4,5,6,9,10,11,13,14,15,19,20,22,24,25,26,27):
+            with self.subTest(number=number):
+                row=self.client.get(f"/api/edition-dossier/marvel-graphic-novel/{number}").get_json()
+                self.assertEqual(len(row["candidates"]),1)
+                ref=row["candidates"][0]
+                self.assertEqual(ref["series_issue_number"],number)
+                self.assertTrue(ref["original_title"])
+                self.assertTrue(ref["writer"])
+                self.assertTrue(ref["artist"])
+                self.assertEqual(ref["publisher"],"Hachette Fascicoli SRL")
+                self.assertEqual(ref["language"],"Greek")
+                self.assertEqual(ref["pages"],168)
+                self.assertEqual(ref["format"],"Hardcover")
+                self.assertEqual(ref["dimensions"],"17.6 × 26.5 cm")
+                self.assertTrue(ref["source"].startswith("https://www.greekcomics.gr/"))
+                self.assertFalse(row["exact_copy_confirmed"])
+
     def test_cover_review_queue_exposes_edition_evidence(self):
         page=self.client.get("/cover-quality")
         self.assertEqual(page.status_code,200)

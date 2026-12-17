@@ -33,5 +33,5 @@ def dossier(row):
         isbn=e.get("isbn","")
         if isbn and (not valid_isbn13(isbn) or isbn in known): continue
         if not safe_url(e.get("source","")): continue
-        candidates.append({k:e[k] for k in ("title","isbn","publisher","source","note") if k in e})
+        candidates.append({k:e[k] for k in ("title","isbn","publisher","source","note","source_name","language","writer","artist","original_title","original_year","release_date","collected_issues","series_issue_number","format","pages","dimensions") if k in e})
     return {"series":row["series"],"series_name":row["series_name"],"number":row["number"],"title":row["title"],"entry_kind":row.get("entry_kind","catalogue_entry"),"cover_status":row.get("cover_status"),"cover_source":safe_url(row.get("cover_source") or (row.get("source","") if row.get("cover_status") in ("publisher","representative") else "")),"summary_en":curated.get("summary_en",""),"summary_el":curated.get("summary_el",""),"editions":editions,"candidates":candidates,"exact_copy_confirmed":False}

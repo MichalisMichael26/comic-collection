@@ -121,146 +121,362 @@
     ],
     "marvel-graphic-novel/2": [
       {
-        "title": "Τόμος 2 — Iron Man: Extremis",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Iron Man: Extremis",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Iron Man: Extremis",
+        "collected_issues": "Iron Man (Vol. 4) #1–6",
+        "writer": "Warren Ellis",
+        "artist": "Adi Granov",
+        "original_year": "2005",
+        "release_date": "27/09/2019",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 2,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/3": [
       {
-        "title": "Τόμος 3 — New Avengers: Απόδραση - Breakout",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "New Avengers: Απόδραση — Breakout",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "The New Avengers: Breakout",
+        "collected_issues": "The New Avengers (Vol. 1) #1–6",
+        "writer": "Brian Michael Bendis",
+        "artist": "David Finch",
+        "original_year": "2005",
+        "release_date": "11/10/2019",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 3,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/4": [
       {
-        "title": "Τόμος 4 — Captain America: Εκτός Χρόνου - Out of Time",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Captain America: Εκτός Χρόνου — Out of Time",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Captain America: Out of Time (Winter Soldier, Vol. 1)",
+        "collected_issues": "Captain America (Vol. 5) #1–7",
+        "writer": "Ed Brubaker",
+        "artist": "Steve Epting",
+        "original_year": "2005",
+        "release_date": "25/10/2019",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 4,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/5": [
       {
-        "title": "Τόμος 5 — Deadpool: Ο Πόλεμος του Γουέιντ Γουίλσον - Wade Wilson's War",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Deadpool: Ο Πόλεμος του Γουέιντ Γουίλσον",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Deadpool: Wade Wilson’s War",
+        "collected_issues": "Deadpool: Wade Wilson’s War #1–4; X-Men Origins: Deadpool",
+        "writer": "Duane Swierczynski",
+        "artist": "Jason Pearson",
+        "original_year": "2010",
+        "release_date": "08/11/2019",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 5,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/6": [
       {
-        "title": "Τόμος 6 — X-Men: Το Χάρισμα - Astonishing X-Men: Gifted",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "X-Men: Το Χάρισμα — Astonishing X-Men: Gifted",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Astonishing X-Men: Gifted",
+        "collected_issues": "Astonishing X-Men #1–6",
+        "writer": "Joss Whedon",
+        "artist": "John Cassaday",
+        "original_year": "2004",
+        "release_date": "22/11/2019",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 6,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/9": [
       {
-        "title": "Τόμος 9 — Guardians of the Galaxy: Κοσμικοί Εκδικητές - Cosmic Avengers",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Guardians of the Galaxy: Κοσμικοί Εκδικητές",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Guardians of the Galaxy: Cosmic Avengers",
+        "collected_issues": "Guardians of the Galaxy: Tomorrow’s Avengers #1; Guardians of the Galaxy (Vol. 3) #0.1, #1–3",
+        "writer": "Brian Michael Bendis",
+        "artist": "Steve McNiven; Yves Bigerel; Michael Avon Oeming; Sara Pichelli",
+        "original_year": "2013",
+        "release_date": "03/01/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 9,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/10": [
       {
-        "title": "Τόμος 10 — Spider-Man: Η Γέννηση του Βένομ - Birth of Venom",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Spider-Man: Η Γέννηση του Βένομ — Birth of Venom",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Spider-Man: Birth of Venom",
+        "collected_issues": "The Amazing Spider-Man #252, #256–259, #300; Web of Spider-Man #1; excerpt from The Amazing Spider-Man #299",
+        "writer": "Tom DeFalco; David Michelinie",
+        "artist": "Not fully specified in source listing",
+        "original_year": "1984",
+        "release_date": "17/01/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 10,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/11": [
       {
-        "title": "Τόμος 11 — Captain America: Στρατιώτης του Χειμώνα - Winter Soldier",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Captain America: Στρατιώτης του Χειμώνα",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Captain America: Winter Soldier",
+        "collected_issues": "Captain America (Vol. 5) #8–9 and #11–14",
+        "writer": "Ed Brubaker",
+        "artist": "Steve Epting",
+        "original_year": "2005",
+        "release_date": "31/01/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 11,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/13": [
       {
-        "title": "Τόμος 13 — Wolverine",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Wolverine",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Wolverine",
+        "collected_issues": "Wolverine (1982) #1–4; Uncanny X-Men (1963) #172–173",
+        "writer": "Chris Claremont; Frank Miller",
+        "artist": "Not fully specified in source listing",
+        "original_year": "1982",
+        "release_date": "28/02/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 13,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/14": [
       {
-        "title": "Τόμος 14 — Daredevil: Αναγέννηση - Born Again",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Daredevil: Αναγέννηση — Born Again",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Daredevil: Born Again",
+        "collected_issues": "Daredevil: Born Again story arc",
+        "writer": "Frank Miller",
+        "artist": "David Mazzucchelli",
+        "original_year": "1986",
+        "release_date": "13/03/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 14,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/15": [
       {
-        "title": "Τόμος 15 — She-Hulk: Μια Μοναδική Ηρωίδα - Single Green Female",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "She-Hulk: Μια Μοναδική Ηρωίδα — Single Green Female",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "She-Hulk: Single Green Female",
+        "collected_issues": "She-Hulk story collection",
+        "writer": "Dan Slott",
+        "artist": "Juan Bobillo; Paul Pelletier",
+        "original_year": "2004–2005",
+        "release_date": "27/03/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 15,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/19": [
       {
-        "title": "Τόμος 19 — Avengers: Μάχη στο Χρόνο, Μέρος Πρώτο - Avengers Forever Part 1",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Avengers: Μάχη στο Χρόνο, Μέρος Πρώτο",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Avengers: Forever, Part 1",
+        "collected_issues": "Avengers Forever, Part 1",
+        "writer": "Kurt Busiek",
+        "artist": "Carlos Pacheco",
+        "original_year": "1998",
+        "release_date": "22/05/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 19,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/20": [
       {
-        "title": "Τόμος 20 — The Amazing Spider-Man: Το Τελευταίο Κυνήγι του Κρέιβεν",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "The Amazing Spider-Man: Το Τελευταίο Κυνήγι του Κρέιβεν",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "The Amazing Spider-Man: Kraven’s Last Hunt",
+        "collected_issues": "Kraven’s Last Hunt storyline",
+        "writer": "J. M. DeMatteis",
+        "artist": "Mike Zeck; Bob McLeod",
+        "original_year": "1987",
+        "release_date": "05/06/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 20,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/22": [
       {
-        "title": "Τόμος 22 — New X-Men: Ε Όπως Εξάλειψη - E is for Extinction",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "New X-Men: Ε Όπως Εξάλειψη",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "New X-Men: E Is for Extinction",
+        "collected_issues": "New X-Men: E Is for Extinction",
+        "writer": "Grant Morrison",
+        "artist": "Frank Quitely",
+        "original_year": "2001",
+        "release_date": "03/07/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 22,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/24": [
       {
-        "title": "Τόμος 24 — Avengers: Μάχη στο Χρόνο, Μέρος Δεύτερο - Avengers Forever Part 2",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Avengers: Μάχη στο Χρόνο, Μέρος Δεύτερο",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Avengers: Forever, Part 2",
+        "collected_issues": "Avengers Forever, Part 2",
+        "writer": "Kurt Busiek",
+        "artist": "Carlos Pacheco",
+        "original_year": "1998",
+        "release_date": "31/07/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 24,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/25": [
       {
-        "title": "Τόμος 25 — Captain America: Νέο Καθεστώς - A New Deal",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Captain America: Νέο Καθεστώς",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Captain America: A New Deal",
+        "collected_issues": "Captain America: A New Deal",
+        "writer": "John Ney Rieber",
+        "artist": "John Cassaday",
+        "original_year": "2002",
+        "release_date": "14/08/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 25,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/26": [
       {
-        "title": "Τόμος 26 — Marvels",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Marvels",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Marvels",
+        "collected_issues": "Marvels",
+        "writer": "Kurt Busiek",
+        "artist": "Alex Ross",
+        "original_year": "1994",
+        "release_date": "28/08/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 26,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/27": [
       {
-        "title": "Τόμος 27 — Avengers: Διάλυση - Avengers Disassembled",
-        "publisher": "Hachette Fascicoli / Anubis",
+        "title": "Avengers: Διάλυση",
+        "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση."
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Τα δημιουργικά και εκδοτικά στοιχεία αναφέρονται στη λίστα κυκλοφορίας· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
+        "original_title": "Avengers: Disassembled",
+        "collected_issues": "Avengers: Disassembled",
+        "writer": "Brian Michael Bendis",
+        "artist": "David Finch",
+        "original_year": "2004",
+        "release_date": "11/09/2020",
+        "language": "Greek",
+        "format": "Hardcover",
+        "pages": 168,
+        "dimensions": "17.6 × 26.5 cm",
+        "series_issue_number": 27,
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
       }
     ],
     "marvel-graphic-novel/32": [

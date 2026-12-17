@@ -24,6 +24,7 @@ REPORT = ROOT / "repair_report.json"
 SOURCES = ROOT / "repair_sources.json"
 
 def duplicate_image_source_ids(records):
+    # Repeated image URLs are high-priority repair candidates even if old metadata says "publisher".
     """Return IDs sharing one image URL; generic catalogue-page URLs are not used here."""
     by_url={}
     for ident,image_url in records:

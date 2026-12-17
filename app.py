@@ -906,9 +906,13 @@ def cover_quality():
         counts[row["status"]] = counts.get(row["status"], 0) + 1
     edition_records=sum(len(row["dossier"]["editions"]) for row in rows)
     edition_records_with_sources=sum(bool(row["dossier"]["editions"]) for row in rows)
+    candidate_reference_records=sum(len(row["dossier"]["candidates"]) for row in rows)
+    candidate_reference_dossiers=sum(bool(row["dossier"]["candidates"]) for row in rows)
     legacy_source_count=sum(bool(row.get("legacy_source")) for row in rows)
     return render_template("cover_quality.html", rows=rows, counts=counts, categories=categories,
                            edition_records=edition_records, edition_records_with_sources=edition_records_with_sources,
+                           candidate_reference_records=candidate_reference_records,
+                           candidate_reference_dossiers=candidate_reference_dossiers,
                            legacy_source_count=legacy_source_count)
 
 

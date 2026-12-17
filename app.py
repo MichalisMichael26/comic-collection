@@ -9,6 +9,7 @@ from cover_quality import inspect_cover
 from catalog_feedback import install_catalog_feedback
 from brand_assets import install_brand
 from daily_discovery import daily_discovery
+from edition_dossiers import dossier
 
 
 # ============================================================
@@ -818,6 +819,15 @@ def museum(slug=None, immersive=None):
         worlds.append(dict(c, **MUSEUM_META[c["slug"]], total=len(items), covers=sum(bool(x["image"]) for x in items), samples=[x for x in items if x["image"]][:3]))
     legends=json.loads((Path(__file__).parent/"legendary_issues.json").read_text(encoding="utf-8"))
     return render_template("museum.html", worlds=worlds, comics=comics, selected=slug, total=len(comics), available=sum(bool(c["image"]) for c in comics), legends=legends, immersive=immersive)
+
+@app.get("/api/edition-dossier/<series>/<number>")
+def edition_dossier_api(series,number):
+    if len(series)>80 or len(number)>40:
+        abort(404)
+    row=next((c for c in museum_catalog() if c["series"]==series and str(c["number"])==number),None)
+    if row is None:
+        abort(404)
+    return jsonify(dossier(row))
 
 @app.get("/api/museum")
 def museum_api():

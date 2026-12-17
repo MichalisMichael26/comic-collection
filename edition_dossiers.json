@@ -1,0 +1,83 @@
+{
+  "marvel/7": {
+    "summary_en": "An older Logan crosses a dystopian America in a story about the consequences of a ruined superhero world.",
+    "summary_el": "Ένας μεγαλύτερος σε ηλικία Λόγκαν διασχίζει μια δυστοπική Αμερική, σε μια ιστορία για τις συνέπειες της κατάρρευσης του κόσμου των υπερηρώων.",
+    "editions": [
+      {
+        "isbn": "9780785131724",
+        "title": "Wolverine: Old Man Logan",
+        "publisher": "Marvel",
+        "date": "2010-09-07",
+        "pages": 224,
+        "format": "Paperback",
+        "writer": "Mark Millar",
+        "artist": "Steve McNiven",
+        "contents": "Wolverine (2003) #66–72; Wolverine: Old Man Logan Giant-Size",
+        "source": "https://prhcomics.com/book/?isbn=9780785131724",
+        "source_name": "Penguin Random House Comics Retail"
+      },
+      {
+        "isbn": "9781302970147",
+        "title": "Wolverine: Old Man Logan Omnibus Vol. 1 — Andrea Sorrentino cover",
+        "publisher": "Marvel",
+        "date": "",
+        "pages": 936,
+        "format": "Hardcover",
+        "writer": "Mark Millar, Brian Michael Bendis, Jeff Lemire",
+        "artist": "Steve McNiven, Andrea Sorrentino, Filipe Andrade, Eric Nguyen",
+        "contents": "Wolverine (2003) #66–72; Old Man Logan Giant-Size (2009) #1; Old Man Logan (2015) #1–5; Old Man Logan (2016) #1–24",
+        "source": "https://prhcomics.com/book/?isbn=9781302970147",
+        "source_name": "Penguin Random House Comics Retail",
+        "cover_artist": "Andrea Sorrentino",
+        "date_note": "Distributor listing; release date not recorded here."
+      },
+      {
+        "isbn": "9781302970154",
+        "title": "Wolverine: Old Man Logan Omnibus Vol. 1 — Rahzzah cover (DM only)",
+        "publisher": "Marvel",
+        "date": "2026-12-15",
+        "pages": 936,
+        "format": "Hardcover",
+        "writer": "Mark Millar, Brian Michael Bendis, Jeff Lemire",
+        "artist": "Steve McNiven, Andrea Sorrentino, Filipe Andrade, Eric Nguyen",
+        "contents": "Wolverine (2003) #66–72; Old Man Logan Giant-Size (2009) #1; Old Man Logan (2015) #1–5; Old Man Logan (2016) #1–24",
+        "source": "https://prhcomics.com/book/?isbn=9781302970154",
+        "source_name": "Penguin Random House Comics Retail",
+        "cover_artist": "Rahzzah",
+        "distribution": "Direct market"
+      }
+    ]
+  },
+  "dc-comics/12": {
+    "summary_en": "Adam Strange's reputation as a war hero comes under scrutiny in a science-fiction mystery.",
+    "summary_el": "Η φήμη του Άνταμ Στρέιντζ ως ήρωα πολέμου τίθεται υπό αμφισβήτηση σε ένα μυστήριο επιστημονικής φαντασίας.",
+    "editions": [
+      {
+        "isbn": "9781779512031",
+        "title": "Strange Adventures",
+        "publisher": "DC Comics",
+        "date": "2021-12-14",
+        "pages": 376,
+        "format": "Hardcover",
+        "writer": "Tom King",
+        "artist": "Mitch Gerads, Evan Shaner",
+        "contents": "Strange Adventures #1–12",
+        "source": "https://prhcomics.com/book/?isbn=9781779512031",
+        "source_name": "Penguin Random House Comics Retail"
+      },
+      {
+        "isbn": "9781779523082",
+        "title": "Strange Adventures: The Deluxe Edition",
+        "publisher": "DC Comics",
+        "date": "2024-01-02",
+        "pages": 448,
+        "format": "Hardcover",
+        "writer": "Tom King",
+        "artist": "Mitch Gerads, Evan Shaner",
+        "contents": "Strange Adventures #1–12",
+        "source": "https://prhcomics.com/book/?isbn=9781779523082",
+        "source_name": "Penguin Random House Comics Retail"
+      }
+    ]
+  }
+}

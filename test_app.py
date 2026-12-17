@@ -54,6 +54,19 @@ class ComicTests(unittest.TestCase):
         r=self.client.get("/")
         self.assertIn(b"COMIC OF THE DAY",r.data)
         self.assertIn(b'id="ce-history-title"',r.data)
+    def test_edition_dossiers(self):
+        from edition_dossiers import valid_isbn13
+        self.assertTrue(valid_isbn13("9780785131724"))
+        self.assertFalse(valid_isbn13("9780785131725"))
+        a=self.client.get("/api/edition-dossier/marvel/7").get_json()
+        self.assertEqual(len(a["editions"]),3)
+        self.assertFalse(a["exact_copy_confirmed"])
+        self.assertEqual(a["editions"][0]["pages"],224)
+        b=self.client.get("/api/edition-dossier/dc-comics/12").get_json()
+        self.assertEqual(len(b["editions"]),2)
+        self.assertEqual(b["editions"][1]["pages"],448)
+        self.assertEqual(self.client.get("/api/edition-dossier/missing/999").status_code,404)
+        self.assertIn(b"comic-dossier.js",self.client.get("/").data)
     def test_brand_assets(self):
         from PIL import Image
         from io import BytesIO

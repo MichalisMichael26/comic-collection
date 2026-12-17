@@ -41,3 +41,6 @@ The homepage and every destination must use the same persistent global header, l
 
 ## Collector-first daily experience
 The homepage should give real reasons to return: daily comic, documented history, genuine recent additions, useful search and focused discovery, with no unsolicited motion. Do not equate catalogue additions with new publications, or imply rarity without evidence. Use the same design and navigation throughout. Prioritize edition-level accuracy, collection coverage, clear provenance and collector utility over cosmetic quantity.
+
+## Edition dossiers
+Every catalogue entry should have a consistent evidence-led collector dossier: original issue identity, edition/ISBN, publisher, country/language, date, creator roles, format/pages, collected issue range, printings and variants, cover source, personal copy and comparable sales. Never substitute internal catalogue numbering for original issue numbering. Keep unconfirmed candidates separate; no inferred rarity or fabricated values.

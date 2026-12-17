@@ -37,6 +37,12 @@ class ComicTests(unittest.TestCase):
         self.client.get("/?lang=en")
         english = self.client.get("/research")
         self.assertIn(b"does not prove an exact-edition match", english.data)
+        public_home = self.client.get("/")
+        self.assertIn(b"With image (including representative images)", public_home.data)
+        self.assertIn(b"Recorded image source (not exact-edition verification)", public_home.data)
+        self.client.get("/?lang=el")
+        greek_home = self.client.get("/")
+        self.assertIn("Πηγή εικόνας καταγεγραμμένη".encode(), greek_home.data)
 
     def test_shared_navigation(self):
         import re

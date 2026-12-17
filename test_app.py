@@ -246,6 +246,29 @@ class ComicTests(unittest.TestCase):
         self.assertGreater(quality["totals"]["recorded_cover_source"],21)
         self.assertEqual(quality["totals"]["with_cover"],365)
 
+    def test_hachette_marvel_reference_candidates_are_not_exact_copy_claims(self):
+        from edition_dossiers import read_json
+        candidates=read_json("catalog_edition_candidates.json")["candidates"]
+        expected=[2,3,4,5,6,7,9,10,11,13,14,15,19,20,22,24,25,26,27,32,35,37,42,43,44,45,46,47,51,52,53,54,55,56,58,60,62,63,64,65,66,67,69,71,72,73,75,76,78,79,83,84,86,87,88,91,92,93,96,100,101,102,103,104,106,107,108,109,110,111,112,113,116,117,118,119,120]
+        self.assertEqual(len(expected),77)
+        for number in expected:
+            key=f"marvel-graphic-novel/{number}"
+            with self.subTest(key=key):
+                row=self.client.get(f"/api/edition-dossier/marvel-graphic-novel/{number}").get_json()
+                self.assertEqual(len(row["candidates"]),1)
+                candidate=row["candidates"][0]
+                self.assertIn(f"Τόμος {number}",candidate["title"])
+                self.assertEqual(candidate["publisher"],"Hachette Fascicoli / Anubis")
+                self.assertTrue(candidate["source"].startswith("https://www.greekcomics.gr/"))
+                self.assertFalse(row["exact_copy_confirmed"])
+        for key in ("lucky-luke/1","lucky-luke/6","iznogoud/1","iznogoud/8","iznogoud/30","rantanplan/17"):
+            series,number=key.split("/")
+            row=self.client.get(f"/api/edition-dossier/{series}/{number}").get_json()
+            self.assertTrue(row["candidates"])
+            for candidate in row["candidates"]:
+                if candidate.get("isbn"):
+                    self.assertEqual(len(candidate["isbn"]),13)
+
     def test_cover_review_queue_exposes_edition_evidence(self):
         page=self.client.get("/cover-quality")
         self.assertEqual(page.status_code,200)

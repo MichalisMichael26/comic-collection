@@ -2,16 +2,40 @@
 
 Latest verified GitHub Actions artifact: run 50054513193, `catalog-integrity`.
 
-## Current technical snapshot
+## Current technical snapshot — post-source refresh 2026-12-17
 
-- **365** local catalogue entries.
-- **231** entries have an available image whose exact edition still needs visual verification.
-- **132** entries have a recorded source URL associated with the selected image file; this is source traceability, not proof that the image is the exact edition.
-- **2** series-level records use clearly labelled representative covers. They are not represented as the exact cover of each individual volume.
-- **0** entries have no available image file or representative image.
-- **0** byte-identical shared-image candidates were detected.
-- **55** bibliographic edition records across **28** catalogue records, with ISBN-13 checksum tests and linked source records.
-- The audit reports **595 review flags**, not 595 unique records: 231 visual edition checks, 181 missing/mismatched source-path flags in the verified-cover area, 181 corresponding source-record flags, and 2 representative-cover reviews.
+Latest integrity artifact: GitHub Actions run 50063406735.
+
+- **365** catalogue entries.
+- **269** entries have a recorded source associated with the currently selected cover file.
+- **93** entries have an image but still lack a matching source record and need manual edition/visual verification.
+- **3** series-level records are explicitly labelled as representative volumes/covers.
+- **159** source records are retained in `repair_sources.json`.
+- **55** bibliographic edition records across **28** catalogue dossiers, with ISBN-13 checksum validation.
+- **0** perceptual duplicate candidates among selected display images.
+- **0** repeated image URLs among selected display images.
+- **70** legacy manifest source-path mismatches remain; these are not treated as active cover sources.
+- **87** missing/mismatched source-path flags remain within selected verified-folder images.
+- Two series-level Arkas representative images (Rosa and Inquisitor) remain unavailable.
+
+### Current coverage by series
+
+| Series | Source-linked | Needs source/visual review | Representative |
+|---|---:|---:|---:|
+| Arkas | 19 | 5 | 3 |
+| Asterix | 40 | 1 | 0 |
+| DC Comics | 16 | 0 | 0 |
+| Idefix | 2 | 0 | 0 |
+| Iznogoud | 27 | 3 | 0 |
+| Lucky Luke | 88 | 2 | 0 |
+| Marvel | 14 | 0 | 0 |
+| Marvel Graphic Novel | 43 | 77 | 0 |
+| Rantanplan | 16 | 1 | 0 |
+| Sherlock Holmes | 4 | 0 | 0 |
+| Zelda | 0 | 4 | 0 |
+
+The status "source-linked" means a URL is associated with the selected image path. It does **not** by itself prove an ISBN/printing match or copyright permission. A perceptual duplicate scan is a technical aid, not a full human visual audit.
+
 
 ## Recent work completed
 
@@ -72,3 +96,8 @@ The audit now separates active selected-image sources from legacy manifest URLs 
 ## Post-repair audit snapshot — 2026-12-17
 
 Latest selected-cover audit (run 50061038910) reports 365 catalogue entries: 186 with a recorded selected-image source, 176 with an image but without a matching source record, and 3 representative-volume records. It found **zero** perceptual duplicate candidates and **zero** repeated image URLs among currently selected files. It separately identified 86 legacy manifest source URLs whose recorded paths no longer match the selected cover file; these are now surfaced in the Cover Quality Center as explicitly unverified legacy candidates, separate from active source links. 176 selected covers still need manual edition/visual matching; source traceability alone does not certify the ISBN or printing.
+
+
+## Exact-source matching wave 2 — 2026-12-17
+
+The safe repair workflow successfully source-matched 84 additional selected-cover records: 40 Asterix, 26 Iznogoud, 16 Rantanplan, one Idefix, and the Thanasakis representative volume. The current source registry has 159 records. Seven entries remain unresolved in this wave: Asterix 17; Iznogoud 1, 8 and 30; Rantanplan 17; and the two unavailable Arkas series representative images (Rosa and Inquisitor). The selected-image audit after this wave reports zero perceptual duplicate candidates and zero reused active image URLs.

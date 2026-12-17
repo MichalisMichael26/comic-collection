@@ -74,7 +74,7 @@ def has_recorded_source(series,n,path):
             # PRH pages may contain thumbnails of related editions. Compare ISBN explicitly.
             if source.hostname=="prhcomics.com":
                 isbn=parse_qs(source.query).get("isbn",[""])[0]
-                if not re.fullmatch(r"\\d{13}",isbn) or image.hostname!="images.penguinrandomhouse.com" or image.path!="/cover/"+isbn:
+                if not re.fullmatch(r"\d{13}",isbn) or image.hostname!="images.penguinrandomhouse.com" or image.path!="/cover/"+isbn:
                     return False
             return True
     manifest=inventory()[0]
@@ -86,7 +86,7 @@ def has_recorded_source(series,n,path):
             return False
         if source.hostname=="prhcomics.com":
             isbn=parse_qs(source.query).get("isbn",[""])[0]
-            if not re.fullmatch(r"\\d{13}",isbn):
+            if not re.fullmatch(r"\d{13}",isbn):
                 return False
         return True
     return False

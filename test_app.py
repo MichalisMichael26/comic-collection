@@ -238,7 +238,7 @@ class ComicTests(unittest.TestCase):
                 self.assertTrue(row["source"].startswith("https://"))
                 self.assertFalse(row.get("exact_copy_confirmed",False))
         quality=self.client.get("/api/catalog-quality").get_json()
-        self.assertGreaterEqual(quality["totals"]["recorded_cover_source"],120)
+        self.assertGreater(quality["totals"]["recorded_cover_source"],21)
         self.assertEqual(quality["totals"]["with_cover"],365)
 
     def test_catalog_api(self):

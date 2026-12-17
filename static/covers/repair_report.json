@@ -1,12 +1,55 @@
 {
-  "saved": [],
-  "unresolved": [
+  "saved": [
     {
       "series": "arkas",
-      "number": 7,
+      "number": "7",
       "title": "Show Business",
-      "reason": "No exact edition source verified"
+      "source": "https://www.polytroponbooks.com/arkas",
+      "image_url": "https://static.wixstatic.com/media/cb7b53_87dc568cbc9f48d59dc3ea1e47da0f2a~mv2.jpg",
+      "path": "arkas/verified/7.jpg"
     },
+    {
+      "series": "arkas",
+      "number": "14",
+      "title": "Χίλιες Κυριακές",
+      "source": "https://metabook.gr/books/xilies-kiriakes-arkas-34530",
+      "image_url": "https://production-metabook-covers-6.ams3.digitaloceanspaces.com/files/d8/fd/a995e04a-db79-44aa-9e67-ed2256d1a3aa.jpg",
+      "path": "arkas/verified/14.jpg"
+    },
+    {
+      "series": "arkas",
+      "number": "16",
+      "title": "Το Μικρό και το Μεγάλο",
+      "source": "https://metabook.gr/books/to-mikro-kai-to-meghalo-arkas-261359",
+      "image_url": "https://production-metabook-covers-3.ams3.digitaloceanspaces.com/files/a1/ce/f029a995-cce7-46bf-96e3-60aac5852416.jpg",
+      "path": "arkas/verified/16.jpg"
+    },
+    {
+      "series": "arkas",
+      "number": "22",
+      "title": "Ζώα Πολιτικά",
+      "source": "https://www.polytroponbooks.com/arkas",
+      "image_url": "https://static.wixstatic.com/media/cb7b53_ba8eed1260314de3834e3f3563e54118~mv2.jpg",
+      "path": "arkas/verified/22.jpg"
+    },
+    {
+      "series": "iznogoud",
+      "number": "2",
+      "title": "Οι συνωμοσίες του μεγάλου Βεζίρη Ιζνογκούντ",
+      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-02/",
+      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-02.jpg",
+      "path": "iznogoud/verified/2.jpg"
+    },
+    {
+      "series": "dc-comics",
+      "number": "5",
+      "title": "Batman: Αποστολή Αυτοκτονίας",
+      "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman%3A-apostolh-aytoktonias",
+      "image_url": "https://comicstrip.gr/image//catalog/product/batman:-apostolh-aytoktonias.png",
+      "path": "dc-comics/verified/5.jpg"
+    }
+  ],
+  "unresolved": [
     {
       "series": "arkas",
       "number": 13,
@@ -15,26 +58,8 @@
     },
     {
       "series": "arkas",
-      "number": 14,
-      "title": "Χίλιες Κυριακές",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
       "number": 15,
       "title": "Μετά την Καταστροφή",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
-      "number": 16,
-      "title": "Το Μικρό και το Μεγάλο",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
-      "number": 22,
-      "title": "Ζώα Πολιτικά",
       "reason": "No exact edition source verified"
     },
     {
@@ -54,18 +79,6 @@
       "number": 26,
       "title": "Θανασάκης",
       "reason": "No exact edition source verified"
-    },
-    {
-      "series": "iznogoud",
-      "number": 2,
-      "title": "Οι συνωμοσίες του μεγάλου Βεζίρη Ιζνογκούντ",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "dc-comics",
-      "number": 5,
-      "title": "Batman: Αποστολή Αυτοκτονίας",
-      "reason": "403 Client Error: Forbidden for url: https://www.stefosartncomics.gr/product/batman-apostoli-autoktonias/"
     }
   ]
 }

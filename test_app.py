@@ -103,6 +103,19 @@ class ComicTests(unittest.TestCase):
                 self.assertTrue(edition["source"].startswith("https://www.patakis.gr/books/"))
                 self.assertNotIn("owned",edition)
         self.assertEqual(self.client.post("/api/museum",json={}).status_code,405)
+    def test_edition_archive(self):
+        from unittest.mock import patch
+        from world_archive import edition_transform
+        row=edition_transform({"key":"/books/OL123M","title":"Collected edition","isbn_13":["9781779512031"],"covers":[-1,12],"publishers":["DC Comics"],"languages":[{"key":"/languages/eng"}],"publish_date":"2021"})
+        self.assertEqual(row["isbn"],["9781779512031"])
+        self.assertEqual(row["languages"],["eng"])
+        self.assertEqual(row["source"],"https://openlibrary.org/books/OL123M")
+        self.assertIn("/12-M.jpg",row["image"])
+        self.assertIsNone(edition_transform({"key":"/works/OL123W"}))
+        self.assertEqual(self.client.get("/api/world-archive/editions/invalid").status_code,400)
+        self.assertEqual(self.client.get("/api/world-archive/editions/OL123W?page=0").status_code,400)
+        with patch("world_archive.query_editions",return_value={"total":1,"results":[row],"page":1,"limit":24}):
+            self.assertEqual(self.client.get("/api/world-archive/editions/OL123W").get_json()["results"][0]["id"],"/books/OL123M")
     def test_world_archive(self):
         from unittest.mock import patch
         from world_archive import transform

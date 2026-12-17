@@ -80,8 +80,8 @@ def run():
                 assert page.locator(".cw-registry-card").count()>=40
                 page.locator("#cw-registry-missing").click()
                 assert page.locator("#home-missing-only").get_attribute("aria-pressed")=="true"
-                page.locator("#home-results .cw-cover-placeholder").first.wait_for(state="visible")
-                assert page.locator("#home-results .cw-cover-placeholder").count()>0
+                assert page.locator("#home-results .cw-cover-placeholder").count()==0
+                assert page.locator("#home-empty").is_visible()
                 page.locator('.cv-main-nav a[href="/research"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
                 if not page.locator("#cv-research").evaluate("(d)=>d.open"):

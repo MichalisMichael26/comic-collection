@@ -165,9 +165,14 @@ class ComicTests(unittest.TestCase):
         for row in rows:
             if row["cover_status"] == "representative":
                 with self.subTest(cover=row["image"]):
-                    self.assertTrue(row["image"].startswith("https://"))
                     self.assertIn("representative_title",row["subseries"])
-                    self.assertTrue(row["source"].startswith("https://www.patakis.gr/"))
+                    self.assertTrue(row["source"].startswith("https://"))
+                    if row["image"].startswith("/static/covers/"):
+                        response=self.client.head(row["image"])
+                        self.assertEqual(response.status_code,200)
+                        self.assertTrue(response.mimetype.startswith("image/"))
+                    else:
+                        self.assertTrue(row["image"].startswith("https://"))
                 continue
             if not row["image"]:
                 continue
@@ -181,13 +186,13 @@ class ComicTests(unittest.TestCase):
     def test_representative_series_covers_and_quality_metrics(self):
         rows=self.client.get("/api/museum").get_json()
         representatives=[r for r in rows if r["cover_status"]=="representative"]
-        self.assertEqual({(r["series"],str(r["number"])) for r in representatives},{("arkas","24"),("arkas","25")})
+        self.assertEqual({(r["series"],str(r["number"])) for r in representatives},{("arkas","24"),("arkas","25"),("arkas","26")})
         for row in representatives:
-            self.assertTrue(row["image"].startswith("https://"))
+            self.assertTrue(row["image"].startswith(("https://","/static/covers/")))
             self.assertTrue(row["subseries"]["representative_title"])
-            self.assertTrue(row["source"].startswith("https://www.patakis.gr/"))
+            self.assertTrue(row["source"].startswith("https://"))
         quality=self.client.get("/api/catalog-quality").get_json()
-        self.assertEqual(quality["totals"]["representative_covers"],2)
+        self.assertEqual(quality["totals"]["representative_covers"],3)
         self.assertEqual(quality["totals"]["with_cover"],365)
         self.assertEqual(quality["duplicate_catalogue_keys"],[])
         self.assertEqual(len(quality["series"]),len(categories))

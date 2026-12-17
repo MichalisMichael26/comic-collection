@@ -253,3 +253,5 @@ html[data-vault-theme] .vault-missing-page .missing-hero{display:grid;grid-templ
 
 /* Collector evidence review queue */
 .quality-hero-summary{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}.quality-hero-summary span{font-size:12px;color:#ece7fb}.quality-hero-summary strong{font-size:20px;color:#fff;margin-right:5px}.quality-evidence{margin-top:12px;border-top:1px solid var(--v-border);padding-top:9px}.quality-evidence summary{cursor:pointer;color:var(--v-cyan);font-size:12px;font-weight:700}.quality-evidence-item{display:grid;gap:4px;padding:9px 0;border-bottom:1px solid var(--v-border);font-size:12px}.quality-evidence-item small,.quality-evidence-note{color:var(--v-muted);font-size:11px;line-height:1.45}.quality-evidence-item a{color:var(--v-cyan);text-decoration:none}.quality-evidence-candidate{opacity:.9}.quality-representative{font-size:11px!important}.quality-hero-summary strong{display:inline}
+
+.quality-legacy-link{color:#d8b36a!important}.quality-legacy-link:hover{text-decoration:underline}

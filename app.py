@@ -737,6 +737,10 @@ def museum_catalog():
         provenance=json.loads((Path(app.static_folder)/"covers"/"repair_sources.json").read_text(encoding="utf-8"))
     except (OSError,ValueError):
         provenance={}
+    try:
+        cover_manifest=json.loads((Path(app.static_folder)/"covers"/"manifest.json").read_text(encoding="utf-8")).get("covers",{})
+    except (OSError,ValueError,AttributeError):
+        cover_manifest={}
     release_ids={(r["series"],str(r["number"])):r for r in load_releases()}
     result=[]
     for c in get_all_comics():
@@ -747,6 +751,11 @@ def museum_catalog():
         row["isbn"]=release.get("isbn","")
         row["source"]=recorded_source_for_cover(c["series"],c["number"],cover_result["path"]) if row["cover_status"] in ("publisher","representative") else ""
         row["source"]=row["source"] or release.get("source","")
+        selected_path=cover_result["path"].relative_to(Path(app.static_folder)/"covers").as_posix() if cover_result["path"] else ""
+        legacy=cover_manifest.get(c["series"],{}).get(str(c["number"]),{})
+        if selected_path and legacy.get("source") and legacy.get("path")!="/static/covers/"+selected_path:
+            row["legacy_source"]=legacy["source"]
+            row["legacy_path"]=legacy.get("path","")
         row["new"]=bool(release)
         group=subseries.get(c["series"]+"/"+str(c["number"]))
         if group:
@@ -896,8 +905,10 @@ def cover_quality():
         counts[row["status"]] = counts.get(row["status"], 0) + 1
     edition_records=sum(len(row["dossier"]["editions"]) for row in rows)
     edition_records_with_sources=sum(bool(row["dossier"]["editions"]) for row in rows)
+    legacy_source_count=sum(bool(row.get("legacy_source")) for row in rows)
     return render_template("cover_quality.html", rows=rows, counts=counts, categories=categories,
-                           edition_records=edition_records, edition_records_with_sources=edition_records_with_sources)
+                           edition_records=edition_records, edition_records_with_sources=edition_records_with_sources,
+                           legacy_source_count=legacy_source_count)
 
 
 # ============================================================

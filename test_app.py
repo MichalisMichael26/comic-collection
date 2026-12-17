@@ -228,6 +228,19 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(quality["totals"]["documented_edition_records"],55)
         self.assertEqual(quality["totals"]["documented_editions"],28)
 
+    def test_manifest_source_is_exposed_without_claiming_exact_edition(self):
+        rows=self.client.get("/api/museum").get_json()
+        by_id={r["series"]+"/"+str(r["number"]):r for r in rows}
+        for ident in ("arkas/1","asterix/1","marvel/1"):
+            with self.subTest(ident=ident):
+                row=by_id[ident]
+                self.assertEqual(row["cover_status"],"publisher")
+                self.assertTrue(row["source"].startswith("https://"))
+                self.assertFalse(row.get("exact_copy_confirmed",False))
+        quality=self.client.get("/api/catalog-quality").get_json()
+        self.assertGreaterEqual(quality["totals"]["recorded_cover_source"],120)
+        self.assertEqual(quality["totals"]["with_cover"],365)
+
     def test_catalog_api(self):
         r=self.client.get("/api/catalog")
         self.assertEqual(r.status_code,200)

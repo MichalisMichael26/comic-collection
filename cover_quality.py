@@ -65,19 +65,42 @@ def repair_sources():
         return {}
 
 def has_recorded_source(series,n,path):
+    relative=path.relative_to(ROOT).as_posix()
     record=repair_sources().get(series+"/"+n,{})
-    if not isinstance(record,dict):
-        return False
-    source=urlparse(str(record.get("source") or ""))
-    image=urlparse(str(record.get("image_url") or ""))
-    # PRH pages may contain thumbnails of related editions. Compare ISBN explicitly.
-    if source.hostname=="prhcomics.com":
-        isbn=parse_qs(source.query).get("isbn",[""])[0]
-        if not re.fullmatch(r"\d{13}",isbn) or image.hostname!="images.penguinrandomhouse.com" or image.path!="/cover/"+isbn:
+    if isinstance(record,dict) and record.get("path")==relative:
+        source=urlparse(str(record.get("source") or ""))
+        image=urlparse(str(record.get("image_url") or ""))
+        if source.scheme in ("http","https") and source.netloc and not BAD_SOURCE.search(str(record.get("image_url") or "")):
+            # PRH pages may contain thumbnails of related editions. Compare ISBN explicitly.
+            if source.hostname=="prhcomics.com":
+                isbn=parse_qs(source.query).get("isbn",[""])[0]
+                if not re.fullmatch(r"\\d{13}",isbn) or image.hostname!="images.penguinrandomhouse.com" or image.path!="/cover/"+isbn:
+                    return False
+            return True
+    manifest=inventory()[0]
+    entry=manifest.get(series,{}).get(n,{})
+    source_url=str(entry.get("source") or "")
+    source=urlparse(source_url)
+    if entry.get("path")=="/static/covers/"+relative and source.scheme in ("http","https") and source.netloc:
+        if BAD_SOURCE.search(source_url):
             return False
-    return (source.scheme in ("http","https") and bool(source.netloc)
-            and record.get("path")==path.relative_to(ROOT).as_posix()
-            and not BAD_SOURCE.search(str(record.get("image_url") or "")))
+        if source.hostname=="prhcomics.com":
+            isbn=parse_qs(source.query).get("isbn",[""])[0]
+            if not re.fullmatch(r"\\d{13}",isbn):
+                return False
+        return True
+    return False
+
+
+def recorded_source_for_cover(series,n,path):
+    if not path or not has_recorded_source(series,key(n),path):
+        return ""
+    record=repair_sources().get(series+"/"+key(n),{})
+    if isinstance(record,dict) and record.get("path")==path.relative_to(ROOT).as_posix():
+        return str(record.get("source") or "")
+    entry=inventory()[0].get(series,{}).get(key(n),{})
+    return str(entry.get("source") or "")
+
 
 @lru_cache(maxsize=512)
 def representative_cover(series, number):
@@ -110,7 +133,7 @@ def inspect_cover(series, number):
     manifest, files, hashes = inventory()
     n = key(number)
     entry = manifest.get(series, {}).get(n, {})
-    # A repaired publisher image is stored separately so existing files remain untouched.
+    # A source-linked repaired image is stored separately so existing files remain untouched.
     repair = ROOT / series / "verified" / (n.lower() + ".jpg")
     if repair.is_file():
         try:
@@ -122,7 +145,7 @@ def inspect_cover(series, number):
                     record=repair_sources().get(series+"/"+n,{})
                     if record.get("representative_title"):
                         return {"status": "available", "reason": "Αντιπροσωπευτική έκδοση της σειράς: "+record["representative_title"], "path": repair}
-                    return {"status": "publisher", "reason": "Καταγεγραμμένη πηγή — εκκρεμεί οπτική ταυτοποίηση", "path": repair}
+                    return {"status": "publisher", "reason": "Καταγεγραμμένη πηγή εικόνας — εκκρεμεί οπτική ταυτοποίηση", "path": repair}
                 return {"status": "available", "reason": "Υπάρχει αρχείο — δεν έχει καταγραφεί η πηγή της συγκεκριμένης εικόνας", "path": repair}
         except Exception:
             pass
@@ -143,6 +166,8 @@ def inspect_cover(series, number):
     if len(hashes.get((series, digest), set())) > 1:
         return {"status": "duplicate", "reason": "Ίδια εικόνα σε διαφορετικά τεύχη", "path": None}
     conflict = len({files.get(p, ("", False))[0] for p in paths}) > 1
-    return {"status": "review" if conflict else "available",
-            "reason": "Διαφορετικά αρχεία για το ίδιο τεύχος" if conflict else "Υπάρχει αρχείο — εκκρεμεί οπτική ταυτοποίηση",
-            "path": chosen}
+    if conflict:
+        return {"status":"review","reason":"Διαφορετικά αρχεία για το ίδιο τεύχος","path":chosen}
+    if has_recorded_source(series,n,chosen):
+        return {"status":"publisher","reason":"Καταγεγραμμένη πηγή εικόνας — εκκρεμεί οπτική ταυτοποίηση","path":chosen}
+    return {"status":"available","reason":"Υπάρχει αρχείο — εκκρεμεί οπτική ταυτοποίηση","path":chosen}

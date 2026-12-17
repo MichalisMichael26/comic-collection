@@ -5,7 +5,7 @@ from release_catalog import load_releases
 from cloud_sync import install_sync
 from vault_access import install_vault_access
 from world_archive import install_world_archive
-from cover_quality import inspect_cover, representative_cover
+from cover_quality import inspect_cover, representative_cover, recorded_source_for_cover
 from catalog_feedback import install_catalog_feedback
 from brand_assets import install_brand
 from daily_discovery import daily_discovery
@@ -741,11 +741,12 @@ def museum_catalog():
     result=[]
     for c in get_all_comics():
         row={k:c[k] for k in ("series","series_name","number","title","image")}
-        row["cover_status"]=inspect_cover(c["series"],c["number"])["status"]
+        cover_result=inspect_cover(c["series"],c["number"])
+        row["cover_status"]=cover_result["status"]
         release=release_ids.get((c["series"],str(c["number"])),{})
         row["isbn"]=release.get("isbn","")
-        repair=provenance.get(c["series"]+"/"+str(c["number"]),{}) if row["cover_status"]=="publisher" else {}
-        row["source"]=repair.get("source") or release.get("source","")
+        row["source"]=recorded_source_for_cover(c["series"],c["number"],cover_result["path"]) if row["cover_status"]=="publisher" else ""
+        row["source"]=row["source"] or release.get("source","")
         row["new"]=bool(release)
         group=subseries.get(c["series"]+"/"+str(c["number"]))
         if group:

@@ -1,0 +1,182 @@
+{
+  "arkas/24": {
+    "title": "Η Ρόζα του Αρκά",
+    "kind": "series",
+    "publisher": "Εκδόσεις Πατάκη",
+    "note": "Καταγεγραμμένες πέντε συλλογές του εκδότη (25 τίτλοι). Η σειρά δεν αποτελεί ένα μεμονωμένο τεύχος.",
+    "items": [
+      {
+        "number": 1,
+        "title": "Συλλογή 1",
+        "format": "box_set",
+        "source": "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-1/",
+        "contents": [
+          "Τοξικό αρσενικό",
+          "Ψυχραιμία Αποστόλη!",
+          "Σε δύσκολη θέση",
+          "Από μικρό και από τρελό",
+          "Για μια εμφάνιση ζούμε"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Συλλογή 2",
+        "format": "box_set",
+        "source": "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-2/",
+        "contents": [
+          "Αχ, Θίθυ!",
+          "Θτα πατώματα",
+          "Οι μυστικοί",
+          "Ζουζουνιές",
+          "Θκληρή καρδιά"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Συλλογή 3",
+        "format": "box_set",
+        "source": "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-3/",
+        "contents": [
+          "Τιμωρημένος",
+          "Διακοπέθ",
+          "Αβρότητεθ",
+          "Μελαγχολίεθ",
+          "Τα Χριστούγεννα του Θανασάκη"
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Συλλογή 4",
+        "format": "box_set",
+        "source": "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-4/",
+        "contents": [
+          "Ανακατέματα",
+          "Ενοχές",
+          "Έλα να πάμε θτο νηθί",
+          "Οι θυμμαθητέθ",
+          "Η παρεκθήγηθη"
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Συλλογή 5",
+        "format": "box_set",
+        "source": "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-5/",
+        "contents": [
+          "Πατάτες και ποιήματα",
+          "Χτυποκάρδια στα προνήπια",
+          "Η ζωή είναι άδικη",
+          "Ασθενής με το στανιό",
+          "Φλογερή ξανθιά"
+        ]
+      }
+    ]
+  },
+  "arkas/25": {
+    "title": "Ο Ιεροεξεταστής του Αρκά",
+    "kind": "series",
+    "publisher": "Εκδόσεις Πατάκη",
+    "note": "Καταγεγραμμένοι τόμοι 1–11 βάσει του επίσημου καταλόγου.",
+    "items": [
+      {
+        "number": 1,
+        "title": "Μη εισενέγκης ημάς",
+        "isbn": "9786180707960",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180707960-o-ieroexetastis-tou-arka-1-mi-eisenegkis-imas/"
+      },
+      {
+        "number": 2,
+        "title": "Δύσκολοι καιροί για μάγισσες",
+        "isbn": "9786180708363",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180708363-o-ieroexetastis-tou-arka-2-dyskoloi-kairoi-gia-magisses/"
+      },
+      {
+        "number": 3,
+        "title": "Σε ειδική αποστολή",
+        "isbn": "9786180709346",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180709346-o-ieroexetastis-tou-arka-3-se-eidiki-apostoli/"
+      },
+      {
+        "number": 4,
+        "title": "Το μοναστήρι της αμαρτίας",
+        "isbn": "9786180710236",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180710236-o-ieroexetastis-tou-arka-4-to-monastiri-tis-amartias/"
+      },
+      {
+        "number": 5,
+        "title": "Ο Μαύρος Θάνατος",
+        "isbn": "9786180711363",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180711363-o-ieroexetastis-tou-arka-5-o-mavros-thanatos/"
+      },
+      {
+        "number": 6,
+        "title": "Ο σκοτεινός καρδινάλιος",
+        "isbn": "9786180712414",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180712414-o-ieroexetastis-tou-arka-6-o-skoteinos-kardinalios/"
+      },
+      {
+        "number": 7,
+        "title": "Η συντέλεια",
+        "isbn": "9786180714340",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180714340-o-ieroexetastis-tou-arka-7-i-synteleia/"
+      },
+      {
+        "number": 8,
+        "title": "Ο κώδικας της Εύας",
+        "isbn": "9786180715699",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180715699-o-ieroexetastis-tou-arka-8-o-kodikas-tis-evas/"
+      },
+      {
+        "number": 9,
+        "title": "Ο δαίμων του Σωκράτη",
+        "isbn": "9786180718133",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180718133-o-ieroexetastis-tou-arka-9-o-daimon-tou-sokrati/"
+      },
+      {
+        "number": 10,
+        "title": "Ο ρόδακας της Παναγίας",
+        "isbn": "9786180719420",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180719420-o-ieroexetastis-tou-arka-10-o-rodakas-tis-panagias/"
+      },
+      {
+        "number": 11,
+        "title": "Στην υπηρεσία του στέμματος",
+        "isbn": "9786180720754",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180720754-o-ieroexetastis-tou-arka-11-stin-ypiresia-tou-stemmatos/"
+      }
+    ]
+  },
+  "arkas/26": {
+    "title": "Θανασάκης του Αρκά",
+    "kind": "series",
+    "publisher": "Εκδόσεις Πατάκη",
+    "note": "Δύο επιβεβαιωμένοι τίτλοι της αυτοτελούς σειράς του εκδότη.",
+    "items": [
+      {
+        "number": 1,
+        "title": "Ο φίλος στην ανάγκη φαίνεται",
+        "isbn": "9786180713039",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180713039-thanasakis-tou-arka-1-o-filos-stin-anagki-fainetai/"
+      },
+      {
+        "number": 2,
+        "title": "Μικροί στο μάτι",
+        "isbn": "9786180716115",
+        "format": "volume",
+        "source": "https://www.patakis.gr/books/9786180716115-thanasakis-tou-arka-2-mikroi-sto-mati/"
+      }
+    ]
+  }
+}

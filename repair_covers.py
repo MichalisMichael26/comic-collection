@@ -306,12 +306,12 @@ ADDITIONAL_PAGES = {
     ("marvel",7): ["https://prhcomics.com/book/?isbn=9780785131724","https://www.penguinrandomhouse.com/books/692801/wolverine-old-man-logan-by-mark-millar/9780785131724/"],
     ("dc-comics",12): ["https://prhcomics.com/book/?isbn=9781779512031","https://www.dc.com/graphic-novels/strange-adventures"],
     ("arkas",7): ["https://www.public.gr/product/comics/greek-comics/arkas/soou-mpiznes-epitomo-mikro-sxima/1025599"],
-    ("idefix",2): ["https://mamouthcomix-eshop.gr/en/product/ο-ιντεφίξ-και-οι-ανυπότακτοι-02-ο-ιντεφί/","https://www.public.gr/product/comics/greek-comics/european-classics/o-intefiks-kai-oi-anupotaktoi-02-o-intefiks-kai-o-drouidis/2033099"],
+    ("idefix",2): ["https://comicstrip.gr/el-gr/comics/katallhla-gia-paidia/o-intefi3-kai-oi-anypotaktoi-2%3A-o-intefi3-kai-o-droyidhs","https://zaxos.gr/item/o-intefix-kai-oi-anypotaktoi-02-o-intefix-kai-o-droyidis--9789603215967","https://mamouthcomix-eshop.gr/en/product/ο-ιντεφίξ-και-οι-ανυπότακτοι-02-ο-ιντεφί/","https://www.public.gr/product/comics/greek-comics/european-classics/o-intefiks-kai-oi-anupotaktoi-02-o-intefiks-kai-o-drouidis/2033099"],
     ("dc-comics",11): ["https://comicstrip.gr/el-gr/comics/yperhrwika/wonder-woman%3A-iketeia"],
     ("arkas",13): ["https://www.politeianet.gr/el/products/9789603295136-arkas-grammata-o-padelhs-kai-to-liodari","https://www.malliaris.gr/Ο-ΠΑΝΤΕΛΗΣ-ΚΑΙ-ΤΟ-ΛΙΟΝΤΑΡΙ-978-960-329-513-6"],
     ("marvel",12): ["https://biblionet.gr/the-amazing-spider-man:-red-goblin-501465","https://comicstrip.gr/el-gr/comics/yperhrwika/amazing-spider-man%3A-red-goblin","https://www.efantasy.gr/el/προϊόντα/comics/182520-εικονογραφημένος-τόμος-the-amazing-spider-man-red-goblin-ελληνική-έκδοση"],
     ("arkas",14): ["https://lemoni.gr/bookshop/157427_χίλιες-κυριακές.htm","https://readers.gr/book/emdpm-chilies-kyriakes"],
-    ("arkas",15): ["https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],
+    ("arkas",15): ["https://www.politeianet.gr/el/products/9789602362501-arkas-libanhs-meta-thn-katastrofh","https://bookpoint.gr/book/1037021","https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],
     ("arkas",22): ["https://www.politeianet.gr/el/products/9789603295709-arkas-grammata-zoa-politika","https://www.malliaris.gr/ΖΩΑ-ΠΟΛΙΤΙΚΑ-978-960-329-570-9"],
     ("dc-comics",5): ["https://shopflix.gr/p/SF-00519112/batman-apostoli-aytoktonias"],
 
@@ -322,7 +322,15 @@ ADDITIONAL_PAGES = {
     ("marvel",3): ["https://biblionet.gr/thor:-η-εποχη-του-κεραυνου-324275"],
 }
 
+# Explicitly selected bibliographic editions, not related-product thumbnails.
+PRH_EDITION_ISBNS = {("marvel",7):"9780785131724",("dc-comics",12):"9781779512031"}
+
 def exact_candidates(comic):
+    isbn=PRH_EDITION_ISBNS.get((comic["series"],comic["number"]))
+    if isbn:
+        yield ("https://images.penguinrandomhouse.com/cover/"+isbn+"?width=600",
+               "https://prhcomics.com/book/?isbn="+isbn)
+        return
     for url in ADDITIONAL_PAGES.get((comic["series"],comic["number"]),[])+EXACT_PAGES.get((comic["series"],comic["number"]),[]):
         try:
             candidate=exact_catalog_page(comic,url)
@@ -359,9 +367,14 @@ def main():
         info = inspect_cover(s,n)
         status = info["status"]
         # Preserve repaired files lacking provenance for manual review; do not overwrite them automatically.
-        if status == "available" and info["path"] and info["path"].parent.name == "verified":
+        if status == "available" and info["path"] and info["path"].parent.name == "verified" and (s,n) not in PRH_EDITION_ISBNS:
             continue
-        if status == "publisher" or (status == "available" and s != "marvel-graphic-novel"):
+        if (s,n) in PRH_EDITION_ISBNS:
+            isbn=PRH_EDITION_ISBNS[(s,n)]
+            record=sources.get(s+"/"+key(n),{})
+            if status=="publisher" and "/cover/"+isbn+"?" in record.get("image_url",""):
+                continue
+        elif status == "publisher" or (status == "available" and s != "marvel-graphic-novel"):
             continue
         try:
             # Try independent bibliographic or exact publisher pages before the legacy sources.

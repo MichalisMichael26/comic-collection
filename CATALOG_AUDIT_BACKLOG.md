@@ -41,3 +41,8 @@ Added publisher-linked edition records for the Arkas catalogue entries `arkas/2`
 ## International publisher edition records — 2026-12-17
 
 Added 18 additional related-edition records to Marvel and DC collector dossiers using Penguin Random House Comics Retail bibliographic listings: Marvel Zombies, Civil War, Infinity Gauntlet, World War Hulk, Secret Wars; Batman: The Killing Joke (in a broader anthology), Superman: Red Son, The Dark Knight Returns, Superman: Earth One, Wonder Woman by Greg Rucka (includes The Hiketeia), and Batman: Three Jokers. These records are distinct formats/printings and are not asserted to identify the exact physical copy owned. ISBN-13 checksum tests cover all entries. Total dossier entries are expected to be 51 across 24 catalogue records; exact-copy matching remains open.
+
+
+## Zelda Legendary Edition records — 2026-12-17
+
+Added four VIZ Media publisher-backed edition records for the four local Zelda Legendary Edition volumes, with ISBN-13, release date, page count, format, language, creators and official product links. The entries describe related bibliographic editions and do not claim to verify the exact physical copy or displayed image.

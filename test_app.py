@@ -211,6 +211,23 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(quality["totals"]["documented_edition_records"],51)
         self.assertEqual(quality["totals"]["documented_editions"],24)
 
+    def test_zelda_publisher_edition_dossiers(self):
+        for number in range(1,5):
+            with self.subTest(number=number):
+                data=self.client.get(f"/api/edition-dossier/zelda/{number}").get_json()
+                self.assertEqual(len(data["editions"]),1)
+                edition=data["editions"][0]
+                self.assertEqual(edition["publisher"],"VIZ Media")
+                self.assertEqual(edition["writer"],"Akira Himekawa")
+                self.assertEqual(edition["artist"],"Akira Himekawa")
+                self.assertTrue(edition["source"].startswith("https://www.viz.com/"))
+                isbn=edition["isbn"]
+                self.assertEqual(sum(int(ch)*(1 if i%2==0 else 3) for i,ch in enumerate(isbn))%10,0)
+                self.assertFalse(data["exact_copy_confirmed"])
+        quality=self.client.get("/api/catalog-quality").get_json()
+        self.assertEqual(quality["totals"]["documented_edition_records"],55)
+        self.assertEqual(quality["totals"]["documented_editions"],28)
+
     def test_catalog_api(self):
         r=self.client.get("/api/catalog")
         self.assertEqual(r.status_code,200)

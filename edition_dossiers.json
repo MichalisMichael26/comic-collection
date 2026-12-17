@@ -771,5 +771,85 @@
         "source_name": "Penguin Random House Comics Retail — επίσημη βιβλιογραφική εγγραφή"
       }
     ]
+  },
+  "zelda/1": {
+    "summary_el": "Η αγγλόφωνη Legendary Edition της Ocarina of Time από τη VIZ Media. Η συγκεκριμένη έκδοση δεν ταυτοποιεί αυτόματα κάθε αντίτυπο της συλλογής.",
+    "summary_en": "The English-language VIZ Media Legendary Edition of Ocarina of Time. This record does not automatically identify every physical copy in the collection.",
+    "editions": [
+      {
+        "title": "The Legend of Zelda: Ocarina of Time — Legendary Edition",
+        "isbn": "9781421589596",
+        "publisher": "VIZ Media",
+        "date": "2016-11-01",
+        "pages": 378,
+        "writer": "Akira Himekawa",
+        "artist": "Akira Himekawa",
+        "format": "Paperback",
+        "language": "English",
+        "contents": "The Legend of Zelda manga collected in Legendary Edition format.",
+        "source": "https://www.viz.com/manga-books/manga/legend-of-zelda/product/4995/paperback",
+        "source_name": "VIZ Media — official manga catalogue"
+      }
+    ]
+  },
+  "zelda/2": {
+    "summary_el": "Η Legendary Edition που συνδυάζει Oracle of Seasons και Oracle of Ages.",
+    "summary_en": "The Legendary Edition combining Oracle of Seasons and Oracle of Ages.",
+    "editions": [
+      {
+        "title": "The Legend of Zelda: Oracle of Seasons / Oracle of Ages — Legendary Edition",
+        "isbn": "9781421589602",
+        "publisher": "VIZ Media",
+        "date": "2017-01-10",
+        "pages": 386,
+        "writer": "Akira Himekawa",
+        "artist": "Akira Himekawa",
+        "format": "Paperback",
+        "language": "English",
+        "contents": "The Legend of Zelda manga collected in Legendary Edition format.",
+        "source": "https://www.viz.com/manga-books/manga/legend-of-zelda/product/5015/paperback",
+        "source_name": "VIZ Media — official manga catalogue"
+      }
+    ]
+  },
+  "zelda/3": {
+    "summary_el": "Η Legendary Edition που συνδυάζει Majora’s Mask και A Link to the Past.",
+    "summary_en": "The Legendary Edition combining Majora’s Mask and A Link to the Past.",
+    "editions": [
+      {
+        "title": "The Legend of Zelda: Majora’s Mask / A Link to the Past — Legendary Edition",
+        "isbn": "9781421589619",
+        "publisher": "VIZ Media",
+        "date": "2017-03-14",
+        "pages": 402,
+        "writer": "Akira Himekawa",
+        "artist": "Akira Himekawa",
+        "format": "Paperback",
+        "language": "English",
+        "contents": "The Legend of Zelda manga collected in Legendary Edition format.",
+        "source": "https://www.viz.com/manga-books/manga/legend-of-zelda-majoras-mask-a-link-to-the-past-legendary-edition/product/5077",
+        "source_name": "VIZ Media — official manga catalogue"
+      }
+    ]
+  },
+  "zelda/4": {
+    "summary_el": "Η Legendary Edition που συνδυάζει The Minish Cap και Phantom Hourglass.",
+    "summary_en": "The Legendary Edition combining The Minish Cap and Phantom Hourglass.",
+    "editions": [
+      {
+        "title": "The Legend of Zelda: The Minish Cap / Phantom Hourglass — Legendary Edition",
+        "isbn": "9781421589626",
+        "publisher": "VIZ Media",
+        "date": "2017-05-09",
+        "pages": 374,
+        "writer": "Akira Himekawa",
+        "artist": "Akira Himekawa",
+        "format": "Paperback",
+        "language": "English",
+        "contents": "The Legend of Zelda manga collected in Legendary Edition format.",
+        "source": "https://www.viz.com/manga-books/manga/legend-of-zelda-the-minish-cap-phantom-hourglass-legendary-edition/product/5139",
+        "source_name": "VIZ Media — official manga catalogue"
+      }
+    ]
   }
 }

@@ -279,7 +279,7 @@ class ComicTests(unittest.TestCase):
                     self.assertEqual(len(candidate["isbn"]),13)
 
     def test_marvel_hachette_references_expose_issue_metadata(self):
-        for number in (2,3,4,5,6,9,10,11,13,14,15,19,20,22,24,25,26,27):
+        for number in (2,3,4,5,6,7,9,10,11,13,14,15,19,20,22,24,25,26,27):
             with self.subTest(number=number):
                 row=self.client.get(f"/api/edition-dossier/marvel-graphic-novel/{number}").get_json()
                 self.assertEqual(len(row["candidates"]),1)

@@ -1738,17 +1738,23 @@
     ],
     "marvel-graphic-novel/7": [
       {
-        "title": "Τόμος 7 — Thor: Αναγέννηση - Thor: Reborn",
+        "title": "Thor: Αναγέννηση — Thor: Reborn",
         "publisher": "Hachette Fascicoli SRL",
         "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
-        "note": "Αντιστοίχιση αριθμού και τίτλου στη δευτερογενή βιβλιογραφική καταγραφή της ελληνικής σειράς 120 τόμων. Δεν παρέχεται ISBN από την πηγή και δεν πιστοποιείται η ακριβής εικόνα ή εκτύπωση.",
+        "note": "Δευτερογενής βιβλιογραφική καταγραφή της συγκεκριμένης ελληνικής συλλογής. Οι τίτλοι, δημιουργοί, έτη και ημερομηνίες κυκλοφορίας αποδίδονται όπως καταγράφονται στη λίστα· δεν ταυτοποιούν από μόνα τους το ακριβές αντίτυπο ή το εικονιζόμενο εξώφυλλο.",
         "language": "Greek",
         "format": "Hardcover",
         "pages": 168,
         "dimensions": "17.6 × 26.5 cm",
         "collection_title": "The Official Marvel Graphic Novel Collection",
         "series_issn": "2612-775X",
-        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας"
+        "source_name": "GreekComics — Ελληνική λίστα κυκλοφορίας",
+        "original_title": "Thor: Reborn",
+        "collected_issues": "Thor (Vol. 3) #1–6",
+        "creators": "J. Michael Straczynski; Olivier Coipel",
+        "original_year": "2007",
+        "release_date": "06/12/2019",
+        "series_issue_number": 7
       }
     ]
   }

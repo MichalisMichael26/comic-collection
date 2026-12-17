@@ -286,8 +286,7 @@ class ComicTests(unittest.TestCase):
                 ref=row["candidates"][0]
                 self.assertEqual(ref["series_issue_number"],number)
                 self.assertTrue(ref["original_title"])
-                self.assertTrue(ref["writer"])
-                self.assertTrue(ref["artist"])
+                self.assertTrue(ref["creators"])
                 self.assertEqual(ref["publisher"],"Hachette Fascicoli SRL")
                 self.assertEqual(ref["language"],"Greek")
                 self.assertEqual(ref["pages"],168)

@@ -26,3 +26,6 @@ The application must feel like entering a cinematic physical museum / theme park
 
 ## Continuous world, not a collection of web pages
 The owner's clarification is that distinct page layouts themselves break immersion. The main URL must open one persistent, full-viewport museum scene. Room transitions, display inspection, research and collector interactions stay inside the same document/scene; use in-world doors and objects, a discreet HUD, and temporary overlays instead of page changes. Keep traditional catalogue and account tools as optional accessible secondary views, preserving all data and old links. A page with decorated navigation cards is not an acceptable substitute for a continuous environment.
+
+## Refined entrance — owner feedback
+The immersive VR-style museum must NOT be the homepage or required navigation. The public home is a calm, cinematic editorial experience with authentic covers, direct search, user-controlled interaction, no automatic camera movements, no portal carousel and no WebGL initialization. The immersive museum remains an optional separate destination at /museum. Keep continuous navigation inside that museum, but offer ordinary accessible research and collection tools directly. This clarification supersedes earlier requirements making the museum the default entrance.

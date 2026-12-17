@@ -37,6 +37,12 @@ def audit():
         candidates = json.loads((ROOT.parent.parent / "catalog_edition_candidates.json").read_text(encoding="utf-8")).get("candidates", {})
     except (OSError, ValueError, AttributeError):
         candidates = {}
+    try:
+        curated = json.loads((ROOT.parent.parent / "edition_dossiers.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError, AttributeError):
+        curated = {}
+    documented_edition_records=sum(len(v.get("editions",[])) for v in curated.values())
+    documented_edition_dossiers=sum(bool(v.get("editions")) for v in curated.values())
 
     provenance_counts = Counter()
     edition_rows = []
@@ -172,7 +178,10 @@ def audit():
             issues.append({"id": records[0]["id"], "related_ids": sorted(unique_ids),
                            "issue": "reused_legacy_manifest_source_url"})
 
-    return {"catalog_entries": len(comics), "cover_status_counts": dict(sorted(counts.items())),
+    return {"catalog_entries": len(comics), "repair_source_records": len(sources),
+            "documented_edition_dossiers": documented_edition_dossiers,
+            "documented_edition_records": documented_edition_records,
+            "cover_status_counts": dict(sorted(counts.items())),
             "series_cover_status_counts": {k: dict(sorted(v.items())) for k, v in sorted(series_counts.items())},
             "provenance_counts": dict(sorted(provenance_counts.items())),
             "edition_review_rows": edition_rows, "shared_image_candidates": sorted(shared),

@@ -26,6 +26,21 @@ def run():
                     page.locator("#vault-search-button").click()
                     assert page.locator("#vault-search").evaluate("(d)=>d.open")
                     page.locator("#vault-search-close").click()
+                page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
+                assert page.locator("body.cv-editorial").count()==1
+                assert page.locator("#tour-stage").count()==0
+                assert page.locator("#cv-lobby-scene").count()==0
+                original=page.locator("#ce-feature-title").inner_text()
+                page.locator("#ce-next").click()
+                assert page.locator("#ce-feature-title").inner_text()!=original
+                page.locator("#ce-feature-open").click()
+                assert page.locator("#ce-exhibit").evaluate("(d)=>d.open")
+                page.locator("#ce-close").click()
+                if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} editorial overflow")
+                page.locator("#ce-query").fill("Asterix")
+                page.locator(".ce-search button").click()
+                page.locator("#cw-catalog").wait_for(state="visible")
+                assert page.locator("#home-filter").input_value()=="Asterix"
                 page.goto("http://127.0.0.1:8765/research",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
                 assert page.locator("#cv-lobby-scene").is_visible()
@@ -138,7 +153,7 @@ def run():
                     page.locator("#cv-research-link").click()
                 assert page.locator("#cw-home-panel").is_visible()
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} home overflow")
-                page.goto("http://127.0.0.1:8765/?classic=1",wait_until="domcontentloaded")
+                page.goto("http://127.0.0.1:8765/museum?immersive=1&classic=1",wait_until="domcontentloaded")
                 page.wait_for_selector(".tour-portal")
                 assert page.locator("body.cv-immersive").count()==1
                 assert page.locator(".cw-nav").count()==0
@@ -169,7 +184,7 @@ def run():
                 assert page.locator("#museum-exhibit-title").inner_text()=="Test Comic"
                 page.locator("#museum-close").click()
                 assert page.evaluate("window.__sameScene===document.querySelector('#tour-stage')")
-                assert page.evaluate("location.pathname")=="/"
+                assert page.evaluate("location.pathname")=="/museum"
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} immersive overflow")
                 page.unroute("**/api/world-archive?*")
                 page.goto("http://127.0.0.1:8765/museum?classic=1",wait_until="domcontentloaded")

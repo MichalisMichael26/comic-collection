@@ -1,4 +1,4 @@
-from flask import Flask, render_template, url_for, jsonify, abort
+from flask import Flask, render_template, url_for, jsonify, abort, request
 from pathlib import Path
 import json
 from release_catalog import load_releases
@@ -751,7 +751,10 @@ def collections_api():
     return jsonify(collection_registry(museum_catalog()))
 
 @app.get("/")
+@app.get("/research")
 def home():
+    if request.path == "/" and request.args.get("research") != "1":
+        return museum(immersive=True)
     comics=museum_catalog()
     with_covers=[c for c in comics if c["image"]]
     # One representative per series, alternating American, Japanese and European comics.
@@ -779,7 +782,9 @@ def legends_api():
 
 @app.get("/museum")
 @app.get("/museum/<slug>")
-def museum(slug=None):
+def museum(slug=None, immersive=None):
+    if immersive is None:
+        immersive = "classic" not in request.args and slug is None
     if slug is not None and slug not in MUSEUM_META:
         abort(404)
     comics=museum_catalog()
@@ -788,7 +793,7 @@ def museum(slug=None):
         items=[x for x in comics if x["series"]==c["slug"]]
         worlds.append(dict(c, **MUSEUM_META[c["slug"]], total=len(items), covers=sum(bool(x["image"]) for x in items), samples=[x for x in items if x["image"]][:3]))
     legends=json.loads((Path(__file__).parent/"legendary_issues.json").read_text(encoding="utf-8"))
-    return render_template("museum.html", worlds=worlds, comics=comics, selected=slug, total=len(comics), available=sum(bool(c["image"]) for c in comics), legends=legends)
+    return render_template("museum.html", worlds=worlds, comics=comics, selected=slug, total=len(comics), available=sum(bool(c["image"]) for c in comics), legends=legends, immersive=immersive)
 
 @app.get("/api/museum")
 def museum_api():

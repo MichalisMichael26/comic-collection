@@ -94,7 +94,14 @@ class ComicTests(unittest.TestCase):
         rows=self.client.get("/api/museum").get_json()
         self.assertTrue(rows)
         allowed={"series","series_name","number","title","image","cover_status","isbn","source","new"}
-        self.assertTrue(all(set(c)==allowed for c in rows))
+        self.assertTrue(all(set(c)==allowed or set(c)==allowed|{"subseries","entry_kind"} for c in rows))
+        groups=[c for c in rows if c.get("entry_kind")=="series"]
+        self.assertEqual({str(c["number"]) for c in groups},{"24","25","26"})
+        self.assertTrue(all(c["series"]=="arkas" and c["subseries"]["items"] for c in groups))
+        for c in groups:
+            for edition in c["subseries"]["items"]:
+                self.assertTrue(edition["source"].startswith("https://www.patakis.gr/books/"))
+                self.assertNotIn("owned",edition)
         self.assertEqual(self.client.post("/api/museum",json={}).status_code,405)
     def test_world_archive(self):
         from unittest.mock import patch

@@ -103,13 +103,16 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(self.client.get("/api/sync/status").status_code,200)
         self.assertIn(b"release-status",self.client.get("/vault").data)
     def test_public_museum_is_read_only(self):
-        for url in ("/museum","/museum/asterix"):
+        for url in ("/museum?classic=1","/museum/asterix"):
             r=self.client.get(url)
             self.assertEqual(r.status_code,200)
             self.assertIn(b"museum-results",r.data)
             self.assertNotIn(b"collection-store.js",r.data)
             self.assertNotIn(b"cloud-sync.js",r.data)
             self.assertNotIn(b'"owned"',r.data)
+        self.assertIn(b"collection-store.js",self.client.get("/museum").data)
+        self.assertNotIn(b"cloud-sync.js",self.client.get("/museum").data)
+        self.assertNotIn(b'"owned"',self.client.get("/museum").data)
         self.assertEqual(self.client.get("/museum/not-a-series").status_code,404)
         rows=self.client.get("/api/museum").get_json()
         self.assertTrue(rows)

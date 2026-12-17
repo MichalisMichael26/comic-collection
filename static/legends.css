@@ -4,3 +4,5 @@
 .legend-plaque.europe{background:radial-gradient(ellipse at 50% 30%,#356b65,#132d36 72%)}.legend-plaque.asia{background:radial-gradient(ellipse at 50% 30%,#873c61,#301b38 72%)}.legend-plaque.greece{background:radial-gradient(ellipse at 50% 30%,#396b9b,#102848 72%)}
 
 .legend-plaque.south-america{background:radial-gradient(ellipse at 50% 30%,#916430,#362518 72%)}
+
+.legend-pagination{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin:26px 0}.legend-pagination button{min-height:44px}

@@ -36,3 +36,8 @@ Baseline: GitHub Actions run 49857794721, artifact catalog-integrity.
 ## Publisher-backed Arkas edition dossier update — 2026-12-17
 
 Added publisher-linked edition records for the Arkas catalogue entries `arkas/2`, `3`, `4`, `9`, `10`, `11`, `20`, `24`, `25`, `26`, and `27`. The Rosa series dossier contains eight individually sourced volumes; the Inquisitor dossier contains volumes 1–10; the Thanasakis dossier contains volumes 1–2. ISBNs were checked for ISBN-13 checksum validity. Publisher sources are linked at the individual record where available; where an individual page URL was not confirmed, the Public author catalogue is retained as a secondary bibliographic listing. These are related edition records, not proof of the exact physical copy or displayed cover. Exact-cover matching and completeness against a full bibliography remain open.
+
+
+## International publisher edition records — 2026-12-17
+
+Added 18 additional related-edition records to Marvel and DC collector dossiers using Penguin Random House Comics Retail bibliographic listings: Marvel Zombies, Civil War, Infinity Gauntlet, World War Hulk, Secret Wars; Batman: The Killing Joke (in a broader anthology), Superman: Red Son, The Dark Knight Returns, Superman: Earth One, Wonder Woman by Greg Rucka (includes The Hiketeia), and Batman: Three Jokers. These records are distinct formats/printings and are not asserted to identify the exact physical copy owned. ISBN-13 checksum tests cover all entries. Total dossier entries are expected to be 51 across 24 catalogue records; exact-copy matching remains open.

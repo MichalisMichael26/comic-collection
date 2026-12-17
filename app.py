@@ -849,11 +849,13 @@ def catalog_quality_api():
     duplicates = []
     for c in comics:
         slug = c["series"]
-        g = groups.setdefault(slug, {"series": slug, "name": c["series_name"], "records": 0, "with_cover": 0, "recorded_cover_source": 0, "documented_editions": 0, "representative_covers": 0, "status": {}})
+        g = groups.setdefault(slug, {"series": slug, "name": c["series_name"], "records": 0, "with_cover": 0, "recorded_cover_source": 0, "documented_editions": 0, "documented_edition_records": 0, "representative_covers": 0, "status": {}})
         g["records"] += 1
         g["with_cover"] += int(bool(c["image"]))
         g["recorded_cover_source"] += int(c["cover_status"] == "publisher")
-        g["documented_editions"] += int(bool(dossier(c)["editions"]))
+        record_dossier = dossier(c)
+        g["documented_editions"] += int(bool(record_dossier["editions"]))
+        g["documented_edition_records"] += len(record_dossier["editions"])
         g["representative_covers"] += int(c["cover_status"] == "representative")
         status = c["cover_status"]
         g["status"][status] = g["status"].get(status, 0) + 1
@@ -861,7 +863,7 @@ def catalog_quality_api():
         if key in seen:
             duplicates.append({"series": slug, "number": str(c["number"])})
         seen.add(key)
-    fields = ("records", "with_cover", "recorded_cover_source", "documented_editions", "representative_covers")
+    fields = ("records", "with_cover", "recorded_cover_source", "documented_editions", "documented_edition_records", "representative_covers")
     return jsonify({"totals": {field: sum(g[field] for g in groups.values()) for field in fields}, "series": list(groups.values()), "duplicate_catalogue_keys": duplicates, "notes": {"exact_cover_match": "Not established by technical audit", "series_completeness": "Not established without a reference bibliography", "edition_count": "Records with at least one documented related edition"}})
 
 

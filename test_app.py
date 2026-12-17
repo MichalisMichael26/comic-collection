@@ -192,6 +192,25 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(quality["duplicate_catalogue_keys"],[])
         self.assertEqual(len(quality["series"]),len(categories))
 
+    def test_marvel_dc_publisher_edition_dossiers(self):
+        expected={"marvel/5":1,"marvel/6":2,"marvel/7":3,"marvel/8":2,"marvel/9":1,"marvel/13":2,
+                  "dc-comics/1":1,"dc-comics/2":2,"dc-comics/3":3,"dc-comics/10":1,"dc-comics/11":1,"dc-comics/12":2,"dc-comics/13":2}
+        for key_name,count in expected.items():
+            series,number=key_name.split("/")
+            with self.subTest(key=key_name):
+                data=self.client.get(f"/api/edition-dossier/{series}/{number}").get_json()
+                self.assertEqual(len(data["editions"]),count)
+                for edition in data["editions"]:
+                    isbn=edition["isbn"]
+                    self.assertTrue(isbn.isdigit() and len(isbn)==13)
+                    self.assertEqual(sum(int(ch)*(1 if i%2==0 else 3) for i,ch in enumerate(isbn))%10,0)
+                    self.assertTrue(edition["source"].startswith("https://prhcomics.com/book/"))
+                    self.assertIn(edition["publisher"],("Marvel","DC Comics"))
+                self.assertFalse(data["exact_copy_confirmed"])
+        quality=self.client.get("/api/catalog-quality").get_json()
+        self.assertEqual(quality["totals"]["documented_edition_records"],51)
+        self.assertEqual(quality["totals"]["documented_editions"],24)
+
     def test_catalog_api(self):
         r=self.client.get("/api/catalog")
         self.assertEqual(r.status_code,200)

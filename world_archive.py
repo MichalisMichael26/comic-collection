@@ -115,7 +115,8 @@ def edition_transform(doc):
         values=doc.get(name,[])
         return [v[:200] for v in values[:20] if isinstance(v,str)] if isinstance(values,list) else []
     covers=doc.get("covers") or []
-    cover=next((v for v in covers if type(v) is int and v>0),None) if isinstance(covers,list) else None
+    cover_ids=list(dict.fromkeys(v for v in covers if type(v) is int and v>0))[:12] if isinstance(covers,list) else []
+    cover=cover_ids[0] if cover_ids else None
     langs=doc.get("languages") or []
     return {"id":key,"title":str(doc.get("title") or "")[:300],"publish_date":str(doc.get("publish_date") or "")[:120],
             "publishers":strings("publishers"),"places":strings("publish_places"),"isbn":strings("isbn_13")+strings("isbn_10"),
@@ -123,12 +124,13 @@ def edition_transform(doc):
             "format":str(doc.get("physical_format") or "")[:120],"edition_name":str(doc.get("edition_name") or "")[:200],
             "pages":doc.get("number_of_pages") if type(doc.get("number_of_pages")) is int else None,
             "image":f"https://covers.openlibrary.org/b/id/{cover}-M.jpg?default=false" if cover else "",
+            "cover_images":[f"https://covers.openlibrary.org/b/id/{v}-M.jpg?default=false" for v in cover_ids],
             "source":"https://openlibrary.org"+key}
 
 def query_editions(work,page):
     global LAST
     if not re.fullmatch(r"OL\d{1,15}W",work) or not 1<=page<=100:raise ValueError("invalid work")
-    k=("editions",work,page)
+    k=("editions-v2",work,page)
     with LOCK:
         now=monotonic()
         if k in CACHE and now-CACHE[k][0]<900:

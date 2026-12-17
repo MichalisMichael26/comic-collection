@@ -47,6 +47,7 @@ def audit():
     groups = defaultdict(list)
     perceptual = []
     source_usage = defaultdict(list)
+    legacy_source_usage = defaultdict(list)
     issues = []
     ids = set()
 
@@ -91,7 +92,16 @@ def audit():
             image_url = recorded.get("image_url") or matched
         elif isinstance(legacy, dict) and legacy.get("path") == "/static/covers/" + relative:
             matched = legacy.get("source")
-            image_url = matched
+            image_url = legacy.get("image_url") or matched
+        elif isinstance(legacy, dict) and legacy.get("source"):
+            row["legacy_manifest_source"] = legacy.get("source")
+            row["legacy_manifest_path"] = legacy.get("path", "")
+            legacy_source_usage[str(legacy.get("source"))].append({"id": ident, "title": c["title"],
+                                                                    "legacy_path": legacy.get("path", ""),
+                                                                    "selected_path": relative})
+            provenance_counts["legacy_source_path_mismatch"] += 1
+            issues.append({"id": ident, "issue": "legacy_manifest_source_path_mismatch",
+                           "legacy_path": legacy.get("path", ""), "selected_path": relative})
 
         parsed = urlparse(str(matched or ""))
         if parsed.scheme in ("https", "http") and parsed.netloc:
@@ -154,14 +164,21 @@ def audit():
             reused_sources.append({"image_url": source, "records": records})
             issues.append({"id": records[0]["id"], "related_ids": sorted(unique_ids),
                            "issue": "reused_image_source_url"})
+    reused_legacy_sources = []
+    for source, records in legacy_source_usage.items():
+        unique_ids = {r["id"] for r in records}
+        if len(unique_ids) > 1:
+            reused_legacy_sources.append({"legacy_image_url": source, "records": records})
+            issues.append({"id": records[0]["id"], "related_ids": sorted(unique_ids),
+                           "issue": "reused_legacy_manifest_source_url"})
 
     return {"catalog_entries": len(comics), "cover_status_counts": dict(sorted(counts.items())),
             "series_cover_status_counts": {k: dict(sorted(v.items())) for k, v in sorted(series_counts.items())},
             "provenance_counts": dict(sorted(provenance_counts.items())),
             "edition_review_rows": edition_rows, "shared_image_candidates": sorted(shared),
             "visual_duplicate_candidates": visual_duplicates,
-            "reused_image_sources": reused_sources, "review_items": issues,
-            "note": "Visual similarity and reused source URLs are review leads, not automatic proof of a wrong cover. No files or ownership records are changed."}
+            "reused_image_sources": reused_sources, "reused_legacy_image_sources": reused_legacy_sources, "review_items": issues,
+            "note": "Visual similarity and reused source URLs are review leads, not automatic proof of a wrong cover. Legacy manifest sources are not treated as sources for the currently selected image when their paths differ. No files or ownership records are changed."}
 
 
 if __name__ == "__main__":

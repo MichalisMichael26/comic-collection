@@ -60,3 +60,10 @@ The 16 entries below were previously missing local image files. The current tech
 ## Perceptual duplicate and evidence-review pass — 2026-12-17
 
 Added a 64-bit difference-hash visual similarity scan to catch near-identical cover files even when their JPEG/PNG bytes differ. Added a separate repeated-image-URL audit, because repeated source URLs can indicate a cover assigned to multiple different issues even when file hashes differ. The cover review screen now exposes source links, related edition ISBNs, unconfirmed candidates, representative-volume labels, and filters for visual review, source-linked records, edition dossiers and representative volumes. The repair workflow now rechecks records whose exact image URL is reused across multiple catalogue entries; it will only save a replacement after the existing exact-title/source and portrait-image validation succeeds. No image is approved merely because a related ISBN exists.
+
+
+## Exact-source cover refresh — 2026-12-17
+
+The safe repair workflow completed successfully and wrote **55 source-linked cover records** for existing selected cover files, including 12 Lucky Luke issues and 42 Marvel Graphic Novel issues, plus the Thanasakis representative volume. The selected files are retained in the repository under their verified paths. The current source registry now contains 76 records. Two series-level Arkas tiles (Rosa and Inquisitor) remain without an independently retrievable representative image; their individual volume dossiers remain available. The repair workflow validates title-specific product pages or the indexed Greek Hachette release number, checks portrait dimensions, and rejects exact byte duplicates before saving.
+
+The audit now separates active selected-image sources from legacy manifest URLs whose paths point to older, non-selected files. Repeated URLs in the legacy manifest are not treated as proof of duplicates in the active display. A perceptual hash scan of the selected display files found no duplicate candidates in the latest run before this source refresh.

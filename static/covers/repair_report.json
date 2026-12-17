@@ -2,83 +2,42 @@
   "saved": [
     {
       "series": "arkas",
-      "number": "7",
-      "title": "Show Business",
-      "source": "https://www.polytroponbooks.com/arkas",
-      "image_url": "https://static.wixstatic.com/media/cb7b53_87dc568cbc9f48d59dc3ea1e47da0f2a~mv2.jpg",
-      "path": "arkas/verified/7.jpg"
+      "number": "13",
+      "title": "Ο Παντελής και το Λιοντάρι",
+      "source": "https://www.greekcomics.gr/forums/index.php?/topic/5561-ο-παντελησ-και-το-λιονταρι/",
+      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=1100/1186/PantelhsKaiLiontari_0001.jpg",
+      "path": "arkas/verified/13.jpg"
     },
     {
       "series": "arkas",
-      "number": "14",
-      "title": "Χίλιες Κυριακές",
-      "source": "https://metabook.gr/books/xilies-kiriakes-arkas-34530",
-      "image_url": "https://production-metabook-covers-6.ams3.digitaloceanspaces.com/files/d8/fd/a995e04a-db79-44aa-9e67-ed2256d1a3aa.jpg",
-      "path": "arkas/verified/14.jpg"
+      "number": "15",
+      "title": "Μετά την Καταστροφή",
+      "source": "https://www.greekcomics.gr/forums/index.php?/topic/3574-μετα-την-καταστροφη/",
+      "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=1000/1072/MetaThnKatastrofh_0001.jpg",
+      "path": "arkas/verified/15.jpg"
     },
     {
       "series": "arkas",
-      "number": "16",
-      "title": "Το Μικρό και το Μεγάλο",
-      "source": "https://metabook.gr/books/to-mikro-kai-to-meghalo-arkas-261359",
-      "image_url": "https://production-metabook-covers-3.ams3.digitaloceanspaces.com/files/a1/ce/f029a995-cce7-46bf-96e3-60aac5852416.jpg",
-      "path": "arkas/verified/16.jpg"
-    },
-    {
-      "series": "arkas",
-      "number": "22",
-      "title": "Ζώα Πολιτικά",
-      "source": "https://www.polytroponbooks.com/arkas",
-      "image_url": "https://static.wixstatic.com/media/cb7b53_ba8eed1260314de3834e3f3563e54118~mv2.jpg",
-      "path": "arkas/verified/22.jpg"
-    },
-    {
-      "series": "iznogoud",
-      "number": "2",
-      "title": "Οι συνωμοσίες του μεγάλου Βεζίρη Ιζνογκούντ",
-      "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-02/",
-      "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-02.jpg",
-      "path": "iznogoud/verified/2.jpg"
-    },
-    {
-      "series": "dc-comics",
-      "number": "5",
-      "title": "Batman: Αποστολή Αυτοκτονίας",
-      "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman%3A-apostolh-aytoktonias",
-      "image_url": "https://comicstrip.gr/image//catalog/product/batman:-apostolh-aytoktonias.png",
-      "path": "dc-comics/verified/5.jpg"
+      "number": "26",
+      "title": "Θανασάκης",
+      "source": "https://www.booksite.gr/books/graphic-novels-komiks/o-filos-stin-anagki-fainetai-thanasakis-tou-arka-1.html",
+      "image_url": "https://www.booksite.gr/images/detailed/15380/7ce15a8119138fa36754fb33720ea501.jpg",
+      "path": "arkas/verified/26.jpg",
+      "representative_title": "Θανασάκης του Αρκά 1 Ο φίλος στην ανάγκη φαίνεται"
     }
   ],
   "unresolved": [
     {
       "series": "arkas",
-      "number": 13,
-      "title": "Ο Παντελής και το Λιοντάρι",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
-      "number": 15,
-      "title": "Μετά την Καταστροφή",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
       "number": 24,
       "title": "Η Ρόζα",
-      "reason": "No exact edition source verified"
+      "reason": "Series representative image unavailable; see individual editions"
     },
     {
       "series": "arkas",
       "number": 25,
       "title": "Ο Ιεροεξεταστής του Αρκά",
-      "reason": "No exact edition source verified"
-    },
-    {
-      "series": "arkas",
-      "number": 26,
-      "title": "Θανασάκης",
-      "reason": "No exact edition source verified"
+      "reason": "Series representative image unavailable; see individual editions"
     }
   ]
 }

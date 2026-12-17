@@ -150,5 +150,30 @@
     "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman%3A-apostolh-aytoktonias",
     "image_url": "https://comicstrip.gr/image//catalog/product/batman:-apostolh-aytoktonias.png",
     "path": "dc-comics/verified/5.jpg"
+  },
+  "arkas/13": {
+    "series": "arkas",
+    "number": "13",
+    "title": "Ο Παντελής και το Λιοντάρι",
+    "source": "https://www.greekcomics.gr/forums/index.php?/topic/5561-ο-παντελησ-και-το-λιονταρι/",
+    "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=1100/1186/PantelhsKaiLiontari_0001.jpg",
+    "path": "arkas/verified/13.jpg"
+  },
+  "arkas/15": {
+    "series": "arkas",
+    "number": "15",
+    "title": "Μετά την Καταστροφή",
+    "source": "https://www.greekcomics.gr/forums/index.php?/topic/3574-μετα-την-καταστροφη/",
+    "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=1000/1072/MetaThnKatastrofh_0001.jpg",
+    "path": "arkas/verified/15.jpg"
+  },
+  "arkas/26": {
+    "series": "arkas",
+    "number": "26",
+    "title": "Θανασάκης",
+    "source": "https://www.booksite.gr/books/graphic-novels-komiks/o-filos-stin-anagki-fainetai-thanasakis-tou-arka-1.html",
+    "image_url": "https://www.booksite.gr/images/detailed/15380/7ce15a8119138fa36754fb33720ea501.jpg",
+    "path": "arkas/verified/26.jpg",
+    "representative_title": "Θανασάκης του Αρκά 1 Ο φίλος στην ανάγκη φαίνεται"
   }
 }

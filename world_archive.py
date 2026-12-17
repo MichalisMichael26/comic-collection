@@ -107,6 +107,45 @@ def resilient_lookup(provider, args, lookup):
         logging.getLogger(__name__).warning("Persistent public archive cache write unavailable")
     return {**result, "stale": False}
 
+def edition_transform(doc):
+    if not isinstance(doc,dict):return None
+    key=doc.get("key","")
+    if not isinstance(key,str) or not re.fullmatch(r"/books/OL\d+M",key):return None
+    def strings(name):
+        values=doc.get(name,[])
+        return [v[:200] for v in values[:20] if isinstance(v,str)] if isinstance(values,list) else []
+    covers=doc.get("covers") or []
+    cover=next((v for v in covers if type(v) is int and v>0),None) if isinstance(covers,list) else None
+    langs=doc.get("languages") or []
+    return {"id":key,"title":str(doc.get("title") or "")[:300],"publish_date":str(doc.get("publish_date") or "")[:120],
+            "publishers":strings("publishers"),"places":strings("publish_places"),"isbn":strings("isbn_13")+strings("isbn_10"),
+            "languages":[v["key"].split("/")[-1] for v in langs[:12] if isinstance(v,dict) and isinstance(v.get("key"),str)] if isinstance(langs,list) else [],
+            "format":str(doc.get("physical_format") or "")[:120],"edition_name":str(doc.get("edition_name") or "")[:200],
+            "pages":doc.get("number_of_pages") if type(doc.get("number_of_pages")) is int else None,
+            "image":f"https://covers.openlibrary.org/b/id/{cover}-M.jpg?default=false" if cover else "",
+            "source":"https://openlibrary.org"+key}
+
+def query_editions(work,page):
+    global LAST
+    if not re.fullmatch(r"OL\d{1,15}W",work) or not 1<=page<=100:raise ValueError("invalid work")
+    k=("editions",work,page)
+    with LOCK:
+        now=monotonic()
+        if k in CACHE and now-CACHE[k][0]<900:
+            CACHE.move_to_end(k);return CACHE[k][1]
+        if now-LAST<1.1:raise RuntimeError("rate")
+        LAST=now
+    response=requests.get("https://openlibrary.org/works/"+work+"/editions.json",params={"limit":24,"offset":(page-1)*24},
+        headers={"User-Agent":"ComicVaultMuseum/1.0 (public bibliography; low-volume lookup)"},timeout=(4,9))
+    response.raise_for_status()
+    payload=response.json()
+    rows=[row for doc in payload.get("entries",[]) if (row:=edition_transform(doc)) and row["title"]]
+    result={"results":rows,"page":page,"limit":24,"total":int(payload.get("size",len(rows))),"source":"Open Library","record_type":"edition"}
+    with LOCK:
+        CACHE[k]=(monotonic(),result)
+        while len(CACHE)>128:CACHE.popitem(last=False)
+    return result
+
 def install_world_archive(app):
     @app.get("/museum/world-archive")
     def world_archive():return render_template("world_archive.html")
@@ -120,6 +159,16 @@ def install_world_archive(app):
         try:return jsonify(resilient_lookup('books',(q,lang,page),query_archive))
         except RuntimeError:return jsonify({"error":"rate_limited"}),429
         except (requests.RequestException,ValueError,TypeError):return jsonify({"error":"source_unavailable"}),503
+
+    @app.get("/api/world-archive/editions/<work>")
+    def world_editions_api(work):
+        try:page=int(request.args.get("page","1"))
+        except ValueError:page=0
+        if not re.fullmatch(r"OL\d{1,15}W",work) or not 1<=page<=100:
+            return jsonify({"error":"invalid_query"}),400
+        try:return jsonify(resilient_lookup("editions",(work,page),query_editions))
+        except RuntimeError:return jsonify({"error":"rate_limited"}),429
+        except (requests.RequestException,ValueError,TypeError,AttributeError):return jsonify({"error":"source_unavailable"}),503
 
     @app.get("/api/asia-archive")
     def asia_archive_api():

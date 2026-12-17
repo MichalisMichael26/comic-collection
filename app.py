@@ -753,7 +753,7 @@ def collections_api():
 @app.get("/")
 @app.get("/research")
 def home():
-    if request.path == "/" and request.args.get("research") != "1":
+    if request.path == "/" and "room" in request.args:
         return museum(immersive=True)
     comics=museum_catalog()
     with_covers=[c for c in comics if c["image"]]
@@ -765,6 +765,8 @@ def home():
         if candidates:
             spotlight.append(next((c for c in candidates if c["cover_status"]=="publisher"),candidates[0]))
     featured=next((c for c in spotlight if c["series"]=="dc-comics"),spotlight[0] if spotlight else None)
+    if request.path == "/" and request.args.get("research") != "1":
+        return render_template("comic_editorial_home.html",featured=featured,spotlight=spotlight)
     worlds=[]
     for category in categories:
         items=[c for c in comics if c["series"]==category["slug"]]
@@ -784,7 +786,7 @@ def legends_api():
 @app.get("/museum/<slug>")
 def museum(slug=None, immersive=None):
     if immersive is None:
-        immersive = "classic" not in request.args and slug is None
+        immersive = ("classic" not in request.args or request.args.get("immersive") == "1") and slug is None
     if slug is not None and slug not in MUSEUM_META:
         abort(404)
     comics=museum_catalog()

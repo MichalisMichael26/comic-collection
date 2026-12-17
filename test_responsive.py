@@ -31,7 +31,7 @@ def run():
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("body.cv-editorial").count()==1
                 assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav
-                assert page.locator(\'[data-cv-nav="home"]\').get_attribute("aria-current")=="page"
+                assert page.locator('[data-cv-nav="home"]').get_attribute("aria-current")=="page"
                 assert page.locator("#tour-stage").count()==0
                 assert page.locator("#cv-lobby-scene").count()==0
                 assert page.locator("html").get_attribute("lang")=="en"
@@ -50,7 +50,7 @@ def run():
                 page.locator("#cw-catalog").wait_for(state="visible")
                 assert page.locator("#home-filter").input_value()=="Asterix"
                 assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav
-                assert page.locator(\'[data-cv-nav="catalog"]\').get_attribute("aria-current")=="page"
+                assert page.locator('[data-cv-nav="catalog"]').get_attribute("aria-current")=="page"
                 page.goto("http://127.0.0.1:8765/research",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
                 assert page.locator("#cv-lobby-scene").is_visible()

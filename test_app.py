@@ -257,7 +257,11 @@ class ComicTests(unittest.TestCase):
                 row=self.client.get(f"/api/edition-dossier/marvel-graphic-novel/{number}").get_json()
                 self.assertEqual(len(row["candidates"]),1)
                 candidate=row["candidates"][0]
-                self.assertIn(f"Τόμος {number}",candidate["title"])
+                if candidate.get("series_issue_number") is not None:
+                    self.assertEqual(candidate["series_issue_number"],number)
+                    self.assertTrue(candidate.get("original_title"))
+                else:
+                    self.assertIn(f"Τόμος {number}",candidate["title"])
                 self.assertEqual(candidate["publisher"],"Hachette Fascicoli SRL")
                 self.assertEqual(candidate["language"],"Greek")
                 self.assertEqual(candidate["format"],"Hardcover")

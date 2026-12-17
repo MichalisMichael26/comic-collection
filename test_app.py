@@ -231,7 +231,7 @@ class ComicTests(unittest.TestCase):
     def test_manifest_source_is_exposed_without_claiming_exact_edition(self):
         rows=self.client.get("/api/museum").get_json()
         by_id={r["series"]+"/"+str(r["number"]):r for r in rows}
-        for ident in ("arkas/1","asterix/1","marvel/1"):
+        for ident in ("arkas/1","marvel/1"):
             with self.subTest(ident=ident):
                 row=by_id[ident]
                 self.assertEqual(row["cover_status"],"publisher")

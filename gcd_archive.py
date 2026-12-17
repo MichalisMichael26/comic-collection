@@ -39,6 +39,18 @@ RESOURCES = {
             ("color", "Color"), ("dimensions", "Dimensions"), ("binding", "Binding"),
         ],
     },
+    "issues": {
+        "path": "issues", "search_field": "isbn",
+        "filters": set(),
+        "fields": [
+            ("number", "Issue number"), ("key_date", "Key date"),
+            ("on_sale_date", "On sale"), ("publisher", "Publisher"),
+            ("country", "Country"), ("language", "Language"),
+            ("number_of_pages", "Pages"), ("page_count", "Pages"),
+            ("isbn", "ISBN"), ("barcode", "Barcode"),
+            ("variant_of", "Variant of"),
+        ],
+    },
     "creators": {
         "path": "creators", "search_field": "name",
         "filters": {"birth_country"},
@@ -301,11 +313,17 @@ def install_gcd_archive(app):
         if not config or len(query) < 2 or not page:
             return jsonify({"error": "invalid_query"}), 400
 
-        params = {
-            config["search_field"]: query,
-            "page": page,
-            "page_size": PAGE_SIZE,
-        }
+        params = {"page": page, "page_size": PAGE_SIZE}
+        if resource == "issues":
+            identifier = re.sub(r"[\s-]", "", query).upper()
+            if re.fullmatch(r"\d{13}|\d{9}[\dX]", identifier):
+                params["isbn"] = identifier
+            elif re.fullmatch(r"\d{8,14}", identifier):
+                params["barcode"] = identifier
+            else:
+                return jsonify({"error": "invalid_identifier"}), 400
+        else:
+            params[config["search_field"]] = query
         country = request.args.get("country", "").lower()
         language = request.args.get("language", "").lower()
         if "country" in config["filters"] and country in COUNTRIES:

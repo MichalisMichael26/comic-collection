@@ -443,7 +443,7 @@ def main():
         info = inspect_cover(s,n)
         status = info["status"]
         # Preserve repaired files lacking provenance for manual review; do not overwrite them automatically.
-        if status == "available" and info["path"] and info["path"].parent.name == "verified" and (s,n) not in PRH_EDITION_ISBNS and (s+"/"+key(n)) not in reused_source_ids:
+        if status == "available" and info["path"] and info["path"].parent.name == "verified" and (s,n) not in PRH_EDITION_ISBNS and (s+"/"+key(n)) not in reused_source_ids and s not in {"asterix","rantanplan","iznogoud","idefix"}:
             continue
         if (s,n) in PRH_EDITION_ISBNS:
             isbn=PRH_EDITION_ISBNS[(s,n)]

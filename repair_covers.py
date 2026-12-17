@@ -245,7 +245,7 @@ def save(comic, src, source, seen):
 EXACT_PAGES = {
     ("arkas",9): ["https://www.comixadiko.gr/oi-synomilikoi-epitomo","https://www.patakis.gr/books/9786180705638-oi-synomilikoi-epitomo/","https://www.public.gr/product/comics/greek-comics/arkas/oi-sunomilikoi-epitomo/1836714"],
     ("arkas",11): ["https://arkas.gr/product/αρκασ-μαλλί-με-μαλλί/","https://bookpoint.gr/book/1340116","https://www.patakis.gr/books/9786180715576-malli-me-malli-epitomo/","https://www.public.gr/product/comics/greek-comics/arkas/malli-me-malli-epitomo/2089213"],
-    ("arkas",13): ["https://www.bibliography.gr/books/o-pantelhs-kai-to-liontari","https://bookpoint.gr/book/1054736/Ο-Παντελής-και-το-λιοντάρι.html","https://www.public.gr/product/comics/greek-comics/arkas/o-pantelis-kai-to-liontari/0726866","https://www.bookworld.gr/gr/book/bkid/124732/o-pantelis-kai-to-liontari"],
+    ("arkas",13): ["https://bibliography.gr/books/o-pantelhs-kai-to-liontari","https://bookpoint.gr/book/1054736/Ο-Παντελής-και-το-λιοντάρι.html","https://www.public.gr/product/comics/greek-comics/arkas/o-pantelis-kai-to-liontari/0726866","https://www.bookworld.gr/gr/book/bkid/124732/o-pantelis-kai-to-liontari"],
     ("arkas",18): ["https://www.booksite.gr/books/logotexnia/napoleon-kai-asimina-epitomo.html"],
     ("arkas",20): ["https://www.biblionet.gr/τα-μαύρα-επίτομο-305039","https://bookpoint.gr/book/1346182"],
     ("arkas",22): ["https://www.public.gr/product/comics/greek-comics/arkas/zoa-politika/1130771"],
@@ -316,7 +316,7 @@ ADDITIONAL_PAGES = {
     ("arkas",13): ["https://metabook.gr/books/o-pantelis-kai-to-liontari-arkas-257609","https://www.politeianet.gr/el/products/9789603295136-arkas-grammata-o-padelhs-kai-to-liodari","https://www.malliaris.gr/Ο-ΠΑΝΤΕΛΗΣ-ΚΑΙ-ΤΟ-ΛΙΟΝΤΑΡΙ-978-960-329-513-6"],
     ("marvel",12): ["https://biblionet.gr/the-amazing-spider-man:-red-goblin-501465","https://comicstrip.gr/el-gr/comics/yperhrwika/amazing-spider-man%3A-red-goblin","https://www.efantasy.gr/el/προϊόντα/comics/182520-εικονογραφημένος-τόμος-the-amazing-spider-man-red-goblin-ελληνική-έκδοση"],
     ("arkas",14): ["https://metabook.gr/books/xilies-kiriakes-arkas-34530","https://lemoni.gr/bookshop/157427_χίλιες-κυριακές.htm","https://readers.gr/book/emdpm-chilies-kyriakes"],
-    ("arkas",15): ["https://metabook.gr/books/meta-tin-katastrofi-arkas-67870","https://www.bibliography.gr/books/meta-thn-katastrofh","https://www.politeianet.gr/el/products/9789602362501-arkas-libanhs-meta-thn-katastrofh","https://bookpoint.gr/book/1037021","https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],
+    ("arkas",15): ["https://metabook.gr/books/meta-tin-katastrofi-arkas-67870","https://bibliography.gr/books/meta-thn-katastrofh","https://www.politeianet.gr/el/products/9789602362501-arkas-libanhs-meta-thn-katastrofh","https://bookpoint.gr/book/1037021","https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],
     ("arkas",22): ["https://metabook.gr/books/zwa-politika-arkas-72167","https://www.politeianet.gr/el/products/9789603295709-arkas-grammata-zoa-politika","https://www.malliaris.gr/ΖΩΑ-ΠΟΛΙΤΙΚΑ-978-960-329-570-9"],
     ("dc-comics",5): ["https://comicstrip.gr/el-gr/comics/yperhrwika/batman%3A-apostolh-aytoktonias","https://www.efantasy.gr/en/products/comics/366597-batman-αποστολή-αυτοκτονίας","https://shopflix.gr/p/SF-00519112/batman-apostoli-aytoktonias"],
 
@@ -334,14 +334,40 @@ PRH_EDITION_ISBNS = {("marvel",7):"9780785131724",("dc-comics",12):"978177951203
 # linked from an exact ISBN record. Never select unrelated thumbnails.
 DIRECT_CATALOG_COVERS = {
     ("arkas",7): [("https://static.wixstatic.com/media/cb7b53_87dc568cbc9f48d59dc3ea1e47da0f2a~mv2.jpg","https://www.polytroponbooks.com/arkas")],
-    ("arkas",13): [("https://static.wixstatic.com/media/cb7b53_92396cdc92d842aeb1a3826b0e79188a~mv2.jpg","https://www.polytroponbooks.com/arkas"),("https://production-metabook-covers-7.ams3.digitaloceanspaces.com/files/aa/11/3838c820-7d7a-4a8a-9d24-9e761a4013dd.jpg","https://metabook.gr/books/o-pantelis-kai-to-liontari-arkas-257609")],
+    ("arkas",13): [("https://www.greekcomics.gr/forums/chimage.php?image=1100/1186/PantelhsKaiLiontari_0001.jpg","https://www.greekcomics.gr/forums/index.php?/topic/5561-ο-παντελησ-και-το-λιονταρι/"),("https://static.wixstatic.com/media/cb7b53_92396cdc92d842aeb1a3826b0e79188a~mv2.jpg","https://www.polytroponbooks.com/arkas"),("https://production-metabook-covers-7.ams3.digitaloceanspaces.com/files/aa/11/3838c820-7d7a-4a8a-9d24-9e761a4013dd.jpg","https://metabook.gr/books/o-pantelis-kai-to-liontari-arkas-257609")],
     ("arkas",14): [("https://production-metabook-covers-6.ams3.digitaloceanspaces.com/files/d8/fd/a995e04a-db79-44aa-9e67-ed2256d1a3aa.jpg","https://metabook.gr/books/xilies-kiriakes-arkas-34530")],
-    ("arkas",15): [("https://production-metabook-covers-5.ams3.digitaloceanspaces.com/files/ff/cd/25265db9-a1d0-4945-bf46-b44d2d729436.jpg","https://metabook.gr/books/meta-tin-katastrofi-arkas-67870")],
+    ("arkas",15): [("https://www.greekcomics.gr/forums/chimage.php?image=1000/1072/MetaThnKatastrofh_0001.jpg","https://www.greekcomics.gr/forums/index.php?/topic/3574-μετα-την-καταστροφη/"),("https://production-metabook-covers-5.ams3.digitaloceanspaces.com/files/ff/cd/25265db9-a1d0-4945-bf46-b44d2d729436.jpg","https://metabook.gr/books/meta-tin-katastrofi-arkas-67870")],
     ("arkas",16): [("https://production-metabook-covers-3.ams3.digitaloceanspaces.com/files/a1/ce/f029a995-cce7-46bf-96e3-60aac5852416.jpg","https://metabook.gr/books/to-mikro-kai-to-meghalo-arkas-261359")],
     ("arkas",22): [("https://static.wixstatic.com/media/cb7b53_ba8eed1260314de3834e3f3563e54118~mv2.jpg","https://www.polytroponbooks.com/arkas")],
 }
 
+# A series tile may use only an explicitly named representative edition,
+# never present its image as the cover of the entire series.
+SERIES_REPRESENTATIVES = {
+    ("arkas",24): ("Η Ρόζα του Αρκά Συλλογή 1", [
+        "https://vivliopoleiopataki.gr/i-roza-tou-arka-sillogi-1-l0175",
+        "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-1/"]),
+    ("arkas",25): ("Ο Ιεροεξεταστής του Αρκά 1 Μη εισενέγκης ημάς", [
+        "https://www.politeianet.gr/el/products/9786180707960-arkas-patakhs-mh-eiseneghs-hmas-o-ieroexetasths-tou-arka-1",
+        "https://www.patakis.gr/books/9786180707960-o-ieroexetastis-tou-arka-1-mi-eisenegkis-imas/",
+        "https://www.parga.com.cy/el/katigories-vivliwn/9786180707960-arkas-arkas-ekdoseis-pataki-mi-eisenegkis-imas-118624"]),
+    ("arkas",26): ("Θανασάκης του Αρκά 1 Ο φίλος στην ανάγκη φαίνεται", [
+        "https://www.booksite.gr/books/graphic-novels-komiks/o-filos-stin-anagki-fainetai-thanasakis-tou-arka-1.html",
+        "https://www.patakis.gr/books/9786180713039-thanasakis-tou-arka-1-o-filos-stin-anagki-fainetai/"])
+}
+
 def exact_candidates(comic):
+    representative=SERIES_REPRESENTATIVES.get((comic["series"],comic["number"]))
+    if representative:
+        title,urls=representative
+        for url in urls:
+            try:
+                candidate=exact_catalog_page(dict(comic,title=title),url)
+                if candidate:
+                    yield candidate
+            except (requests.RequestException,ValueError) as e:
+                print("Series representative unavailable",url,str(e))
+        return
     yield from DIRECT_CATALOG_COVERS.get((comic["series"],comic["number"]),[])
     isbn=PRH_EDITION_ISBNS.get((comic["series"],comic["number"]))
     if isbn:
@@ -399,6 +425,8 @@ def main():
             for candidate in exact_candidates(c):
                 try:
                     record = save(c,*candidate,seen)
+                    if (s,n) in SERIES_REPRESENTATIVES:
+                        record["representative_title"]=SERIES_REPRESENTATIVES[(s,n)][0]
                     report["saved"].append(record)
                     print("SAVED",s,n,c["title"])
                     repaired = True
@@ -406,6 +434,9 @@ def main():
                 except (requests.RequestException,ValueError,OSError) as e:
                     print("Cover download failed",str(e))
             if repaired:
+                continue
+            if (s,n) in SERIES_REPRESENTATIVES:
+                report["unresolved"].append({"series":s,"number":n,"title":c["title"],"reason":"Series representative image unavailable; see individual editions"})
                 continue
             if s in SERIES and str(n).isdigit():
                 candidate = mamouth(c)

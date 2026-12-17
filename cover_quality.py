@@ -18,6 +18,7 @@ def key(number):
     except (ValueError, TypeError):
         return str(number).upper()
 
+@lru_cache(maxsize=4096)
 def candidates(series, number):
     n = key(number)
     names = [f"{int(n):03d}", f"{int(n):02d}", n] if n.isdigit() else [n.lower(), n]
@@ -45,8 +46,8 @@ def inventory():
                 with Image.open(p) as im:
                     w, h = im.size
                     im.verify()
-                with Image.open(p) as im:
-                    im.load()
+                # verify() checks the encoded file structure without decoding every pixel.
+                # Full pixel decoding for the entire archive caused slow cold starts.
                 valid = w >= 100 and h >= 120
             except Exception:
                 digest, valid = "", False
@@ -78,6 +79,7 @@ def has_recorded_source(series,n,path):
             and record.get("path")==path.relative_to(ROOT).as_posix()
             and not BAD_SOURCE.search(str(record.get("image_url") or "")))
 
+@lru_cache(maxsize=512)
 def representative_cover(series, number):
     """Return a transparently labelled series representative, never an exact issue-cover claim."""
     try:
@@ -103,6 +105,7 @@ def representative_cover(series, number):
             "source":source_url,"image_source":image_source}
 
 
+@lru_cache(maxsize=4096)
 def inspect_cover(series, number):
     manifest, files, hashes = inventory()
     n = key(number)

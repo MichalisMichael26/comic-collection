@@ -122,6 +122,16 @@ class ComicTests(unittest.TestCase):
         self.assertNotIn(b'id="comic-home"',r.data)
         self.assertNotIn(b'"owned"',r.data)
         self.assertEqual(self.client.get("/?room=10").status_code,200)
+    def test_cover_audit_caches_repeated_checks(self):
+        from cover_quality import inspect_cover
+        inspect_cover.cache_clear()
+        inspect_cover("arkas",1)
+        first=inspect_cover.cache_info()
+        inspect_cover("arkas",1)
+        second=inspect_cover.cache_info()
+        self.assertEqual(second.hits,first.hits+1)
+        self.assertGreaterEqual(second.currsize,1)
+
     def test_catalog(self):
         with app.test_request_context():
             comics=get_all_comics()

@@ -118,6 +118,16 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(self.client.get("/api/world-archive/editions/OL123W?page=0").status_code,400)
         with patch("world_archive.query_editions",return_value={"total":1,"results":[row],"page":1,"limit":24}):
             self.assertEqual(self.client.get("/api/world-archive/editions/OL123W").get_json()["results"][0]["id"],"/books/OL123M")
+    def test_legends(self):
+        r=self.client.get("/museum/legends")
+        self.assertEqual(r.status_code,200)
+        self.assertIn(b"legend-timeline",r.data)
+        self.assertIn(b"legends.js",r.data)
+        rows=self.client.get("/api/legends").get_json()
+        self.assertEqual(len(rows),8)
+        self.assertEqual(len({r["id"] for r in rows}),len(rows))
+        self.assertTrue(all(r["source"].startswith("https://www.comics.org/issue/") for r in rows))
+        self.assertEqual(self.client.post("/api/legends",json={}).status_code,405)
     def test_world_archive(self):
         from unittest.mock import patch
         from world_archive import transform

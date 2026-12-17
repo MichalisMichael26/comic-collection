@@ -76,6 +76,21 @@ from marvel_graphic_novel_data import (
 
 app = Flask(__name__)
 install_brand(app)
+
+
+def current_cv_language():
+    value = request.args.get("lang") or request.cookies.get("cv_language") or "en"
+    return "el" if value == "el" else "en"
+
+@app.context_processor
+def cv_navigation_language():
+    return {"cv_language": current_cv_language()}
+
+@app.after_request
+def remember_cv_language(response):
+    if request.args.get("lang") in ("en", "el"):
+        response.set_cookie("cv_language", request.args["lang"], max_age=31536000, samesite="Lax", secure=request.is_secure, httponly=True)
+    return response
 install_sync(app)
 install_vault_access(app)
 install_catalog_feedback(app)
@@ -768,7 +783,7 @@ def home():
             spotlight.append(next((c for c in candidates if c["cover_status"]=="publisher"),candidates[0]))
     featured=next((c for c in spotlight if c["series"]=="dc-comics"),spotlight[0] if spotlight else None)
     if request.path == "/" and request.args.get("research") != "1":
-        return render_template("comic_editorial_home.html",featured=featured,spotlight=spotlight,lang="el" if request.args.get("lang")=="el" else "en")
+        return render_template("comic_editorial_home.html",featured=featured,spotlight=spotlight,lang=current_cv_language())
     worlds=[]
     for category in categories:
         items=[c for c in comics if c["series"]==category["slug"]]

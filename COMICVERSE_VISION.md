@@ -35,3 +35,6 @@ Preserve the large central cover and keep its caption, arrows and all text outsi
 
 ## ComicVerse visual identity
 Use the original orbit/open-comic emblem in gold and ivory on midnight navy. Consistent mark and ComicVerse wordmark across public and collector screens; no borrowed superhero logo. Browser/favicon, search metadata, and social preview use the same mark. Maintain stable public image URLs and accessible alt text.
+
+## Unified navigation
+The homepage and every destination must use the same persistent global header, logo, menu order, labels and EN/EL choice. Never substitute a different navigation style after entering the catalogue. The optional 3D museum and private collection tools are secondary experiences within the same brand, not separate navigation systems. Keep all existing functionality reachable.

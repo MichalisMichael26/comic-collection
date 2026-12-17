@@ -1,4 +1,5 @@
 {% from 'vault_icons.html' import ico %}
+{% include 'comic_public_nav.html' %}
 <header class="vault-top vault-metal-header">
 <div class="vault-heading"><button class="vault-menu-toggle" id="vault-menu-toggle" aria-label="Μενού" aria-expanded="false" aria-controls="vault-sidebar">{{ ico('menu') }}</button><a class="vault-topbrand" href="/vault" aria-label="Comic Vault — Dashboard"><img src="{{ url_for('static', filename='comicverse-mark.svg') }}" alt="ComicVerse" width="48" height="48"><span><strong>ComicVerse</strong><small>COLLECTOR STUDIO</small></span></a></div>
 <button id="vault-search-button" class="vault-global-search" type="button" aria-label="Αναζήτηση συλλογής"><span aria-hidden="true">{{ ico('search') }}</span><span class="vault-search-placeholder">Αναζήτηση στη συλλογή...</span><kbd>Ctrl K</kbd></button>

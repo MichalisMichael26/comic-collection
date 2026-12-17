@@ -815,7 +815,10 @@ def home():
     for category in categories:
         items=[c for c in comics if c["series"]==category["slug"]]
         worlds.append({"slug":category["slug"],"name":category["name"],"count":len(items),"sample":next((c for c in items if c["image"]),None)})
-    return render_template("comic_home.html",comics=comics,worlds=worlds,featured=featured,spotlight=spotlight,total=len(comics),available=len(with_covers),registry=collection_registry(comics),verified=sum(c["cover_status"]=="publisher" for c in comics))
+    source_linked=sum(c["cover_status"]=="publisher" for c in comics)
+    representative=sum(c["cover_status"]=="representative" for c in comics)
+    unlinked=sum(bool(c["image"]) and c["cover_status"] not in ("publisher","representative") for c in comics)
+    return render_template("comic_home.html",comics=comics,worlds=worlds,featured=featured,spotlight=spotlight,total=len(comics),available=len(with_covers),registry=collection_registry(comics),source_linked=source_linked,representative=representative,unlinked=unlinked)
 
 @app.get("/museum/legends")
 def legends():

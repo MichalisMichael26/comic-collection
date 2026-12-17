@@ -768,6 +768,15 @@ def home():
         worlds.append({"slug":category["slug"],"name":category["name"],"count":len(items),"sample":next((c for c in items if c["image"]),None)})
     return render_template("comic_home.html",comics=comics,worlds=worlds,featured=featured,spotlight=spotlight,total=len(comics),available=len(with_covers),registry=collection_registry(comics),verified=sum(c["cover_status"]=="publisher" for c in comics))
 
+@app.get("/museum/legends")
+def legends():
+    rows=json.loads((Path(__file__).parent/"legendary_issues.json").read_text(encoding="utf-8"))
+    return render_template("legends.html",legends=rows)
+
+@app.get("/api/legends")
+def legends_api():
+    return jsonify(json.loads((Path(__file__).parent/"legendary_issues.json").read_text(encoding="utf-8")))
+
 @app.get("/museum")
 @app.get("/museum/<slug>")
 def museum(slug=None):

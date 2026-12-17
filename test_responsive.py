@@ -50,6 +50,8 @@ def run():
                 assert page.locator("#home-results .cw-cover-placeholder").count()>0
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
+                if not page.locator("#cv-research").evaluate("(d)=>d.open"):
+                    page.locator("#cv-research-link").click()
                 assert page.locator('link[href*="comic-geek.css"]').count()==1
                 assert page.locator(".cw-ink-panel img").count()==6
                 assert page.locator(".cw-showcase-label").is_visible()
@@ -66,6 +68,8 @@ def run():
                 assert page.locator(".cu-world-card").count()>0
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
+                if not page.locator("#cv-research").evaluate("(d)=>d.open"):
+                    page.locator("#cv-research-link").click()
                 page.route("**/api/asia-archive?*",lambda route:route.fulfill(json={"total":1,"limit":24,"has_next":False,"source":"MyAnimeList via Jikan","results":[{"id":123,"title":"Test Manhwa","type":"Manhwa","authors":["Creator"],"image":"","source":"https://myanimelist.net/manga/123"}]}))
                 page.locator(".cw-registry-card",has_text="Manhwa").first.click()
                 page.locator("#cu-world").wait_for(state="visible")
@@ -82,6 +86,8 @@ def run():
                 page.unroute("**/api/asia-archive?*")
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
+                if not page.locator("#cv-research").evaluate("(d)=>d.open"):
+                    page.locator("#cv-research-link").click()
                 page.locator('.cl-invitation a[href="#lab"]').click()
                 page.locator("#cw-lab").wait_for(state="visible")
                 assert page.locator(".cl-shelf-book").count()==12
@@ -99,6 +105,8 @@ def run():
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} lab overflow")
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
+                if not page.locator("#cv-research").evaluate("(d)=>d.open"):
+                    page.locator("#cv-research-link").click()
                 assert page.locator(".cw-royal-tile").count()==4
                 assert page.locator("#cw-hero-fan button").count()==4
                 assert page.locator("#cw-royal-covers button").count()==6
@@ -126,6 +134,8 @@ def run():
                 assert page.locator('.cw-nav a[aria-current="page"]').count()==1
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
+                if not page.locator("#cv-research").evaluate("(d)=>d.open"):
+                    page.locator("#cv-research-link").click()
                 assert page.locator("#cw-home-panel").is_visible()
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} home overflow")
                 page.goto("http://127.0.0.1:8765/museum?classic=1",wait_until="domcontentloaded")

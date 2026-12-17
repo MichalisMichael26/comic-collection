@@ -28,6 +28,10 @@ def run():
                     page.locator("#vault-search-button").click()
                     assert page.locator("#vault-search").evaluate("(d)=>d.open")
                     page.locator("#vault-search-close").click()
+                    if path=="/cover-quality":
+                        page.locator("#quality-status").select_option("representative")
+                        assert page.locator(".quality-card:visible").count()==2
+                        page.locator("#quality-reset").click()
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("body.cv-editorial").count()==1
                 assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav
@@ -51,6 +55,11 @@ def run():
                 assert page.locator("#home-filter").input_value()=="Asterix"
                 assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav
                 assert page.locator('[data-cv-nav="catalog"]').get_attribute("aria-current")=="page"
+                page.goto("http://127.0.0.1:8765/research#catalog",wait_until="domcontentloaded")
+                page.locator("#home-quality").wait_for(state="attached")
+                page.locator("#home-quality").select_option("representative")
+                assert page.locator("#home-results .museum-card").count()==2
+                page.locator("#home-quality").select_option("")
                 page.goto("http://127.0.0.1:8765/research",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
                 assert page.locator("#cv-lobby-scene").is_visible()

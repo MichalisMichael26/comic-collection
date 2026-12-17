@@ -58,7 +58,7 @@ def run():
                 page.goto("http://127.0.0.1:8765/research#catalog",wait_until="domcontentloaded")
                 page.locator("#home-quality").wait_for(state="attached")
                 page.locator("#home-quality").select_option("representative")
-                assert page.locator("#home-results .museum-card").count()==2
+                assert page.locator("#home-results .museum-card").count()==3
                 page.locator("#home-quality").select_option("")
                 page.goto("http://127.0.0.1:8765/research",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1

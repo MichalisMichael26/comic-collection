@@ -25,6 +25,20 @@ class ComicTests(unittest.TestCase):
         self.assertNotIn(b"museum-3d.mjs",r.data)
         self.assertNotIn(b"collection-store.js",r.data)
         self.assertNotIn(b'"owned"',r.data)
+    def test_shared_navigation(self):
+        import re
+        expected = [b"home",b"explore",b"collections",b"catalog",b"archive",b"legends",b"museum",b"lab",b"report",b"vault"]
+        for url in ("/","/research","/museum","/museum?classic=1","/museum/legends","/museum/world-archive","/report","/vault","/category/arkas","/missing","/cover-quality"):
+            with self.subTest(url=url):
+                r=self.client.get(url)
+                self.assertEqual(r.status_code,200)
+                self.assertEqual(r.data.count(b'id="cv-global-header"'),1)
+                self.assertEqual(re.findall(rb'data-cv-nav="([^"]+)"',r.data),expected)
+        self.client.get("/?lang=el")
+        self.assertIn("Κύρια πλοήγηση".encode(),self.client.get("/museum/legends").data)
+        self.assertIn(b'<html lang="el"',self.client.get("/").data)
+        self.client.get("/?lang=en")
+        self.assertIn(b'Main navigation',self.client.get("/research").data)
     def test_brand_assets(self):
         from PIL import Image
         from io import BytesIO

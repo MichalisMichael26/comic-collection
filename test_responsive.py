@@ -13,9 +13,11 @@ def run():
             errors=[]
             for w,h in [(320,640),(360,800),(390,844),(768,1024),(820,1180),(1024,768),(844,390),(1440,900)]:
                 page=browser.new_page(viewport={"width":w,"height":h},device_scale_factor=1,has_touch=w<=1100)
+                expected_nav=["home","explore","collections","catalog","archive","legends","museum","lab","report","vault"]
                 for path in ["/vault","/category/arkas","/missing","/cover-quality"]:
                     page.goto("http://127.0.0.1:8765"+path,wait_until="domcontentloaded")
                     page.wait_for_timeout(250)
+                    assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav
                     layout=page.evaluate("""() => ({vw:innerWidth, width:document.documentElement.scrollWidth, header:document.querySelector('.vault-top').getBoundingClientRect().right})""")
                     if layout["width"]>w+2 or layout["header"]>w+2:errors.append(f"{w}x{h} {path}: {layout}")
                     if w<=1100:
@@ -28,6 +30,8 @@ def run():
                     page.locator("#vault-search-close").click()
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("body.cv-editorial").count()==1
+                assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav
+                assert page.locator(\'[data-cv-nav="home"]\').get_attribute("aria-current")=="page"
                 assert page.locator("#tour-stage").count()==0
                 assert page.locator("#cv-lobby-scene").count()==0
                 assert page.locator("html").get_attribute("lang")=="en"
@@ -45,10 +49,12 @@ def run():
                 page.locator(".ce-search button").click()
                 page.locator("#cw-catalog").wait_for(state="visible")
                 assert page.locator("#home-filter").input_value()=="Asterix"
+                assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav
+                assert page.locator(\'[data-cv-nav="catalog"]\').get_attribute("aria-current")=="page"
                 page.goto("http://127.0.0.1:8765/research",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
                 assert page.locator("#cv-lobby-scene").is_visible()
-                assert not page.locator(".cw-nav").is_visible()
+                assert page.locator(".cv-main-nav").is_visible()
                 assert not page.locator("#cv-research").evaluate("(d)=>d.open")
                 assert page.locator(".cv-wing:visible .cv-door").count()==3
                 page.locator("#cv-look-right").click()
@@ -67,7 +73,7 @@ def run():
                 assert page.locator("#home-missing-only").get_attribute("aria-pressed")=="true"
                 page.locator("#home-results .cw-cover-placeholder").first.wait_for(state="visible")
                 assert page.locator("#home-results .cw-cover-placeholder").count()>0
-                page.locator('.cw-nav a[href="/research"]').click()
+                page.locator('.cv-main-nav a[href="/research"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
                 if not page.locator("#cv-research").evaluate("(d)=>d.open"):
                     page.locator("#cv-research-link").click()
@@ -85,7 +91,7 @@ def run():
                 page.locator("#cu-world").wait_for(state="visible")
                 assert page.locator("#cu-world-title").inner_text()=="DC Universe"
                 assert page.locator(".cu-world-card").count()>0
-                page.locator('.cw-nav a[href="/research"]').click()
+                page.locator('.cv-main-nav a[href="/research"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
                 if not page.locator("#cv-research").evaluate("(d)=>d.open"):
                     page.locator("#cv-research-link").click()
@@ -103,7 +109,7 @@ def run():
                 assert page.locator("#cu-external").evaluate("(d)=>d.open")
                 page.locator("#cu-external-close").click()
                 page.unroute("**/api/asia-archive?*")
-                page.locator('.cw-nav a[href="/research"]').click()
+                page.locator('.cv-main-nav a[href="/research"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
                 if not page.locator("#cv-research").evaluate("(d)=>d.open"):
                     page.locator("#cv-research-link").click()
@@ -122,7 +128,7 @@ def run():
                 page.locator("#cl-quiz-next").click()
                 assert "2 /" in page.locator("#cl-quiz-step").inner_text()
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} lab overflow")
-                page.locator('.cw-nav a[href="/research"]').click()
+                page.locator('.cv-main-nav a[href="/research"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
                 if not page.locator("#cv-research").evaluate("(d)=>d.open"):
                     page.locator("#cv-research-link").click()
@@ -150,8 +156,8 @@ def run():
                 page.locator("#cw-catalog").wait_for(state="visible")
                 assert page.locator("#cw-catalog").is_visible()
                 assert not page.locator("#cw-home-panel").is_visible()
-                assert page.locator('.cw-nav a[aria-current="page"]').count()==1
-                page.locator('.cw-nav a[href="/research"]').click()
+                assert page.locator('.cv-main-nav a[aria-current="page"]').count()==1
+                page.locator('.cv-main-nav a[href="/research"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
                 if not page.locator("#cv-research").evaluate("(d)=>d.open"):
                     page.locator("#cv-research-link").click()
@@ -160,8 +166,8 @@ def run():
                 page.goto("http://127.0.0.1:8765/museum?immersive=1&classic=1",wait_until="domcontentloaded")
                 page.wait_for_selector(".tour-portal")
                 assert page.locator("body.cv-immersive").count()==1
-                assert page.locator(".cw-nav").count()==0
-                assert page.locator("#tour-stage").evaluate("(e)=>Math.abs(e.getBoundingClientRect().height-innerHeight)<3")
+                assert page.locator(".cv-main-nav").is_visible()
+                assert page.locator("#tour-stage").evaluate("(e)=>Math.abs(e.getBoundingClientRect().height+document.querySelector(\"#cv-global-header\").getBoundingClientRect().height-innerHeight)<3")
                 page.evaluate("window.__sameScene=document.querySelector('#tour-stage')")
                 page.route("**/api/world-archive?*",lambda route:route.fulfill(json={"total":1,"limit":24,"results":[{"id":"/works/OL1W","title":"Test Comic","authors":["Creator"],"image":"","source":"https://openlibrary.org/works/OL1W"}]}))
                 page.locator(".tour-portal",has_text="Marvel Universe").click()

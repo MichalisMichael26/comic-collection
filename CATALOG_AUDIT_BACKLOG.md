@@ -55,3 +55,8 @@ The 16 entries below were previously missing local image files. The current tech
 - Test public/private navigation, all image responses, responsive views, keyboard controls and language switching.
 - Recheck external source links, 3D rendering on real devices, loading performance and international language consistency.
 - Do not claim completion until manual checks and a new deployment verification are done. Technical source traceability does not certify the exact physical copy.
+
+
+## Perceptual duplicate and evidence-review pass — 2026-12-17
+
+Added a 64-bit difference-hash visual similarity scan to catch near-identical cover files even when their JPEG/PNG bytes differ. Added a separate repeated-image-URL audit, because repeated source URLs can indicate a cover assigned to multiple different issues even when file hashes differ. The cover review screen now exposes source links, related edition ISBNs, unconfirmed candidates, representative-volume labels, and filters for visual review, source-linked records, edition dossiers and representative volumes. The repair workflow now rechecks records whose exact image URL is reused across multiple catalogue entries; it will only save a replacement after the existing exact-title/source and portrait-image validation succeeds. No image is approved merely because a related ISBN exists.

@@ -144,7 +144,7 @@ def inspect_cover(series, number):
                 if has_recorded_source(series,n,repair):
                     record=repair_sources().get(series+"/"+n,{})
                     if record.get("representative_title"):
-                        return {"status": "available", "reason": "Αντιπροσωπευτική έκδοση της σειράς: "+record["representative_title"], "path": repair}
+                        return {"status": "representative", "reason": "Αντιπροσωπευτικός τόμος της σειράς: "+record["representative_title"]+" — δεν πιστοποιεί το εξώφυλλο όλων των τόμων.", "path": repair}
                     return {"status": "publisher", "reason": "Καταγεγραμμένη πηγή εικόνας — εκκρεμεί οπτική ταυτοποίηση", "path": repair}
                 return {"status": "available", "reason": "Υπάρχει αρχείο — δεν έχει καταγραφεί η πηγή της συγκεκριμένης εικόνας", "path": repair}
         except Exception:

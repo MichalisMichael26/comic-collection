@@ -241,6 +241,29 @@ class ComicTests(unittest.TestCase):
         self.assertGreater(quality["totals"]["recorded_cover_source"],21)
         self.assertEqual(quality["totals"]["with_cover"],365)
 
+    def test_cover_review_queue_exposes_edition_evidence(self):
+        page=self.client.get("/cover-quality")
+        self.assertEqual(page.status_code,200)
+        for marker in (b'id="quality-queue"',b'data-has-source=',b'data-has-editions=',b'Bibliographic evidence',b'Βιβλιογραφικά στοιχεία'):
+            self.assertIn(marker,page.data)
+        dossier=self.client.get("/api/edition-dossier/arkas/2").get_json()
+        self.assertEqual(dossier["editions"][0]["isbn"],"9789601697765")
+        self.assertFalse(dossier["exact_copy_confirmed"])
+
+    def test_difference_hash_is_stable(self):
+        from audit_catalog_integrity import difference_hash
+        from PIL import Image, ImageDraw
+        image=Image.new("RGB",(120,180),"white")
+        ImageDraw.Draw(image).rectangle((20,30,90,150),fill="black")
+        self.assertEqual(difference_hash(image),difference_hash(image.copy()))
+
+    def test_duplicate_image_source_detector(self):
+        from repair_covers import duplicate_image_source_ids
+        result=duplicate_image_source_ids([("lucky-luke/23","https://img.example/cover.jpg"),
+                                           ("lucky-luke/24","https://img.example/cover.jpg"),
+                                           ("lucky-luke/25","https://img.example/other.jpg")])
+        self.assertEqual(result,{"lucky-luke/23","lucky-luke/24"})
+
     def test_catalog_api(self):
         r=self.client.get("/api/catalog")
         self.assertEqual(r.status_code,200)

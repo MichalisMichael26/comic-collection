@@ -23,6 +23,15 @@ PAT = "https://www.patakis.gr/person/person-16239/"
 REPORT = ROOT / "repair_report.json"
 SOURCES = ROOT / "repair_sources.json"
 
+def duplicate_image_source_ids(records):
+    """Return IDs sharing one image URL; generic catalogue-page URLs are not used here."""
+    by_url={}
+    for ident,image_url in records:
+        if image_url:
+            by_url.setdefault(image_url,set()).add(ident)
+    return {ident for ids in by_url.values() if len(ids)>1 for ident in ids}
+
+
 def norm(s):
     s = ''.join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
     s = s.replace("ς", "σ")
@@ -397,8 +406,10 @@ def main():
     except (OSError,ValueError,KeyError,TypeError):
         pass
     seen = {}
-    for p in ROOT.glob("*/verified/*.jpg"):
-        seen[sha256(p.read_bytes()).hexdigest()] = (p.parent.parent.name, key(p.stem))
+    image_files=[p for p in ROOT.glob("*/*") if p.is_file() and p.suffix.lower() in (".jpg",".jpeg",".png",".webp",".gif")]
+    image_files.extend(p for p in ROOT.glob("*/verified/*") if p.is_file() and p.suffix.lower() in (".jpg",".jpeg",".png",".webp",".gif"))
+    for p in image_files:
+        seen[sha256(p.read_bytes()).hexdigest()] = (p.parent.parent.name if p.parent.name=="verified" else p.parent.name, key(p.stem))
     try:
         catalog = patakis_catalog()
     except Exception as e:
@@ -406,19 +417,39 @@ def main():
         catalog = []
     with app.test_request_context():
         comics = get_all_comics()
+    try:
+        manifest=json.loads((ROOT/"manifest.json").read_text(encoding="utf-8")).get("covers",{})
+    except (OSError,ValueError,AttributeError):
+        manifest={}
+    source_records=[]
+    for comic in comics:
+        ident=comic["series"]+"/"+key(comic["number"])
+        info=inspect_cover(comic["series"],comic["number"])
+        selected=info["path"]
+        record=sources.get(ident,{})
+        image_url=""
+        if selected and isinstance(record,dict) and record.get("path")==selected.relative_to(ROOT).as_posix():
+            image_url=record.get("image_url") or record.get("source","")
+        elif selected:
+            legacy=manifest.get(comic["series"],{}).get(key(comic["number"]),{})
+            if legacy.get("path")=="/static/covers/"+selected.relative_to(ROOT).as_posix():
+                image_url=legacy.get("source","")
+        source_records.append((ident,image_url))
+    reused_source_ids=duplicate_image_source_ids(source_records)
+    print("Rechecking reused image sources:",len(reused_source_ids),"catalogue entries")
     for c in comics:
         s,n = c["series"],c["number"]
         info = inspect_cover(s,n)
         status = info["status"]
         # Preserve repaired files lacking provenance for manual review; do not overwrite them automatically.
-        if status == "available" and info["path"] and info["path"].parent.name == "verified" and (s,n) not in PRH_EDITION_ISBNS:
+        if status == "available" and info["path"] and info["path"].parent.name == "verified" and (s,n) not in PRH_EDITION_ISBNS and (s+"/"+key(n)) not in reused_source_ids:
             continue
         if (s,n) in PRH_EDITION_ISBNS:
             isbn=PRH_EDITION_ISBNS[(s,n)]
             record=sources.get(s+"/"+key(n),{})
             if status=="publisher" and "/cover/"+isbn+"?" in record.get("image_url",""):
                 continue
-        elif status == "publisher" or (status == "available" and s != "marvel-graphic-novel"):
+        elif (status == "publisher" or (status == "available" and s != "marvel-graphic-novel")) and (s+"/"+key(n)) not in reused_source_ids:
             continue
         try:
             # Try independent bibliographic or exact publisher pages before the legacy sources.

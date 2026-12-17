@@ -745,7 +745,7 @@ def museum_catalog():
         row["cover_status"]=cover_result["status"]
         release=release_ids.get((c["series"],str(c["number"])),{})
         row["isbn"]=release.get("isbn","")
-        row["source"]=recorded_source_for_cover(c["series"],c["number"],cover_result["path"]) if row["cover_status"]=="publisher" else ""
+        row["source"]=recorded_source_for_cover(c["series"],c["number"],cover_result["path"]) if row["cover_status"] in ("publisher","representative") else ""
         row["source"]=row["source"] or release.get("source","")
         row["new"]=bool(release)
         group=subseries.get(c["series"]+"/"+str(c["number"]))
@@ -763,7 +763,8 @@ def museum_catalog():
             else:
                 representative=provenance.get(c["series"]+"/"+str(c["number"]),{})
                 if row["image"] and representative.get("representative_title"):
-                    row["subseries"]=dict(group,representative_title=representative["representative_title"],representative_source=representative.get("source",""))
+                    row["subseries"]=dict(group,representative_title=representative["representative_title"],representative_source=representative.get("source",""),representative_image_source=representative.get("image_url",""))
+                    row["source"]=row["source"] or representative.get("source","")
         result.append(row)
     return result
 
@@ -881,12 +882,17 @@ def catalog_api():
 def cover_quality():
     rows = []
     counts = {}
-    for comic in get_all_comics():
+    for comic in museum_catalog():
         result = inspect_cover(comic["series"], comic["number"])
-        row = dict(comic, status=result["status"], reason=result["reason"])
+        row = dict(comic, status=result["status"], reason=result["reason"],
+                   cover_path=result["path"].relative_to(Path(app.static_folder) / "covers").as_posix() if result["path"] else "")
+        row["dossier"] = dossier(comic)
         rows.append(row)
         counts[row["status"]] = counts.get(row["status"], 0) + 1
-    return render_template("cover_quality.html", rows=rows, counts=counts, categories=categories)
+    edition_records=sum(len(row["dossier"]["editions"]) for row in rows)
+    edition_records_with_sources=sum(bool(row["dossier"]["editions"]) for row in rows)
+    return render_template("cover_quality.html", rows=rows, counts=counts, categories=categories,
+                           edition_records=edition_records, edition_records_with_sources=edition_records_with_sources)
 
 
 # ============================================================

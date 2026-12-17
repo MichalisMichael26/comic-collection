@@ -8,6 +8,7 @@ from world_archive import install_world_archive
 from cover_quality import inspect_cover
 from catalog_feedback import install_catalog_feedback
 from brand_assets import install_brand
+from daily_discovery import daily_discovery
 
 
 # ============================================================
@@ -783,7 +784,11 @@ def home():
             spotlight.append(next((c for c in candidates if c["cover_status"]=="publisher"),candidates[0]))
     featured=next((c for c in spotlight if c["series"]=="dc-comics"),spotlight[0] if spotlight else None)
     if request.path == "/" and request.args.get("research") != "1":
-        return render_template("comic_editorial_home.html",featured=featured,spotlight=spotlight,lang=current_cv_language())
+        daily=daily_discovery(comics)
+        featured=daily["featured"] or featured
+        if featured:
+            spotlight=[featured]+[c for c in spotlight if (c["series"],c["number"])!=(featured["series"],featured["number"])]
+        return render_template("comic_editorial_home.html",featured=featured,spotlight=spotlight,lang=current_cv_language(),daily=daily)
     worlds=[]
     for category in categories:
         items=[c for c in comics if c["series"]==category["slug"]]

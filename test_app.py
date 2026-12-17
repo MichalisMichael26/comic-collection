@@ -39,6 +39,21 @@ class ComicTests(unittest.TestCase):
         self.assertIn(b'<html lang="el"',self.client.get("/").data)
         self.client.get("/?lang=en")
         self.assertIn(b'Main navigation',self.client.get("/research").data)
+    def test_daily_discovery(self):
+        from daily_discovery import daily_discovery
+        from datetime import date
+        rows=[{"series":"a","number":1,"image":"/a.jpg","cover_status":"publisher","new":False},{"series":"b","number":2,"image":"/b.jpg","cover_status":"publisher","new":True},{"series":"c","number":3,"image":"/c.jpg","cover_status":"review"}]
+        legends=[{"date":"17 December 1999","title":"Test historical record"},{"date":"1990","title":"Undated record"}]
+        a=daily_discovery(rows,date(2026,12,17),legends)
+        b=daily_discovery(rows,date(2026,12,18),legends)
+        self.assertNotEqual(a["featured"],b["featured"])
+        self.assertTrue(a["anniversary"])
+        self.assertFalse(b["anniversary"])
+        self.assertEqual(a["recent"],[rows[1]])
+        self.assertEqual(a["eligible"],2)
+        r=self.client.get("/")
+        self.assertIn(b"COMIC OF THE DAY",r.data)
+        self.assertIn(b'id="ce-history-title"',r.data)
     def test_brand_assets(self):
         from PIL import Image
         from io import BytesIO

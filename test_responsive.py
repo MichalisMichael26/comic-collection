@@ -167,7 +167,7 @@ def run():
                 page.wait_for_selector(".tour-portal")
                 assert page.locator("body.cv-immersive").count()==1
                 assert page.locator(".cv-main-nav").is_visible()
-                assert page.locator("#tour-stage").evaluate("(e)=>Math.abs(e.getBoundingClientRect().height+document.querySelector(\"#cv-global-header\").getBoundingClientRect().height-innerHeight)<3")
+                assert page.locator("#tour-stage").evaluate("(e)=>Math.abs(e.getBoundingClientRect().bottom-innerHeight)<3 && Math.abs(e.getBoundingClientRect().top-document.querySelector(\"#cv-global-header\").getBoundingClientRect().bottom)<3"), page.locator("#tour-stage").evaluate("(e)=>({stage:e.getBoundingClientRect().toJSON(),header:document.querySelector(\"#cv-global-header\").getBoundingClientRect().toJSON(),vh:innerHeight})")
                 page.evaluate("window.__sameScene=document.querySelector('#tour-stage')")
                 page.route("**/api/world-archive?*",lambda route:route.fulfill(json={"total":1,"limit":24,"results":[{"id":"/works/OL1W","title":"Test Comic","authors":["Creator"],"image":"","source":"https://openlibrary.org/works/OL1W"}]}))
                 page.locator(".tour-portal",has_text="Marvel Universe").click()

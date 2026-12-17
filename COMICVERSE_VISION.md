@@ -38,3 +38,6 @@ Use the original orbit/open-comic emblem in gold and ivory on midnight navy. Con
 
 ## Unified navigation
 The homepage and every destination must use the same persistent global header, logo, menu order, labels and EN/EL choice. Never substitute a different navigation style after entering the catalogue. The optional 3D museum and private collection tools are secondary experiences within the same brand, not separate navigation systems. Keep all existing functionality reachable.
+
+## Collector-first daily experience
+The homepage should give real reasons to return: daily comic, documented history, genuine recent additions, useful search and focused discovery, with no unsolicited motion. Do not equate catalogue additions with new publications, or imply rarity without evidence. Use the same design and navigation throughout. Prioritize edition-level accuracy, collection coverage, clear provenance and collector utility over cosmetic quantity.

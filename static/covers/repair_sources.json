@@ -607,5 +607,669 @@
     "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/ (release 115)",
     "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300%2F5394%2FMARVELGRAPHICNOVELS_0115.jpg",
     "path": "marvel-graphic-novel/verified/115.jpg"
+  },
+  "asterix/1": {
+    "series": "asterix",
+    "number": "1",
+    "title": "Ο Αγώνας των Αρχηγών",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-01/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-01.jpg",
+    "path": "asterix/verified/1.jpg"
+  },
+  "asterix/2": {
+    "series": "asterix",
+    "number": "2",
+    "title": "Οβελίξ & Σια",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-02/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-02.jpg",
+    "path": "asterix/verified/2.jpg"
+  },
+  "asterix/3": {
+    "series": "asterix",
+    "number": "3",
+    "title": "Ο Αστερίξ στην Ισπανία",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-03/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-03.jpg",
+    "path": "asterix/verified/3.jpg"
+  },
+  "asterix/4": {
+    "series": "asterix",
+    "number": "4",
+    "title": "Ο Αστερίξ και οι Γότθοι",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-04/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-04.jpg",
+    "path": "asterix/verified/4.jpg"
+  },
+  "asterix/5": {
+    "series": "asterix",
+    "number": "5",
+    "title": "Αστερίξ και Κλεοπάτρα",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-05/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-05.jpg",
+    "path": "asterix/verified/5.jpg"
+  },
+  "asterix/6": {
+    "series": "asterix",
+    "number": "6",
+    "title": "Η Διχόνοια",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-06/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-06.jpg",
+    "path": "asterix/verified/6.jpg"
+  },
+  "asterix/7": {
+    "series": "asterix",
+    "number": "7",
+    "title": "Η Κατοικία των Θεών",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-07/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-07.jpg",
+    "path": "asterix/verified/7.jpg"
+  },
+  "asterix/8": {
+    "series": "asterix",
+    "number": "8",
+    "title": "Ο Μάντης",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-08/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-08.jpg",
+    "path": "asterix/verified/8.jpg"
+  },
+  "asterix/9": {
+    "series": "asterix",
+    "number": "9",
+    "title": "Ο Γύρος της Γαλατίας",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-09/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-09.jpg",
+    "path": "asterix/verified/9.jpg"
+  },
+  "asterix/10": {
+    "series": "asterix",
+    "number": "10",
+    "title": "Αστερίξ ο Γαλάτης",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-10/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix10.jpg",
+    "path": "asterix/verified/10.jpg"
+  },
+  "asterix/11": {
+    "series": "asterix",
+    "number": "11",
+    "title": "Ο Αστερίξ στους Βέλγους",
+    "source": "https://mamouthcomix.gr/product/%ce%b1%cf%83%cf%84%ce%b5%cf%81%ce%af%ce%be-11-%ce%bf-%ce%b1%cf%83%cf%84%ce%b5%cf%81%ce%af%ce%be-%cf%83%cf%84%ce%bf%cf%85%cf%82-%ce%b2%ce%ad%ce%bb%ce%b3%ce%bf%cf%85%cf%82/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-11.jpg",
+    "path": "asterix/verified/11.jpg"
+  },
+  "asterix/12": {
+    "series": "asterix",
+    "number": "12",
+    "title": "Ο Αστερίξ στην Κορσική",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-12/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-12.jpg",
+    "path": "asterix/verified/12.jpg"
+  },
+  "asterix/13": {
+    "series": "asterix",
+    "number": "13",
+    "title": "Ο Αστερίξ Μονομάχος",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-13/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-13.jpg",
+    "path": "asterix/verified/13.jpg"
+  },
+  "asterix/14": {
+    "series": "asterix",
+    "number": "14",
+    "title": "Ο Αστερίξ και οι Νορμανδοί",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-14/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-14.jpg",
+    "path": "asterix/verified/14.jpg"
+  },
+  "asterix/15": {
+    "series": "asterix",
+    "number": "15",
+    "title": "Οι Δάφνες του Καίσαρα",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-15/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-15.jpg",
+    "path": "asterix/verified/15.jpg"
+  },
+  "asterix/16": {
+    "series": "asterix",
+    "number": "16",
+    "title": "Το Χρυσό Δρεπάνι",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-16/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-16.jpg",
+    "path": "asterix/verified/16.jpg"
+  },
+  "asterix/18": {
+    "series": "asterix",
+    "number": "18",
+    "title": "Ο Αστερίξ και η Χύτρα",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-18/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-18.jpg",
+    "path": "asterix/verified/18.jpg"
+  },
+  "asterix/19": {
+    "series": "asterix",
+    "number": "19",
+    "title": "Η Ασπίδα της Αρβέρνης",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-19/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-19.jpg",
+    "path": "asterix/verified/19.jpg"
+  },
+  "asterix/20": {
+    "series": "asterix",
+    "number": "20",
+    "title": "Ο Αστερίξ στους Ελβετούς",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-20/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-20.jpg",
+    "path": "asterix/verified/20.jpg"
+  },
+  "asterix/21": {
+    "series": "asterix",
+    "number": "21",
+    "title": "Το Δώρο του Καίσαρα",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-21/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-21-1.jpg",
+    "path": "asterix/verified/21.jpg"
+  },
+  "asterix/22": {
+    "series": "asterix",
+    "number": "22",
+    "title": "Ρόδο και Ξίφος",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-22/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-22.jpg",
+    "path": "asterix/verified/22.jpg"
+  },
+  "asterix/23": {
+    "series": "asterix",
+    "number": "23",
+    "title": "Το Μεγάλο Ταξίδι",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-23/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-23.jpg",
+    "path": "asterix/verified/23.jpg"
+  },
+  "asterix/24": {
+    "series": "asterix",
+    "number": "24",
+    "title": "Ο Αστερίξ Λεγεωνάριος",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-24/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-24.jpg",
+    "path": "asterix/verified/24.jpg"
+  },
+  "asterix/25": {
+    "series": "asterix",
+    "number": "25",
+    "title": "Ο Αστερίξ στους Ολυμπιακούς Αγώνες",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-25/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-25.jpg",
+    "path": "asterix/verified/25.jpg"
+  },
+  "asterix/26": {
+    "series": "asterix",
+    "number": "26",
+    "title": "Η Μεγάλη Τάφρος",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-26/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-26.jpg",
+    "path": "asterix/verified/26.jpg"
+  },
+  "asterix/27": {
+    "series": "asterix",
+    "number": "27",
+    "title": "Η Οδύσσεια του Αστερίξ",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-27/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-27.jpg",
+    "path": "asterix/verified/27.jpg"
+  },
+  "asterix/28": {
+    "series": "asterix",
+    "number": "28",
+    "title": "Ο Γιος του Αστερίξ",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-28/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-28.jpg",
+    "path": "asterix/verified/28.jpg"
+  },
+  "asterix/29": {
+    "series": "asterix",
+    "number": "29",
+    "title": "Ο Αστερίξ και η Χαλαλίμα",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-29/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-29.jpg",
+    "path": "asterix/verified/29.jpg"
+  },
+  "asterix/30": {
+    "series": "asterix",
+    "number": "30",
+    "title": "Η Γαλέρα του Οβελίξ",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-30/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/02/Asterix-30.jpg",
+    "path": "asterix/verified/30.jpg"
+  },
+  "asterix/31": {
+    "series": "asterix",
+    "number": "31",
+    "title": "Ο Αστερίξ και η Λατραβιάτα",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-31/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/Asterix-31.jpg",
+    "path": "asterix/verified/31.jpg"
+  },
+  "asterix/32": {
+    "series": "asterix",
+    "number": "32",
+    "title": "Ο Αστερίξ και η Επιστροφή των Γαλατών",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-32/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/Asterix-32.jpg",
+    "path": "asterix/verified/32.jpg"
+  },
+  "asterix/33": {
+    "series": "asterix",
+    "number": "33",
+    "title": "Και ο Ουρανός έπεσε στο κεφάλι τους",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-33/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/Asterix-33.jpg",
+    "path": "asterix/verified/33.jpg"
+  },
+  "asterix/34": {
+    "series": "asterix",
+    "number": "34",
+    "title": "Τα Γενέθλια των Αστερίξ και Οβελίξ",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-34/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/Asterix-34.jpg",
+    "path": "asterix/verified/34.jpg"
+  },
+  "asterix/35": {
+    "series": "asterix",
+    "number": "35",
+    "title": "Ο Αστερίξ στους Πίκτους",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-35/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/03/Asterix-35.jpg",
+    "path": "asterix/verified/35.jpg"
+  },
+  "asterix/36": {
+    "series": "asterix",
+    "number": "36",
+    "title": "Ο Πάπυρος του Καίσαρα",
+    "source": "https://mamouthcomix.gr/product/asterix-36-papyros/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/10/Αστερίξ-36-Ο-Πάπυρος-Του-Καίσαρα.jpg",
+    "path": "asterix/verified/36.jpg"
+  },
+  "asterix/37": {
+    "series": "asterix",
+    "number": "37",
+    "title": "Ο Αστερίξ και ο Υπεριταλικός",
+    "source": "https://mamouthcomix.gr/product/asterix-37/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/10/Asterix-37.jpg",
+    "path": "asterix/verified/37.jpg"
+  },
+  "asterix/38": {
+    "series": "asterix",
+    "number": "38",
+    "title": "Η Κόρη του Βερσινζεντορίξ",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%B9%CE%BE-38-%CE%B7-%CE%BA%CF%8C%CF%81%CE%B7-%CF%84%CE%BF%CF%85-%CE%B2%CE%B5%CF%81%CF%83%CE%B9%CE%BD%CE%B6%CE%B5%CE%BD%CF%84%CE%BF%CF%81%CE%AF%CE%BE/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2020/12/asterix-38-h-korh-tou-versinzetorix.jpg",
+    "path": "asterix/verified/38.jpg"
+  },
+  "asterix/39": {
+    "series": "asterix",
+    "number": "39",
+    "title": "Ο Αστερίξ και ο Γρύπας",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%B9%CE%BE-39-%CE%BF-%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-%CE%BA%CE%B1%CE%B9-%CE%BF-%CE%B3%CF%81%CF%8D%CF%80%CE%B1%CF%82/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2022/04/GRYPAS-EXOFYLLO.jpg",
+    "path": "asterix/verified/39.jpg"
+  },
+  "asterix/40": {
+    "series": "asterix",
+    "number": "40",
+    "title": "Η Λευκή Ίριδα",
+    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-40-%CE%B7-%CE%BB%CE%B5%CF%85%CE%BA%CE%AE-%CE%AF%CE%B9%CF%81%CE%B4%CE%B1/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2023/11/Αστερίξ-Η-Λευκή-ίριδα.png",
+    "path": "asterix/verified/40.jpg"
+  },
+  "asterix/41": {
+    "series": "asterix",
+    "number": "41",
+    "title": "Ο Αστερίξ στην Λουζιτανία",
+    "source": "https://www.comixadiko.gr/asterix-41-o-asterix-sti-loyzitania",
+    "image_url": "https://www.comixadiko.gr/image/catalog/Comics/mamouth/asterix-41_-o-asterix-sthn-loyzitania-540x750.jpg",
+    "path": "asterix/verified/41.jpg"
+  },
+  "idefix/1": {
+    "series": "idefix",
+    "number": "1",
+    "title": "Κανένας οίκτος για τους Λατίνους",
+    "source": "https://mamouthcomix.gr/product/%CE%BF-%CE%B9%CE%BD%CF%84%CE%B5%CF%86%CE%AF%CE%BE-%CE%BA%CE%B1%CE%B9-%CE%BF%CE%B9-%CE%B1%CE%BD%CF%85%CF%80%CF%8C%CF%84%CE%B1%CE%BA%CF%84%CE%BF%CE%B9-01-%CE%BA%CE%B1%CE%BD%CE%AD%CE%BD%CE%B1%CF%82/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2024/09/Ιντεφίξ.jpg",
+    "path": "idefix/verified/1.jpg"
+  },
+  "iznogoud/3": {
+    "series": "iznogoud",
+    "number": "3",
+    "title": "Οι διακοπές του Χαλίφη",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-03/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-03.jpg",
+    "path": "iznogoud/verified/3.jpg"
+  },
+  "iznogoud/4": {
+    "series": "iznogoud",
+    "number": "4",
+    "title": "Αστράκια για τον Ιζνογκούντ",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-04/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-04.jpg",
+    "path": "iznogoud/verified/4.jpg"
+  },
+  "iznogoud/5": {
+    "series": "iznogoud",
+    "number": "5",
+    "title": "Ιζνογκούντ ο απαίσιος",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-05/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-05.jpg",
+    "path": "iznogoud/verified/5.jpg"
+  },
+  "iznogoud/6": {
+    "series": "iznogoud",
+    "number": "6",
+    "title": "Ο μαγικός υπολογιστής",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-06/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-06.jpg",
+    "path": "iznogoud/verified/6.jpg"
+  },
+  "iznogoud/7": {
+    "series": "iznogoud",
+    "number": "7",
+    "title": "Ένα καρότο για τον Ιζνογκούντ",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-07/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-07.jpg",
+    "path": "iznogoud/verified/7.jpg"
+  },
+  "iznogoud/9": {
+    "series": "iznogoud",
+    "number": "9",
+    "title": "Το μαγικό χαλί",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-09/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-09.jpg",
+    "path": "iznogoud/verified/9.jpg"
+  },
+  "iznogoud/10": {
+    "series": "iznogoud",
+    "number": "10",
+    "title": "Ο μαινόμενος",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-10/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-10.jpg",
+    "path": "iznogoud/verified/10.jpg"
+  },
+  "iznogoud/11": {
+    "series": "iznogoud",
+    "number": "11",
+    "title": "Το κεφάλι του Τούρκου του Ιζνογκούντ",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-11/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-11.jpg",
+    "path": "iznogoud/verified/11.jpg"
+  },
+  "iznogoud/12": {
+    "series": "iznogoud",
+    "number": "12",
+    "title": "Μια νεράιδα για τον Ιζνογκούντ",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-12/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-12.jpg",
+    "path": "iznogoud/verified/12.jpg"
+  },
+  "iznogoud/13": {
+    "series": "iznogoud",
+    "number": "13",
+    "title": "Θέλω να γίνω Χαλίφης στη θέση του Χαλίφη",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-13/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-13.jpg",
+    "path": "iznogoud/verified/13.jpg"
+  },
+  "iznogoud/14": {
+    "series": "iznogoud",
+    "number": "14",
+    "title": "Ο συνένοχος του Ιζνογκούντ",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-14/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-14.jpg",
+    "path": "iznogoud/verified/14.jpg"
+  },
+  "iznogoud/15": {
+    "series": "iznogoud",
+    "number": "15",
+    "title": "Ο Ιζνογκούντ επιτέλους Χαλίφης",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-15/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-15.jpg",
+    "path": "iznogoud/verified/15.jpg"
+  },
+  "iznogoud/16": {
+    "series": "iznogoud",
+    "number": "16",
+    "title": "Ο Ιζνογκούντ και οι γυναίκες",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-16/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-16.jpg",
+    "path": "iznogoud/verified/16.jpg"
+  },
+  "iznogoud/17": {
+    "series": "iznogoud",
+    "number": "17",
+    "title": "Η επέτειος του Ιζνογκούντ",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-17/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-17.jpg",
+    "path": "iznogoud/verified/17.jpg"
+  },
+  "iznogoud/18": {
+    "series": "iznogoud",
+    "number": "18",
+    "title": "Τα παιδικά χρόνια του Ιζνογκούντ",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-18/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-18.jpg",
+    "path": "iznogoud/verified/18.jpg"
+  },
+  "iznogoud/19": {
+    "series": "iznogoud",
+    "number": "19",
+    "title": "Η παγίδα της σειρήνας",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-19/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-19.jpg",
+    "path": "iznogoud/verified/19.jpg"
+  },
+  "iznogoud/20": {
+    "series": "iznogoud",
+    "number": "20",
+    "title": "Οι επιστροφές του Ιζνογκούντ",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-20/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-20.jpg",
+    "path": "iznogoud/verified/20.jpg"
+  },
+  "iznogoud/21": {
+    "series": "iznogoud",
+    "number": "21",
+    "title": "Οι εφιάλτες του Ιζνογκούντ - Τόμος 1",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-21/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-21.jpg",
+    "path": "iznogoud/verified/21.jpg"
+  },
+  "iznogoud/22": {
+    "series": "iznogoud",
+    "number": "22",
+    "title": "Οι εφιάλτες του Ιζνογκούντ - Τόμος 2",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-22/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-22.jpg",
+    "path": "iznogoud/verified/22.jpg"
+  },
+  "iznogoud/23": {
+    "series": "iznogoud",
+    "number": "23",
+    "title": "Οι εφιάλτες του Ιζνογκούντ - Τόμος 3",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-23/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-23.jpg",
+    "path": "iznogoud/verified/23.jpg"
+  },
+  "iznogoud/24": {
+    "series": "iznogoud",
+    "number": "24",
+    "title": "Οι εφιάλτες του Ιζνογκούντ - Τόμος 4",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-24/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-24.jpg",
+    "path": "iznogoud/verified/24.jpg"
+  },
+  "iznogoud/25": {
+    "series": "iznogoud",
+    "number": "25",
+    "title": "Ποιος σκότωσε το Χαλίφη;",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-25/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-25.jpg",
+    "path": "iznogoud/verified/25.jpg"
+  },
+  "iznogoud/26": {
+    "series": "iznogoud",
+    "number": "26",
+    "title": "Το συμπαθητικό τέρας",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-26/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-26.jpg",
+    "path": "iznogoud/verified/26.jpg"
+  },
+  "iznogoud/27": {
+    "series": "iznogoud",
+    "number": "27",
+    "title": "Το λάθος του προγόνου",
+    "source": "https://mamouthcomix.gr/product/%CE%B9%CE%B6%CE%BD%CE%BF%CE%B3%CE%BA%CE%BF%CF%8D%CE%BD%CF%84-27/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/04/IZ-27.jpg",
+    "path": "iznogoud/verified/27.jpg"
+  },
+  "iznogoud/28": {
+    "series": "iznogoud",
+    "number": "28",
+    "title": "Οι Χίλιες και Μία Νύχτες του Χαλίφη",
+    "source": "https://mamouthcomix.gr/product/%ce%b9%ce%b6%ce%bd%ce%bf%ce%b3%ce%ba%ce%bf%cf%8d%ce%bd%cf%84-28-%ce%bf%ce%b9-%cf%87%ce%af%ce%bb%ce%b9%ce%b5%cf%82-%ce%ba%ce%b1%ce%b9-%ce%bc%ce%af%ce%b1-%ce%bd%cf%8d%cf%87%cf%84%ce%b5%cf%82-%cf%84/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2022/07/IZNO-28-COVER-front.jpg",
+    "path": "iznogoud/verified/28.jpg"
+  },
+  "iznogoud/29": {
+    "series": "iznogoud",
+    "number": "29",
+    "title": "Ο Ιζνογκούντ Πρόεδρος",
+    "source": "https://mamouthcomix.gr/product/%ce%b9%ce%b6%ce%bd%ce%bf%ce%b3%ce%ba%ce%bf%cf%8d%ce%bd%cf%84-29-%ce%bf-%ce%b9%ce%b6%ce%bd%ce%bf%ce%b3%ce%ba%ce%bf%cf%8d%ce%bd%cf%84-%cf%80%cf%81%cf%8c%ce%b5%ce%b4%cf%81%ce%bf%cf%82/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2023/07/Ιζνογκουντ-29.jpg",
+    "path": "iznogoud/verified/29.jpg"
+  },
+  "rantanplan/1": {
+    "series": "rantanplan",
+    "number": "1",
+    "title": "Η Μασκώτ",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-01/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-01.jpg",
+    "path": "rantanplan/verified/1.jpg"
+  },
+  "rantanplan/2": {
+    "series": "rantanplan",
+    "number": "2",
+    "title": "Ο Νονός",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-02/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-02.jpg",
+    "path": "rantanplan/verified/2.jpg"
+  },
+  "rantanplan/3": {
+    "series": "rantanplan",
+    "number": "3",
+    "title": "Ο Ραντανπλάν Όμηρος",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-03/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-03.jpg",
+    "path": "rantanplan/verified/3.jpg"
+  },
+  "rantanplan/4": {
+    "series": "rantanplan",
+    "number": "4",
+    "title": "Ο Κλόουν",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-04/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-04.jpg",
+    "path": "rantanplan/verified/4.jpg"
+  },
+  "rantanplan/5": {
+    "series": "rantanplan",
+    "number": "5",
+    "title": "Ο Φυγάς",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-05/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-05.jpg",
+    "path": "rantanplan/verified/5.jpg"
+  },
+  "rantanplan/6": {
+    "series": "rantanplan",
+    "number": "6",
+    "title": "Ο Αγγελιοφόρος",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-06/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-06.jpg",
+    "path": "rantanplan/verified/6.jpg"
+  },
+  "rantanplan/7": {
+    "series": "rantanplan",
+    "number": "7",
+    "title": "Ο Ατσίδας",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-07/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-07.jpg",
+    "path": "rantanplan/verified/7.jpg"
+  },
+  "rantanplan/8": {
+    "series": "rantanplan",
+    "number": "8",
+    "title": "Οι Εγκέφαλοι",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-08/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-08.jpg",
+    "path": "rantanplan/verified/8.jpg"
+  },
+  "rantanplan/9": {
+    "series": "rantanplan",
+    "number": "9",
+    "title": "Το Σπίρτο",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-09/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-09.jpg",
+    "path": "rantanplan/verified/9.jpg"
+  },
+  "rantanplan/10": {
+    "series": "rantanplan",
+    "number": "10",
+    "title": "Ο Καταφερτζής",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-10/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-10.jpg",
+    "path": "rantanplan/verified/10.jpg"
+  },
+  "rantanplan/11": {
+    "series": "rantanplan",
+    "number": "11",
+    "title": "Η Καμήλα",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-11/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-11.jpg",
+    "path": "rantanplan/verified/11.jpg"
+  },
+  "rantanplan/12": {
+    "series": "rantanplan",
+    "number": "12",
+    "title": "Το Ξεφτέρι",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-12/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-12.jpg",
+    "path": "rantanplan/verified/12.jpg"
+  },
+  "rantanplan/13": {
+    "series": "rantanplan",
+    "number": "13",
+    "title": "Το Μεγάλο Ταξίδι",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-13/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-13.jpg",
+    "path": "rantanplan/verified/13.jpg"
+  },
+  "rantanplan/14": {
+    "series": "rantanplan",
+    "number": "14",
+    "title": "Η Πεντάμορφη και το Τέρας",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-14/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-14.jpg",
+    "path": "rantanplan/verified/14.jpg"
+  },
+  "rantanplan/15": {
+    "series": "rantanplan",
+    "number": "15",
+    "title": "Ο Τσίφτης",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-15/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-15.jpg",
+    "path": "rantanplan/verified/15.jpg"
+  },
+  "rantanplan/16": {
+    "series": "rantanplan",
+    "number": "16",
+    "title": "Τα Χριστούγεννα του Ραντανπλάν",
+    "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-16/",
+    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-16.jpg",
+    "path": "rantanplan/verified/16.jpg"
   }
 }

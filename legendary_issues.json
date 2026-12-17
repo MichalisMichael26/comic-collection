@@ -1,5 +1,78 @@
 [
   {
+    "id": "yellow-kid",
+    "title": "The Yellow Kid — Hogan’s Alley",
+    "year": 1895,
+    "date": "1895 (newspaper appearance)",
+    "publisher": "New York World",
+    "era": "Early Newspaper Comics",
+    "region": "North America",
+    "kind": "serialization",
+    "character": "Yellow Kid",
+    "creators": "R. F. Outcault",
+    "description": "Ένα από τα καθοριστικά πρώιμα κόμικς των αμερικανικών εφημερίδων.",
+    "description_en": "A landmark of early American newspaper comics.",
+    "source": "https://www.loc.gov/item/prn-19-089/",
+    "source_name": "Library of Congress",
+    "related": []
+  },
+  {
+    "id": "katzenjammer-kids",
+    "title": "The Katzenjammer Kids",
+    "year": 1897,
+    "date": "1897 (strip debut)",
+    "publisher": "New York Journal",
+    "era": "Early Newspaper Comics",
+    "region": "North America",
+    "kind": "serialization",
+    "character": "Hans and Fritz",
+    "creators": "Rudolph Dirks",
+    "description": "Πρώιμη μακρόβια σειρά χιουμοριστικών κόμικς.",
+    "description_en": "An early, long-running humor strip.",
+    "source": "https://www.lib.uiowa.edu/exhibits/previous/comics/",
+    "source_name": "University of Iowa Libraries",
+    "related": []
+  },
+  {
+    "id": "little-nemo",
+    "title": "Little Nemo in Slumberland",
+    "year": 1905,
+    "date": "1905 (strip debut)",
+    "publisher": "New York Herald",
+    "era": "Early Newspaper Comics",
+    "region": "North America",
+    "kind": "serialization",
+    "character": "Little Nemo",
+    "creators": "Winsor McCay",
+    "description": "Σημαντικό έργο για την αφηγηματική αξιοποίηση της ολοσέλιδης εικονογράφησης.",
+    "description_en": "A landmark of full-page visual storytelling.",
+    "source": "https://www.lib.uiowa.edu/exhibits/previous/comics/",
+    "source_name": "University of Iowa Libraries",
+    "related": [
+      {
+        "label": "Library of Congress — newspaper comics",
+        "source": "https://blogs.loc.gov/headlinesandheroes/2018/06/before-bang-pow-zap/"
+      }
+    ]
+  },
+  {
+    "id": "mutt-jeff",
+    "title": "Mutt and Jeff",
+    "year": 1907,
+    "date": "1907 (strip beginnings)",
+    "publisher": "Newspapers",
+    "era": "Early Newspaper Comics",
+    "region": "North America",
+    "kind": "serialization",
+    "character": "Mutt and Jeff",
+    "creators": "Bud Fisher",
+    "description": "Πρώιμο κόμικ εφημερίδας που γνώρισε μακρόχρονη επιτυχία.",
+    "description_en": "An early newspaper strip with a long publication history.",
+    "source": "https://blogs.loc.gov/headlinesandheroes/2018/06/before-bang-pow-zap/",
+    "source_name": "Library of Congress",
+    "related": []
+  },
+  {
     "id": "tintin-soviets",
     "title": "Tintin in the Land of the Soviets",
     "year": 1929,
@@ -20,6 +93,23 @@
         "source": "https://catalogue.bnf.fr/ark:/12148/cb17729315s"
       }
     ]
+  },
+  {
+    "id": "famous-funnies-1",
+    "title": "Famous Funnies #1",
+    "year": 1934,
+    "date": "1934",
+    "publisher": "Eastern Color Printing",
+    "era": "Early Comic Books",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Newspaper strip characters",
+    "creators": "Various creators",
+    "description": "Πρώιμο αμερικανικό comic book με ανατυπώσεις κόμικς εφημερίδων.",
+    "description_en": "An early American comic book collecting newspaper strips.",
+    "source": "https://blogs.loc.gov/headlinesandheroes/2018/06/before-bang-pow-zap/",
+    "source_name": "Library of Congress",
+    "related": []
   },
   {
     "id": "action-1",
@@ -78,6 +168,28 @@
     "source_name": "Grand Comics Database"
   },
   {
+    "id": "marvel-comics-1",
+    "title": "Marvel Comics #1 — First Printing",
+    "year": 1939,
+    "date": "October 1939 (cover date); 31 August 1939 (on sale)",
+    "publisher": "Timely Publications",
+    "era": "Golden Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Human Torch / Namor",
+    "creators": "Carl Burgos, Bill Everett, others",
+    "description": "Πρώτη εκτύπωση του ιστορικού τεύχους της Timely.",
+    "description_en": "First printing of Timely's landmark issue.",
+    "source": "https://www.comics.org/issue/556/",
+    "source_name": "Grand Comics Database",
+    "related": [
+      {
+        "label": "Second printing — November 1939",
+        "source": "https://www.comics.org/issue/1027902/"
+      }
+    ]
+  },
+  {
     "id": "all-star-8",
     "title": "All-Star Comics #8",
     "year": 1941,
@@ -95,6 +207,23 @@
     "source_name": "Grand Comics Database"
   },
   {
+    "id": "captain-america-1",
+    "title": "Captain America Comics #1",
+    "year": 1941,
+    "date": "March 1941 (cover date); 20 December 1940 (on sale)",
+    "publisher": "Timely Publications",
+    "era": "Golden Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Captain America / Bucky",
+    "creators": "Joe Simon, Jack Kirby",
+    "description": "Πρώτη εμφάνιση του Captain America και του Bucky.",
+    "description_en": "The debut of Captain America and Bucky.",
+    "source": "https://www.comics.org/issue/1313/",
+    "source_name": "Grand Comics Database",
+    "related": []
+  },
+  {
     "id": "lucky-luke-arizona",
     "title": "Arizona 1880",
     "year": 1946,
@@ -109,6 +238,23 @@
     "description_en": "Lucky Luke's first story, dated 1946 in Morris's bibliography.",
     "source": "https://morriscomics.com/wp/en/bibliographie/",
     "source_name": "Morris Comics bibliography",
+    "related": []
+  },
+  {
+    "id": "peanuts",
+    "title": "Peanuts",
+    "year": 1950,
+    "date": "2 October 1950 (strip debut)",
+    "publisher": "United Feature Syndicate",
+    "era": "Newspaper Classics",
+    "region": "North America",
+    "kind": "serialization",
+    "character": "Charlie Brown / Snoopy",
+    "creators": "Charles M. Schulz",
+    "description": "Η έναρξη της διαχρονικής σειράς Peanuts σε οκτώ εφημερίδες.",
+    "description_en": "The launch of Peanuts in eight newspapers.",
+    "source": "https://www.lib.uiowa.edu/exhibits/previous/comics/",
+    "source_name": "University of Iowa Libraries",
     "related": []
   },
   {
@@ -149,6 +295,23 @@
         "source": "https://sofia-foundation.gr/συλλογές/παιδική-ηλικία-τεκμηρίωση/παιδικά-περιοδικά/αστείοι-λαικοί-ήρωες/"
       }
     ]
+  },
+  {
+    "id": "moomin",
+    "title": "Moomin — Evening News",
+    "year": 1954,
+    "date": "1954 (international newspaper strip)",
+    "publisher": "Evening News",
+    "era": "European Classics",
+    "region": "Europe",
+    "kind": "serialization",
+    "character": "Moomin",
+    "creators": "Tove Jansson",
+    "description": "Η έναρξη της διεθνούς σειράς κόμικς Moomin στη βρετανική Evening News.",
+    "description_en": "The launch of the international Moomin strip in the Evening News.",
+    "source": "https://tovejansson.com/books/comics/",
+    "source_name": "Tove Jansson official",
+    "related": []
   },
   {
     "id": "showcase-4",
@@ -341,6 +504,23 @@
     "source_name": "Grand Comics Database"
   },
   {
+    "id": "mafalda",
+    "title": "Mafalda",
+    "year": 1964,
+    "date": "29 September 1964 (strip debut)",
+    "publisher": "Primera Plana",
+    "era": "Latin American Classics",
+    "region": "South America",
+    "kind": "serialization",
+    "character": "Mafalda",
+    "creators": "Quino",
+    "description": "Η έναρξη της κοινωνικής και πολιτικής σάτιρας του Quino στην Αργεντινή.",
+    "description_en": "The launch of Quino's socially engaged comic strip in Argentina.",
+    "source": "https://www.quino.com.ar/aboutquino",
+    "source_name": "Quino official",
+    "related": []
+  },
+  {
     "id": "giant-size-x-men-1",
     "title": "Giant-Size X-Men #1",
     "year": 1975,
@@ -367,6 +547,23 @@
     "source_name": "Grand Comics Database"
   },
   {
+    "id": "akira",
+    "title": "Akira",
+    "year": 1982,
+    "date": "1982 (first chapter)",
+    "publisher": "Kodansha",
+    "era": "Manga Milestones",
+    "region": "Asia",
+    "kind": "serialization",
+    "character": "Kaneda / Tetsuo",
+    "creators": "Katsuhiro Otomo",
+    "description": "Η έναρξη του εμβληματικού manga επιστημονικής φαντασίας.",
+    "description_en": "The beginning of the influential science-fiction manga.",
+    "source": "https://kodansha.us/series/akira/",
+    "source_name": "Kodansha",
+    "related": []
+  },
+  {
     "id": "dragon-ball-1984",
     "title": "Dragon Ball — Weekly Shōnen Jump",
     "year": 1984,
@@ -387,5 +584,56 @@
         "source": "https://en.dragon-ball-official.com/news/01_4584.html"
       }
     ]
+  },
+  {
+    "id": "maus-1",
+    "title": "Maus I: A Survivor’s Tale",
+    "year": 1986,
+    "date": "12 August 1986 (book edition)",
+    "publisher": "Pantheon",
+    "era": "Graphic Novel Milestones",
+    "region": "North America",
+    "kind": "book",
+    "character": "Vladek Spiegelman",
+    "creators": "Art Spiegelman",
+    "description": "Ο πρώτος συγκεντρωτικός τόμος της βιογραφικής αφήγησης του Ολοκαυτώματος.",
+    "description_en": "The first collected volume of the Holocaust narrative.",
+    "source": "https://www.penguinrandomhouse.com/books/171060/maus-i-a-survivors-tale-by-art-spiegelman/",
+    "source_name": "Penguin Random House",
+    "related": []
+  },
+  {
+    "id": "watchmen",
+    "title": "Watchmen",
+    "year": 1986,
+    "date": "September 1986 (first issue); 1987 (collected edition)",
+    "publisher": "DC",
+    "era": "Graphic Novel Milestones",
+    "region": "North America",
+    "kind": "serialization",
+    "character": "Watchmen",
+    "creators": "Alan Moore, Dave Gibbons, John Higgins",
+    "description": "Η έναρξη της σειράς δώδεκα τευχών που επαναπροσδιόρισε την αφήγηση υπερηρώων.",
+    "description_en": "The launch of the twelve-issue series that reshaped superhero storytelling.",
+    "source": "https://www.ebsco.com/research-starters/literature-and-writing/watchmen/",
+    "source_name": "EBSCO Research Starters",
+    "related": []
+  },
+  {
+    "id": "one-piece-1",
+    "title": "One Piece — Volume 1",
+    "year": 1997,
+    "date": "24 December 1997 (Japanese volume)",
+    "publisher": "Shueisha",
+    "era": "Manga Milestones",
+    "region": "Asia",
+    "kind": "book",
+    "character": "Monkey D. Luffy",
+    "creators": "Eiichiro Oda",
+    "description": "Ο πρώτος ιαπωνικός τόμος της σειράς One Piece.",
+    "description_en": "The first Japanese collected volume of One Piece.",
+    "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-872509-3&lang=en",
+    "source_name": "Shueisha",
+    "related": []
   }
 ]

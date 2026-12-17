@@ -1,5 +1,15 @@
 {
-  "saved": [],
+  "saved": [
+    {
+      "series": "arkas",
+      "number": "26",
+      "title": "Θανασάκης",
+      "source": "https://www.booksite.gr/books/graphic-novels-komiks/o-filos-stin-anagki-fainetai-thanasakis-tou-arka-1.html",
+      "image_url": "https://www.booksite.gr/images/detailed/15380/7ce15a8119138fa36754fb33720ea501.jpg",
+      "path": "arkas/verified/26.jpg",
+      "representative_title": "Θανασάκης του Αρκά 1 Ο φίλος στην ανάγκη φαίνεται"
+    }
+  ],
   "unresolved": [
     {
       "series": "arkas",

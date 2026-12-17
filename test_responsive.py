@@ -28,6 +28,21 @@ def run():
                     page.locator("#vault-search-close").click()
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("#comic-home").count()==1
+                assert page.locator("#cv-lobby-scene").is_visible()
+                assert not page.locator(".cw-nav").is_visible()
+                assert not page.locator("#cv-research").evaluate("(d)=>d.open")
+                assert page.locator(".cv-wing:visible .cv-door").count()==3
+                page.locator("#cv-look-right").click()
+                assert page.locator("#cv-wing-status").inner_text()=="02 / 03"
+                assert page.locator(".cv-wing:visible .cv-door",has_text="Manga Universe").is_visible()
+                page.locator("#cv-look-right").click()
+                assert page.locator(".cv-wing:visible .cv-door",has_text="Collector Studio").is_visible()
+                page.locator("#cv-look-left").click()
+                page.locator("#cv-look-left").click()
+                assert page.locator("#cv-wing-status").inner_text()=="01 / 03"
+                if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} spatial lobby overflow")
+                page.locator("#cv-research-link").click()
+                assert page.locator("#cv-research").evaluate("(d)=>d.open")
                 assert page.locator(".cw-registry-card").count()>=40
                 page.locator("#cw-registry-missing").click()
                 assert page.locator("#home-missing-only").get_attribute("aria-pressed")=="true"
@@ -67,7 +82,7 @@ def run():
                 page.unroute("**/api/asia-archive?*")
                 page.locator('.cw-nav a[href="/"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")
-                page.locator('.cw-nav a[data-home-view="lab"]').click()
+                page.locator('.cl-invitation a[href="#lab"]').click()
                 page.locator("#cw-lab").wait_for(state="visible")
                 assert page.locator(".cl-shelf-book").count()==12
                 page.locator(".cl-pick").nth(0).click()
@@ -104,7 +119,7 @@ def run():
                 page.locator("#home-close").click()
                 page.locator("#cw-feature-next").click()
                 assert page.locator("#cw-feature-dots button[aria-pressed=true]").count()==1
-                page.locator('.cw-nav a[data-home-view="catalog"]').click()
+                page.locator('.cw-royal-featured a[href="#catalog"]').click()
                 page.locator("#cw-catalog").wait_for(state="visible")
                 assert page.locator("#cw-catalog").is_visible()
                 assert not page.locator("#cw-home-panel").is_visible()
@@ -129,11 +144,15 @@ def run():
                 page.locator("#tour-terminal").click()
                 assert page.locator("#museum-kiosk").evaluate("(d)=>d.open")
                 page.locator("[data-kiosk-room=\"8\"]").click()
-                assert "History & Heritage" in page.locator("#tour-title").inner_text()
+                assert "Hall of Legends" in page.locator("#tour-title").inner_text()
                 page.locator(".tour-frame").first.click()
-                assert "Max und Moritz" in page.locator("#museum-exhibit-title").inner_text()
+                assert "Yellow Kid" in page.locator("#museum-exhibit-title").inner_text()
                 page.locator("#museum-close").click()
                 page.locator("#tour-lobby").click()
+                page.locator("#tour-directory button",has_text="Marvel Universe").click()
+                assert page.locator("#tour-title").inner_text()=="Marvel Universe"
+                page.locator("#tour-directory button",has_text="DC Universe").click()
+                assert page.locator("#tour-title").inner_text()=="DC Universe"
                 page.unroute("**/api/world-archive?*")
                 page.locator('[data-world="asterix"]').click()
                 assert page.locator("#museum-series").input_value()=="asterix"

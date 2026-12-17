@@ -760,11 +760,16 @@ def museum_catalog():
                         representative_title=representative["title"],
                         representative_source=representative["source"],
                         representative_image_source=representative["image_source"])
+                else:
+                    record=provenance.get(c["series"]+"/"+str(c["number"]),{})
+                    if row["image"] and record.get("representative_title"):
+                        row["subseries"]=dict(group,representative_title=record["representative_title"],representative_source=record.get("source",""),representative_image_source=record.get("image_url",""))
+                        row["source"]=row["source"] or record.get("source","")
             else:
-                representative=provenance.get(c["series"]+"/"+str(c["number"]),{})
-                if row["image"] and representative.get("representative_title"):
-                    row["subseries"]=dict(group,representative_title=representative["representative_title"],representative_source=representative.get("source",""),representative_image_source=representative.get("image_url",""))
-                    row["source"]=row["source"] or representative.get("source","")
+                record=provenance.get(c["series"]+"/"+str(c["number"]),{})
+                if row["image"] and record.get("representative_title"):
+                    row["subseries"]=dict(group,representative_title=record["representative_title"],representative_source=record.get("source",""),representative_image_source=record.get("image_url",""))
+                    row["source"]=row["source"] or record.get("source","")
         result.append(row)
     return result
 

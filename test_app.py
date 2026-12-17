@@ -304,6 +304,9 @@ class ComicTests(unittest.TestCase):
         dossier=self.client.get("/api/edition-dossier/arkas/2").get_json()
         self.assertEqual(dossier["editions"][0]["isbn"],"9789601697765")
         self.assertFalse(dossier["exact_copy_confirmed"])
+        quality=self.client.get("/api/catalog-quality").get_json()
+        self.assertGreaterEqual(quality["totals"]["bibliographic_reference_records"],77)
+        self.assertGreaterEqual(quality["totals"]["bibliographic_reference_dossiers"],77)
 
     def test_difference_hash_is_stable(self):
         from audit_catalog_integrity import difference_hash

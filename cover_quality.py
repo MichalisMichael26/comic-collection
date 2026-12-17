@@ -3,7 +3,7 @@ from collections import defaultdict
 from functools import lru_cache
 from hashlib import sha256
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urlparse, parse_qs
 import json
 import re
 from PIL import Image
@@ -68,6 +68,12 @@ def has_recorded_source(series,n,path):
     if not isinstance(record,dict):
         return False
     source=urlparse(str(record.get("source") or ""))
+    image=urlparse(str(record.get("image_url") or ""))
+    # PRH pages may contain thumbnails of related editions. Compare ISBN explicitly.
+    if source.hostname=="prhcomics.com":
+        isbn=parse_qs(source.query).get("isbn",[""])[0]
+        if not re.fullmatch(r"\d{13}",isbn) or image.hostname!="images.penguinrandomhouse.com" or image.path!="/cover/"+isbn:
+            return False
     return (source.scheme in ("http","https") and bool(source.netloc)
             and record.get("path")==path.relative_to(ROOT).as_posix()
             and not BAD_SOURCE.search(str(record.get("image_url") or "")))

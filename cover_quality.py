@@ -91,6 +91,9 @@ def inspect_cover(series, number):
                 im.verify()
             if w >= 100 and h >= 120:
                 if has_recorded_source(series,n,repair):
+                    record=repair_sources().get(series+"/"+n,{})
+                    if record.get("representative_title"):
+                        return {"status": "available", "reason": "Αντιπροσωπευτική έκδοση της σειράς: "+record["representative_title"], "path": repair}
                     return {"status": "publisher", "reason": "Καταγεγραμμένη πηγή — εκκρεμεί οπτική ταυτοποίηση", "path": repair}
                 return {"status": "available", "reason": "Υπάρχει αρχείο — δεν έχει καταγραφεί η πηγή της συγκεκριμένης εικόνας", "path": repair}
         except Exception:

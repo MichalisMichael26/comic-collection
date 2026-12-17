@@ -43,3 +43,23 @@ body.comic-home-page,body.museum-page{background:var(--cw-paper);background-imag
 @media(max-width:850px){.cw-ink-wall{inset:32% -10% -5% -10%;mask-image:linear-gradient(180deg,transparent,#000 38%)}.comic-home-page .cw-hero:before{background:linear-gradient(180deg,#10223af5 0%,#172c48a8 42%,transparent 100%)}.comic-home-page .cw-hero[data-universe]{min-height:0}.cw-tile-art{height:125px}}
 @media(max-width:520px){.comic-home-page .cw-hero h1{font-size:37px}.cw-showcase-label{font-size:9px}.cu-portal-art{height:125px!important}.cu-portal-copy{padding:11px!important}.cw-tile-art{height:112px}.cw-royal-tile>strong{font-size:18px}}
 @media(prefers-reduced-motion:reduce){.cw-ink-panel img,.cw-medallion,.cw-nav a,.cu-portal-books img{transition:none!important}}
+
+
+/* Premium collector surfaces: shared with editorial landing, scoped to existing components. */
+
+
+body.comic-home-page .museum-card,body.comic-home-page .cu-world-card,body.comic-home-page .cu-portal,body.comic-home-page .cw-royal-tile{background:#19263c!important;border-color:#53617a!important;color:#f0ecdf!important}
+body.comic-home-page .cu-portal h3,body.comic-home-page .cw-royal-tile>strong,body.comic-home-page .museum-card-info strong{color:#f0ecdf!important}
+body.comic-home-page .museum-card-info small{color:#c1cada!important}
+body.vault-dashboard .vault-hero,body.vault-series-page .series-hero,body.vault-missing-page .missing-hero{background:radial-gradient(ellipse at 80% 30%,#3b5276,#17243b 55%,#10192d)!important;color:#f0ecdf!important;border:1px solid #e4ba7670!important;border-radius:16px!important;box-shadow:0 12px 32px #0005!important}
+body.vault-dashboard .category-card,body.vault-series-page .comic-card,body.vault-missing-page .comic-card{border-radius:12px!important;overflow:hidden;box-shadow:0 6px 18px #0003!important;border:1px solid #b38b4e70!important}
+body.vault-dashboard .category-card:hover,body.vault-series-page .comic-card:hover,body.vault-missing-page .comic-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0005!important}
+body.vault-series-page .comic-cover img,body.vault-missing-page .comic-cover img{object-fit:contain!important}
+body.vault-series-page .comic-cover,body.vault-missing-page .comic-cover{background:#17243b!important}
+body.vault-dashboard .vault-hero h1,body.vault-series-page .series-hero h1,body.vault-missing-page .missing-hero h1{color:#f0ecdf!important}
+body.vault-dashboard .vault-hero p,body.vault-series-page .hero-subtitle,body.vault-missing-page .missing-hero p{color:#c5cfdf!important}
+
+body.vault-missing-page .series-title h2{color:inherit}
+body.comic-home-page .museum-card-art,body.comic-home-page .cu-world-card-art{background:radial-gradient(ellipse,#344966,#111b2c)!important}
+body.comic-home-page .museum-card-art img{object-fit:contain!important}
+@media(prefers-reduced-motion:reduce){body.vault-dashboard .category-card:hover,body.vault-series-page .comic-card:hover,body.vault-missing-page .comic-card:hover{transform:none}}

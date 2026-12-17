@@ -128,6 +128,8 @@ class ComicTests(unittest.TestCase):
         self.assertIn(b"legend-decade",r.data)
         self.assertIn(b"legend-more",r.data)
         self.assertIn(b"legend-random",r.data)
+        self.assertIn(b"legend-favorites",r.data)
+        self.assertIn(b"legend-compare-dialog",r.data)
         self.assertIn("Disney Classics",{row["era"] for row in rows})
         self.assertIn("Bronze Age",{r["era"] for r in rows})
         self.assertIn(b"legend-milestones",r.data)

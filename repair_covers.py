@@ -333,6 +333,8 @@ PRH_EDITION_ISBNS = {("marvel",7):"9780785131724",("dc-comics",12):"978177951203
 # Images explicitly adjacent to exact titles in the publisher's catalogue, or
 # linked from an exact ISBN record. Never select unrelated thumbnails.
 DIRECT_CATALOG_COVERS = {
+    ("arkas",24): [("https://arkas.gr/wp-content/uploads/2021/04/BOO001-1-scaled.jpg","https://arkas.gr/product/η-ροζα-του-αρκα-συλλογή-1/")],
+    ("arkas",25): [("https://www.parga.com.cy/assets/image/imagePotraitBig/b286593.jpg","https://www.parga.com.cy/el/katigories-vivliwn/9786180707960-arkas-arkas-ekdoseis-pataki-mi-eisenegkis-imas-118624")],
     ("arkas",7): [("https://static.wixstatic.com/media/cb7b53_87dc568cbc9f48d59dc3ea1e47da0f2a~mv2.jpg","https://www.polytroponbooks.com/arkas")],
     ("arkas",13): [("https://www.greekcomics.gr/forums/chimage.php?image=1100/1186/PantelhsKaiLiontari_0001.jpg","https://www.greekcomics.gr/forums/index.php?/topic/5561-ο-παντελησ-και-το-λιονταρι/"),("https://static.wixstatic.com/media/cb7b53_92396cdc92d842aeb1a3826b0e79188a~mv2.jpg","https://www.polytroponbooks.com/arkas"),("https://production-metabook-covers-7.ams3.digitaloceanspaces.com/files/aa/11/3838c820-7d7a-4a8a-9d24-9e761a4013dd.jpg","https://metabook.gr/books/o-pantelis-kai-to-liontari-arkas-257609")],
     ("arkas",14): [("https://production-metabook-covers-6.ams3.digitaloceanspaces.com/files/d8/fd/a995e04a-db79-44aa-9e67-ed2256d1a3aa.jpg","https://metabook.gr/books/xilies-kiriakes-arkas-34530")],
@@ -344,9 +346,7 @@ DIRECT_CATALOG_COVERS = {
 # A series tile may use only an explicitly named representative edition,
 # never present its image as the cover of the entire series.
 SERIES_REPRESENTATIVES = {
-    ("arkas",24): ("Η Ρόζα του Αρκά Συλλογή 1", [
-        "https://vivliopoleiopataki.gr/i-roza-tou-arka-sillogi-1-l0175",
-        "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-1/"]),
+    ("arkas",24): ("Η Ρόζα του Αρκά – Τοξικό Αρσενικό!", []),
     ("arkas",25): ("Ο Ιεροεξεταστής του Αρκά 1 Μη εισενέγκης ημάς", [
         "https://www.politeianet.gr/el/products/9786180707960-arkas-patakhs-mh-eiseneghs-hmas-o-ieroexetasths-tou-arka-1",
         "https://www.patakis.gr/books/9786180707960-o-ieroexetastis-tou-arka-1-mi-eisenegkis-imas/",
@@ -359,6 +359,7 @@ SERIES_REPRESENTATIVES = {
 def exact_candidates(comic):
     representative=SERIES_REPRESENTATIVES.get((comic["series"],comic["number"]))
     if representative:
+        yield from DIRECT_CATALOG_COVERS.get((comic["series"],comic["number"]),[])
         title,urls=representative
         for url in urls:
             try:

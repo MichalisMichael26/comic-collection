@@ -1,21 +1,21 @@
 {
-  "checked_at": "2026-12-17T13:13:14.441988+00:00",
+  "checked_at": "2026-12-17T13:20:22.165347+00:00",
   "sources": {
     "asterix": {
-      "status": "ok",
-      "products": 9
+      "status": "error",
+      "reason": "no products extracted"
     },
     "lucky-luke": {
-      "status": "ok",
-      "products": 9
+      "status": "error",
+      "reason": "no products extracted"
     },
     "rantanplan": {
-      "status": "ok",
-      "products": 9
+      "status": "error",
+      "reason": "no products extracted"
     },
     "idefix": {
-      "status": "ok",
-      "products": 1
+      "status": "error",
+      "reason": "no products extracted"
     },
     "arkas": {
       "status": "error",

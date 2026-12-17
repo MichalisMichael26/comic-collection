@@ -829,6 +829,29 @@ def edition_dossier_api(series,number):
         abort(404)
     return jsonify(dossier(row))
 
+@app.get("/api/catalog-quality")
+def catalog_quality_api():
+    comics = museum_catalog()
+    groups = {}
+    seen = set()
+    duplicates = []
+    for c in comics:
+        slug = c["series"]
+        g = groups.setdefault(slug, {"series": slug, "name": c["series_name"], "records": 0, "with_cover": 0, "recorded_cover_source": 0, "documented_editions": 0, "status": {}})
+        g["records"] += 1
+        g["with_cover"] += int(bool(c["image"]))
+        g["recorded_cover_source"] += int(c["cover_status"] == "publisher")
+        g["documented_editions"] += int(bool(dossier(c)["editions"]))
+        status = c["cover_status"]
+        g["status"][status] = g["status"].get(status, 0) + 1
+        key = (slug, str(c["number"]))
+        if key in seen:
+            duplicates.append({"series": slug, "number": str(c["number"])})
+        seen.add(key)
+    fields = ("records", "with_cover", "recorded_cover_source", "documented_editions")
+    return jsonify({"totals": {field: sum(g[field] for g in groups.values()) for field in fields}, "series": list(groups.values()), "duplicate_catalogue_keys": duplicates, "notes": {"exact_cover_match": "Not established by technical audit", "series_completeness": "Not established without a reference bibliography", "edition_count": "Records with at least one documented related edition"}})
+
+
 @app.get("/api/museum")
 def museum_api():
     return jsonify(museum_catalog())

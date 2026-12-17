@@ -78,6 +78,31 @@ def has_recorded_source(series,n,path):
             and record.get("path")==path.relative_to(ROOT).as_posix()
             and not BAD_SOURCE.search(str(record.get("image_url") or "")))
 
+def representative_cover(series, number):
+    """Return a transparently labelled series representative, never an exact issue-cover claim."""
+    try:
+        data=json.loads((ROOT.parent.parent / "arkas_subseries.json").read_text(encoding="utf-8"))
+        record=data.get(series+"/"+key(number),{})
+    except (OSError,ValueError,AttributeError):
+        return None
+    image_url=str(record.get("representative_image_url") or "")
+    source_url=str(record.get("representative_source") or "")
+    image_source=str(record.get("representative_image_source") or "")
+    image=urlparse(image_url)
+    source=urlparse(source_url)
+    image_source_parsed=urlparse(image_source)
+    allowed_images={"b.scdn.gr","www.hartorama.gr"}
+    allowed_image_sources={"www.skroutz.gr","www.hartorama.gr"}
+    if (image.scheme!="https" or image.hostname not in allowed_images
+            or source.scheme!="https" or source.hostname!="www.patakis.gr"
+            or image_source_parsed.scheme!="https" or image_source_parsed.hostname not in allowed_image_sources):
+        return None
+    if not record.get("representative_title"):
+        return None
+    return {"title":record["representative_title"],"image_url":image_url,
+            "source":source_url,"image_source":image_source}
+
+
 def inspect_cover(series, number):
     manifest, files, hashes = inventory()
     n = key(number)
@@ -100,6 +125,11 @@ def inspect_cover(series, number):
             pass
     paths = candidates(series, number)
     if not paths:
+        representative=representative_cover(series,n)
+        if representative:
+            return {"status":"representative",
+                    "reason":"Αντιπροσωπευτικό εξώφυλλο σειράς: "+representative["title"]+" — δεν είναι το ακριβές εξώφυλλο κάθε επιμέρους τόμου.",
+                    "path":None}
         return {"status": "missing", "reason": "Δεν υπάρχει αρχείο", "path": None}
     chosen = paths[0]
     digest, valid = files.get(chosen, ("", False))

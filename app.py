@@ -5,7 +5,7 @@ from release_catalog import load_releases
 from cloud_sync import install_sync
 from vault_access import install_vault_access
 from world_archive import install_world_archive
-from cover_quality import inspect_cover
+from cover_quality import inspect_cover, representative_cover
 from catalog_feedback import install_catalog_feedback
 from brand_assets import install_brand
 from daily_discovery import daily_discovery
@@ -229,6 +229,9 @@ def get_local_cover(series, number):
     result = inspect_cover(series, number)
     if result["path"]:
         return url_for("static", filename="covers/" + result["path"].relative_to(Path(app.static_folder) / "covers").as_posix())
+    if result["status"] == "representative":
+        representative = representative_cover(series, number)
+        return representative["image_url"] if representative else ""
     return ""
 
 
@@ -748,9 +751,18 @@ def museum_catalog():
         if group:
             row["subseries"]=group
             row["entry_kind"]="series"
-            representative=provenance.get(c["series"]+"/"+str(c["number"]),{})
-            if row["image"] and representative.get("representative_title"):
-                row["subseries"]=dict(group,representative_title=representative["representative_title"],representative_source=representative.get("source",""))
+            if row["cover_status"] == "representative":
+                representative=representative_cover(c["series"],c["number"])
+                if representative:
+                    row["source"]=representative["source"]
+                    row["subseries"]=dict(group,
+                        representative_title=representative["title"],
+                        representative_source=representative["source"],
+                        representative_image_source=representative["image_source"])
+            else:
+                representative=provenance.get(c["series"]+"/"+str(c["number"]),{})
+                if row["image"] and representative.get("representative_title"):
+                    row["subseries"]=dict(group,representative_title=representative["representative_title"],representative_source=representative.get("source",""))
         result.append(row)
     return result
 
@@ -837,18 +849,19 @@ def catalog_quality_api():
     duplicates = []
     for c in comics:
         slug = c["series"]
-        g = groups.setdefault(slug, {"series": slug, "name": c["series_name"], "records": 0, "with_cover": 0, "recorded_cover_source": 0, "documented_editions": 0, "status": {}})
+        g = groups.setdefault(slug, {"series": slug, "name": c["series_name"], "records": 0, "with_cover": 0, "recorded_cover_source": 0, "documented_editions": 0, "representative_covers": 0, "status": {}})
         g["records"] += 1
         g["with_cover"] += int(bool(c["image"]))
         g["recorded_cover_source"] += int(c["cover_status"] == "publisher")
         g["documented_editions"] += int(bool(dossier(c)["editions"]))
+        g["representative_covers"] += int(c["cover_status"] == "representative")
         status = c["cover_status"]
         g["status"][status] = g["status"].get(status, 0) + 1
         key = (slug, str(c["number"]))
         if key in seen:
             duplicates.append({"series": slug, "number": str(c["number"])})
         seen.add(key)
-    fields = ("records", "with_cover", "recorded_cover_source", "documented_editions")
+    fields = ("records", "with_cover", "recorded_cover_source", "documented_editions", "representative_covers")
     return jsonify({"totals": {field: sum(g[field] for g in groups.values()) for field in fields}, "series": list(groups.values()), "duplicate_catalogue_keys": duplicates, "notes": {"exact_cover_match": "Not established by technical audit", "series_completeness": "Not established without a reference bibliography", "edition_count": "Records with at least one documented related edition"}})
 
 

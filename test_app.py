@@ -116,9 +116,13 @@ class ComicTests(unittest.TestCase):
             self.assertTrue(all(c["title"] and isinstance(c["owned"],bool) for c in comics))
             for c in comics:
                 info=inspect_cover(c["series"],c["number"])
-                self.assertEqual(bool(c["image"]),bool(info["path"]))
                 if info["path"]:
+                    self.assertTrue(c["image"].startswith("/static/covers/"))
                     self.assertTrue(info["path"].is_file())
+                elif info["status"] == "representative":
+                    self.assertTrue(c["image"].startswith("https://"))
+                else:
+                    self.assertFalse(c["image"])
     def test_source_label_requires_matching_provenance(self):
         from cover_quality import ROOT,has_recorded_source
         from urllib.parse import urlparse
@@ -134,14 +138,36 @@ class ComicTests(unittest.TestCase):
         self.assertTrue(rows)
         urls={row["image"] for row in rows if row["image"]}
         self.assertTrue(urls)
-        for url in sorted(urls):
-            with self.subTest(cover=url):
-                self.assertTrue(url.startswith("/static/covers/"))
-                response=self.client.head(url)
+        for row in rows:
+            if row["cover_status"] == "representative":
+                with self.subTest(cover=row["image"]):
+                    self.assertTrue(row["image"].startswith("https://"))
+                    self.assertIn("representative_title",row["subseries"])
+                    self.assertTrue(row["source"].startswith("https://www.patakis.gr/"))
+                continue
+            if not row["image"]:
+                continue
+            with self.subTest(cover=row["image"]):
+                self.assertTrue(row["image"].startswith("/static/covers/"))
+                response=self.client.head(row["image"])
                 self.assertEqual(response.status_code,200)
                 self.assertTrue(response.mimetype.startswith("image/"))
                 self.assertGreater(response.content_length or 0,0)
                 response.close()
+    def test_representative_series_covers_and_quality_metrics(self):
+        rows=self.client.get("/api/museum").get_json()
+        representatives=[r for r in rows if r["cover_status"]=="representative"]
+        self.assertEqual({(r["series"],str(r["number"])) for r in representatives},{("arkas","24"),("arkas","25")})
+        for row in representatives:
+            self.assertTrue(row["image"].startswith("https://"))
+            self.assertTrue(row["subseries"]["representative_title"])
+            self.assertTrue(row["source"].startswith("https://www.patakis.gr/"))
+        quality=self.client.get("/api/catalog-quality").get_json()
+        self.assertEqual(quality["totals"]["representative_covers"],2)
+        self.assertEqual(quality["totals"]["with_cover"],365)
+        self.assertEqual(quality["duplicate_catalogue_keys"],[])
+        self.assertEqual(len(quality["series"]),len(categories))
+
     def test_catalog_api(self):
         r=self.client.get("/api/catalog")
         self.assertEqual(r.status_code,200)

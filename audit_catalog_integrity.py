@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 import json
 from app import app, get_all_comics
-from cover_quality import ROOT, inspect_cover, key
+from cover_quality import ROOT, inspect_cover, key, representative_cover
 
 def audit():
     try:
@@ -44,8 +44,17 @@ def audit():
         row={"id":ident,"title":c["title"],"status":info["status"],"edition_candidates":candidates.get(ident,[])}
         edition_rows.append(row)
         if not path:
-            provenance_counts["no_image"]+=1
-            issues.append({"id": ident, "issue": info["status"], "title": c["title"]})
+            if info["status"] == "representative":
+                rep=representative_cover(series,number)
+                provenance_counts["representative_image"]+=1
+                row["representative_title"]=rep["title"] if rep else ""
+                row["representative_image_url"]=rep["image_url"] if rep else ""
+                row["representative_source"]=rep["source"] if rep else ""
+                row["representative_image_source"]=rep["image_source"] if rep else ""
+                issues.append({"id":ident,"issue":"representative_cover_visual_review","title":c["title"],"representative_title":row["representative_title"]})
+            else:
+                provenance_counts["no_image"]+=1
+                issues.append({"id": ident, "issue": info["status"], "title": c["title"]})
             continue
         row["path"]=path.relative_to(ROOT).as_posix()
         recorded=sources.get(ident,{})

@@ -70,7 +70,11 @@
           "Φλογερή ξανθιά"
         ]
       }
-    ]
+    ],
+    "representative_title": "Η Ρόζα του Αρκά – Συλλογή 1",
+    "representative_source": "https://www.patakis.gr/books/i-roza-tou-arka-syllogi-1/",
+    "representative_image_url": "https://b.scdn.gr/images/sku_main_images/028877/28877129/20210513153445_i_roza_tou_arka_syllogi_1.jpeg",
+    "representative_image_source": "https://www.skroutz.gr/s/28877129/I-Roza-tou-Arka-Vol-1-Syllogi-1-L0175.html"
   },
   "arkas/25": {
     "title": "Ο Ιεροεξεταστής του Αρκά",
@@ -155,7 +159,11 @@
         "format": "volume",
         "source": "https://www.patakis.gr/books/9786180720754-o-ieroexetastis-tou-arka-11-stin-ypiresia-tou-stemmatos/"
       }
-    ]
+    ],
+    "representative_title": "Ο Ιεροεξεταστής του Αρκά 1 – Μη εισενέγκης ημάς",
+    "representative_source": "https://www.patakis.gr/books/9786180707960-o-ieroexetastis-tou-arka-1-mi-eisenegkis-imas/",
+    "representative_image_url": "https://www.hartorama.gr/uploads/images/531270/o-ieroexetastis-tou-arka-1-mi-eisenegkis-imas-14796-enlarge.jpg?lm=d67071252f2eb4f3699151ae00070321",
+    "representative_image_source": "https://www.hartorama.gr/el/vivlia/psychagogia/komiks/patakis-o-ieroexetastis-tou-arka-1-mi-eisenegkis-imas-14796_531270/"
   },
   "arkas/26": {
     "title": "Θανασάκης του Αρκά",

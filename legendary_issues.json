@@ -1,0 +1,146 @@
+[
+  {
+    "id": "action-1",
+    "title": "Action Comics #1",
+    "year": 1938,
+    "date": "June 1938",
+    "publisher": "DC",
+    "era": "Golden Age",
+    "character": "Superman",
+    "creators": "Jerry Siegel, Joe Shuster",
+    "description": "Η πρώτη δημοσιευμένη εμφάνιση του Superman.",
+    "description_en": "Superman's first published appearance.",
+    "source": "https://www.comics.org/issue/293/",
+    "related": []
+  },
+  {
+    "id": "detective-27",
+    "title": "Detective Comics #27",
+    "year": 1939,
+    "date": "May 1939",
+    "publisher": "DC",
+    "era": "Golden Age",
+    "character": "Batman",
+    "creators": "Bill Finger, Bob Kane",
+    "description": "Η πρώτη εμφάνιση του Batman.",
+    "description_en": "Batman's debut.",
+    "source": "https://www.comics.org/issue/442/",
+    "related": [
+      {
+        "label": "Facsimile Edition (2022)",
+        "source": "https://www.comics.org/issue/2426074/"
+      }
+    ]
+  },
+  {
+    "id": "superman-1",
+    "title": "Superman #1",
+    "year": 1939,
+    "date": "Summer 1939",
+    "publisher": "DC",
+    "era": "Golden Age",
+    "character": "Superman",
+    "creators": "Jerry Siegel, Joe Shuster",
+    "description": "Η έναρξη της αυτοτελούς σειράς Superman.",
+    "description_en": "The launch of Superman's own series.",
+    "source": "https://www.comics.org/issue/470/",
+    "related": []
+  },
+  {
+    "id": "all-star-8",
+    "title": "All-Star Comics #8",
+    "year": 1941,
+    "date": "December 1941 – January 1942",
+    "publisher": "DC",
+    "era": "Golden Age",
+    "character": "Wonder Woman",
+    "creators": "William Moulton Marston, H. G. Peter",
+    "description": "Η πρώτη εμφάνιση της Wonder Woman.",
+    "description_en": "Wonder Woman's debut.",
+    "source": "https://www.comics.org/issue/1816/",
+    "related": []
+  },
+  {
+    "id": "showcase-4",
+    "title": "Showcase #4",
+    "year": 1956,
+    "date": "September–October 1956",
+    "publisher": "DC",
+    "era": "Silver Age",
+    "character": "Flash / Barry Allen",
+    "creators": "Robert Kanigher, Carmine Infantino",
+    "description": "Η πρώτη εμφάνιση του Barry Allen ως Flash.",
+    "description_en": "The debut of Barry Allen as the Flash.",
+    "source": "https://www.comics.org/issue/13042/",
+    "related": [
+      {
+        "label": "Facsimile – Blank Cardstock Cover (2026)",
+        "source": "https://www.comics.org/issue/2851270/"
+      }
+    ]
+  },
+  {
+    "id": "fantastic-four-1",
+    "title": "Fantastic Four #1",
+    "year": 1961,
+    "date": "November 1961",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "character": "Fantastic Four",
+    "creators": "Stan Lee, Jack Kirby",
+    "description": "Η πρώτη εμφάνιση της ομάδας Fantastic Four.",
+    "description_en": "The debut of the Fantastic Four.",
+    "source": "https://www.comics.org/issue/16556/",
+    "related": []
+  },
+  {
+    "id": "amazing-fantasy-15",
+    "title": "Amazing Fantasy #15",
+    "year": 1962,
+    "date": "1962",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "character": "Spider-Man",
+    "creators": "Stan Lee, Steve Ditko",
+    "description": "Η πρώτη εμφάνιση του Spider-Man.",
+    "description_en": "The first appearance of Spider-Man.",
+    "source": "https://www.comics.org/issue/17099/",
+    "related": [
+      {
+        "label": "British variant",
+        "source": "https://www.comics.org/issue/917947/"
+      },
+      {
+        "label": "Facsimile (2019)",
+        "source": "https://www.comics.org/issue/2023001/"
+      },
+      {
+        "label": "Marvel Milestone Edition (1992)",
+        "source": "https://www.comics.org/issue/752925/"
+      }
+    ]
+  },
+  {
+    "id": "x-men-1",
+    "title": "The X-Men #1",
+    "year": 1963,
+    "date": "September 1963",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "character": "X-Men",
+    "creators": "Stan Lee, Jack Kirby",
+    "description": "Η έναρξη της σειράς και πρώτη εμφάνιση της ομάδας X-Men.",
+    "description_en": "The debut of the X-Men team and series.",
+    "source": "https://www.comics.org/issue/17896/",
+    "related": [
+      {
+        "label": "British variant",
+        "source": "https://www.comics.org/issue/1086552/"
+      },
+      {
+        "label": "Facsimile Edition (2023)",
+        "source": "https://www.comics.org/issue/2521445/"
+      }
+    ]
+  }
+]

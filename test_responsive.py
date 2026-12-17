@@ -30,7 +30,7 @@ def run():
                     page.locator("#vault-search-close").click()
                     if path=="/cover-quality":
                         page.locator("#quality-status").select_option("representative")
-                        assert page.locator(".quality-card:visible").count()==2
+                        assert page.locator(".quality-card:visible").count()==3
                         page.locator("#quality-reset").click()
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("body.cv-editorial").count()==1

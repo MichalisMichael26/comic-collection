@@ -261,6 +261,7 @@ def run():
                     page.locator("#gcd-submit").click()
                 page.locator(".gcd-result-card").first.wait_for()
                 page.locator(".gcd-result-card").first.click()
+                page.locator("#gcd-exhibit").wait_for(state="visible")
                 assert page.locator("#gcd-exhibit").evaluate("(d)=>d.open")
                 page.locator(".gcd-issue-row button").first.wait_for()
                 page.locator(".gcd-issue-row button").first.click()

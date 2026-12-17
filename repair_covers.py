@@ -429,12 +429,13 @@ def main():
         selected=info["path"]
         record=sources.get(ident,{})
         image_url=""
-        if selected and isinstance(record,dict) and record.get("path")==selected.relative_to(ROOT).as_posix():
+        if isinstance(record,dict):
             image_url=record.get("image_url") or record.get("source","")
-        elif selected:
+        if not image_url:
+            # Even if a newer local file superseded this manifest path, a reused old image URL
+            # is a repair lead; it is never treated as proof for the currently selected file.
             legacy=manifest.get(comic["series"],{}).get(key(comic["number"]),{})
-            if legacy.get("path")=="/static/covers/"+selected.relative_to(ROOT).as_posix():
-                image_url=legacy.get("source","")
+            image_url=legacy.get("source","")
         source_records.append((ident,image_url))
     reused_source_ids=duplicate_image_source_ids(source_records)
     print("Rechecking reused image sources:",len(reused_source_ids),"catalogue entries")

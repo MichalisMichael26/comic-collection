@@ -1,5 +1,27 @@
 [
   {
+    "id": "tintin-soviets",
+    "title": "Tintin in the Land of the Soviets",
+    "year": 1929,
+    "date": "10 January 1929 (serialization); 1930 (album)",
+    "publisher": "Le Petit Vingtième",
+    "era": "European Classics",
+    "region": "Europe",
+    "kind": "serialization",
+    "character": "Tintin / Snowy",
+    "creators": "Hergé",
+    "description": "Η πρώτη περιπέτεια του Τεντέν ξεκίνησε το 1929 και εκδόθηκε σε άλμπουμ το 1930.",
+    "description_en": "Tintin's first adventure began in 1929 and appeared in album form in 1930.",
+    "source": "https://www.tintin.com/en/albums/tintin-in-the-land-of-the-soviets",
+    "source_name": "Tintin official",
+    "related": [
+      {
+        "label": "Bibliothèque nationale de France — bibliographic history",
+        "source": "https://catalogue.bnf.fr/ark:/12148/cb17729315s"
+      }
+    ]
+  },
+  {
     "id": "action-1",
     "title": "Action Comics #1",
     "year": 1938,
@@ -11,7 +33,10 @@
     "description": "Η πρώτη δημοσιευμένη εμφάνιση του Superman.",
     "description_en": "Superman's first published appearance.",
     "source": "https://www.comics.org/issue/293/",
-    "related": []
+    "related": [],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "detective-27",
@@ -30,7 +55,10 @@
         "label": "Facsimile Edition (2022)",
         "source": "https://www.comics.org/issue/2426074/"
       }
-    ]
+    ],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "superman-1",
@@ -44,7 +72,10 @@
     "description": "Η έναρξη της αυτοτελούς σειράς Superman.",
     "description_en": "The launch of Superman's own series.",
     "source": "https://www.comics.org/issue/470/",
-    "related": []
+    "related": [],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "all-star-8",
@@ -58,7 +89,66 @@
     "description": "Η πρώτη εμφάνιση της Wonder Woman.",
     "description_en": "Wonder Woman's debut.",
     "source": "https://www.comics.org/issue/1816/",
+    "related": [],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
+  },
+  {
+    "id": "lucky-luke-arizona",
+    "title": "Arizona 1880",
+    "year": 1946,
+    "date": "1946 (original work)",
+    "publisher": "Dupuis",
+    "era": "European Classics",
+    "region": "Europe",
+    "kind": "story",
+    "character": "Lucky Luke",
+    "creators": "Morris",
+    "description": "Η πρώτη ιστορία του Λούκυ Λουκ, με χρονολογία 1946 στη βιβλιογραφία του Morris.",
+    "description_en": "Lucky Luke's first story, dated 1946 in Morris's bibliography.",
+    "source": "https://morriscomics.com/wp/en/bibliographie/",
+    "source_name": "Morris Comics bibliography",
     "related": []
+  },
+  {
+    "id": "astro-boy-1952",
+    "title": "Mighty Atom / Astro Boy",
+    "year": 1952,
+    "date": "April 1952 (series launch)",
+    "publisher": "Kobunsha",
+    "era": "Manga Milestones",
+    "region": "Asia",
+    "kind": "serialization",
+    "character": "Astro Boy / Atom",
+    "creators": "Osamu Tezuka",
+    "description": "Η έναρξη της αυτοτελούς σειράς manga Astro Boy το 1952, μετά την προηγούμενη εμφάνιση του Atom.",
+    "description_en": "The Astro Boy manga series began in 1952, following Atom's earlier appearance.",
+    "source": "https://tezukaosamu.net/en/manga/291.html",
+    "source_name": "Osamu Tezuka Official",
+    "related": []
+  },
+  {
+    "id": "mikros-iros-1",
+    "title": "Μικρός Ήρως #1 — Ελεύθερος Σκλάβος",
+    "year": 1953,
+    "date": "24 February 1953",
+    "publisher": "Στέλιος Ανεμοδουράς",
+    "era": "Greek Classics",
+    "region": "Greece",
+    "kind": "illustrated-periodical",
+    "character": "Γιώργος Θαλάσσης",
+    "creators": "Στέλιος Ανεμοδουράς",
+    "description": "Το πρώτο τεύχος του εμβληματικού ελληνικού εικονογραφημένου λαϊκού αναγνώσματος· η πλήρως εικονογραφημένη μορφή ακολούθησε αργότερα.",
+    "description_en": "The first issue of the landmark Greek illustrated popular periodical; its fully illustrated comics format came later.",
+    "source": "https://www.pyli.greeklanguage.gr/index.php?catid=69&h=110268&id=617&l=51379&option=com_content&t=2%2C1837&tab=1&view=article",
+    "source_name": "Κέντρο Ελληνικής Γλώσσας",
+    "related": [
+      {
+        "label": "Sofia Foundation — ιστορία των εκδόσεων",
+        "source": "https://sofia-foundation.gr/συλλογές/παιδική-ηλικία-τεκμηρίωση/παιδικά-περιοδικά/αστείοι-λαικοί-ήρωες/"
+      }
+    ]
   },
   {
     "id": "showcase-4",
@@ -77,6 +167,31 @@
         "label": "Facsimile – Blank Cardstock Cover (2026)",
         "source": "https://www.comics.org/issue/2851270/"
       }
+    ],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
+  },
+  {
+    "id": "asterix-pilote-1",
+    "title": "Astérix le Gaulois — Pilote #1",
+    "year": 1959,
+    "date": "29 October 1959; first album 1961",
+    "publisher": "Pilote / Dargaud (album)",
+    "era": "European Classics",
+    "region": "Europe",
+    "kind": "serialization",
+    "character": "Astérix",
+    "creators": "René Goscinny, Albert Uderzo",
+    "description": "Η πρώτη ιστορία του Αστερίξ ξεκίνησε στο Pilote #1 το 1959 και εκδόθηκε σε άλμπουμ το 1961.",
+    "description_en": "Asterix debuted in Pilote #1 in 1959; the first album followed in 1961.",
+    "source": "https://www.institut-goscinny.org/bibliographie/asterix-le-gaulois/",
+    "source_name": "Institut René Goscinny",
+    "related": [
+      {
+        "label": "Bibliography of Pilote serialization",
+        "source": "https://www.institut-goscinny.org/bibliographie/asterix-dans-pilote/"
+      }
     ]
   },
   {
@@ -91,13 +206,16 @@
     "description": "Η πρώτη εμφάνιση της ομάδας Fantastic Four.",
     "description_en": "The debut of the Fantastic Four.",
     "source": "https://www.comics.org/issue/16556/",
-    "related": []
+    "related": [],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "amazing-fantasy-15",
     "title": "Amazing Fantasy #15",
     "year": 1962,
-    "date": "September 1962 (GCD catalog date)",
+    "date": "1962",
     "publisher": "Marvel",
     "era": "Silver Age",
     "character": "Spider-Man",
@@ -118,7 +236,10 @@
         "label": "Marvel Milestone Edition (1992)",
         "source": "https://www.comics.org/issue/752925/"
       }
-    ]
+    ],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "hulk-1",
@@ -132,7 +253,10 @@
     "description": "Το πρώτο τεύχος του Hulk.",
     "description_en": "The debut of the Hulk.",
     "source": "https://www.comics.org/issue/16935/",
-    "related": []
+    "related": [],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "journey-83",
@@ -151,7 +275,10 @@
         "label": "British variant",
         "source": "https://www.comics.org/issue/1713336/"
       }
-    ]
+    ],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "x-men-1",
@@ -174,7 +301,10 @@
         "label": "Facsimile Edition (2023)",
         "source": "https://www.comics.org/issue/2521445/"
       }
-    ]
+    ],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "avengers-1",
@@ -188,7 +318,10 @@
     "description": "Η πρώτη συγκρότηση της ομάδας Avengers.",
     "description_en": "The debut of the Avengers team.",
     "source": "https://www.comics.org/issue/17888/",
-    "related": []
+    "related": [],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "daredevil-1",
@@ -202,7 +335,10 @@
     "description": "Η πρώτη εμφάνιση του Daredevil.",
     "description_en": "The debut of Daredevil.",
     "source": "https://www.comics.org/issue/18338/",
-    "related": []
+    "related": [],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
   },
   {
     "id": "giant-size-x-men-1",
@@ -224,6 +360,31 @@
       {
         "label": "Facsimile edition (2023)",
         "source": "https://www.comics.org/issue/2586331/"
+      }
+    ],
+    "region": "North America",
+    "kind": "issue",
+    "source_name": "Grand Comics Database"
+  },
+  {
+    "id": "dragon-ball-1984",
+    "title": "Dragon Ball — Weekly Shōnen Jump",
+    "year": 1984,
+    "date": "20 November 1984 (serialization launch)",
+    "publisher": "Shueisha",
+    "era": "Manga Milestones",
+    "region": "Asia",
+    "kind": "serialization",
+    "character": "Son Goku / Bulma",
+    "creators": "Akira Toriyama",
+    "description": "Η έναρξη του manga Dragon Ball στο Weekly Shōnen Jump το 1984.",
+    "description_en": "The Dragon Ball manga began serialization in Weekly Shōnen Jump in 1984.",
+    "source": "https://en.dragon-ball-official.com/about/dragon_ball_history.html",
+    "source_name": "Dragon Ball Official",
+    "related": [
+      {
+        "label": "Serialization anniversary — official history",
+        "source": "https://en.dragon-ball-official.com/news/01_4584.html"
       }
     ]
   }

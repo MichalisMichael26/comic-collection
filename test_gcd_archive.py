@@ -52,6 +52,25 @@ class GCDArchiveTests(unittest.TestCase):
         self.assertEqual(get.call_args.kwargs["params"]["year_began"], 2011)
 
     @patch("gcd_archive.requests.get")
+    def test_issue_search_accepts_isbn_and_barcode(self, get):
+        get.return_value = FakeResponse({
+            "count": 1,
+            "next": None,
+            "results": [{
+                "id": 878149,
+                "number": "1",
+                "isbn": ["9781234567890"],
+                "barcode": "123456789012",
+            }],
+        })
+        isbn = self.client.get("/api/gcd-archive?resource=issues&q=978-1-23456-789-0")
+        self.assertEqual(isbn.status_code, 200)
+        self.assertEqual(get.call_args.kwargs["params"]["isbn"], "9781234567890")
+        barcode = self.client.get("/api/gcd-archive?resource=issues&q=123456789012")
+        self.assertEqual(barcode.status_code, 200)
+        self.assertEqual(get.call_args.kwargs["params"]["barcode"], "123456789012")
+
+    @patch("gcd_archive.requests.get")
     def test_series_issue_list_and_issue_detail(self, get):
         get.side_effect = [
             FakeResponse({
@@ -105,6 +124,7 @@ class GCDArchiveTests(unittest.TestCase):
             "/api/gcd-archive?resource=series&q=x",
             "/api/gcd-archive?resource=series&q=Batman&page=0",
             "/api/gcd-archive?resource=series&q=Batman&year=1700",
+            "/api/gcd-archive?resource=issues&q=Batman",
         ):
             with self.subTest(url=url):
                 self.assertEqual(self.client.get(url).status_code, 400)

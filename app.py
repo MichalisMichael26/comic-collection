@@ -708,6 +708,10 @@ MUSEUM_META = json.loads((Path(__file__).parent / "museum_worlds.json").read_tex
 
 def museum_catalog():
     try:
+        subseries=json.loads((Path(__file__).parent/"arkas_subseries.json").read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        subseries={}
+    try:
         provenance=json.loads((Path(app.static_folder)/"covers"/"repair_sources.json").read_text(encoding="utf-8"))
     except (OSError,ValueError):
         provenance={}
@@ -721,6 +725,10 @@ def museum_catalog():
         repair=provenance.get(c["series"]+"/"+str(c["number"]),{}) if row["cover_status"]=="publisher" else {}
         row["source"]=repair.get("source") or release.get("source","")
         row["new"]=bool(release)
+        group=subseries.get(c["series"]+"/"+str(c["number"]))
+        if group:
+            row["subseries"]=group
+            row["entry_kind"]="series"
         result.append(row)
     return result
 

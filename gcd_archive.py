@@ -43,12 +43,13 @@ RESOURCES = {
         "path": "issues", "search_field": "isbn",
         "filters": set(),
         "fields": [
-            ("number", "Issue number"), ("key_date", "Key date"),
+            ("number", "Issue number"), ("series", "Series"), ("key_date", "Key date"),
             ("on_sale_date", "On sale"), ("publisher", "Publisher"),
+            ("indicia_publisher", "Indicia publisher"), ("printer", "Printer"),
             ("country", "Country"), ("language", "Language"),
-            ("number_of_pages", "Pages"), ("page_count", "Pages"),
-            ("isbn", "ISBN"), ("barcode", "Barcode"),
-            ("variant_of", "Variant of"),
+            ("number_of_pages", "Pages"), ("page_count", "Pages"), ("format", "Format"),
+            ("price", "Price"), ("isbn", "ISBN"), ("barcode", "Barcode"),
+            ("variant_of", "Variant of"), ("notes", "Notes"),
         ],
     },
     "creators": {

@@ -29,3 +29,6 @@ The owner's clarification is that distinct page layouts themselves break immersi
 
 ## Refined entrance — owner feedback
 The immersive VR-style museum must NOT be the homepage or required navigation. The public home is a calm, cinematic editorial experience with authentic covers, direct search, user-controlled interaction, no automatic camera movements, no portal carousel and no WebGL initialization. The immersive museum remains an optional separate destination at /museum. Keep continuous navigation inside that museum, but offer ordinary accessible research and collection tools directly. This clarification supersedes earlier requirements making the museum the default entrance.
+
+## Homepage readability and language
+Preserve the large central cover and keep its caption, arrows and all text outside the artwork bounds at every viewport. English is the default homepage interface, with an explicit EN/EL choice. Preserve original bibliographic titles and actual printed cover languages rather than inventing translated editions. The homepage is not the VR menu.

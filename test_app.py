@@ -28,6 +28,9 @@ class ComicTests(unittest.TestCase):
     def test_editorial_main(self):
         r=self.client.get("/")
         self.assertEqual(r.status_code,200)
+        self.assertIn(b'<html lang="en"',r.data)
+        self.assertIn(b"Discover stories, creators",r.data)
+        self.assertIn(b'<html lang="el"',self.client.get("/?lang=el").data)
         for marker in (b"cv-editorial",b'id="ce-query"',b'href="/museum"',b'id="ce-exhibit"'):
             self.assertIn(marker,r.data)
         for marker in (b"museum-3d.mjs",b'id="tour-stage"',b'id="cv-lobby-scene"',b'"owned"'):

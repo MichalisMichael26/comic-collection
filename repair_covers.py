@@ -265,10 +265,14 @@ EXACT_PAGES = {
 }
 def canonical_title(s):
     # A publisher spelling variant in Asterix 40 is documented on the product page.
-    return norm(s).replace("ιιρδα","ιριδα").replace("λουσιτανια","λουζιτανια").replace("spider man","spiderman")
+    return norm(s).replace("ιιρδα","ιριδα").replace("λουσιτανια","λουζιτανια").replace("spider man","spiderman").replace("συνομωσιεσ","συνωμοσιεσ").replace("συνομοσιεσ","συνωμοσιεσ")
 def exact_catalog_page(comic, address):
     soup,url = page(address)
     h1 = soup.select_one("h1.product_title, h1")
+    if urlsplit(url).hostname in {"www.malliaris.gr","malliaris.gr","lemoni.gr"}:
+        matches = [h for h in soup.select("h2,h3") if title_tokens(canonical_title(h.get_text(" ",strip=True))) == title_tokens(canonical_title(comic["title"]))]
+        if matches:
+            h1=matches[0]
     if not h1:
         return None
     expected = canonical_title(comic["title"])
@@ -303,29 +307,42 @@ def exact_catalog_page(comic, address):
 # Additional bibliographic pages with matching titles and known ISBNs.
 # Candidates still pass title and image validation before import.
 ADDITIONAL_PAGES = {
+    ("arkas",16): ["https://metabook.gr/books/to-mikro-kai-to-meghalo-arkas-261359","https://oldbookskaramouzas.com/arkas-to-mikro-kai-to-megalo-ethnos-mg-000-649"],
     ("marvel",7): ["https://prhcomics.com/book/?isbn=9780785131724","https://www.penguinrandomhouse.com/books/692801/wolverine-old-man-logan-by-mark-millar/9780785131724/"],
     ("dc-comics",12): ["https://prhcomics.com/book/?isbn=9781779512031","https://www.dc.com/graphic-novels/strange-adventures"],
     ("arkas",7): ["https://www.public.gr/product/comics/greek-comics/arkas/soou-mpiznes-epitomo-mikro-sxima/1025599"],
     ("idefix",2): ["https://comicstrip.gr/el-gr/comics/katallhla-gia-paidia/o-intefi3-kai-oi-anypotaktoi-2%3A-o-intefi3-kai-o-droyidhs","https://zaxos.gr/item/o-intefix-kai-oi-anypotaktoi-02-o-intefix-kai-o-droyidis--9789603215967","https://mamouthcomix-eshop.gr/en/product/ο-ιντεφίξ-και-οι-ανυπότακτοι-02-ο-ιντεφί/","https://www.public.gr/product/comics/greek-comics/european-classics/o-intefiks-kai-oi-anupotaktoi-02-o-intefiks-kai-o-drouidis/2033099"],
     ("dc-comics",11): ["https://comicstrip.gr/el-gr/comics/yperhrwika/wonder-woman%3A-iketeia"],
-    ("arkas",13): ["https://www.politeianet.gr/el/products/9789603295136-arkas-grammata-o-padelhs-kai-to-liodari","https://www.malliaris.gr/Ο-ΠΑΝΤΕΛΗΣ-ΚΑΙ-ΤΟ-ΛΙΟΝΤΑΡΙ-978-960-329-513-6"],
+    ("arkas",13): ["https://metabook.gr/books/o-pantelis-kai-to-liontari-arkas-257609","https://www.politeianet.gr/el/products/9789603295136-arkas-grammata-o-padelhs-kai-to-liodari","https://www.malliaris.gr/Ο-ΠΑΝΤΕΛΗΣ-ΚΑΙ-ΤΟ-ΛΙΟΝΤΑΡΙ-978-960-329-513-6"],
     ("marvel",12): ["https://biblionet.gr/the-amazing-spider-man:-red-goblin-501465","https://comicstrip.gr/el-gr/comics/yperhrwika/amazing-spider-man%3A-red-goblin","https://www.efantasy.gr/el/προϊόντα/comics/182520-εικονογραφημένος-τόμος-the-amazing-spider-man-red-goblin-ελληνική-έκδοση"],
-    ("arkas",14): ["https://lemoni.gr/bookshop/157427_χίλιες-κυριακές.htm","https://readers.gr/book/emdpm-chilies-kyriakes"],
-    ("arkas",15): ["https://www.politeianet.gr/el/products/9789602362501-arkas-libanhs-meta-thn-katastrofh","https://bookpoint.gr/book/1037021","https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],
-    ("arkas",22): ["https://www.politeianet.gr/el/products/9789603295709-arkas-grammata-zoa-politika","https://www.malliaris.gr/ΖΩΑ-ΠΟΛΙΤΙΚΑ-978-960-329-570-9"],
-    ("dc-comics",5): ["https://shopflix.gr/p/SF-00519112/batman-apostoli-aytoktonias"],
+    ("arkas",14): ["https://metabook.gr/books/xilies-kiriakes-arkas-34530","https://lemoni.gr/bookshop/157427_χίλιες-κυριακές.htm","https://readers.gr/book/emdpm-chilies-kyriakes"],
+    ("arkas",15): ["https://metabook.gr/books/meta-tin-katastrofi-arkas-67870","https://www.bibliography.gr/books/meta-thn-katastrofh","https://www.politeianet.gr/el/products/9789602362501-arkas-libanhs-meta-thn-katastrofh","https://bookpoint.gr/book/1037021","https://www.public.gr/product/comics/greek-comics/arkas/meta-tin-katastrofi/0147225"],
+    ("arkas",22): ["https://metabook.gr/books/zwa-politika-arkas-72167","https://www.politeianet.gr/el/products/9789603295709-arkas-grammata-zoa-politika","https://www.malliaris.gr/ΖΩΑ-ΠΟΛΙΤΙΚΑ-978-960-329-570-9"],
+    ("dc-comics",5): ["https://comicstrip.gr/el-gr/comics/yperhrwika/batman%3A-apostolh-aytoktonias","https://www.efantasy.gr/en/products/comics/366597-batman-αποστολή-αυτοκτονίας","https://shopflix.gr/p/SF-00519112/batman-apostoli-aytoktonias"],
 
     ("arkas",11): ["https://www.politeianet.gr/el/products/9786180715576-malli-me-malli","https://zafeiriou.gr/el/Comics/187102-arkas--malli-me-malli--epitomo-.html"],
     ("arkas",17): ["https://www.comixadiko.gr/o-profitis"],
     ("arkas",27): ["https://www.booksite.gr/books/logotexnia/o-theos-agapaei-ta-xrusopsara.html","https://zafeiriou.gr/el/Comics/182204-o-theos-agapaei-ta-chrusopsara.html"],
-    ("iznogoud",2): ["https://www.bibliohora.gr/41/1/Είδος/Βιβλίο-Κόμικς/99880/Οι-συνωμοσίες-του-μεγάλου-βεζίρη-Ιζνογκούντ/","https://www.comixadiko.gr/iznogkoynt-02-oi-synomosies-toy-megaloy-veziri-iznogkoynt"],
+    ("iznogoud",2): ["https://mamouthcomix.gr/product/ιζνογκούντ-02/","https://www.bibliohora.gr/41/1/Είδος/Βιβλίο-Κόμικς/99880/Οι-συνωμοσίες-του-μεγάλου-βεζίρη-Ιζνογκούντ/","https://www.comixadiko.gr/iznogkoynt-02-oi-synomosies-toy-megaloy-veziri-iznogkoynt"],
     ("marvel",3): ["https://biblionet.gr/thor:-η-εποχη-του-κεραυνου-324275"],
 }
 
 # Explicitly selected bibliographic editions, not related-product thumbnails.
 PRH_EDITION_ISBNS = {("marvel",7):"9780785131724",("dc-comics",12):"9781779512031"}
 
+# Images explicitly adjacent to exact titles in the publisher's catalogue, or
+# linked from an exact ISBN record. Never select unrelated thumbnails.
+DIRECT_CATALOG_COVERS = {
+    ("arkas",7): [("https://static.wixstatic.com/media/cb7b53_87dc568cbc9f48d59dc3ea1e47da0f2a~mv2.jpg","https://www.polytroponbooks.com/arkas")],
+    ("arkas",13): [("https://static.wixstatic.com/media/cb7b53_92396cdc92d842aeb1a3826b0e79188a~mv2.jpg","https://www.polytroponbooks.com/arkas"),("https://production-metabook-covers-7.ams3.digitaloceanspaces.com/files/aa/11/3838c820-7d7a-4a8a-9d24-9e761a4013dd.jpg","https://metabook.gr/books/o-pantelis-kai-to-liontari-arkas-257609")],
+    ("arkas",14): [("https://production-metabook-covers-6.ams3.digitaloceanspaces.com/files/d8/fd/a995e04a-db79-44aa-9e67-ed2256d1a3aa.jpg","https://metabook.gr/books/xilies-kiriakes-arkas-34530")],
+    ("arkas",15): [("https://production-metabook-covers-5.ams3.digitaloceanspaces.com/files/ff/cd/25265db9-a1d0-4945-bf46-b44d2d729436.jpg","https://metabook.gr/books/meta-tin-katastrofi-arkas-67870")],
+    ("arkas",16): [("https://production-metabook-covers-3.ams3.digitaloceanspaces.com/files/a1/ce/f029a995-cce7-46bf-96e3-60aac5852416.jpg","https://metabook.gr/books/to-mikro-kai-to-meghalo-arkas-261359")],
+    ("arkas",22): [("https://static.wixstatic.com/media/cb7b53_ba8eed1260314de3834e3f3563e54118~mv2.jpg","https://www.polytroponbooks.com/arkas")],
+}
+
 def exact_candidates(comic):
+    yield from DIRECT_CATALOG_COVERS.get((comic["series"],comic["number"]),[])
     isbn=PRH_EDITION_ISBNS.get((comic["series"],comic["number"]))
     if isbn:
         yield ("https://images.penguinrandomhouse.com/cover/"+isbn+"?width=600",

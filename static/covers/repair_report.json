@@ -1,11 +1,19 @@
 {
   "saved": [
     {
+      "series": "idefix",
+      "number": "2",
+      "title": "Ο Ιντεφίξ και ο Δρουίδης",
+      "source": "https://comicstrip.gr/el-gr/comics/katallhla-gia-paidia/o-intefi3-kai-oi-anypotaktoi-2%3A-o-intefi3-kai-o-droyidhs",
+      "image_url": "https://comicstrip.gr/image//catalog/product/o-intefi3-kai-oi-anypotaktoi-2:-o-intefi3-kai-o-droyidhs.png",
+      "path": "idefix/verified/2.jpg"
+    },
+    {
       "series": "dc-comics",
       "number": "12",
       "title": "Strange Adventures",
       "source": "https://prhcomics.com/book/?isbn=9781779512031",
-      "image_url": "https://images.penguinrandomhouse.com/cover/9781779523082?width=180",
+      "image_url": "https://images.penguinrandomhouse.com/cover/9781779512031?width=600",
       "path": "dc-comics/verified/12.jpg"
     },
     {
@@ -13,7 +21,7 @@
       "number": "7",
       "title": "Wolverine: Old Man Logan",
       "source": "https://prhcomics.com/book/?isbn=9780785131724",
-      "image_url": "https://images.penguinrandomhouse.com/cover/9781302965587?width=180",
+      "image_url": "https://images.penguinrandomhouse.com/cover/9780785131724?width=600",
       "path": "marvel/verified/7.jpg"
     }
   ],
@@ -73,12 +81,6 @@
       "reason": "No exact edition source verified"
     },
     {
-      "series": "idefix",
-      "number": 2,
-      "title": "Ο Ιντεφίξ και ο Δρουίδης",
-      "reason": "No exact edition source verified"
-    },
-    {
       "series": "iznogoud",
       "number": 2,
       "title": "Οι συνωμοσίες του μεγάλου Βεζίρη Ιζνογκούντ",
@@ -88,7 +90,7 @@
       "series": "dc-comics",
       "number": 5,
       "title": "Batman: Αποστολή Αυτοκτονίας",
-      "reason": "403 Client Error: Forbidden for url: https://www.stefosartncomics.gr/product/batman-apostoli-autoktonias/"
+      "reason": "No exact edition source verified"
     }
   ]
 }

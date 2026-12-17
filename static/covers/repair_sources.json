@@ -84,7 +84,7 @@
     "number": "12",
     "title": "Strange Adventures",
     "source": "https://prhcomics.com/book/?isbn=9781779512031",
-    "image_url": "https://images.penguinrandomhouse.com/cover/9781779523082?width=180",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779512031?width=600",
     "path": "dc-comics/verified/12.jpg"
   },
   "marvel/7": {
@@ -92,7 +92,15 @@
     "number": "7",
     "title": "Wolverine: Old Man Logan",
     "source": "https://prhcomics.com/book/?isbn=9780785131724",
-    "image_url": "https://images.penguinrandomhouse.com/cover/9781302965587?width=180",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785131724?width=600",
     "path": "marvel/verified/7.jpg"
+  },
+  "idefix/2": {
+    "series": "idefix",
+    "number": "2",
+    "title": "Ο Ιντεφίξ και ο Δρουίδης",
+    "source": "https://comicstrip.gr/el-gr/comics/katallhla-gia-paidia/o-intefi3-kai-oi-anypotaktoi-2%3A-o-intefi3-kai-o-droyidhs",
+    "image_url": "https://comicstrip.gr/image//catalog/product/o-intefi3-kai-oi-anypotaktoi-2:-o-intefi3-kai-o-droyidhs.png",
+    "path": "idefix/verified/2.jpg"
   }
 }

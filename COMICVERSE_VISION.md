@@ -44,3 +44,8 @@ The homepage should give real reasons to return: daily comic, documented history
 
 ## Edition dossiers
 Every catalogue entry should have a consistent evidence-led collector dossier: original issue identity, edition/ISBN, publisher, country/language, date, creator roles, format/pages, collected issue range, printings and variants, cover source, personal copy and comparable sales. Never substitute internal catalogue numbering for original issue numbering. Keep unconfirmed candidates separate; no inferred rarity or fabricated values.
+
+
+## International source integration — 17 December 2026
+
+The World Archive now includes an on-demand, read-only integration with the Grand Comics Database REST API v2. It supports human-initiated discovery of series, creators, characters, publishers, universes, story arcs, features, groups and stories; series records can open issue indexes and issue/story details. Results remain attributed external bibliography and do not silently become curated local catalogue records. GCD data is attributed under CC BY-SA 4.0. Cover scans are not embedded, downloaded or mirrored because image rights remain with their respective holders. The connector observes the documented anonymous rate limit, applies a lower local request ceiling and a bounded cache, and does not bulk-harvest or send personal collection data.

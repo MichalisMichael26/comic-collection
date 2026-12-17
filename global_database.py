@@ -45,7 +45,7 @@ def cache_key(provider,args):
 
 def store_search(provider,args,result):
     """Store bibliographic search snapshots, not downloaded images or personal data."""
-    if not configured() or provider!="books":
+    if not configured() or provider not in {"books","editions"}:
         return False
     from psycopg.types.json import Jsonb
     with connect() as conn:
@@ -60,7 +60,7 @@ def store_search(provider,args,result):
     return True
 
 def load_search(provider,args):
-    if not configured() or provider!="books":
+    if not configured() or provider not in {"books","editions"}:
         return None
     with connect() as conn:
         with conn.cursor() as cur:

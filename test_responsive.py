@@ -30,12 +30,16 @@ def run():
                 assert page.locator("body.cv-editorial").count()==1
                 assert page.locator("#tour-stage").count()==0
                 assert page.locator("#cv-lobby-scene").count()==0
+                assert page.locator("html").get_attribute("lang")=="en"
+                assert page.locator("#ce-query").get_attribute("placeholder")=="Search comics, titles or series…"
+                assert page.locator("#ce-feature-image").evaluate("(e)=>e.getBoundingClientRect().bottom <= document.querySelector(\".ce-feature-caption\").getBoundingClientRect().top")
                 original=page.locator("#ce-feature-title").inner_text()
                 page.locator("#ce-next").click()
                 assert page.locator("#ce-feature-title").inner_text()!=original
                 page.locator("#ce-feature-open").click()
                 assert page.locator("#ce-exhibit").evaluate("(d)=>d.open")
                 page.locator("#ce-close").click()
+                assert page.locator("#ce-feature-image").evaluate("(e)=>e.getBoundingClientRect().bottom <= document.querySelector(\".ce-feature-caption\").getBoundingClientRect().top")
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} editorial overflow")
                 page.locator("#ce-query").fill("Asterix")
                 page.locator(".ce-search button").click()

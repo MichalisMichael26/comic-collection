@@ -787,7 +787,8 @@ def museum(slug=None):
     for c in categories:
         items=[x for x in comics if x["series"]==c["slug"]]
         worlds.append(dict(c, **MUSEUM_META[c["slug"]], total=len(items), covers=sum(bool(x["image"]) for x in items), samples=[x for x in items if x["image"]][:3]))
-    return render_template("museum.html", worlds=worlds, comics=comics, selected=slug, total=len(comics), available=sum(bool(c["image"]) for c in comics))
+    legends=json.loads((Path(__file__).parent/"legendary_issues.json").read_text(encoding="utf-8"))
+    return render_template("museum.html", worlds=worlds, comics=comics, selected=slug, total=len(comics), available=sum(bool(c["image"]) for c in comics), legends=legends)
 
 @app.get("/api/museum")
 def museum_api():

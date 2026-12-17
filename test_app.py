@@ -209,7 +209,7 @@ class ComicTests(unittest.TestCase):
                 self.assertFalse(data["exact_copy_confirmed"])
         quality=self.client.get("/api/catalog-quality").get_json()
         self.assertEqual(quality["totals"]["documented_edition_records"],55)
-        self.assertEqual(quality["totals"]["documented_editions"],24)
+        self.assertEqual(quality["totals"]["documented_editions"],28)
 
     def test_zelda_publisher_edition_dossiers(self):
         for number in range(1,5):

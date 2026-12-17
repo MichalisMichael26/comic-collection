@@ -54,6 +54,20 @@ class ComicTests(unittest.TestCase):
         r=self.client.get("/")
         self.assertIn(b"COMIC OF THE DAY",r.data)
         self.assertIn(b'id="ce-history-title"',r.data)
+    def test_arkas_publisher_edition_dossiers(self):
+        expected={"arkas/24":8,"arkas/25":10,"arkas/26":2,"arkas/2":1,"arkas/3":1,"arkas/4":1,"arkas/9":1,"arkas/10":1,"arkas/11":1,"arkas/20":1,"arkas/27":1}
+        for key,count in expected.items():
+            series,number=key.split("/")
+            with self.subTest(key=key):
+                data=self.client.get(f"/api/edition-dossier/{series}/{number}").get_json()
+                self.assertEqual(len(data["editions"]),count)
+                for edition in data["editions"]:
+                    self.assertTrue(edition["isbn"].isdigit() and len(edition["isbn"])==13)
+                    self.assertTrue(edition["source"].startswith("https://"))
+                    self.assertEqual(edition["publisher"],"Εκδόσεις Πατάκη")
+                    self.assertEqual(edition["language"],"Ελληνικά")
+                self.assertFalse(data["exact_copy_confirmed"])
+
     def test_edition_dossiers(self):
         from edition_dossiers import valid_isbn13
         self.assertTrue(valid_isbn13("9780785131724"))

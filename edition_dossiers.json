@@ -79,5 +79,379 @@
         "source_name": "Penguin Random House Comics Retail"
       }
     ]
+  },
+  "arkas/2": {
+    "summary_el": "Επίτομη έκδοση του Ισοβίτη. Η εγγραφή αφορά τη συγκεκριμένη έκδοση Πατάκη και όχι κάθε παλαιότερη εκτύπωση.",
+    "summary_en": "A collected edition of Isovitis. This record identifies the specific Patakis edition, not every earlier printing.",
+    "editions": [
+      {
+        "title": "Ο Ισοβίτης (Επίτομο)",
+        "isbn": "9789601697765",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "",
+        "pages": null,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9789601697765-o-isovitis-epitomo/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/3": {
+    "summary_el": "Επίτομη έκδοση των Χαμηλών Πτήσεων με τεκμηριωμένα στοιχεία εκδότη.",
+    "summary_en": "Collected edition of Low Flights with publisher-recorded bibliographic details.",
+    "editions": [
+      {
+        "title": "Χαμηλές Πτήσεις (Επίτομο)",
+        "isbn": "9789601623238",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2022-03",
+        "pages": 432,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9789601623238-chamiles-ptiseis-epitomo/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/4": {
+    "summary_el": "Επίτομη έκδοση του Καστράτο από τις Εκδόσεις Πατάκη.",
+    "summary_en": "Collected edition of Kastrato published by Patakis.",
+    "editions": [
+      {
+        "title": "Καστράτο (Επίτομο)",
+        "isbn": "9786180704518",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "",
+        "pages": null,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180704518-kastrato-epitomo/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/9": {
+    "summary_el": "Η επίτομη έκδοση των Συνομήλικων, με επιβεβαιωμένα ISBN, σελιδαρίθμηση και ημερομηνία πρώτης έκδοσης.",
+    "summary_en": "The collected edition of Oi Synomilikoi, with publisher-confirmed ISBN, page count and first publication date.",
+    "editions": [
+      {
+        "title": "Οι Συνομήλικοι (Επίτομο)",
+        "isbn": "9786180705638",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2023-07",
+        "pages": 320,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180705638-oi-synomilikoi-epitomo/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/10": {
+    "summary_el": "Επίτομη έκδοση των Επικίνδυνων Νερών, έκδοση Φεβρουαρίου 2025.",
+    "summary_en": "Collected edition of Epikindyna Nera, published in February 2025.",
+    "editions": [
+      {
+        "title": "Επικίνδυνα νερά (Επίτομο)",
+        "isbn": "9786180710168",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2025-02",
+        "pages": 256,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180710168-epikindyna-nera-epitomo/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/11": {
+    "summary_el": "Επίτομη έκδοση του Μαλλί με Μαλλί. Η συγκεκριμένη καταχώριση αφορά τον τόμο Πατάκη με ISBN 9786180715576.",
+    "summary_en": "Collected edition of Malli me Malli. This record identifies the Patakis volume with ISBN 9786180715576.",
+    "editions": [
+      {
+        "title": "Μαλλί με μαλλί (Επίτομο)",
+        "isbn": "9786180715576",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2025-10",
+        "pages": 200,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180715576-malli-me-malli-epitomo/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/20": {
+    "summary_el": "Η επίτομη έκδοση Τα Μαύρα, με στοιχεία από τον επίσημο εκδοτικό κατάλογο.",
+    "summary_en": "The collected edition Ta Mavra, documented from the official publisher catalogue.",
+    "editions": [
+      {
+        "title": "Τα μαύρα (Επίτομο)",
+        "isbn": "9786180717877",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2026-02",
+        "pages": 256,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180717877-ta-mavra-epitomo/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/27": {
+    "summary_el": "Αυτοτελής έκδοση του Αρκά από τις Εκδόσεις Πατάκη, με ISBN και στοιχεία έκδοσης.",
+    "summary_en": "A standalone Arkas title published by Patakis, with publisher-recorded ISBN and edition details.",
+    "editions": [
+      {
+        "title": "Ο Θεός αγαπάει τα χρυσόψαρα",
+        "isbn": "9786180713046",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2025-05",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180713046-o-theos-agapaei-ta-chrysopsara/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/24": {
+    "summary_el": "Συλλογική εγγραφή της σειράς Η Ρόζα του Αρκά. Παρακάτω εμφανίζονται ξεχωριστά τεκμηριωμένοι τόμοι της σειράς· δεν υπονοείται ότι αποτελούν όλες τις κυκλοφορίες ή την ίδια έκδοση.",
+    "summary_en": "Series-level record for The Rosa of Arkas. The following are individually documented volumes; they are not claimed to be every release or the same edition.",
+    "editions": [
+      {
+        "title": "Η Ρόζα του Αρκά 1 – Τοξικό αρσενικό!",
+        "isbn": "9789601685892",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2019-11",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9789601685892-i-roza-tou-arka-1-toxiko-arseniko/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Η Ρόζα του Αρκά 9 – Ζουζουνιές",
+        "isbn": "9789601692241",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2020-12",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9789601692241-i-roza-tou-arka-9-zouzounies/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Η Ρόζα του Αρκά 10 – Θκληρή καρδιά",
+        "isbn": "9789601693262",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2021-02",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9789601693262-i-roza-tou-arka-10-thkliri-kardia/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Η Ρόζα του Αρκά 12 – Διακοπέθ. Μην ενοχλείτε!",
+        "isbn": "9789601697208",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2021-06",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9789601697208-i-roza-tou-arka-12-diakopeth-min-enochleite/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Η Ρόζα του Αρκά 14 – Μελαγχολίεθ",
+        "isbn": "9789601699776",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2021-10",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9789601699776-i-roza-tou-arka-14-melagcholieth/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Η Ρόζα του Αρκά 17 – Ανακατέματα",
+        "isbn": "9786180700022",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2022-02",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180700022-i-roza-tou-arka-17-anakatemata/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Η Ρόζα του Αρκά 20 – Η παρεκθήγηθη",
+        "isbn": "9786180702835",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2022-09",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180702835-i-roza-tou-arka-20-i-parekthigithi/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Η Ρόζα του Αρκά 22 – Χτυποκάρδια στα προνήπια",
+        "isbn": "9786180705249",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2023-02",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180705249-i-roza-tou-arka-22-chtypokardia-sta-pronipia/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/25": {
+    "summary_el": "Συλλογική εγγραφή της σειράς Ο Ιεροεξεταστής του Αρκά. Οι τόμοι 1–10 τεκμηριώνονται χωριστά με ISBN· οι αριθμοί είναι η αρίθμηση της εκδοτικής σειράς.",
+    "summary_en": "Series-level record for The Inquisitor of Arkas. Volumes 1–10 are documented separately by ISBN; numbers follow the publisher's series numbering.",
+    "editions": [
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 1 – Μη εισενέγκης ημάς",
+        "isbn": "9786180707960",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2024-03",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180707960-o-ieroexetastis-tou-arka-1-mi-eisenegkis-imas/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 2 – Δύσκολοι καιροί για μάγισσες",
+        "isbn": "9786180708363",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.public.gr/authors/arkas/B16239",
+        "source_name": "Public — κατάλογος έργων Αρκά"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 3 – Σε ειδική αποστολή",
+        "isbn": "9786180709346",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.public.gr/authors/arkas/B16239",
+        "source_name": "Public — κατάλογος έργων Αρκά"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 4 – Το μοναστήρι της αμαρτίας",
+        "isbn": "9786180710236",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.public.gr/authors/arkas/B16239",
+        "source_name": "Public — κατάλογος έργων Αρκά"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 5 – Ο Μαύρος Θάνατος",
+        "isbn": "9786180711363",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.public.gr/authors/arkas/B16239",
+        "source_name": "Public — κατάλογος έργων Αρκά"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 6 – Ο σκοτεινός καρδινάλιος",
+        "isbn": "9786180712414",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.public.gr/authors/arkas/B16239",
+        "source_name": "Public — κατάλογος έργων Αρκά"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 7 – Η συντέλεια",
+        "isbn": "9786180714340",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2025-07",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.public.gr/authors/arkas/B16239",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 8 – Ο κώδικας της Εύας",
+        "isbn": "9786180715699",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2025-10",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180715699-o-ieroexetastis-tou-arka-8-o-kodikas-tis-evas/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 9 – Ο δαίμων του Σωκράτη",
+        "isbn": "9786180718133",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2026-03",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180718133-o-ieroexetastis-tou-arka-9-o-daimon-tou-sokrati/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      },
+      {
+        "title": "Ο Ιεροεξεταστής του Αρκά 10 – Ο ρόδακας της Παναγίας",
+        "isbn": "9786180719420",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2026-05",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180719420-o-ieroexetastis-tou-arka-10-o-rodakas-tis-panagias/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
+  },
+  "arkas/26": {
+    "summary_el": "Συλλογική εγγραφή της σειράς Θανασάκης του Αρκά. Οι δύο τόμοι καταγράφονται χωριστά.",
+    "summary_en": "Series-level record for Thanasakis by Arkas. The two volumes are recorded separately.",
+    "editions": [
+      {
+        "title": "Θανασάκης του Αρκά 1 – Ο φίλος στην ανάγκη φαίνεται",
+        "isbn": "9786180713039",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.public.gr/authors/arkas/B16239",
+        "source_name": "Public — κατάλογος έργων Αρκά"
+      },
+      {
+        "title": "Θανασάκης του Αρκά 2 – Μικροί στο μάτι",
+        "isbn": "9786180716115",
+        "publisher": "Εκδόσεις Πατάκη",
+        "date": "2025-11",
+        "pages": 64,
+        "format": "Έντυπο βιβλίο",
+        "language": "Ελληνικά",
+        "source": "https://www.patakis.gr/books/9786180716115-thanasakis-tou-arka-2-mikroi-sto-mati/",
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+      }
+    ]
   }
 }

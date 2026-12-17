@@ -31,3 +31,8 @@ Baseline: GitHub Actions run 49857794721, artifact catalog-integrity.
 - Test public/private navigation, all local cover HTTP responses, responsive views and keyboard controls.
 - Verify external sources live, 3D rendering on real devices, loading performance and international language consistency.
 - Do not claim completion until manual checks and new deployment verification are done. No cover is approved by this checklist alone.
+
+
+## Publisher-backed Arkas edition dossier update — 2026-12-17
+
+Added publisher-linked edition records for the Arkas catalogue entries `arkas/2`, `3`, `4`, `9`, `10`, `11`, `20`, `24`, `25`, `26`, and `27`. The Rosa series dossier contains eight individually sourced volumes; the Inquisitor dossier contains volumes 1–10; the Thanasakis dossier contains volumes 1–2. ISBNs were checked for ISBN-13 checksum validity. Publisher sources are linked at the individual record where available; where an individual page URL was not confirmed, the Public author catalogue is retained as a secondary bibliographic listing. These are related edition records, not proof of the exact physical copy or displayed cover. Exact-cover matching and completeness against a full bibliography remain open.

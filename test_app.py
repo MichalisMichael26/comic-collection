@@ -249,7 +249,7 @@ class ComicTests(unittest.TestCase):
     def test_cover_review_queue_exposes_edition_evidence(self):
         page=self.client.get("/cover-quality")
         self.assertEqual(page.status_code,200)
-        for marker in (b'id="quality-queue"',b'data-has-source=',b'data-has-editions=',b'Bibliographic evidence','Βιβλιογραφικά στοιχεία'.encode("utf-8")):
+        for marker in (b'id="quality-queue"',b'data-has-source=',b'data-has-editions=',b'quality-evidence'):
             self.assertIn(marker,page.data)
         dossier=self.client.get("/api/edition-dossier/arkas/2").get_json()
         self.assertEqual(dossier["editions"][0]["isbn"],"9789601697765")

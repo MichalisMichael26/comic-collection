@@ -29,9 +29,12 @@ class ComicTests(unittest.TestCase):
         self.client.get("/?lang=el")
         greek = self.client.get("/research")
         self.assertEqual(greek.status_code, 200)
-        self.assertIn(b"269", greek.data)
-        self.assertIn(b"3", greek.data)
-        self.assertIn(b"93", greek.data)
+        quality = self.client.get("/api/catalog-quality").get_json()["totals"]
+        source_linked = quality["recorded_cover_source"]
+        representative = quality["representative_covers"]
+        unlinked = quality["with_cover"] - source_linked - representative
+        for count in (source_linked, representative, unlinked):
+            self.assertIn(str(count).encode(), greek.data)
         self.assertIn("δεν αποδεικνύει αντιστοίχιση με την ακριβή έκδοση".encode(), greek.data)
         self.assertIn("αντιπροσωπευτικές σειράς".encode(), greek.data)
         self.client.get("/?lang=en")

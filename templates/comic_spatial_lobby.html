@@ -26,5 +26,5 @@
     <div class="cv-scene-hud"><button id="cv-look-left" type="button" aria-label="Κοίτα αριστερά">‹</button><div><span id="cv-wing-status" aria-live="polite">01 / 03</span><small>LOOK AROUND · SWIPE / ΒΕΛΗ</small></div><button id="cv-look-right" type="button" aria-label="Κοίτα δεξιά">›</button></div>
   </div>
   <div class="cv-lobby-foot"><p>Πλησίασε μία πύλη για να μπεις στην αντίστοιχη αίθουσα.</p><a class="cv-enter-3d" href="/museum">Ελεύθερη περιήγηση 3D ›</a><a href="#cv-research" id="cv-research-link">Αναζήτηση &amp; εργαλεία συλλέκτη ↓</a></div>
-  <noscript><p><a href="/museum">Μουσείο</a> · <a href="/museum/legends">Hall of Legends</a> · <a href="/museum/world-archive">World Archive</a> · <a href="/vault">Collector Studio</a></p></noscript>
+  <noscript><p>{% for wing,subtitle,doors in wings %}{% for title,tone,href,slugs in doors %}<a href="{{ href }}">{{ title }}</a> · {% endfor %}{% endfor %}</p></noscript>
 </section>

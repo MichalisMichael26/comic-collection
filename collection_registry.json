@@ -300,6 +300,150 @@
       "asia": "",
       "lang": "",
       "source": "Open Library"
+    },
+    {
+      "id": "archive-image-spawn",
+      "name": "Spawn",
+      "group": "Image Comics",
+      "query": "Spawn Todd McFarlane",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-image-invincible",
+      "name": "Invincible",
+      "group": "Image Comics",
+      "query": "Invincible Robert Kirkman",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-image-walking-dead",
+      "name": "The Walking Dead",
+      "group": "Image Comics",
+      "query": "The Walking Dead Robert Kirkman",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-dark-horse-hellboy",
+      "name": "Hellboy",
+      "group": "Dark Horse",
+      "query": "Hellboy Mike Mignola",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-dark-horse-sin-city",
+      "name": "Sin City",
+      "group": "Dark Horse",
+      "query": "Sin City Frank Miller",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-dark-horse-usagi",
+      "name": "Usagi Yojimbo",
+      "group": "Dark Horse",
+      "query": "Usagi Yojimbo Stan Sakai",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-disney-komix",
+      "name": "ΚΟΜΙΞ",
+      "group": "Disney",
+      "query": "ΚΟΜΙΞ Disney",
+      "asia": "",
+      "lang": "gre",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-disney-miky-maous",
+      "name": "Μίκυ Μάους",
+      "group": "Disney",
+      "query": "Μίκυ Μάους",
+      "asia": "",
+      "lang": "gre",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-euro-thorgal",
+      "name": "Thorgal",
+      "group": "European Comics",
+      "query": "Thorgal",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-euro-valerian",
+      "name": "Valérian & Laureline",
+      "group": "European Comics",
+      "query": "Valerian Laureline",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-euro-tex",
+      "name": "Tex Willer",
+      "group": "European Comics",
+      "query": "Tex Willer",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-euro-dylan-dog",
+      "name": "Dylan Dog",
+      "group": "European Comics",
+      "query": "Dylan Dog",
+      "asia": "",
+      "lang": "",
+      "source": "Open Library"
+    },
+    {
+      "id": "archive-manga-bleach",
+      "name": "Bleach",
+      "group": "Manga",
+      "query": "Bleach",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manga-berserk",
+      "name": "Berserk",
+      "group": "Manga",
+      "query": "Berserk",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manga-death-note",
+      "name": "Death Note",
+      "group": "Manga",
+      "query": "Death Note",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
+    },
+    {
+      "id": "archive-manga-fullmetal",
+      "name": "Fullmetal Alchemist",
+      "group": "Manga",
+      "query": "Fullmetal Alchemist",
+      "asia": "manga",
+      "lang": "",
+      "source": "MyAnimeList via Jikan"
     }
   ]
 }

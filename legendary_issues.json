@@ -97,7 +97,7 @@
     "id": "amazing-fantasy-15",
     "title": "Amazing Fantasy #15",
     "year": 1962,
-    "date": "1962",
+    "date": "September 1962 (GCD catalog date)",
     "publisher": "Marvel",
     "era": "Silver Age",
     "character": "Spider-Man",
@@ -121,6 +121,39 @@
     ]
   },
   {
+    "id": "hulk-1",
+    "title": "The Incredible Hulk #1",
+    "year": 1962,
+    "date": "May 1962",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "character": "Hulk / Bruce Banner",
+    "creators": "Stan Lee, Jack Kirby",
+    "description": "Το πρώτο τεύχος του Hulk.",
+    "description_en": "The debut of the Hulk.",
+    "source": "https://www.comics.org/issue/16935/",
+    "related": []
+  },
+  {
+    "id": "journey-83",
+    "title": "Journey into Mystery #83",
+    "year": 1962,
+    "date": "August 1962",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "character": "Thor",
+    "creators": "Stan Lee, Larry Lieber, Jack Kirby",
+    "description": "Η πρώτη εμφάνιση του Thor της Marvel.",
+    "description_en": "The debut of Marvel's Thor.",
+    "source": "https://www.comics.org/issue/17100/",
+    "related": [
+      {
+        "label": "British variant",
+        "source": "https://www.comics.org/issue/1713336/"
+      }
+    ]
+  },
+  {
     "id": "x-men-1",
     "title": "The X-Men #1",
     "year": 1963,
@@ -140,6 +173,57 @@
       {
         "label": "Facsimile Edition (2023)",
         "source": "https://www.comics.org/issue/2521445/"
+      }
+    ]
+  },
+  {
+    "id": "avengers-1",
+    "title": "The Avengers #1",
+    "year": 1963,
+    "date": "September 1963",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "character": "Avengers",
+    "creators": "Stan Lee, Jack Kirby",
+    "description": "Η πρώτη συγκρότηση της ομάδας Avengers.",
+    "description_en": "The debut of the Avengers team.",
+    "source": "https://www.comics.org/issue/17888/",
+    "related": []
+  },
+  {
+    "id": "daredevil-1",
+    "title": "Daredevil #1",
+    "year": 1964,
+    "date": "April 1964",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "character": "Daredevil",
+    "creators": "Stan Lee, Bill Everett",
+    "description": "Η πρώτη εμφάνιση του Daredevil.",
+    "description_en": "The debut of Daredevil.",
+    "source": "https://www.comics.org/issue/18338/",
+    "related": []
+  },
+  {
+    "id": "giant-size-x-men-1",
+    "title": "Giant-Size X-Men #1",
+    "year": 1975,
+    "date": "May 1975",
+    "publisher": "Marvel",
+    "era": "Bronze Age",
+    "character": "X-Men",
+    "creators": "Len Wein, Dave Cockrum",
+    "description": "Η ανανέωση της ομάδας X-Men με νέους ήρωες.",
+    "description_en": "The relaunch of the X-Men with a new team.",
+    "source": "https://www.comics.org/issue/28072/",
+    "related": [
+      {
+        "label": "Facsimile edition (2019)",
+        "source": "https://www.comics.org/issue/1997300/"
+      },
+      {
+        "label": "Facsimile edition (2023)",
+        "source": "https://www.comics.org/issue/2586331/"
       }
     ]
   }

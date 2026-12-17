@@ -5,6 +5,7 @@ from release_catalog import load_releases
 from cloud_sync import install_sync
 from vault_access import install_vault_access
 from world_archive import install_world_archive
+from gcd_archive import install_gcd_archive
 from cover_quality import inspect_cover, representative_cover, recorded_source_for_cover
 from catalog_feedback import install_catalog_feedback
 from brand_assets import install_brand
@@ -97,6 +98,7 @@ install_sync(app)
 install_vault_access(app)
 install_catalog_feedback(app)
 install_world_archive(app)
+install_gcd_archive(app)
 
 
 # ============================================================

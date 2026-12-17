@@ -88,12 +88,15 @@
         "title": "Ο Ισοβίτης (Επίτομο)",
         "isbn": "9789601697765",
         "publisher": "Εκδόσεις Πατάκη",
-        "date": "",
-        "pages": null,
-        "format": "Έντυπο βιβλίο",
+        "date": "2021-09",
+        "pages": 168,
+        "format": "Μαλακό εξώφυλλο",
         "language": "Ελληνικά",
         "source": "https://www.patakis.gr/books/9789601697765-o-isovitis-epitomo/",
-        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος",
+        "writer": "Αρκάς",
+        "artist": "Αρκάς",
+        "dimensions": "17 × 24 cm"
       }
     ]
   },
@@ -107,10 +110,13 @@
         "publisher": "Εκδόσεις Πατάκη",
         "date": "2022-03",
         "pages": 432,
-        "format": "Έντυπο βιβλίο",
+        "format": "Μαλακό εξώφυλλο",
         "language": "Ελληνικά",
         "source": "https://www.patakis.gr/books/9789601623238-chamiles-ptiseis-epitomo/",
-        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος",
+        "writer": "Αρκάς",
+        "artist": "Αρκάς",
+        "dimensions": "17 × 24 cm"
       }
     ]
   },
@@ -122,12 +128,15 @@
         "title": "Καστράτο (Επίτομο)",
         "isbn": "9786180704518",
         "publisher": "Εκδόσεις Πατάκη",
-        "date": "",
-        "pages": null,
-        "format": "Έντυπο βιβλίο",
+        "date": "2022-12",
+        "pages": 280,
+        "format": "Μαλακό εξώφυλλο",
         "language": "Ελληνικά",
         "source": "https://www.patakis.gr/books/9786180704518-kastrato-epitomo/",
-        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος",
+        "writer": "Αρκάς",
+        "artist": "Αρκάς",
+        "dimensions": "17 × 24 cm"
       }
     ]
   },
@@ -158,10 +167,13 @@
         "publisher": "Εκδόσεις Πατάκη",
         "date": "2025-02",
         "pages": 256,
-        "format": "Έντυπο βιβλίο",
+        "format": "Μαλακό εξώφυλλο",
         "language": "Ελληνικά",
         "source": "https://www.patakis.gr/books/9786180710168-epikindyna-nera-epitomo/",
-        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος"
+        "source_name": "Εκδόσεις Πατάκη — επίσημος κατάλογος",
+        "writer": "Αρκάς",
+        "artist": "Αρκάς",
+        "dimensions": "17 × 24 cm"
       }
     ]
   },

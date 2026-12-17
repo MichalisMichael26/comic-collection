@@ -101,3 +101,8 @@ Latest selected-cover audit (run 50061038910) reports 365 catalogue entries: 186
 ## Exact-source matching wave 2 — 2026-12-17
 
 The safe repair workflow successfully source-matched 84 additional selected-cover records: 40 Asterix, 26 Iznogoud, 16 Rantanplan, one Idefix, and the Thanasakis representative volume. The current source registry has 159 records. Seven entries remain unresolved in this wave: Asterix 17; Iznogoud 1, 8 and 30; Rantanplan 17; and the two unavailable Arkas series representative images (Rosa and Inquisitor). The selected-image audit after this wave reports zero perceptual duplicate candidates and zero reused active image URLs.
+
+
+## Bibliographic reference expansion — 2026-12-17
+
+Added 77 volume-number/title reference candidates for the Greek Hachette/Anubis Marvel Graphic Novel Collection, using the GreekComics catalogue thread that documents the 120-volume Greek series. These are secondary bibliographic references only: they do not supply individual ISBNs and do not verify the currently selected cover image or a specific printing. Added additional ISBN-level edition candidates for Lucky Luke #1 and #6, Iznogoud #1, #8 and #30, and Rantanplan #17. Enriched existing Patakis Arkas dossiers with publisher-confirmed first-publication month, page count, format, dimensions and creator data for Isovitis, Low Flights, Kastrato and Epikindyna Nera. No cover-source status was upgraded by these bibliography-only additions.

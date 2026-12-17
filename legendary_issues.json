@@ -275,6 +275,23 @@
     "related": []
   },
   {
+    "id": "scrooge-386",
+    "title": "Four Color #386 — Only a Poor Old Man",
+    "year": 1952,
+    "date": "March 1952",
+    "publisher": "Dell / Disney",
+    "era": "Disney Classics",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Uncle Scrooge",
+    "creators": "Carl Barks",
+    "description": "Το πρώτο από τα τρία τεύχη Four Color που υπολογίστηκαν στη σειρά Uncle Scrooge.",
+    "description_en": "The first of three Four Color issues counted in the Uncle Scrooge series.",
+    "source": "https://www.comics.org/issue/9530/",
+    "source_name": "Grand Comics Database",
+    "related": []
+  },
+  {
     "id": "mikros-iros-1",
     "title": "Μικρός Ήρως #1 — Ελεύθερος Σκλάβος",
     "year": 1953,
@@ -487,6 +504,23 @@
     "source_name": "Grand Comics Database"
   },
   {
+    "id": "asm-1",
+    "title": "The Amazing Spider-Man #1",
+    "year": 1963,
+    "date": "March 1963 (cover date)",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Spider-Man",
+    "creators": "Stan Lee, Steve Ditko",
+    "description": "Η έναρξη της αυτοτελούς σειράς του Spider-Man.",
+    "description_en": "The launch of Spider-Man's own series.",
+    "source": "https://www.comics.org/issue/17568/",
+    "source_name": "Grand Comics Database",
+    "related": []
+  },
+  {
     "id": "daredevil-1",
     "title": "Daredevil #1",
     "year": 1964,
@@ -521,6 +555,75 @@
     "related": []
   },
   {
+    "id": "ff-52",
+    "title": "Fantastic Four #52",
+    "year": 1966,
+    "date": "July 1966",
+    "publisher": "Marvel",
+    "era": "Silver Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Black Panther",
+    "creators": "Stan Lee, Jack Kirby",
+    "description": "Η πρώτη εμφάνιση του Black Panther.",
+    "description_en": "The debut of Black Panther.",
+    "source": "https://www.comics.org/issue/20188/",
+    "source_name": "Grand Comics Database",
+    "related": [
+      {
+        "label": "Facsimile edition (2026)",
+        "source": "https://www.comics.org/issue/2864289/"
+      }
+    ]
+  },
+  {
+    "id": "green-lantern-76",
+    "title": "Green Lantern #76",
+    "year": 1970,
+    "date": "1970",
+    "publisher": "DC",
+    "era": "Bronze Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Green Lantern / Green Arrow",
+    "creators": "Dennis O’Neil, Neal Adams",
+    "description": "Έναρξη της ιστορικής συνεργασίας Green Lantern και Green Arrow.",
+    "description_en": "A landmark Green Lantern and Green Arrow collaboration.",
+    "source": "https://www.comics.org/issue/23384/",
+    "source_name": "Grand Comics Database",
+    "related": []
+  },
+  {
+    "id": "hulk-181",
+    "title": "The Incredible Hulk #181",
+    "year": 1974,
+    "date": "November 1974",
+    "publisher": "Marvel",
+    "era": "Bronze Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Wolverine",
+    "creators": "Len Wein, Herb Trimpe",
+    "description": "Η πρώτη πλήρης εμφάνιση του Wolverine σε ιστορία, μετά την εμφάνιση στο τέλος του #180.",
+    "description_en": "Wolverine's first full story appearance, following his cameo in #180.",
+    "source": "https://www.comics.org/issue/27934/",
+    "source_name": "Grand Comics Database",
+    "related": [
+      {
+        "label": "Marvel Milestone Edition (1999)",
+        "source": "https://www.comics.org/issue/315713/"
+      },
+      {
+        "label": "Facsimile (2019)",
+        "source": "https://www.comics.org/issue/1941596/"
+      },
+      {
+        "label": "Facsimile (2023)",
+        "source": "https://www.comics.org/issue/2563014/"
+      }
+    ]
+  },
+  {
     "id": "giant-size-x-men-1",
     "title": "Giant-Size X-Men #1",
     "year": 1975,
@@ -545,6 +648,23 @@
     "region": "North America",
     "kind": "issue",
     "source_name": "Grand Comics Database"
+  },
+  {
+    "id": "teen-titans-1",
+    "title": "The New Teen Titans #1 — Direct",
+    "year": 1980,
+    "date": "1980",
+    "publisher": "DC",
+    "era": "Bronze Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Teen Titans",
+    "creators": "Marv Wolfman, George Pérez",
+    "description": "Η έναρξη της σειράς των New Teen Titans του 1980.",
+    "description_en": "The launch of the 1980 New Teen Titans series.",
+    "source": "https://www.comics.org/issue/34826/",
+    "source_name": "Grand Comics Database",
+    "related": []
   },
   {
     "id": "akira",
@@ -620,6 +740,89 @@
     "related": []
   },
   {
+    "id": "dark-knight-1",
+    "title": "Batman: The Dark Knight #1 — Direct",
+    "year": 1986,
+    "date": "1986",
+    "publisher": "DC",
+    "era": "Graphic Novel Milestones",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Batman",
+    "creators": "Frank Miller, Klaus Janson, Lynn Varley",
+    "description": "Το πρώτο τεύχος της τετραμερούς σειράς The Dark Knight Returns.",
+    "description_en": "The first issue of the four-part Dark Knight Returns series.",
+    "source": "https://www.comics.org/issue/40854/",
+    "source_name": "Grand Comics Database",
+    "related": [
+      {
+        "label": "Collected first printing (1986)",
+        "source": "https://www.comics.org/issue/43816/"
+      }
+    ]
+  },
+  {
+    "id": "sandman-1",
+    "title": "Sandman #1",
+    "year": 1989,
+    "date": "January 1989 (cover date)",
+    "publisher": "DC",
+    "era": "Modern Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Dream / Morpheus",
+    "creators": "Neil Gaiman, Sam Kieth, Mike Dringenberg",
+    "description": "Το πρώτο τεύχος της σειράς Sandman του 1989.",
+    "description_en": "The first issue of the 1989 Sandman series.",
+    "source": "https://www.comics.org/issue/45708/",
+    "source_name": "Grand Comics Database",
+    "related": [
+      {
+        "label": "Brazilian edition (1989)",
+        "source": "https://www.comics.org/issue/1752110/"
+      }
+    ]
+  },
+  {
+    "id": "spawn-1",
+    "title": "Spawn #1 — Direct",
+    "year": 1992,
+    "date": "May 1992",
+    "publisher": "Image / Malibu",
+    "era": "Modern Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Spawn",
+    "creators": "Todd McFarlane",
+    "description": "Η έναρξη της σειράς Spawn.",
+    "description_en": "The launch of Spawn.",
+    "source": "https://www.comics.org/issue/51236/",
+    "source_name": "Grand Comics Database",
+    "related": [
+      {
+        "label": "Newsstand variant",
+        "source": "https://www.comics.org/issue/1015681/"
+      }
+    ]
+  },
+  {
+    "id": "hellboy-seed-1",
+    "title": "Hellboy: Seed of Destruction — collected first printing",
+    "year": 1994,
+    "date": "1994",
+    "publisher": "Dark Horse",
+    "era": "Graphic Novel Milestones",
+    "region": "North America",
+    "kind": "book",
+    "character": "Hellboy",
+    "creators": "Mike Mignola, John Byrne",
+    "description": "Πρώτη συγκεντρωτική έκδοση της ιστορίας Seed of Destruction, όχι πρώτη εμφάνιση του χαρακτήρα.",
+    "description_en": "First collected printing of Seed of Destruction, not Hellboy's debut.",
+    "source": "https://www.comics.org/issue/553280/",
+    "source_name": "Grand Comics Database",
+    "related": []
+  },
+  {
     "id": "one-piece-1",
     "title": "One Piece — Volume 1",
     "year": 1997,
@@ -634,6 +837,45 @@
     "description_en": "The first Japanese collected volume of One Piece.",
     "source": "https://www.shueisha.co.jp/books/items/contents.html?isbn=4-08-872509-3&lang=en",
     "source_name": "Shueisha",
+    "related": []
+  },
+  {
+    "id": "invincible-1",
+    "title": "Invincible #1",
+    "year": 2003,
+    "date": "January 2003",
+    "publisher": "Image",
+    "era": "Modern Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Invincible",
+    "creators": "Robert Kirkman, Cory Walker",
+    "description": "Η έναρξη της σειράς Invincible.",
+    "description_en": "The launch of Invincible.",
+    "source": "https://www.comics.org/issue/276819/",
+    "source_name": "Grand Comics Database",
+    "related": [
+      {
+        "label": "Family Matters — collected first printing",
+        "source": "https://www.comics.org/issue/370507/"
+      }
+    ]
+  },
+  {
+    "id": "walking-dead-1",
+    "title": "The Walking Dead #1",
+    "year": 2003,
+    "date": "October 2003",
+    "publisher": "Image",
+    "era": "Modern Age",
+    "region": "North America",
+    "kind": "issue",
+    "character": "Rick Grimes",
+    "creators": "Robert Kirkman, Tony Moore",
+    "description": "Το πρώτο τεύχος της σειράς The Walking Dead.",
+    "description_en": "The first issue of The Walking Dead.",
+    "source": "https://www.comics.org/issue/260204/",
+    "source_name": "Grand Comics Database",
     "related": []
   }
 ]

@@ -83,7 +83,7 @@ def mamouth(comic):
     n = int(comic["number"])
     prefix = SERIES[comic["series"]]
     try:
-        soup, url = page(PUBLISHER + prefix + f"-{n:02d}/")
+        soup, url = page(PUBLISHER + quote(prefix, safe="") + f"-{n:02d}/")
     except requests.RequestException:
         matches = {url for label,url in publisher_catalog(comic["series"]).items()
                    if title_match(comic["title"],label)}
@@ -450,7 +450,7 @@ def main():
             record=sources.get(s+"/"+key(n),{})
             if status=="publisher" and "/cover/"+isbn+"?" in record.get("image_url",""):
                 continue
-        elif (status == "publisher" or (status == "available" and s != "marvel-graphic-novel")) and (s+"/"+key(n)) not in reused_source_ids:
+        elif (status == "publisher" or (status == "available" and s not in {"marvel-graphic-novel","asterix","rantanplan","iznogoud","idefix"})) and (s+"/"+key(n)) not in reused_source_ids:
             continue
         try:
             # Try independent bibliographic or exact publisher pages before the legacy sources.

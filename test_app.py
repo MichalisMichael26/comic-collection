@@ -124,11 +124,14 @@ class ComicTests(unittest.TestCase):
         self.assertIn(b"legend-timeline",r.data)
         self.assertIn(b"legends.js",r.data)
         rows=self.client.get("/api/legends").get_json()
-        self.assertGreaterEqual(len(rows),13)
+        self.assertGreaterEqual(len(rows),19)
         self.assertIn("Bronze Age",{r["era"] for r in rows})
         self.assertIn(b"legend-milestones",r.data)
         self.assertEqual(len({r["id"] for r in rows}),len(rows))
-        self.assertTrue(all(r["source"].startswith("https://www.comics.org/issue/") for r in rows))
+        self.assertTrue(all(r["source"].startswith("https://") and r["source_name"] for r in rows))
+        self.assertEqual({r["region"] for r in rows},{"North America","Europe","Asia","Greece"})
+        self.assertIn(b"legend-region",r.data)
+        self.assertIn("serialization",{r["kind"] for r in rows})
         self.assertEqual(self.client.post("/api/legends",json={}).status_code,405)
     def test_world_archive(self):
         from unittest.mock import patch

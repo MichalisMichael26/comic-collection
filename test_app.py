@@ -77,7 +77,15 @@ class ComicTests(unittest.TestCase):
             self.assertEqual(Image.open(BytesIO(r.data)).size,size)
         self.assertEqual(self.client.get("/favicon.ico").status_code,200)
         self.assertEqual(self.client.get("/brand/unknown.png").status_code,404)
-        self.assertIn(b"comicverse-mark.svg",self.client.get("/").data)
+        self.assertIn(b"/brand/logo.webp?v=2",self.client.get("/").data)
+        logo=self.client.get("/brand/logo.webp")
+        self.assertEqual(logo.status_code,200)
+        self.assertEqual(logo.mimetype,"image/webp")
+        self.assertEqual(Image.open(BytesIO(logo.data)).size,(600,400))
+        from pathlib import Path
+        import hashlib
+        raw=(Path(__file__).parent/"static"/"comicverse-logo-approved.png").read_bytes()
+        self.assertEqual(hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest(),"60f20d0517f231fb8d29ede0bd287ed4214b9d20")
         self.assertIn(b"og:image",self.client.get("/").data)
         self.assertIn(b"application/ld+json",self.client.get("/").data)
         self.assertIn(b"/sitemap.xml",self.client.get("/robots.txt").data)

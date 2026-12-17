@@ -34,7 +34,7 @@ The immersive VR-style museum must NOT be the homepage or required navigation. T
 Preserve the large central cover and keep its caption, arrows and all text outside the artwork bounds at every viewport. English is the default homepage interface, with an explicit EN/EL choice. Preserve original bibliographic titles and actual printed cover languages rather than inventing translated editions. The homepage is not the VR menu.
 
 ## ComicVerse visual identity
-Use the original orbit/open-comic emblem in gold and ivory on midnight navy. Consistent mark and ComicVerse wordmark across public and collector screens; no borrowed superhero logo. Browser/favicon, search metadata, and social preview use the same mark. Maintain stable public image URLs and accessible alt text.
+Use the owner-approved first illustrated ComicVerse multiverse logo (17 December 2026), stored unchanged as static/comicverse-logo-approved.png. Supersedes the former abstract emblem. The same artwork is used on every public and collector screen, with optimized size and padded square derivatives for favicons and search metadata, and a fitted sharing image. Keep the approved image proportions; no duplicate wordmark or arbitrary recolouring.
 
 ## Unified navigation
 The homepage and every destination must use the same persistent global header, logo, menu order, labels and EN/EL choice. Never substitute a different navigation style after entering the catalogue. The optional 3D museum and private collection tools are secondary experiences within the same brand, not separate navigation systems. Keep all existing functionality reachable.

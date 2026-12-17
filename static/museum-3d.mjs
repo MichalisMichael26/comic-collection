@@ -39,6 +39,8 @@ const center=[...$("#tour-center").querySelectorAll("button")],left=[...$("#tour
 center.forEach((b,i)=>mount(b,{pos:[center.length===1?0:(i-(center.length-1)/2)*3.2,1.65,-9.55],rot:0},i));
 left.forEach((b,i)=>mount(b,{pos:[-7.65,1.7,-5.7+i*4.4],rot:Math.PI/2},i));
 right.forEach((b,i)=>mount(b,{pos:[7.65,1.7,-5.7+i*4.4],rot:-Math.PI/2},i));
+// A physical doorway behind the visitor connects the rooms without a directory.
+if(stage.dataset.nextRoom!==undefined){const b=document.createElement("button");b.className="tour-portal";const title=document.createElement("strong");title.textContent=stage.dataset.nextRoomName;b.append(title);const next=Number(stage.dataset.nextRoom);b.onclick=()=>window.dispatchEvent(new CustomEvent("museum-enter-room",{detail:next}));mount(b,{pos:[0,1.75,9.55],rot:Math.PI},0);sign("NEXT GALLERY",3.1,.42,0,3.8,9.58,room,"#18243b","#f1cf8b",38).rotation.y=Math.PI}
 // Sculptural displays are original stylized genre figures, not licensed character replicas.
 function ellipsoid(rx,ry,rz,x,y,z,mat,parent){const o=new T.Mesh(new T.SphereGeometry(1,28,18),mat);o.scale.set(rx,ry,rz);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;parent.add(o);return o}
 function cylinder(rt,rb,h,x,y,z,mat,parent){const o=new T.Mesh(new T.CylinderGeometry(rt,rb,h,28),mat);o.position.set(x,y,z);parent.add(o);return o}

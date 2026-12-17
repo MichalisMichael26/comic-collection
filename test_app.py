@@ -296,6 +296,19 @@ class ComicTests(unittest.TestCase):
                 self.assertTrue(ref["source"].startswith("https://www.greekcomics.gr/"))
                 self.assertFalse(row["exact_copy_confirmed"])
 
+    def test_remaining_hachette_references_include_release_and_creator_metadata(self):
+        for number in (32,35,37,42,43,44,45,46,47,51,52,53,54,55,56,58,60,62,63,64,65,66,67,69,71,72,73,75,76,78,79,83,84,86,87,88,91,92,93,96,100,101,102,103,104,106,107,108,109,110,111,112,113,116,117,118,119,120):
+            with self.subTest(number=number):
+                row=self.client.get(f"/api/edition-dossier/marvel-graphic-novel/{number}").get_json()
+                ref=row["candidates"][0]
+                self.assertEqual(ref["series_issue_number"],number)
+                self.assertTrue(ref["original_title"])
+                self.assertTrue(ref["creators"])
+                self.assertTrue(ref["original_year"])
+                self.assertTrue(ref["release_date"])
+                self.assertEqual(ref["series_issn"],"2612-775X")
+                self.assertFalse(row["exact_copy_confirmed"])
+
     def test_cover_review_queue_exposes_edition_evidence(self):
         page=self.client.get("/cover-quality")
         self.assertEqual(page.status_code,200)

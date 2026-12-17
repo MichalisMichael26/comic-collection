@@ -111,3 +111,8 @@ Added 77 volume-number/title reference candidates for the Greek Hachette/Anubis 
 ## Marvel Hachette issue-level metadata — 2026-12-17
 
 Added detailed issue-level reference metadata for Greek collection volumes 2–15 (where included in the audited missing-source queue) and 19, 20, 22, 24–27: original title, collected story material where stated, writer, artist, original story year, Greek release date, series publisher, language, binding, page count and dimensions. These are secondary bibliography records from the GreekComics release list; they do not prove exact cover-to-copy identity or ISBN. The remaining selected volumes in the 77-item review queue still need the same metadata enrichment and visual cover/source verification.
+
+
+## Marvel Hachette bibliography — remaining 59 issue records — 2026-12-17
+
+Added the Greek title, original title, creator credits as listed in the secondary source, original story year, and Greek collection release date for the remaining 59 records in the 77-item no-image-source review queue. Creator credits are intentionally stored as a combined list because the cited release index does not consistently separate writer and artist roles. The exact printed copy and exact cover match remain unconfirmed until image-level comparison and publisher/collector evidence are completed.

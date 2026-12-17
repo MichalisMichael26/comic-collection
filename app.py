@@ -729,6 +729,9 @@ def museum_catalog():
         if group:
             row["subseries"]=group
             row["entry_kind"]="series"
+            representative=provenance.get(c["series"]+"/"+str(c["number"]),{})
+            if row["image"] and representative.get("representative_title"):
+                row["subseries"]=dict(group,representative_title=representative["representative_title"],representative_source=representative.get("source",""))
         result.append(row)
     return result
 

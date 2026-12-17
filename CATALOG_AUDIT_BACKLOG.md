@@ -1,48 +1,57 @@
-# ComicVerse catalogue audit — 2026-12-16
+# ComicVerse catalogue audit — current status 2026-12-17
 
-Baseline: GitHub Actions run 49857794721, artifact catalog-integrity.
-365 local records; 349 with an image, 16 without. 185 were labeled publisher before the provenance rule change, but 181 of those lacked a matching repair source record. Four source records exist. Four records have conflicting files. No byte-identical displayed covers were detected. These are technical results, not visual or copyright certification.
+Latest verified GitHub Actions artifact: run 50054513193, `catalog-integrity`.
 
-## Missing covers (16)
-| ID | Title | Candidate evidence / next action |
+## Current technical snapshot
+
+- **365** local catalogue entries.
+- **231** entries have an available image whose exact edition still needs visual verification.
+- **132** entries have a recorded source URL associated with the selected image file; this is source traceability, not proof that the image is the exact edition.
+- **2** series-level records use clearly labelled representative covers. They are not represented as the exact cover of each individual volume.
+- **0** entries have no available image file or representative image.
+- **0** byte-identical shared-image candidates were detected.
+- **55** bibliographic edition records across **28** catalogue records, with ISBN-13 checksum tests and linked source records.
+- The audit reports **595 review flags**, not 595 unique records: 231 visual edition checks, 181 missing/mismatched source-path flags in the verified-cover area, 181 corresponding source-record flags, and 2 representative-cover reviews.
+
+## Recent work completed
+
+- Added publisher-backed Arkas edition dossiers for 11 catalogue records: 8 Rosa volumes, 10 Inquisitor volumes, 2 Thanasakis volumes, plus individual collected editions for Isovitis, Low Flights, Kastrato, Synomilikoi, Epikindyna Nera, Malli me Malli, Ta Mavra and The Goldfish.
+- Added 18 Marvel/DC edition records using Penguin Random House Comics Retail sources, including separate formats and printings for Civil War, Infinity Gauntlet, Secret Wars, Red Son, The Dark Knight Returns and Three Jokers.
+- Added all four VIZ Media Zelda Legendary Edition volumes with ISBN, release date, page count, format and creators.
+- Added a visible total for documented related editions and per-dossier edition counts.
+- Connected source URLs from the cover manifest to the actual selected image path. This raised source-linked image records from 21 to 132 without treating them as exact-edition matches.
+- Added caching and removed full pixel decoding from the archive-wide inventory scan. Recent Render request logs show homepage responses mostly in tens to hundreds of milliseconds after warm-up, compared with earlier 21–25 second requests.
+
+## Historical cover gaps from 2026-12-16
+
+The 16 entries below were previously missing local image files. The current technical audit no longer classifies them as missing-file records; some now have local images and two series-level entries use representative covers. Their exact physical editions and cover matches remain subject to visual verification.
+
+| ID | Title | Remaining verification |
 |---|---|---|
-| arkas/11 | Μαλλί με Μαλλί | [Creator shop](https://arkas.gr/product/αρκασ-μαλλί-με-μαλλί/) and [Patakis](https://www.patakis.gr/books/9786180715576-malli-me-malli-epitomo/); confirm edition/ISBN. |
-| arkas/13 | Ο Παντελής και το Λιοντάρι | [Bibliographic record](https://www.bibliography.gr/books/o-pantelhs-kai-to-liontari); confirm publisher/ISBN and cover. |
-| arkas/16 | Το Μικρό και το Μεγάλο | [Candidate Ethnos edition](https://oldbookskaramouzas.com/arkas-to-mikro-kai-to-megalo-ethnos-mg-000-649); confirm edition before using. |
-| arkas/17 | Ο Προφήτης | Confirm exact edition and source. |
-| arkas/22 | Ζώα Πολιτικά | [Public catalogue](https://www.public.gr/product/comics/greek-comics/arkas/zoa-politika/1130771); confirm edition and permission. |
-| arkas/24 | Η Ρόζα | Distinguish series from individual volumes. |
-| arkas/25 | Ο Ιεροεξεταστής του Αρκά | Distinguish series from individual volumes. |
-| arkas/26 | Θανασάκης | Distinguish series from individual volumes. |
-| arkas/27 | Ο Θεός αγαπάει τα χρυσόψαρα | [Publisher record](https://www.patakis.gr/books/9786180713046-o-theos-agapaei-ta-chrysopsara/); confirm edition. |
-| iznogoud/2 | Οι συνωμοσίες του μεγάλου Βεζίρη Ιζνογκούντ | [Biblionet](https://www.biblionet.gr/οι-συνωμοσιες-του-μεγαλου-βεζιρη-ιζνογκουντ-199459); confirm ISBN. |
-| dc-comics/5 | Batman: Αποστολή Αυτοκτονίας | [Public catalogue](https://www.public.gr/product/comics/greek-comics/super-hero/batman-apostoli-autoktonias/1301481); confirm edition. |
-| dc-comics/11 | Wonder Woman: The Hiketeia | [Anubis Greek edition](https://anubis.gr/product/wonder-woman-iketia/); verify whether record refers to Greek or original edition. |
-| dc-comics/12 | Strange Adventures | Confirm original or translated edition and volume. |
-| marvel/3 | Thor: Η Εποχή του Κεραυνού | Confirm ISBN and exact publisher. |
-| marvel/7 | Wolverine: Old Man Logan | Distinguish Hachette, original and other editions. |
-| marvel/12 | Amazing Spider-Man: Red Goblin | Confirm volume, edition and source. |
+| arkas/11 | Μαλλί με Μαλλί | Confirm exact Patakis edition and cover match. |
+| arkas/13 | Ο Παντελής και το Λιοντάρι | Confirm publisher, ISBN and exact cover. |
+| arkas/16 | Το Μικρό και το Μεγάλο | Confirm exact edition before using the candidate source. |
+| arkas/17 | Ο Προφήτης | Resolve the two different ISBN/publisher candidates. |
+| arkas/22 | Ζώα Πολιτικά | Confirm edition and cover provenance. |
+| arkas/24 | Η Ρόζα | Series-level record; individual volumes must remain distinct. |
+| arkas/25 | Ο Ιεροεξεταστής του Αρκά | Series-level record; individual volumes must remain distinct. |
+| arkas/26 | Θανασάκης | Series-level record; individual volumes must remain distinct. |
+| arkas/27 | Ο Θεός αγαπάει τα χρυσόψαρα | Match the displayed cover to the Patakis edition. |
+| iznogoud/2 | Οι συνωμοσίες του μεγάλου Βεζίρη Ιζνογκούντ | Confirm ISBN and exact Greek edition. |
+| dc-comics/5 | Batman: Αποστολή Αυτοκτονίας | Confirm the Greek edition and cover. |
+| dc-comics/11 | Wonder Woman: The Hiketeia | Distinguish Greek and original-language editions. |
+| dc-comics/12 | Strange Adventures | Distinguish original and translated editions. |
+| marvel/3 | Thor: Η Εποχή του Κεραυνού | Confirm ISBN and exact publisher edition. |
+| marvel/7 | Wolverine: Old Man Logan | Distinguish Hachette, original and other printings. |
+| marvel/12 | Amazing Spider-Man: Red Goblin | Confirm collected volume, edition and source. |
 
 ## Acceptance checklist
-- Every displayed image: verify its exact edition against a reliable bibliographic record; retain source URL, ISBN if known, and matching file path. Check usage rights separately.
-- Review conflicting files and possible near-duplicates; exact hash checks alone cannot find edited copies.
-- Verify titles, issue numbers, edition types, authors, publisher and language; never invent missing metadata.
-- Compare each series against an authoritative checklist, distinguish full catalogues from selections.
-- Test public/private navigation, all local cover HTTP responses, responsive views and keyboard controls.
-- Verify external sources live, 3D rendering on real devices, loading performance and international language consistency.
-- Do not claim completion until manual checks and new deployment verification are done. No cover is approved by this checklist alone.
 
-
-## Publisher-backed Arkas edition dossier update — 2026-12-17
-
-Added publisher-linked edition records for the Arkas catalogue entries `arkas/2`, `3`, `4`, `9`, `10`, `11`, `20`, `24`, `25`, `26`, and `27`. The Rosa series dossier contains eight individually sourced volumes; the Inquisitor dossier contains volumes 1–10; the Thanasakis dossier contains volumes 1–2. ISBNs were checked for ISBN-13 checksum validity. Publisher sources are linked at the individual record where available; where an individual page URL was not confirmed, the Public author catalogue is retained as a secondary bibliographic listing. These are related edition records, not proof of the exact physical copy or displayed cover. Exact-cover matching and completeness against a full bibliography remain open.
-
-
-## International publisher edition records — 2026-12-17
-
-Added 18 additional related-edition records to Marvel and DC collector dossiers using Penguin Random House Comics Retail bibliographic listings: Marvel Zombies, Civil War, Infinity Gauntlet, World War Hulk, Secret Wars; Batman: The Killing Joke (in a broader anthology), Superman: Red Son, The Dark Knight Returns, Superman: Earth One, Wonder Woman by Greg Rucka (includes The Hiketeia), and Batman: Three Jokers. These records are distinct formats/printings and are not asserted to identify the exact physical copy owned. ISBN-13 checksum tests cover all entries. Total dossier entries are expected to be 51 across 24 catalogue records; exact-copy matching remains open.
-
-
-## Zelda Legendary Edition records — 2026-12-17
-
-Added four VIZ Media publisher-backed edition records for the four local Zelda Legendary Edition volumes, with ISBN-13, release date, page count, format, language, creators and official product links. The entries describe related bibliographic editions and do not claim to verify the exact physical copy or displayed image.
+- Visually compare every displayed cover with the exact title, ISBN and printing; do not infer edition from a similar cover.
+- Retain a source URL and matching file path for every image; separately record rights/usage status.
+- Resolve source-path mismatches and review conflicting files and near-duplicates; hash checks alone cannot find edited copies.
+- Verify titles, issue numbers, edition types, authors, publisher, language and pagination.
+- Compare each series against an authoritative checklist; distinguish complete bibliographies from selections.
+- Test public/private navigation, all image responses, responsive views, keyboard controls and language switching.
+- Recheck external source links, 3D rendering on real devices, loading performance and international language consistency.
+- Do not claim completion until manual checks and a new deployment verification are done. Technical source traceability does not certify the exact physical copy.

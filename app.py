@@ -865,7 +865,7 @@ def catalog_quality_api():
             duplicates.append({"series": slug, "number": str(c["number"])})
         seen.add(key)
     fields = ("records", "with_cover", "recorded_cover_source", "documented_editions", "documented_edition_records", "representative_covers")
-    return jsonify({"totals": {field: sum(g[field] for g in groups.values()) for field in fields}, "series": list(groups.values()), "duplicate_catalogue_keys": duplicates, "notes": {"exact_cover_match": "Not established by technical audit", "series_completeness": "Not established without a reference bibliography", "edition_count": "Records with at least one documented related edition"}})
+    return jsonify({"totals": {field: sum(g[field] for g in groups.values()) for field in fields}, "series": list(groups.values()), "duplicate_catalogue_keys": duplicates, "notes": {"exact_cover_match": "Not established by technical audit", "series_completeness": "Not established without a reference bibliography", "edition_count": "Records with at least one documented related edition", "edition_copy_identity": "Related editions do not identify the exact physical copy", "image_count": "Includes series-level representative images", "recorded_source": "A URL is associated with the selected image path; this does not prove exact-edition matching"}})
 
 
 @app.get("/api/museum")

@@ -10,7 +10,7 @@ class ComicTests(unittest.TestCase):
                 self.assertEqual(self.client.get(url).status_code,200)
         self.assertEqual(self.client.get("/category/nonexistent").status_code,404)
     def test_public_home(self):
-        r=self.client.get("/")
+        r=self.client.get("/research")
         self.assertEqual(r.status_code,200)
         self.assertIn(b"comic-home",r.data)
         self.assertIn(b'href="/museum"',r.data)
@@ -25,6 +25,14 @@ class ComicTests(unittest.TestCase):
         self.assertNotIn(b"museum-3d.mjs",r.data)
         self.assertNotIn(b"collection-store.js",r.data)
         self.assertNotIn(b'"owned"',r.data)
+    def test_immersive_main(self):
+        r=self.client.get("/")
+        self.assertEqual(r.status_code,200)
+        for marker in (b"cv-immersive",b'id="tour-stage"',b'id="museum-research-desk"',b'id="cv-terminal"',b'id="museum-legends"',b"museum-3d.mjs",b"museum-immersive.js"):
+            self.assertIn(marker,r.data)
+        self.assertNotIn(b'id="comic-home"',r.data)
+        self.assertNotIn(b'"owned"',r.data)
+        self.assertEqual(self.client.get("/?room=10").status_code,200)
     def test_catalog(self):
         with app.test_request_context():
             comics=get_all_comics()

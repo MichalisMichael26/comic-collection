@@ -894,12 +894,14 @@ def cover_quality():
     for comic in museum_catalog():
         result = inspect_cover(comic["series"], comic["number"])
         selected_path=result["path"].relative_to(Path(app.static_folder)/"covers").as_posix() if result["path"] else ""
-        row = dict(comic, status=result["status"], reason=result["reason"], cover_path=selected_path)
+        cover_source=recorded_source_for_cover(comic["series"],comic["number"],result["path"]) if result["status"] in ("publisher","representative") else ""
+        row = dict(comic, status=result["status"], reason=result["reason"], cover_path=selected_path,
+                   cover_source=cover_source)
         legacy=cover_manifest.get(comic["series"],{}).get(str(comic["number"]),{})
-        if selected_path and legacy.get("source") and legacy.get("path")!="/static/covers/"+selected_path:
+        if selected_path and not cover_source and legacy.get("source") and legacy.get("path")!="/static/covers/"+selected_path:
             row["legacy_source"]=legacy["source"]
             row["legacy_path"]=legacy.get("path","")
-        row["dossier"] = dossier(comic)
+        row["dossier"] = dossier(dict(comic,source=cover_source,cover_source=cover_source,cover_status=result["status"]))
         rows.append(row)
         counts[row["status"]] = counts.get(row["status"], 0) + 1
     edition_records=sum(len(row["dossier"]["editions"]) for row in rows)

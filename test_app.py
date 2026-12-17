@@ -111,6 +111,8 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(row["languages"],["eng"])
         self.assertEqual(row["source"],"https://openlibrary.org/books/OL123M")
         self.assertIn("/12-M.jpg",row["image"])
+        self.assertEqual(row["cover_images"],[row["image"]])
+        self.assertEqual(self.client.get("/static/collector-research.js").status_code,200)
         self.assertIsNone(edition_transform({"key":"/works/OL123W"}))
         self.assertEqual(self.client.get("/api/world-archive/editions/invalid").status_code,400)
         self.assertEqual(self.client.get("/api/world-archive/editions/OL123W?page=0").status_code,400)

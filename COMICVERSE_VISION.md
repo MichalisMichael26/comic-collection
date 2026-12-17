@@ -1,0 +1,22 @@
+# ComicVerse — Powered by MMVerse
+
+**Every Comic. Every Universe. Every Story.**
+
+Approved product direction: a global comics encyclopedia, immersive interactive museum and everyday collector's tool. Visual direction: cinematic, premium, geek, coherent across all pages; realistic cover imagery, interactive galleries, 3D exhibits, accessible keyboard and touch controls; responsive mobile/tablet/desktop. No childlike or disconnected visual styles.
+
+## Roadmap
+1. Global encyclopedia: accurate title/issue/edition/printing relationships, publishers, creators, characters, countries, languages, dates, source-linked authentic covers; complete series checklists where verified. Search across all fields. Distinguish locally held data from external discovery, and never describe incomplete coverage as complete.
+2. Collector workspace: inventory, duplicates, wishlist, condition, edition-specific sales evidence and later valuation based on comparable actual sales. Image recognition as candidate matching, not guaranteed identification.
+3. Museum: Marvel, DC, Disney, European, Manga, Greek, Golden Age, Rare & Legendary Editions. Interactive rooms, rotation/zoom, historical context and optional schematic 3D backs clearly marked. Preserve accessible 2D fallback.
+4. Legends: curated historic issues, character debuts and chronology; evidence for rarity, variants and auctions. No fabricated numbers or generated substitutes for authentic covers.
+5. Community: collection sharing, curated corrections, contributor moderation, privacy and security, opt-in. No public sharing by default.
+6. Business: Free encyclopedia/museum; potential Plus collector functions, Pro research/AI, eventual mobile apps and marketplace. No paid services, new infrastructure or payment activation without owner approval.
+
+## Release gates
+- Verify factual claims and separate issue, edition, cover and individual copy. Unknown data remains unknown.
+- Confirm copyright/permissions before publishing cover assets; use links when permission is unclear.
+- Maintain zero unnecessary paid dependencies, bounded caches and independent catalogues where licensing allows.
+- Test real interactions, accessibility, mobile layouts, performance, data persistence and live deployment; report any unresolved failures.
+- Prioritize completeness and trust before monetization. Preserve current collection data and ownership state.
+
+First implementation: curated Hall of Legends with timeline, filters, source links and historic issue research. Expand only with documented evidence.

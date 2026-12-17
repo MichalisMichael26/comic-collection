@@ -25,8 +25,15 @@ class ComicTests(unittest.TestCase):
         self.assertNotIn(b"museum-3d.mjs",r.data)
         self.assertNotIn(b"collection-store.js",r.data)
         self.assertNotIn(b'"owned"',r.data)
-    def test_immersive_main(self):
+    def test_editorial_main(self):
         r=self.client.get("/")
+        self.assertEqual(r.status_code,200)
+        for marker in (b"cv-editorial",b'id="ce-query"',b'href="/museum"',b'id="ce-exhibit"'):
+            self.assertIn(marker,r.data)
+        for marker in (b"museum-3d.mjs",b'id="tour-stage"',b'id="cv-lobby-scene"',b'"owned"'):
+            self.assertNotIn(marker,r.data)
+    def test_immersive_main(self):
+        r=self.client.get("/museum")
         self.assertEqual(r.status_code,200)
         for marker in (b"cv-immersive",b'id="tour-stage"',b'id="museum-research-desk"',b'id="cv-terminal"',b'id="museum-legends"',b"museum-3d.mjs",b"museum-immersive.js"):
             self.assertIn(marker,r.data)

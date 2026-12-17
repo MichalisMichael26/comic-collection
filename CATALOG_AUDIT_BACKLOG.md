@@ -121,3 +121,8 @@ Added the Greek title, original title, creator credits as listed in the secondar
 ## Complete Greek Hachette Marvel collection reference — 120/120 — 2026-12-17
 
 Completed the issue-level secondary bibliography for all 120 volumes of the Greek Official Marvel Graphic Novel Collection: Greek collection title, original title, creators as listed, original story year, Greek release date, publisher, language, hardcover format, 168 pages, dimensions 17.6 × 26.5 cm and ISSN 2612-775X. The source describes the 120-volume Greek series and provides 120 front and 120 back covers. The 120 records are bibliographic references, not proof that the currently stored local image is the exact cover of a specific printing; image matching and copy-level verification remain separate tasks.
+
+
+## Marvel Hachette cover-source verification — volumes 1–4 — 2026-12-17
+
+Compared the repository's local cover images for volumes 1–4 against the corresponding front-cover images linked from the GreekComics collection gallery. The visible cover artwork, title lettering, creator credits and series masthead match for all four. Volume 1 already had a recorded source; matching source and direct image references were added for volumes 2–4. This verifies the selected image against the cited cover image, but does not independently establish a particular printing or physical copy.

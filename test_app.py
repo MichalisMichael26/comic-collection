@@ -308,6 +308,16 @@ class ComicTests(unittest.TestCase):
                 self.assertEqual(ref["series_issn"],"2612-775X")
                 self.assertFalse(row["exact_copy_confirmed"])
 
+    def test_first_four_hachette_cover_images_have_visual_reference_sources(self):
+        rows=self.client.get("/api/museum").get_json()
+        by_id={f'{r["series"]}/{r["number"]}':r for r in rows}
+        for number in (1,2,3,4):
+            with self.subTest(number=number):
+                row=by_id[f"marvel-graphic-novel/{number}"]
+                self.assertEqual(row["cover_status"],"publisher")
+                self.assertTrue(row["source"].startswith("https://www.greekcomics.gr/forums/"))
+                self.assertFalse(row.get("exact_copy_confirmed",False))
+
     def test_all_120_hachette_volumes_have_collection_reference_records(self):
         for number in range(1,121):
             with self.subTest(number=number):

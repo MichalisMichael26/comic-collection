@@ -1271,5 +1271,29 @@
     "source": "https://mamouthcomix.gr/product/%CF%81%CE%B1%CE%BD%CF%84%CE%B1%CE%BD%CF%80%CE%BB%CE%AC%CE%BD-16/",
     "image_url": "https://mamouthcomix.gr/wp-content/uploads/2018/05/ra-16.jpg",
     "path": "rantanplan/verified/16.jpg"
+  },
+  "marvel-graphic-novel/2": {
+    "series": "marvel-graphic-novel",
+    "number": "2",
+    "title": "Iron Man: Extremis",
+    "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
+    "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300/5394/MARVELGRAPHICNOVELS_0002.jpg",
+    "path": "marvel-graphic-novel/verified/2.jpg"
+  },
+  "marvel-graphic-novel/3": {
+    "series": "marvel-graphic-novel",
+    "number": "3",
+    "title": "New Avengers: Απόδραση - Breakout",
+    "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
+    "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300/5394/MARVELGRAPHICNOVELS_0003.jpg",
+    "path": "marvel-graphic-novel/verified/3.jpg"
+  },
+  "marvel-graphic-novel/4": {
+    "series": "marvel-graphic-novel",
+    "number": "4",
+    "title": "Captain America: Εκτός Χρόνου - Out of Time",
+    "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
+    "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300/5394/MARVELGRAPHICNOVELS_0004.jpg",
+    "path": "marvel-graphic-novel/verified/4.jpg"
   }
 }

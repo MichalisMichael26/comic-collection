@@ -29,6 +29,7 @@ jobs:
       - run: node --check static/cloud-sync.js
       - run: node --check static/museum.js
       - run: node --check static/comic-home.js
+      - run: node --check static/comic-editorial-home.js
       - run: node --check static/comic-spatial-lobby.js
       - run: node --check static/legends.js
       - run: node --check static/collector-research.js

@@ -252,6 +252,22 @@ def run():
                 assert page.locator("#archive-exhibit").evaluate("(d)=>d.open")
                 assert page.locator("#archive-exhibit-title").inner_text()=="Test Manga"
                 page.locator("#archive-close").click()
+                page.route("**/api/gcd-archive?*",lambda route:route.fulfill(json={"resource":"series","total":1,"page":1,"page_size":20,"has_next":False,"results":[{"id":61067,"resource":"series","title":"Batman","year":"2011","facts":[{"label":"Publisher","value":"DC Comics"}],"source":"https://www.comics.org/series/61067/","cover_available":False}],"source":"Grand Comics Database","license":"CC BY-SA 4.0","stale":False}))
+                page.route("**/api/gcd-archive/series/61067",lambda route:route.fulfill(json={"result":{"id":61067,"title":"Batman","facts":[{"label":"Publisher","value":"DC Comics"}],"source":"https://www.comics.org/series/61067/"},"stale":False}))
+                page.route("**/api/gcd-archive/series/61067/issues*",lambda route:route.fulfill(json={"total":1,"page":1,"page_size":20,"has_next":False,"results":[{"id":878149,"title":"Issue 1","facts":[{"label":"Key date","value":"2011-11"}],"source":"https://www.comics.org/issue/878149/","cover_available":True}],"stale":False}))
+                page.route("**/api/gcd-archive/issues/878149",lambda route:route.fulfill(json={"result":{"id":878149,"title":"Issue 1","facts":[{"label":"Key date","value":"2011-11"}],"source":"https://www.comics.org/issue/878149/","cover_available":True},"stories":[{"id":999,"title":"Batman story","facts":[{"label":"Story type","value":"Story"}],"source":"https://www.comics.org/story/999/"}],"stale":False}))
+                page.locator("#gcd-query").fill("Batman")
+                with page.expect_request(lambda r:"/api/gcd-archive?" in r.url and "resource=series" in r.url and "q=Batman" in r.url):
+                    page.locator("#gcd-submit").click()
+                page.locator(".gcd-result-card").first.wait_for()
+                page.locator(".gcd-result-card").first.click()
+                assert page.locator("#gcd-exhibit").evaluate("(d)=>d.open")
+                page.locator(".gcd-issue-row button").first.wait_for()
+                page.locator(".gcd-issue-row button").first.click()
+                page.locator("#gcd-issue-detail .gcd-story-card").wait_for()
+                assert page.locator("#gcd-issue-detail .gcd-story-card").count()==1
+                assert page.locator("#gcd-exhibit-content img[src*='comics.org']").count()==0
+                page.locator("#gcd-exhibit-close").click()
                 if page.evaluate("document.documentElement.scrollWidth")>w+2:errors.append(f"{w}x{h} archive overflow")
                 page.close()
             browser.close()

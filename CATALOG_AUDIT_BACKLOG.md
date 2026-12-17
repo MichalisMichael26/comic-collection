@@ -126,3 +126,8 @@ Completed the issue-level secondary bibliography for all 120 volumes of the Gree
 ## Marvel Hachette cover-source verification — volumes 1–4 — 2026-12-17
 
 Compared the repository's local cover images for volumes 1–4 against the corresponding front-cover images linked from the GreekComics collection gallery. The visible cover artwork, title lettering, creator credits and series masthead match for all four. Volume 1 already had a recorded source; matching source and direct image references were added for volumes 2–4. This verifies the selected image against the cited cover image, but does not independently establish a particular printing or physical copy.
+
+
+## Grand Comics Database API v2 — on-demand integration
+
+Added a read-only, human-initiated GCD API v2 connector to the World Archive. Search now covers series, creators, characters, publishers, universes, story arcs, features, groups and stories; series records can open issue indexes and issue-level story details. The connector is not a bulk import and does not alter the 365 local catalogue records. It applies a 24-request/hour local ceiling against the documented 30/hour anonymous limit and a six-hour bounded cache. GCD bibliographic data is attributed under CC BY-SA 4.0. GCD cover scans are not embedded or mirrored; image rights remain with their respective holders. All external GCD records remain discovery references until independently reviewed and explicitly added to the curated catalogue.

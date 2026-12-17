@@ -158,7 +158,14 @@ def _display(value):
     if value is None:
         return ""
     if isinstance(value, dict):
-        for key in ("name", "title", "label", "display_name", "id", "key"):
+        for key in ("name", "title", "label", "display_name"):
+            if key in value:
+                return _display(value[key])
+        if "creator" in value:
+            person = _display(value["creator"])
+            role = _display(value.get("credit_type") or value.get("role"))
+            return f"{person} — {role}" if person and role else person
+        for key in ("character", "publisher", "series", "universe", "language", "country", "type", "role", "credit_type"):
             if key in value:
                 return _display(value[key])
         return ""

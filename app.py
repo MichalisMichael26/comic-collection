@@ -766,7 +766,7 @@ def home():
             spotlight.append(next((c for c in candidates if c["cover_status"]=="publisher"),candidates[0]))
     featured=next((c for c in spotlight if c["series"]=="dc-comics"),spotlight[0] if spotlight else None)
     if request.path == "/" and request.args.get("research") != "1":
-        return render_template("comic_editorial_home.html",featured=featured,spotlight=spotlight)
+        return render_template("comic_editorial_home.html",featured=featured,spotlight=spotlight,lang="el" if request.args.get("lang")=="el" else "en")
     worlds=[]
     for category in categories:
         items=[c for c in comics if c["series"]==category["slug"]]

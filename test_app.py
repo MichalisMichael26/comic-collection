@@ -25,6 +25,19 @@ class ComicTests(unittest.TestCase):
         self.assertNotIn(b"museum-3d.mjs",r.data)
         self.assertNotIn(b"collection-store.js",r.data)
         self.assertNotIn(b'"owned"',r.data)
+    def test_catalog_metrics_distinguish_source_links_from_exact_cover_matches(self):
+        self.client.get("/?lang=el")
+        greek = self.client.get("/research")
+        self.assertEqual(greek.status_code, 200)
+        self.assertIn(b"269", greek.data)
+        self.assertIn(b"3", greek.data)
+        self.assertIn(b"93", greek.data)
+        self.assertIn("δεν αποδεικνύει αντιστοίχιση με την ακριβή έκδοση".encode(), greek.data)
+        self.assertIn("αντιπροσωπευτικές σειράς".encode(), greek.data)
+        self.client.get("/?lang=en")
+        english = self.client.get("/research")
+        self.assertIn(b"does not prove an exact-edition match", english.data)
+
     def test_shared_navigation(self):
         import re
         expected = [b"home",b"explore",b"collections",b"catalog",b"archive",b"legends",b"museum",b"lab",b"report",b"vault"]

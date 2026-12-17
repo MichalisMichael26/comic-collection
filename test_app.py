@@ -258,7 +258,12 @@ class ComicTests(unittest.TestCase):
                 self.assertEqual(len(row["candidates"]),1)
                 candidate=row["candidates"][0]
                 self.assertIn(f"Τόμος {number}",candidate["title"])
-                self.assertEqual(candidate["publisher"],"Hachette Fascicoli / Anubis")
+                self.assertEqual(candidate["publisher"],"Hachette Fascicoli SRL")
+                self.assertEqual(candidate["language"],"Greek")
+                self.assertEqual(candidate["format"],"Hardcover")
+                self.assertEqual(candidate["pages"],168)
+                self.assertEqual(candidate["dimensions"],"17.6 × 26.5 cm")
+                self.assertEqual(candidate["series_issn"],"2612-775X")
                 self.assertTrue(candidate["source"].startswith("https://www.greekcomics.gr/"))
                 self.assertFalse(row["exact_copy_confirmed"])
         for key in ("lucky-luke/1","lucky-luke/6","iznogoud/1","iznogoud/8","iznogoud/30","rantanplan/17"):

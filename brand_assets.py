@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 from pathlib import Path
 from flask import send_file, Response, abort
 
-PUBLIC_ORIGIN = "https://comic-collection-i5lo.onrender.com"
+PUBLIC_ORIGIN = "https://comic.mmverse.app"
 NAVY = "#10192d"
 GOLD = "#e4ba76"
 PAPER = "#f3eddf"
@@ -60,6 +60,6 @@ def install_brand(app):
         return Response("User-agent: *\nDisallow: /api/\nDisallow: /vault\nDisallow: /category/\nDisallow: /missing\nDisallow: /cover-quality\nSitemap: "+PUBLIC_ORIGIN+"/sitemap.xml\n",mimetype="text/plain")
     @app.get("/sitemap.xml")
     def comicverse_sitemap():
-        paths=("/", "/research", "/museum", "/museum/legends", "/museum/world-archive")
+        paths=("/", "/?lang=el", "/research", "/museum", "/museum/legends", "/museum/world-archive")
         xml='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join("<url><loc>"+PUBLIC_ORIGIN+p+"</loc></url>" for p in paths)+"</urlset>"
         return Response(xml,mimetype="application/xml")

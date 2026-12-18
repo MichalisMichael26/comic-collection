@@ -863,5 +863,946 @@
         "source_name": "VIZ Media — official manga catalogue"
       }
     ]
+  },
+  "asterix/25": {
+    "editions": [
+      {
+        "isbn": "9780752866277",
+        "title": "Asterix at The Olympic Games",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-at-the-olympic-games/9780752866277/",
+        "date": "2005-07-21",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/24": {
+    "editions": [
+      {
+        "isbn": "9780752866215",
+        "title": "Asterix The Legionary",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/rene-goscinny/asterix-the-legionary/9780752866215/",
+        "date": "2005-06-16",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9781444013177",
+        "title": "Asterix The Legionary",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-the-legionary/9781444013177/",
+        "date": "2014-04-03",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/16": {
+    "editions": [
+      {
+        "isbn": "9780752866130",
+        "title": "Asterix and The Golden Sickle",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-golden-sickle/9780752866130/",
+        "date": "2005-04-21",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866123",
+        "title": "Asterix and The Golden Sickle",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-golden-sickle/9780752866123/",
+        "date": "2004-04-15",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/14": {
+    "editions": [
+      {
+        "isbn": "9780752866239",
+        "title": "Asterix and The Normans",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-normans/9780752866239/",
+        "date": "2005-06-16",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866222",
+        "title": "Asterix and The Normans",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-normans/9780752866222/",
+        "date": "2004-07-22",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/9": {
+    "editions": [
+      {
+        "isbn": "9780752866093",
+        "title": "Asterix and The Banquet",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-banquet/9780752866093/",
+        "date": "2005-04-21",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/13": {
+    "editions": [
+      {
+        "isbn": "9780752866116",
+        "title": "Asterix The Gladiator",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-the-gladiator/9780752866116/",
+        "date": "2005-04-21",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866109",
+        "title": "Asterix The Gladiator",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-the-gladiator/9780752866109/",
+        "date": "2004-04-15",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/17": {
+    "editions": [
+      {
+        "isbn": "9780752866192",
+        "title": "Asterix in Britain",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-in-britain/9780752866192/",
+        "date": "2005-05-26",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866185",
+        "title": "Asterix in Britain",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-in-britain/9780752866185/",
+        "date": "2004-05-27",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/5": {
+    "editions": [
+      {
+        "isbn": "9781444013139",
+        "title": "Asterix and Cleopatra",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-cleopatra/9781444013139/",
+        "date": "2014-02-06",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/4": {
+    "editions": [
+      {
+        "isbn": "9780752866147",
+        "title": "Asterix and The Goths",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-goths/9780752866147/",
+        "date": "2004-04-15",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/10": {
+    "editions": [
+      {
+        "isbn": "9781444013085",
+        "title": "Asterix The Gaul",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-the-gaul/9781444013085/",
+        "date": "2014-01-02",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866055",
+        "title": "Asterix The Gaul",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-the-gaul/9780752866055/",
+        "date": "2005-04-21",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866048",
+        "title": "Asterix The Gaul",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-the-gaul/9780752866048/",
+        "date": "2004-04-15",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/12": {
+    "editions": [
+      {
+        "isbn": "9781444013276",
+        "title": "Asterix in Corsica",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-in-corsica/9781444013276/",
+        "date": "2014-06-05",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/11": {
+    "editions": [
+      {
+        "isbn": "9780752866499",
+        "title": "Asterix in Belgium",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-in-belgium/9780752866499/",
+        "date": "2005-02-17",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/3": {
+    "editions": [
+      {
+        "isbn": "9780752866314",
+        "title": "Asterix in Spain",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-in-spain/9780752866314/",
+        "date": "2005-08-18",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/6": {
+    "editions": [
+      {
+        "isbn": "9781444013221",
+        "title": "Asterix and The Roman Agent",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-roman-agent/9781444013221/",
+        "date": "2014-05-01",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866338",
+        "title": "Asterix and The Roman Agent",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-roman-agent/9780752866338/",
+        "date": "2005-08-18",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/8": {
+    "editions": [
+      {
+        "isbn": "9780752866420",
+        "title": "Asterix and The Soothsayer",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-soothsayer/9780752866420/",
+        "date": "2005-11-17",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/20": {
+    "editions": [
+      {
+        "isbn": "9780752866352",
+        "title": "Asterix in Switzerland",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-in-switzerland/9780752866352/",
+        "date": "2005-09-15",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/15": {
+    "editions": [
+      {
+        "isbn": "9781444013252",
+        "title": "Asterix and The Laurel Wreath",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-laurel-wreath/9781444013252/",
+        "date": "2014-06-05",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/2": {
+    "editions": [
+      {
+        "isbn": "9780752866529",
+        "title": "Obelix and Co.",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny/asterix-obelix-and-co/9780752866529/",
+        "date": "2005-12-01",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9781444013306",
+        "title": "Obelix and Co.",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-obelix-and-co/9781444013306/",
+        "date": "2014-07-03",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/27": {
+    "editions": [
+      {
+        "isbn": "9781444013337",
+        "title": "Asterix and The Black Gold",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-the-black-gold/9781444013337/",
+        "date": "2014-08-07",
+        "format": "ebook",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/41": {
+    "editions": [
+      {
+        "isbn": "9781408724996",
+        "title": "Asterix in Lusitania",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/fabcaro/asterix-in-lusitania/9781408724996/",
+        "date": "2025-10-23",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "Fabcaro",
+        "artist": "Didier Conrad"
+      },
+      {
+        "isbn": "9781408725016",
+        "title": "Asterix in Lusitania",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/fabcaro/asterix-in-lusitania/9781408725016/",
+        "date": "2025-10-23",
+        "format": "ebook",
+        "language": "en",
+        "writer": "Fabcaro",
+        "artist": "Didier Conrad"
+      }
+    ]
+  },
+  "asterix/19": {
+    "editions": [
+      {
+        "isbn": "9781444013184",
+        "title": "Asterix and The Chieftain’s Shield",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-chieftains-shield/9781444013184/",
+        "date": "2014-04-03",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/30": {
+    "editions": [
+      {
+        "isbn": "9780752847788",
+        "title": "Asterix and Obelix All At Sea",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-obelix-all-at-sea/9780752847788/",
+        "date": "2003-04-17",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9781444013375",
+        "title": "Asterix and Obelix All At Sea",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-obelix-all-at-sea/9781444013375/",
+        "date": "2014-09-04",
+        "format": "ebook",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/33": {
+    "editions": [
+      {
+        "isbn": "9780752873015",
+        "title": "Asterix and The Falling Sky",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-the-falling-sky/9780752873015/",
+        "date": "2005-10-14",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752875484",
+        "title": "Asterix and The Falling Sky",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-the-falling-sky/9780752875484/",
+        "date": "2006-09-21",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/22": {
+    "editions": [
+      {
+        "isbn": "9780752847160",
+        "title": "Asterix and The Secret Weapon",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-the-secret-weapon/9780752847160/",
+        "date": "2002-03-21",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752847771",
+        "title": "Asterix and The Secret Weapon",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-the-secret-weapon/9780752847771/",
+        "date": "2003-04-17",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9781444013368",
+        "title": "Asterix and The Secret Weapon",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-the-secret-weapon/9781444013368/",
+        "date": "2014-09-04",
+        "format": "ebook",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/32": {
+    "editions": [
+      {
+        "isbn": "9781444013399",
+        "title": "Asterix and The Class Act",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-class-act/9781444013399/",
+        "date": "2014-09-04",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny"
+      },
+      {
+        "isbn": "9780752860688",
+        "title": "Asterix and The Class Act",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-the-class-act/9780752860688/",
+        "date": "2003-10-30",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny"
+      }
+    ]
+  },
+  "asterix/7": {
+    "editions": [
+      {
+        "isbn": "9781444013245",
+        "title": "The Mansions of The Gods",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-the-mansions-of-the-gods/9781444013245/",
+        "date": "2014-06-05",
+        "format": "ebook",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866383",
+        "title": "The Mansions of The Gods",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-the-mansions-of-the-gods/9780752866383/",
+        "date": "2004-10-28",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/21": {
+    "editions": [
+      {
+        "isbn": "9780752866451",
+        "title": "Asterix and Caesar’s Gift",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-caesars-gift/9780752866451/",
+        "date": "2004-12-16",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752866468",
+        "title": "Asterix and Caesar’s Gift",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-caesars-gift/9780752866468/",
+        "date": "2005-11-17",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/26": {
+    "editions": [
+      {
+        "isbn": "9781444013320",
+        "title": "Asterix and The Great Divide",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-the-great-divide/9781444013320/",
+        "date": "2014-08-07",
+        "format": "ebook",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752847122",
+        "title": "Asterix and The Great Divide",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-the-great-divide/9780752847122/",
+        "date": "2001-11-15",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/28": {
+    "editions": [
+      {
+        "isbn": "9781444013344",
+        "title": "Asterix and Son",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-son/9781444013344/",
+        "date": "2014-08-07",
+        "format": "ebook",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      },
+      {
+        "isbn": "9780752847757",
+        "title": "Asterix and Son",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/albert-uderzo-2/asterix-asterix-and-son/9780752847757/",
+        "date": "2003-03-20",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo"
+      }
+    ]
+  },
+  "asterix/34": {
+    "editions": [
+      {
+        "isbn": "9781444000276",
+        "title": "Asterix and Obelix’s Birthday: The Golden Book",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-obelixs-birthday-the-golden-book/9781444000276/",
+        "date": "2009-10-22",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "René Goscinny"
+      },
+      {
+        "isbn": "9781444000955",
+        "title": "Asterix and Obelix’s Birthday: The Golden Book",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/ren%C3%A9-goscinny-2/asterix-asterix-and-obelixs-birthday-the-golden-book/9781444000955/",
+        "date": "2010-10-07",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "René Goscinny"
+      }
+    ]
+  },
+  "asterix/38": {
+    "editions": [
+      {
+        "isbn": "9781510107144",
+        "title": "Asterix and The Chieftain’s Daughter",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/jean-yves-ferri/asterix-asterix-and-the-chieftains-daughter/9781510107144/",
+        "date": "2019-10-24",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "Jean-Yves Ferri",
+        "artist": "Didier Conrad"
+      },
+      {
+        "isbn": "9781510107205",
+        "title": "Asterix and The Chieftain’s Daughter",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/jean-yves-ferri/asterix-asterix-and-the-chieftains-daughter/9781510107205/",
+        "date": "2019-10-24",
+        "format": "ebook",
+        "language": "en",
+        "writer": "Jean-Yves Ferri",
+        "artist": "Didier Conrad"
+      }
+    ]
+  },
+  "asterix/35": {
+    "editions": [
+      {
+        "isbn": "9781444011678",
+        "title": "Asterix and The Picts",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/jean-yves-ferri/asterix-asterix-and-the-picts/9781444011678/",
+        "date": "2013-10-24",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "Jean-Yves Ferri",
+        "artist": "Didier Conrad"
+      },
+      {
+        "isbn": "9781444011692",
+        "title": "Asterix and The Picts",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/jean-yves-ferri/asterix-asterix-and-the-picts/9781444011692/",
+        "date": "2014-10-02",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "Jean-Yves Ferri",
+        "artist": "Didier Conrad"
+      }
+    ]
+  },
+  "asterix/37": {
+    "editions": [
+      {
+        "isbn": "9781510104020",
+        "title": "Asterix and The Chariot Race",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/jean-yves-ferri/asterix-asterix-and-the-chariot-race/9781510104020/",
+        "date": "2017-11-02",
+        "format": "ebook",
+        "language": "en",
+        "writer": "Jean-Yves Ferri",
+        "artist": "Didier Conrad"
+      },
+      {
+        "isbn": "9781510105003",
+        "title": "Asterix and The Chariot Race",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/jean-yves-ferri/asterix-asterix-and-the-chariot-race/9781510105003/",
+        "date": "2018-05-17",
+        "format": "Paperback",
+        "language": "en",
+        "writer": "Jean-Yves Ferri",
+        "artist": "Didier Conrad"
+      }
+    ]
+  },
+  "asterix/39": {
+    "editions": [
+      {
+        "isbn": "9780751583984",
+        "title": "Asterix and the Griffin",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/jean-yves-ferri/asterix-asterix-and-the-griffin/9780751583984/",
+        "date": "2021-10-21",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "Jean-Yves Ferri",
+        "artist": "Didier Conrad"
+      }
+    ]
+  },
+  "asterix/40": {
+    "editions": [
+      {
+        "isbn": "9781408730218",
+        "title": "Asterix and the White Iris",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/fabcaro/asterix-asterix-and-the-white-iris/9781408730218/",
+        "date": "2023-10-26",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "Fabcaro",
+        "artist": "Didier Conrad"
+      }
+    ]
+  },
+  "asterix/36": {
+    "editions": [
+      {
+        "isbn": "9781510100459",
+        "title": "Asterix and The Missing Scroll",
+        "publisher": "Hachette UK",
+        "source_name": "Hachette UK publisher catalogue",
+        "source": "https://www.hachette.co.uk/titles/jean-yves-ferri/asterix-asterix-and-the-missing-scroll/9781510100459/",
+        "date": "2015-10-22",
+        "format": "Hardcover",
+        "language": "en",
+        "writer": "Jean-Yves Ferri",
+        "artist": "Didier Conrad"
+      }
+    ]
+  },
+  "asterix/1": {
+    "editions": [
+      {
+        "isbn": "9780752866178",
+        "title": "Asterix and the Big Fight",
+        "publisher": "Orion",
+        "source": "https://www.whitehorsebooks.co.uk/asterix-the-big-fight",
+        "source_name": "White Horse Books",
+        "date": "2004",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo",
+        "pages": 48,
+        "format": "Paperback"
+      },
+      {
+        "isbn": "9780340042380",
+        "isbn10": "0340042389",
+        "title": "Asterix and the Big Fight",
+        "publisher": "Brockhampton Press",
+        "source": "https://obnb.uk/p8359436-asterix-and-the-big-fight",
+        "source_name": "Open British National Bibliography",
+        "date": "1971",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo",
+        "language": "en"
+      }
+    ]
+  },
+  "asterix/18": {
+    "editions": [
+      {
+        "isbn": "9780752866284",
+        "title": "Asterix and the Cauldron",
+        "publisher": "Orion",
+        "source": "https://library.bmcc.nsw.gov.au/client/en_AU/default/search/detailnonmodal/ent%3A%24002f%24002fSD_ILS%24002f0%24002fSD_ILS%3A101454/one?av=0&dt=list&h=0&ic=true&isd=true&ps=300&qf=LOCATION%09Shelf+Location%091%3AJCOMIC%09Junior+Comics&qf=PUBDATE%09Publication+Date%091969%091969&rm=DEFAULT0%7C%7C%7C1%7C%7C%7C6%7C%7C%7Ctrue&st=PD",
+        "source_name": "Blue Mountains Library catalogue",
+        "date": "2004",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo",
+        "pages": 48
+      }
+    ]
+  },
+  "asterix/23": {
+    "editions": [
+      {
+        "isbn": "9780752866482",
+        "title": "Asterix and the Great Crossing",
+        "publisher": "Orion",
+        "source": "https://obnb.uk/p13296734-asterix-and-the-great-crossing",
+        "source_name": "Open British National Bibliography",
+        "date": "2004",
+        "language": "en",
+        "writer": "René Goscinny",
+        "artist": "Albert Uderzo",
+        "pages": 48
+      }
+    ]
+  },
+  "asterix/29": {
+    "editions": [
+      {
+        "isbn": "9780752847764",
+        "title": "Asterix and the Magic Carpet",
+        "publisher": "Orion",
+        "source": "https://library.bmcc.nsw.gov.au/client/en_AU/default/search/detailnonmodal/ent%3A%24002f%24002fSD_ILS%24002f0%24002fSD_ILS%3A61239/one?dt=list&h=0&ic=true&ps=300&qu=Asterix+%3B++28&rm=DEFAULT0%7C%7C%7C1%7C%7C%7C6%7C%7C%7Ctrue",
+        "source_name": "Blue Mountains Library catalogue",
+        "date": "2004",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo",
+        "pages": 48
+      }
+    ]
+  },
+  "asterix/31": {
+    "editions": [
+      {
+        "isbn": "9780752846576",
+        "title": "Asterix and the Actress",
+        "publisher": "Orion",
+        "source": "https://library.bmcc.nsw.gov.au/client/en_AU/default/search/detailnonmodal/ent%3A%24002f%24002fSD_ILS%24002f0%24002fSD_ILS%3A101484/one?dt=list&ps=300&qf=FORMAT%09Format%09BOOK%09Books&qf=PUBDATE%09Publication+Date%092001%092001&qu=After++%3B++5&rm=DEFAULT0%7C%7C%7C1%7C%7C%7C6%7C%7C%7Ctrue&st=PD",
+        "source_name": "Blue Mountains Library catalogue",
+        "date": "2001",
+        "language": "en",
+        "writer": "Albert Uderzo",
+        "artist": "Albert Uderzo",
+        "pages": 48
+      }
+    ]
   }
 }

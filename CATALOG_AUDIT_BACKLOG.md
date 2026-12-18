@@ -1,4 +1,15 @@
-# ComicVerse catalogue audit — current status 2026-12-17
+# ComicVerse catalogue audit
+
+## 2026-12-18 — Asterix edition enrichment and comparison
+
+- Live cover-quality page: 365 catalogue records, 272 recorded selected-image sources, 3 representative records and 90 available images awaiting source/visual verification.
+- 65 additional distinct ISBN-13 edition records attached to all 41 Asterix catalogue entries. Total: 120 distinct validated ISBN-13 records across 69 dossiers. Sources: Hachette UK publisher catalogue, library catalogues, Open British National Bibliography and a bookseller for one record. One ISBN-10 was converted to ISBN-13 with the check digit recalculated.
+- Edition records describe related English-language publications, including ebook, paperback and hardcover. They are not evidence of an exact match to the selected Greek cover. For Hachette UK listings the publisher field names the parent publishing group listed by the catalogue.
+- Bibliographic evidence comparison supports up to three records (including those requiring verification), showing source and status individually. Live browser test compared three editions of Asterix the Gaul, with no console errors.
+- ISBN camera scanning uses native browser BarcodeDetector if supported. Manual ISBN entry remains available on other browsers; physical camera testing is outstanding.
+- Latest live counts show 136 additional references to verify, 135 dossiers with such references, and 67 legacy cover-source mismatches to reconcile. The existing per-series table below is historical.
+
+## Historical snapshot 2026-12-17
 
 Latest verified GitHub Actions artifact: run 50054513193, `catalog-integrity`.
 

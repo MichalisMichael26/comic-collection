@@ -1,6 +1,6 @@
 {% from 'vault_icons.html' import ico %}
 <!DOCTYPE html>
-<html lang="el">
+<html lang="{{ cv_language }}">
 
 <head>
 
@@ -12,7 +12,7 @@
     >
 
     <title>
-        {{ category.name }} | Comic Collection
+        {{ t(category.name) }} | Comic Collection
     </title>
 
 
@@ -800,9 +800,9 @@
 
     </style>
 
-<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=1"></script><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
-<script defer src="{{ url_for('static', filename='collector.js') }}"></script>
-<script defer src="{{ url_for('static', filename='vault-interactions.js') }}"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en1"></script>
+<script defer src="{{ url_for('static', filename='collector.js') }}?v=en1"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en1"></script>
 <link rel="stylesheet" href="{{ url_for('static',filename='comic-identity.css') }}?v=1"><link rel="stylesheet" href="{{ url_for('static',filename='comic-geek.css') }}?v=1">{% include 'comicverse_brand_head.html' %}</head>
 
 
@@ -816,7 +816,7 @@
 
 
 
-<main class="container"><a class="vault-back" href="/vault">← Όλες οι σειρές</a><br>
+<main class="container"><a class="vault-back" href="/vault">{{ t("← Όλες οι σειρές") }}</a><br>
     
 
 
@@ -835,14 +835,14 @@
                 </div>
 
                 <h1>
-                    {{ category.name }}
+                    {{ t(category.name) }}
                 </h1>
 
                 <p
                     class="hero-subtitle"
                     id="heroSubtitle"
                 >
-                    Η συλλογή σου, με comic feeling.
+                    {{ t("Η συλλογή σου, με comic feeling.") }}
                 </p>
 
 
@@ -851,7 +851,7 @@
                     <div class="progress-top">
 
                         <div class="progress-title">
-                            ΠΡΟΟΔΟΣ ΣΥΛΛΟΓΗΣ
+                            {{ t("ΠΡΟΟΔΟΣ ΣΥΛΛΟΓΗΣ") }}
                         </div>
 
                         <div
@@ -883,14 +883,14 @@
                     <div class="mini-stats">
 
                         <button type="button" class="mini-stat" data-series-filter="">
-                            {{ ico('books') }} Σύνολο:
+                            {{ ico('books') }} {{ t("Σύνολο:") }}
                             <span id="totalCount">
                                 {{ comics|length }}
                             </span>
                         </button>
 
                         <button type="button" class="mini-stat" data-series-filter="owned">
-                            {{ ico('check') }} Έχω:
+                            {{ ico('check') }} {{ t("Έχω:") }}
                             <span id="ownedCount">
                                 0
                             </span>
@@ -904,7 +904,7 @@
                         </button>
 
                         <button type="button" class="mini-stat" data-series-filter="duplicate">
-                            {{ ico('copy') }} Διπλά:
+                            {{ ico('copy') }} {{ t("Διπλά:") }}
                             <span id="duplicateCount">
                                 0
                             </span>
@@ -917,11 +917,11 @@
             </div>
 
 
-            <div class="hero-covers series-hero-art">{% set images=comics|selectattr('image')|list %}{% for comic in images[:3] %}<button type="button" class="series-cover-link" data-jump-comic="{{ comic.number }}" aria-label="Προβολή {{ comic.title }}"><img src="{{ comic.image }}" alt="{{ comic.title }}"></button>{% else %}<div class="hero-cover empty">{{ ico('book') }}</div>{% endfor %}</div></div></section>
+            <div class="hero-covers series-hero-art">{% set images=comics|selectattr('image')|list %}{% for comic in images[:3] %}<button type="button" class="series-cover-link" data-jump-comic="{{ comic.number }}" aria-label="{{ t('Προβολή') }} {{ comic.title }}"><img src="{{ comic.image }}" alt="{{ comic.title }}"></button>{% else %}<div class="hero-cover empty">{{ ico('book') }}</div>{% endfor %}</div></div></section>
 
 
 
-    <div class="series-actions"><button type="button" class="vault-primary" data-series-filter="missing">{{ ico('target') }} Αναζήτησε τα επόμενα τεύχη</button><button type="button" class="vault-control" data-series-filter="unread">{{ ico('book') }} Αδιάβαστα</button><button type="button" class="vault-control" data-series-filter="favorite">{{ ico('heart') }} Αγαπημένα</button><button type="button" class="vault-control" id="series-random">{{ ico('zap') }} Τυχαία επιλογή</button><a class="vault-control" href="/cover-quality?series={{ category.slug }}">{{ ico('quality') }} Εξώφυλλα</a></div><div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="Αναζήτηση στη σειρά"><select id="vault-status" aria-label="Κατάσταση"><option value="">Όλα</option><option value="owned">Έχω</option><option value="missing">Μου λείπουν</option><option value="wishlist">Wishlist</option><option value="duplicate">Διπλά</option><option value="read">Διαβασμένα</option><option value="unread">Αδιάβαστα (δικά μου)</option><option value="favorite">Αγαπημένα</option><option value="nocover">Χωρίς εξώφυλλο</option></select><select id="vault-sort" aria-label="Ταξινόμηση"><option value="asc">Αριθμός ↑</option><option value="desc">Αριθμός ↓</option><option value="title">Τίτλος Α–Ω</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} Πλέγμα</button><button id="collector-shelf" class="vault-control" type="button" aria-pressed="false">{{ ico('books') }} Ράφι</button><button id="series-list" class="vault-control" type="button" aria-pressed="false">{{ ico('layers') }} Λίστα</button><button id="series-reset" class="vault-control" type="button">{{ ico('close') }} Καθαρισμός</button><output id="vault-shown"></output></div><section class="comic-grid">
+    <div class="series-actions"><button type="button" class="vault-primary" data-series-filter="missing">{{ ico('target') }} {{ t("Αναζήτησε τα επόμενα τεύχη") }}</button><button type="button" class="vault-control" data-series-filter="unread">{{ ico('book') }} {{ t("Αδιάβαστα") }}</button><button type="button" class="vault-control" data-series-filter="favorite">{{ ico('heart') }} {{ t("Αγαπημένα") }}</button><button type="button" class="vault-control" id="series-random">{{ ico('zap') }} {{ t("Τυχαία επιλογή") }}</button><a class="vault-control" href="/cover-quality?series={{ category.slug }}">{{ ico('quality') }} {{ t("Εξώφυλλα") }}</a></div><div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="{{ t('Αναζήτηση στη σειρά') }}"><select id="vault-status" aria-label="{{ t('Κατάσταση') }}"><option value="">{{ t("Όλα") }}</option><option value="owned">{{ t("Έχω") }}</option><option value="missing">{{ t("Μου λείπουν") }}</option><option value="wishlist">Wishlist</option><option value="duplicate">{{ t("Διπλά") }}</option><option value="read">{{ t("Διαβασμένα") }}</option><option value="unread">{{ t("Αδιάβαστα (δικά μου)") }}</option><option value="favorite">{{ t("Αγαπημένα") }}</option><option value="nocover">{{ t("Χωρίς εξώφυλλο") }}</option></select><select id="vault-sort" aria-label="{{ t('Ταξινόμηση') }}"><option value="asc">{{ t("Αριθμός ↑") }}</option><option value="desc">{{ t("Αριθμός ↓") }}</option><option value="title">{{ t("Τίτλος Α–Ω") }}</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} {{ t("Πλέγμα") }}</button><button id="collector-shelf" class="vault-control" type="button" aria-pressed="false">{{ ico('books') }} {{ t("Ράφι") }}</button><button id="series-list" class="vault-control" type="button" aria-pressed="false">{{ ico('layers') }} {{ t("Λίστα") }}</button><button id="series-reset" class="vault-control" type="button">{{ ico('close') }} {{ t("Καθαρισμός") }}</button><output id="vault-shown"></output></div><section class="comic-grid">
 
         {% for comic in comics %}
 
@@ -978,14 +978,14 @@
                 </h2>
 
 
-                <button class="collector-detail" type="button">{{ ico('book') }} Πληροφορίες τεύχους</button><div class="buttons">
+                <button class="collector-detail" type="button">{{ ico('book') }} {{ t("Πληροφορίες τεύχους") }}</button><div class="buttons">
 
                     <button
                         type="button"
                         class="comic-button owned-button"
                         data-action="owned"
                     >
-                        {{ ico('check') }} ΕΧΩ
+                        {{ ico('check') }} {{ t("ΕΧΩ") }}
                     </button>
 
                     <button
@@ -1001,7 +1001,7 @@
                         class="comic-button duplicate-button"
                         data-action="duplicate"
                     >
-                        {{ ico('copy') }} ΔΙΠΛΟ
+                        {{ ico('copy') }} {{ t("ΔΙΠΛΟ") }}
                     </button>
 
                 </div>
@@ -1012,7 +1012,7 @@
 
         {% endfor %}
 
-    </section><p id="series-empty" class="vault-panel" hidden>Δεν υπάρχουν τεύχη που να ταιριάζουν στα φίλτρα.</p>
+    </section><p id="series-empty" class="vault-panel" hidden>{{ t("Δεν υπάρχουν τεύχη που να ταιριάζουν στα φίλτρα.") }}</p>
 
 </main>
 
@@ -1044,32 +1044,32 @@ const defaultCollection = {
 
 const themeInfo = {
     "asterix": {
-        chip: "ΓΑΛΑΤΙΚΗ ΣΥΛΛΟΓΗ",
-        subtitle: "Από το μικρό ανυπότακτο χωριό μέχρι τη Ρώμη — όλη η δύναμη του Αστερίξ στη συλλογή σου."
+        chip: cvT("ΓΑΛΑΤΙΚΗ ΣΥΛΛΟΓΗ"),
+        subtitle: cvT("Από το μικρό ανυπότακτο χωριό μέχρι τη Ρώμη — όλη η δύναμη του Αστερίξ στη συλλογή σου.")
     },
     "lucky-luke": {
         chip: "WESTERN MODE",
-        subtitle: "Ο άνθρωπος που πυροβολεί πιο γρήγορα από τη σκιά του — και τα τεύχη του όλα μαζεμένα."
+        subtitle: cvT("Ο άνθρωπος που πυροβολεί πιο γρήγορα από τη σκιά του — και τα τεύχη του όλα μαζεμένα.")
     },
     "idefix": {
-        chip: "ΜΙΚΡΟΙ ΑΝΥΠΟΤΑΚΤΟΙ",
-        subtitle: "Ο Ιντεφίξ και η παρέα του σε πιο ανάλαφρο, φωτεινό comic mood."
+        chip: cvT("ΜΙΚΡΟΙ ΑΝΥΠΟΤΑΚΤΟΙ"),
+        subtitle: cvT("Ο Ιντεφίξ και η παρέα του σε πιο ανάλαφρο, φωτεινό comic mood.")
     },
     "iznogoud": {
-        chip: "ΒΕΖΙΡΗΣ MODE",
-        subtitle: "Θέλω να γίνω χαλίφης στη θέση του χαλίφη — και να έχω όλα τα τεύχη."
+        chip: cvT("ΒΕΖΙΡΗΣ MODE"),
+        subtitle: cvT("Θέλω να γίνω χαλίφης στη θέση του χαλίφη — και να έχω όλα τα τεύχη.")
     },
     "rantanplan": {
         chip: "WILD WEST CHAOS",
-        subtitle: "Το πιο αδέξιο σκυλί της Δύσης, με western comic ατμόσφαιρα."
+        subtitle: cvT("Το πιο αδέξιο σκυλί της Δύσης, με western comic ατμόσφαιρα.")
     },
     "sherlock-holmes": {
         chip: "DETECTIVE FILE",
-        subtitle: "Μυστήριο, έρευνα και σκοτεινό comic vibe — όλα τα τεύχη σε μία σελίδα."
+        subtitle: cvT("Μυστήριο, έρευνα και σκοτεινό comic vibe — όλα τα τεύχη σε μία σελίδα.")
     },
     "arkas": {
-        chip: "ΑΡΚΑΣ UNIVERSE",
-        subtitle: "Σατιρικό, αιχμηρό και ξεχωριστό — ο Αρκάς με δική του ταυτότητα."
+        chip: cvT("ΑΡΚΑΣ UNIVERSE"),
+        subtitle: cvT("Σατιρικό, αιχμηρό και ξεχωριστό — ο Αρκάς με δική του ταυτότητα.")
     }
 };
 
@@ -1460,7 +1460,7 @@ document.addEventListener('error',function(e){
   if(!parent)return;
   img.style.display="none";
   const label=document.createElement('span');
-  label.textContent='Δεν φορτώθηκε το εξώφυλλο';
+  label.textContent=cvT('Δεν φορτώθηκε το εξώφυλλο');
   label.style.cssText='display:block;text-align:center;padding:12px;font-weight:bold';
   parent.appendChild(label);
 },true);
@@ -1471,7 +1471,7 @@ document.addEventListener('click',function(e){
   dialog.style.cssText='max-width:95vw;max-height:95vh;padding:8px;border:3px solid #111';
   const picture=new Image();picture.src=img.src;picture.alt=img.alt;
   picture.style.cssText='display:block;max-width:85vw;max-height:82vh;object-fit:contain';
-  const close=document.createElement('button');close.textContent='Κλείσιμο';
+  const close=document.createElement('button');close.textContent=cvT('Κλείσιμο');
   close.onclick=()=>dialog.close();dialog.append(close,picture);
   dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
 });

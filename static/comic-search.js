@@ -16,7 +16,7 @@ function matches(text,query){
   });
 }
 // The series slug carries the original name, such as "lucky-luke".
-const text=c=>[c.title,c.series_name,String(c.series||"").replace(/-/g," "),c.number,c.isbn].filter(v=>v!==undefined&&v!==null).join(" ");
+const text=c=>[c.title,c.series_name,c.series_name_local,String(c.series||"").replace(/-/g," "),c.number,c.isbn].filter(v=>v!==undefined&&v!==null).join(" ");
 const api={matches,text,comic:(c,query)=>matches(text(c),query)};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else window.ComicSearch=api;
 })();

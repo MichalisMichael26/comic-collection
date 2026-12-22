@@ -96,7 +96,7 @@ class ComicTests(unittest.TestCase):
         for key,count in expected.items():
             series,number=key.split("/")
             with self.subTest(key=key):
-                data=self.client.get(f"/api/edition-dossier/{series}/{number}").get_json()
+                data=self.client.get(f"/api/edition-dossier/{series}/{number}?lang=el").get_json()
                 self.assertEqual(len(data["editions"]),count)
                 for edition in data["editions"]:
                     self.assertTrue(edition["isbn"].isdigit() and len(edition["isbn"])==13)

@@ -1,7 +1,7 @@
 {# The museum architecture is the navigation; catalogue tools live at the research desk. #}
 <section id="cv-lobby" class="cv-lobby" aria-labelledby="cv-lobby-title">
   <div class="cv-lobby-heading"><span class="cv-eyebrow">MMVERSE PRESENTS</span><h1 id="cv-lobby-title">COMIC<span>VERSE</span></h1><p>Every Comic. Every Universe. Every Story.</p></div>
-  <div id="cv-lobby-scene" class="cv-lobby-scene" tabindex="0" aria-label="Διαδραστική είσοδος μουσείου. Χρησιμοποίησε τα βέλη για να κοιτάξεις γύρω.">
+  <div id="cv-lobby-scene" class="cv-lobby-scene" tabindex="0" aria-label="{{ t('Διαδραστική είσοδος μουσείου. Χρησιμοποίησε τα βέλη για να κοιτάξεις γύρω.') }}">
     <div class="cv-architecture" aria-hidden="true"><div class="cv-ceiling"></div><div class="cv-floor"></div><div class="cv-back-wall"></div><div class="cv-pillar cv-pillar-l"></div><div class="cv-pillar cv-pillar-r"></div><div class="cv-chandelier"></div></div>
     {% set wings = [
       ('01 / HEROES WING','Η εποχή των υπερηρώων', [('Marvel Universe','marvel','/museum?room=10',['marvel','marvel-graphic-novel']),('Hall of Legends','legends','/museum?room=8',[]),('DC Universe','dc','/museum?room=11',['dc-comics'])]),
@@ -10,10 +10,10 @@
     ] %}
     {% for wing,subtitle,doors in wings %}
     <div class="cv-wing" data-cv-wing="{{ loop.index0 }}" {% if not loop.first %}hidden{% endif %}>
-      <div class="cv-wing-sign"><small>{{ wing }}</small><strong>{{ subtitle }}</strong></div>
+      <div class="cv-wing-sign"><small>{{ wing }}</small><strong>{{ t(subtitle) }}</strong></div>
       <div class="cv-doors">
       {% for title,tone,href,slugs in doors %}
-        <a class="cv-door cv-door-{{ tone }}" href="{{ href }}" aria-label="Είσοδος: {{ title }}">
+        <a class="cv-door cv-door-{{ tone }}" href="{{ href }}" aria-label="{{ t('Είσοδος:') }} {{ title }}">
           <div class="cv-door-frame"><div class="cv-door-inset"><div class="cv-door-glow"></div><div class="cv-door-books">
             {% set ns=namespace(n=0) %}{% for c in comics if c.series in slugs and c.image %}{% if ns.n < 2 %}<img src="{{ c.image }}" alt="" loading="lazy" decoding="async">{% set ns.n=ns.n+1 %}{% endif %}{% endfor %}
             {% if ns.n == 0 %}<span class="cv-door-symbol" aria-hidden="true">{% if tone=='legends' %}◆{% elif tone=='disney' %}✦{% elif tone=='archive' %}◎{% else %}◇{% endif %}</span>{% endif %}
@@ -23,8 +23,8 @@
       </div>
     </div>
     {% endfor %}
-    <div class="cv-scene-hud"><button id="cv-look-left" type="button" aria-label="Κοίτα αριστερά">‹</button><div><span id="cv-wing-status" aria-live="polite">01 / 03</span><small>LOOK AROUND · SWIPE / ΒΕΛΗ</small></div><button id="cv-look-right" type="button" aria-label="Κοίτα δεξιά">›</button></div>
+    <div class="cv-scene-hud"><button id="cv-look-left" type="button" aria-label="{{ t('Κοίτα αριστερά') }}">‹</button><div><span id="cv-wing-status" aria-live="polite">01 / 03</span><small>{{ t("LOOK AROUND · SWIPE / ΒΕΛΗ") }}</small></div><button id="cv-look-right" type="button" aria-label="{{ t('Κοίτα δεξιά') }}">›</button></div>
   </div>
-  <div class="cv-lobby-foot"><p>Πλησίασε μία πύλη για να μπεις στην αντίστοιχη αίθουσα.</p><a class="cv-enter-3d" href="/museum">Ελεύθερη περιήγηση 3D ›</a><a href="#cv-research" id="cv-research-link">Αναζήτηση &amp; εργαλεία συλλέκτη ↓</a></div>
+  <div class="cv-lobby-foot"><p>{{ t("Πλησίασε μία πύλη για να μπεις στην αντίστοιχη αίθουσα.") }}</p><a class="cv-enter-3d" href="/museum">{{ t("Ελεύθερη περιήγηση 3D ›") }}</a><a href="#cv-research" id="cv-research-link">{{ t("Αναζήτηση & εργαλεία συλλέκτη ↓") }}</a></div>
   <noscript><p>{% for wing,subtitle,doors in wings %}{% for title,tone,href,slugs in doors %}<a href="{{ href }}">{{ title }}</a> · {% endfor %}{% endfor %}</p></noscript>
 </section>

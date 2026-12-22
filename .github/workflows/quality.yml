@@ -2,7 +2,7 @@ name: Comic Vault UI and code checks
 on:
   push:
     branches: [main, comicverse-gcd-archive, comicverse-catalog-transparency]
-    paths: ['app.py','translations.py','translations_en.json','test_translations.py','vault_access.py','world_archive.py','gcd_archive.py','test_gcd_archive.py','museum_worlds.json','legendary_issues.json','templates/**','static/*.js','static/*.mjs','static/gcd-archive.css','static/*.css','static/atlas-countries.json','test_app.py','test_responsive.py','audit_catalog_integrity.py','catalog_feedback.py','global_database.py','cover_quality.py','cover_delivery.py','edition_dossiers.py','edition_dossiers.json','catalog_edition_candidates.json','test_collection.cjs','static/covers/**','.github/workflows/quality.yml']
+    paths: ['app.py','cloud_sync.py','translations.py','translations_en.json','test_translations.py','vault_access.py','world_archive.py','gcd_archive.py','test_gcd_archive.py','museum_worlds.json','legendary_issues.json','templates/**','static/*.js','static/*.mjs','static/gcd-archive.css','static/*.css','static/atlas-countries.json','test_app.py','test_responsive.py','audit_catalog_integrity.py','catalog_feedback.py','global_database.py','cover_quality.py','cover_delivery.py','edition_dossiers.py','edition_dossiers.json','catalog_edition_candidates.json','test_collection.cjs','static/covers/**','.github/workflows/quality.yml']
   workflow_dispatch:
 permissions:
   contents: read

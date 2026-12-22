@@ -502,6 +502,15 @@ class ComicTests(unittest.TestCase):
         self.assertIn(b"legend-region",r.data)
         self.assertIn("serialization",{r["kind"] for r in rows})
         self.assertEqual(self.client.post("/api/legends",json={}).status_code,405)
+    def test_world_archive_finds_greek_names_under_latin_titles(self):
+        from world_archive import search_text
+        self.assertEqual(search_text("Αστερίξ",""),"(Αστερίξ) OR (Asterix)")
+        self.assertEqual(search_text("ΜΙΚΡΟΣ ΗΡΩΣ","gre"),"(ΜΙΚΡΟΣ ΗΡΩΣ) OR (O mikros ēros)")
+        self.assertEqual(search_text("Batman",""),"Batman")
+        for text in ("Ελληνικά κόμικς","Greek comics","κόμικς"):
+            self.assertEqual(search_text(text,"gre"),"")
+        self.assertEqual(search_text("κόμικς",""),"comics")
+
     def test_world_archive(self):
         from unittest.mock import patch
         from world_archive import transform

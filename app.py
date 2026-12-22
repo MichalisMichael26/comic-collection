@@ -9,6 +9,7 @@ from gcd_archive import install_gcd_archive
 from cover_quality import inspect_cover, representative_cover, recorded_source_for_cover
 from catalog_feedback import install_catalog_feedback
 from brand_assets import install_brand
+from cover_delivery import install_cover_delivery
 from daily_discovery import daily_discovery
 from edition_dossiers import dossier
 
@@ -79,6 +80,7 @@ from marvel_graphic_novel_data import (
 
 app = Flask(__name__)
 install_brand(app)
+install_cover_delivery(app)
 
 
 def current_cv_language():

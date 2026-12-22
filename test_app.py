@@ -4,6 +4,21 @@ from cover_quality import inspect_cover, key
 class ComicTests(unittest.TestCase):
     def setUp(self):
         self.client=app.test_client()
+    def test_browsers_get_smaller_covers_and_originals_stay_available(self):
+        url="/static/covers/iznogoud/001.png"
+        original=self.client.get(url)
+        small=self.client.get(url,headers={"Accept":"image/avif,image/webp,*/*"})
+        self.assertEqual(original.mimetype,"image/png")
+        self.assertEqual(small.mimetype,"image/webp")
+        self.assertLess(len(small.data),len(original.data)/2)
+        for response in (original,small):
+            self.assertIn("max-age=86400",response.headers["Cache-Control"])
+            self.assertIn("Accept",response.headers["Vary"])
+        again=self.client.get(url,headers={"Accept":"image/webp","If-None-Match":small.headers["ETag"]})
+        self.assertEqual(again.status_code,304)
+        for path in ("/static/covers/none.png","/static/covers/../../app.py"):
+            self.assertEqual(self.client.get(path,headers={"Accept":"image/webp"}).status_code,404)
+
     def test_routes(self):
         for url in ["/","/vault","/missing","/cover-quality"]+["/category/"+c["slug"] for c in categories]:
             with self.subTest(url=url):

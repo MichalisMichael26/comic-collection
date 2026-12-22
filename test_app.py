@@ -230,7 +230,7 @@ class ComicTests(unittest.TestCase):
             self.assertTrue(row["source"].startswith("https://"))
         quality=self.client.get("/api/catalog-quality").get_json()
         self.assertEqual(quality["totals"]["representative_covers"],3)
-        self.assertEqual(quality["totals"]["with_cover"],365)
+        self.assertEqual(quality["totals"]["with_cover"],369)
         self.assertEqual(quality["duplicate_catalogue_keys"],[])
         self.assertEqual(len(quality["series"]),len(categories))
 
@@ -292,7 +292,21 @@ class ComicTests(unittest.TestCase):
                 self.assertFalse(row.get("exact_copy_confirmed",False))
         quality=self.client.get("/api/catalog-quality").get_json()
         self.assertGreater(quality["totals"]["recorded_cover_source"],21)
-        self.assertEqual(quality["totals"]["with_cover"],365)
+        self.assertEqual(quality["totals"]["with_cover"],369)
+
+    def test_every_catalogue_entry_has_its_own_working_cover(self):
+        rows=self.client.get("/api/catalog").get_json()
+        by_series={}
+        for row in rows:by_series.setdefault(row["series"],set()).add(str(row["number"]))
+        self.assertTrue({"90","91"}<=by_series["lucky-luke"])
+        self.assertIn("5",by_series["sherlock-holmes"])
+        self.assertIn("5",by_series["zelda"])
+        images=[row["image"] for row in rows]
+        self.assertEqual(len(images),len(set(images)))
+        for image in images:
+            # Local copies only: hotlinked shop images can disappear or be refused.
+            self.assertTrue(image.startswith("/static/covers/"),image)
+            with self.client.get(image) as reply:self.assertEqual(reply.status_code,200,image)
 
     def test_hachette_marvel_reference_candidates_are_not_exact_copy_claims(self):
         from edition_dossiers import read_json

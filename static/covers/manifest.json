@@ -274,10 +274,6 @@
                 "path": "/static/covers/lucky-luke/069.jpg",
                 "source": "https://comicon-shop.gr/wp-content/uploads/2014/09/Ο-Μακ-Στους-Ινδιάνους.jpg"
             },
-            "70": {
-                "path": "/static/covers/lucky-luke/070.jpg",
-                "source": "https://comicon-shop.gr/wp-content/uploads/2014/09/18.jpg"
-            },
             "71": {
                 "path": "/static/covers/lucky-luke/071.jpg",
                 "source": "https://comicon-shop.gr/wp-content/uploads/2014/09/Ο-Μπόμπιρας-Λούκυ.jpg"
@@ -318,21 +314,9 @@
                 "path": "/static/covers/lucky-luke/080.jpg",
                 "source": "https://comicon-shop.gr/wp-content/uploads/2015/03/Μοναχικός-Καβαλάρης.jpg"
             },
-            "81": {
-                "path": "/static/covers/lucky-luke/081.jpg",
-                "source": "https://comicon-shop.gr/wp-content/uploads/2024/02/Εκείνες-εμπρος.jpg"
-            },
             "82": {
                 "path": "/static/covers/lucky-luke/082.jpg",
                 "source": "https://comicon-shop.gr/wp-content/uploads/2017/04/Λούκυ-Λουκ-H-Γη-Της-Επαγγελίας-No82.jpg"
-            },
-            "83": {
-                "path": "/static/covers/lucky-luke/083.jpg",
-                "source": "https://comicon-shop.gr/wp-content/uploads/2017/05/Ο-Αγνωστος-Του-Magnus-Τόμος-1.jpg"
-            },
-            "84": {
-                "path": "/static/covers/lucky-luke/084.jpg",
-                "source": "https://comicon-shop.gr/wp-content/uploads/2024/10/Τα-Κοσμήματα-Της-Κασταφιόρε-ΤενΤεν-20.jpg"
             },
             "85": {
                 "path": "/static/covers/lucky-luke/085.jpg",
@@ -341,18 +325,6 @@
             "86": {
                 "path": "/static/covers/lucky-luke/086.jpg",
                 "source": "https://comicon-shop.gr/wp-content/uploads/2020/07/Λούκυ-Κιντ-Αταξία-Και-Τιμωρία-Λούκυ-Λουκ-86.jpg"
-            },
-            "87": {
-                "path": "/static/covers/lucky-luke/087.png",
-                "source": "https://comicon-shop.gr/wp-content/uploads/2014/09/Τεντεν-7-Το-μυστικό-του-μονόκερου.png"
-            },
-            "88": {
-                "path": "/static/covers/lucky-luke/088.jpg",
-                "source": "https://comicon-shop.gr/wp-content/uploads/2021/06/Μάθε-τέχνη-κι-άστηνε-001-rotated.jpg"
-            },
-            "89": {
-                "path": "/static/covers/lucky-luke/089.jpg",
-                "source": "https://comicon-shop.gr/wp-content/uploads/2020/11/Λούκυ-Λουκ-87-Μπελάδες-στις-φυτείες.jpg"
             },
             "90": {
                 "path": "/static/covers/lucky-luke/090.jpg",
@@ -531,10 +503,6 @@
                 "path": "/static/covers/dc-comics/010.jpg",
                 "source": "https://covers.openlibrary.org/b/id/11883858-L.jpg"
             },
-            "13": {
-                "path": "/static/covers/dc-comics/013.jpg",
-                "source": "https://covers.openlibrary.org/b/id/12003556-L.jpg"
-            },
             "14": {
                 "path": "/static/covers/dc-comics/014.jpg",
                 "source": "https://covers.openlibrary.org/b/id/14571320-L.jpg"
@@ -556,10 +524,6 @@
             "2": {
                 "path": "/static/covers/marvel/002.jpg",
                 "source": "https://covers.openlibrary.org/b/id/11357440-L.jpg"
-            },
-            "4": {
-                "path": "/static/covers/marvel/004.jpg",
-                "source": "https://covers.openlibrary.org/b/id/509234-L.jpg"
             },
             "5": {
                 "path": "/static/covers/marvel/005.jpg",

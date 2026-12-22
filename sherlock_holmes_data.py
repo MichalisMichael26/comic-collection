@@ -32,6 +32,13 @@ SHERLOCK_HOLMES_COMICS = [
         "title": "Η Σκιά του «Μ»",
         "image": "",
         "owned": False
+    },
+
+    {
+        "number": 5,
+        "title": "Το Άλογο που Ψιθύριζε στο Αυτί του Σέρλοκ Χολμς",
+        "image": "",
+        "owned": False
     }
 
 ]

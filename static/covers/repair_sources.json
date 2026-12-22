@@ -916,8 +916,8 @@
     "series": "asterix",
     "number": "40",
     "title": "Η Λευκή Ίριδα",
-    "source": "https://mamouthcomix.gr/product/%CE%B1%CF%83%CF%84%CE%B5%CF%81%CE%AF%CE%BE-40-%CE%B7-%CE%BB%CE%B5%CF%85%CE%BA%CE%AE-%CE%AF%CE%B9%CF%81%CE%B4%CE%B1/",
-    "image_url": "https://mamouthcomix.gr/wp-content/uploads/2023/11/Αστερίξ-Η-Λευκή-ίριδα.png",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2023/11/Αστερίξ-η-λευκή-ίριδα-scaled.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2023/11/Αστερίξ-η-λευκή-ίριδα-scaled.jpg",
     "path": "asterix/verified/40.jpg"
   },
   "asterix/41": {
@@ -1295,5 +1295,183 @@
     "source": "https://www.greekcomics.gr/forums/index.php?/topic/41701-%CE%B7-%CE%B5%CF%80%CE%B9%CF%83%CE%B7%CE%BC%CE%B7-%CF%83%CF%85%CE%BB%CE%BB%CE%BF%CE%B3%CE%B7-graphic-novels-%CF%84%CE%B7%CF%82-marvel/",
     "image_url": "https://www.greekcomics.gr/forums/chimage.php?image=5300/5394/MARVELGRAPHICNOVELS_0004.jpg",
     "path": "marvel-graphic-novel/verified/4.jpg"
+  },
+  "lucky-luke/9": {
+    "series": "lucky-luke",
+    "number": "9",
+    "title": "Επικίνδυνη αποστολή",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2014/09/Επικίνδυνη-Αποστολή.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/09/Επικίνδυνη-Αποστολή.jpg",
+    "path": "lucky-luke/verified/9.jpg"
+  },
+  "lucky-luke/70": {
+    "series": "lucky-luke",
+    "number": "70",
+    "title": "Μαρσέλ Ντάλτον",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2014/09/Ο-Μαρσέλ-Ντάλτον.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/09/Ο-Μαρσέλ-Ντάλτον.jpg",
+    "path": "lucky-luke/verified/70.jpg"
+  },
+  "lucky-luke/81": {
+    "series": "lucky-luke",
+    "number": "81",
+    "title": "Οι Ντάλτον θείοι",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2017/04/Λούκυ-Λουκ-Οι-Ντάλτον...-Θείοι.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2017/04/Λούκυ-Λουκ-Οι-Ντάλτον...-Θείοι.jpg",
+    "path": "lucky-luke/verified/81.jpg"
+  },
+  "lucky-luke/83": {
+    "series": "lucky-luke",
+    "number": "83",
+    "title": "Λούκυ Κιντ – Μαθητευόμενος καουμπόυ",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2017/05/Λούκυ-Λουκ-83-Λούκυ-Κιντ-Ο-Μαθητευόμενος-Καουμπόι.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2017/05/Λούκυ-Λουκ-83-Λούκυ-Κιντ-Ο-Μαθητευόμενος-Καουμπόι.jpg",
+    "path": "lucky-luke/verified/83.jpg"
+  },
+  "lucky-luke/84": {
+    "series": "lucky-luke",
+    "number": "84",
+    "title": "Ένας καουμπόυ στο Παρίσι",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2019/04/Λούκυ-Λουκ-84-Ένας-Καουμπόι-Στο-Παρίσι.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2019/04/Λούκυ-Λουκ-84-Ένας-Καουμπόι-Στο-Παρίσι.jpg",
+    "path": "lucky-luke/verified/84.jpg"
+  },
+  "lucky-luke/87": {
+    "series": "lucky-luke",
+    "number": "87",
+    "title": "Μπελάδες στις φυτείες",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2020/11/Λούκυ-Λουκ-87-Μπελάδες-στις-φυτείες.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2020/11/Λούκυ-Λουκ-87-Μπελάδες-στις-φυτείες.jpg",
+    "path": "lucky-luke/verified/87.jpg"
+  },
+  "lucky-luke/88": {
+    "series": "lucky-luke",
+    "number": "88",
+    "title": "Μάθε τέχνη κι άσ’τηνε",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2022/04/LL-88-COVER.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2022/04/LL-88-COVER.jpg",
+    "path": "lucky-luke/verified/88.jpg"
+  },
+  "lucky-luke/89": {
+    "series": "lucky-luke",
+    "number": "89",
+    "title": "Η Κιβωτός του Ραντανπλαν",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2022/12/Λουκ-89.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2022/12/Λουκ-89.jpg",
+    "path": "lucky-luke/verified/89.jpg"
+  },
+  "lucky-luke/90": {
+    "series": "lucky-luke",
+    "number": "90",
+    "title": "Τα βαρέλια της οργής",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2025/10/1-2.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2025/10/1-2.jpg",
+    "path": "lucky-luke/verified/90.jpg"
+  },
+  "lucky-luke/91": {
+    "series": "lucky-luke",
+    "number": "91",
+    "title": "Άγιος Λούκυ Λουκ",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2026/12/λουκυ-001-rotated.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2026/12/λουκυ-001-rotated.jpg",
+    "path": "lucky-luke/verified/91.jpg"
+  },
+  "marvel/2": {
+    "series": "marvel",
+    "number": "2",
+    "title": "Silver Surfer: Requiem",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2014/11/Silver-Surfer-Requiem.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/11/Silver-Surfer-Requiem.jpg",
+    "path": "marvel/verified/2.jpg"
+  },
+  "marvel/4": {
+    "series": "marvel",
+    "number": "4",
+    "title": "Ultimate X-Men / Fantastic Four",
+    "source": "https://images.penguinrandomhouse.com/cover/9780785122920",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785122920",
+    "path": "marvel/verified/4.jpg"
+  },
+  "dc-comics/10": {
+    "series": "dc-comics",
+    "number": "10",
+    "title": "Superman: Earth One",
+    "source": "https://images.penguinrandomhouse.com/cover/9781401224691",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401224691",
+    "path": "dc-comics/verified/10.jpg"
+  },
+  "dc-comics/13": {
+    "series": "dc-comics",
+    "number": "13",
+    "title": "Batman: Three Jokers",
+    "source": "https://prhcomics.com/book/?isbn=9781779500236",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779500236",
+    "path": "dc-comics/verified/13.jpg"
+  },
+  "dc-comics/14": {
+    "series": "dc-comics",
+    "number": "14",
+    "title": "Batman: The City of Owls",
+    "source": "https://images.penguinrandomhouse.com/cover/9781401237783",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401237783",
+    "path": "dc-comics/verified/14.jpg"
+  },
+  "asterix/17": {
+    "series": "asterix",
+    "number": "17",
+    "title": "Ο Αστερίξ στους Βρετανούς",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2014/09/Ο-Αστερίξ-Στους-Βρετανούς.png",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/09/Ο-Αστερίξ-Στους-Βρετανούς.png",
+    "path": "asterix/verified/17.jpg"
+  },
+  "iznogoud/1": {
+    "series": "iznogoud",
+    "number": "1",
+    "title": "Ο μεγάλος Βεζίρης Ιζνογκούντ",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2014/09/IZN-01-Cover.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/09/IZN-01-Cover.jpg",
+    "path": "iznogoud/verified/1.jpg"
+  },
+  "iznogoud/30": {
+    "series": "iznogoud",
+    "number": "30",
+    "title": "Από Πατέρα σε Γιο",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2024/11/ιζνο-30.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2024/11/ιζνο-30.jpg",
+    "path": "iznogoud/verified/30.jpg"
+  },
+  "sherlock-holmes/5": {
+    "series": "sherlock-holmes",
+    "number": "5",
+    "title": "Το Άλογο που Ψιθύριζε στο Αυτί του Σέρλοκ Χολμς",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2015/02/BAKERSTREET5.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2015/02/BAKERSTREET5.jpg",
+    "path": "sherlock-holmes/verified/5.jpg"
+  },
+  "zelda/5": {
+    "series": "zelda",
+    "number": "5",
+    "title": "The Legend of Zelda: Four Swords",
+    "source": "https://images.penguinrandomhouse.com/cover/9781421589633",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781421589633",
+    "path": "zelda/verified/5.jpg"
+  },
+  "arkas/24": {
+    "series": "arkas",
+    "number": "24",
+    "title": "Η Ρόζα",
+    "source": "https://b.scdn.gr/images/sku_main_images/028877/28877129/20210513153445_i_roza_tou_arka_syllogi_1.jpeg",
+    "image_url": "https://b.scdn.gr/images/sku_main_images/028877/28877129/20210513153445_i_roza_tou_arka_syllogi_1.jpeg",
+    "path": "arkas/verified/24.jpg",
+    "representative_title": "Η Ρόζα του Αρκά – Συλλογή 1"
+  },
+  "arkas/25": {
+    "series": "arkas",
+    "number": "25",
+    "title": "Ο Ιεροεξεταστής του Αρκά",
+    "source": "https://comicon-shop.gr/wp-content/uploads/2024/03/14796-1.jpg",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2024/03/14796-1.jpg",
+    "path": "arkas/verified/25.jpg",
+    "representative_title": "Ο Ιεροεξεταστής του Αρκά 1 Μη εισενέγκης ημάς"
   }
 }

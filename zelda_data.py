@@ -74,6 +74,19 @@ ZELDA_COMICS = [
         ),
         "owned": True,
     },
+    {
+        "number": 5,
+        "title": "The Legend of Zelda: Four Swords",
+        "search_title": (
+            "The Legend of Zelda Four Swords "
+            "Legendary Edition Akira Himekawa"
+        ),
+        "image_url": (
+            "https://images.penguinrandomhouse.com/"
+            "cover/9781421589633"
+        ),
+        "owned": False,
+    },
 ]
 
 

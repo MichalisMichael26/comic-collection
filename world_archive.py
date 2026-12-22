@@ -3,6 +3,7 @@ from collections import OrderedDict
 from threading import Lock
 from time import monotonic
 import re
+import unicodedata
 import requests
 import global_database
 import logging
@@ -18,12 +19,25 @@ def transform(doc):
     cover=doc.get("cover_i")
     authors=doc.get("author_name",[])
     return {"id":key,"title":str(doc.get("title",""))[:300],"authors":[str(x)[:120] for x in authors[:8]] if isinstance(authors,list) else [],"year":doc.get("first_publish_year"),"editions":doc.get("edition_count"),"image":"https://covers.openlibrary.org/b/id/"+str(cover)+"-M.jpg?default=false" if isinstance(cover,int) and cover>0 else "","source":"https://openlibrary.org"+key}
+# Open Library files most Greek editions under Latin titles.
+ALIASES={"αστεριξ":"Asterix","μικυ μαους":"Mickey Mouse","ντοναλντ ντακ":"Donald Duck","ντοναλντ":"Donald Duck","λουκυ λουκ":"Lucky Luke","ιντεφιξ":"Idefix","ιζνογκουντ":"Iznogoud","ραντανπλαν":"Rantanplan","σερλοκ χολμς":"Sherlock Holmes","αρκας":"Arkas","μικρος ηρως":"O mikros ēros","mikros iros":"O mikros ēros","τεντεν":"Tintin","στρουμφακια":"Smurfs"}
+ANY_COMIC={"κομικς","κομικ","comics","ελληνικα κομικς","greek comics"}
+def search_text(text,lang):
+    """Search terms for a query; empty when the language filter alone is enough."""
+    plain="".join(c for c in unicodedata.normalize("NFD",text.casefold()) if not unicodedata.combining(c)).replace("ς","σ")
+    plain=" ".join(plain.split())
+    names={k.replace("ς","σ"):v for k,v in ALIASES.items()}
+    if plain in {k.replace("ς","σ") for k in ANY_COMIC}:
+        return "" if lang else "comics"
+    return f"({text}) OR ({names[plain]})" if plain in names else text
 def query_archive(q,lang,page):
     global LAST
     # Search within comics and graphic novels, not the entire book catalogue.
     safe=re.sub(r'[^\w\s\-]'," ",q,flags=re.UNICODE).strip()
     if not safe:raise ValueError("empty query")
-    search='('+ ' OR '.join(['subject:comics','subject:"graphic novels"','subject:manga','subject:manhwa','subject:manhua','subject:"comic books"'])+') AND ('+safe+')'
+    search='('+ ' OR '.join(['subject:comics','subject:"graphic novels"','subject:manga','subject:manhwa','subject:manhua','subject:"comic books"'])+')'
+    terms=search_text(safe,lang)
+    if terms:search+=' AND ('+terms+')'
     if lang:search+=" AND language:"+lang
     k=(search,page)
     with LOCK:

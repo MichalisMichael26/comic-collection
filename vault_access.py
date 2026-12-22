@@ -2,6 +2,7 @@
 import os,hmac,time
 from flask import request,session,redirect,url_for,render_template,abort
 from functools import wraps
+from translations import t
 def install_vault_access(app):
     password=os.getenv("COMIC_VAULT_PASSWORD","")
     secret=os.getenv("COMIC_VAULT_SESSION_SECRET","")
@@ -22,7 +23,7 @@ def install_vault_access(app):
             # Never log submitted credentials.
             if not hmac.compare_digest(request.form.get("password","").encode(),password.encode()):
                 time.sleep(1)
-                error="Λανθασμένος κωδικός."
+                error=t("Λανθασμένος κωδικός.")
             else:
                 session.clear()
                 session["comic_vault_authenticated"]=True

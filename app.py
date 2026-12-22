@@ -9,6 +9,7 @@ from gcd_archive import install_gcd_archive
 from cover_quality import inspect_cover, representative_cover, recorded_source_for_cover
 from catalog_feedback import install_catalog_feedback
 from brand_assets import install_brand
+from translations import install_translations, language, localize, t
 from cover_delivery import install_cover_delivery
 from daily_discovery import daily_discovery
 from edition_dossiers import dossier
@@ -83,13 +84,7 @@ install_brand(app)
 install_cover_delivery(app)
 
 
-def current_cv_language():
-    value = request.args.get("lang") or request.cookies.get("cv_language") or "en"
-    return "el" if value == "el" else "en"
-
-@app.context_processor
-def cv_navigation_language():
-    return {"cv_language": current_cv_language()}
+install_translations(app)
 
 @app.after_request
 def remember_cv_language(response):
@@ -705,7 +700,7 @@ def category(
     if selected_category is None:
 
         return (
-            "Η κατηγορία δεν βρέθηκε.",
+            t("Η κατηγορία δεν βρέθηκε."),
             404,
         )
 
@@ -812,7 +807,7 @@ def home():
         featured=daily["featured"] or featured
         if featured:
             spotlight=[featured]+[c for c in spotlight if (c["series"],c["number"])!=(featured["series"],featured["number"])]
-        return render_template("comic_editorial_home.html",featured=featured,spotlight=spotlight,lang=current_cv_language(),daily=daily)
+        return render_template("comic_editorial_home.html",featured=localize(featured),spotlight=localize(spotlight),lang=language(),daily=localize(daily))
     worlds=[]
     for category in categories:
         items=[c for c in comics if c["series"]==category["slug"]]
@@ -820,12 +815,12 @@ def home():
     source_linked=sum(c["cover_status"]=="publisher" for c in comics)
     representative=sum(c["cover_status"]=="representative" for c in comics)
     unlinked=sum(bool(c["image"]) and c["cover_status"] not in ("publisher","representative") for c in comics)
-    return render_template("comic_home.html",comics=comics,worlds=worlds,featured=featured,spotlight=spotlight,total=len(comics),available=len(with_covers),registry=collection_registry(comics),source_linked=source_linked,representative=representative,unlinked=unlinked)
+    return render_template("comic_home.html",comics=localize(comics),worlds=localize(worlds),featured=localize(featured),spotlight=localize(spotlight),total=len(comics),available=len(with_covers),registry=localize(collection_registry(comics)),source_linked=source_linked,representative=representative,unlinked=unlinked)
 
 @app.get("/museum/legends")
 def legends():
     rows=json.loads((Path(__file__).parent/"legendary_issues.json").read_text(encoding="utf-8"))
-    return render_template("legends.html",legends=rows)
+    return render_template("legends.html",legends=localize(rows))
 
 @app.get("/api/legends")
 def legends_api():
@@ -844,7 +839,7 @@ def museum(slug=None, immersive=None):
         items=[x for x in comics if x["series"]==c["slug"]]
         worlds.append(dict(c, **MUSEUM_META[c["slug"]], total=len(items), covers=sum(bool(x["image"]) for x in items), samples=[x for x in items if x["image"]][:3]))
     legends=json.loads((Path(__file__).parent/"legendary_issues.json").read_text(encoding="utf-8"))
-    return render_template("museum.html", worlds=worlds, comics=comics, selected=slug, total=len(comics), available=sum(bool(c["image"]) for c in comics), legends=legends, immersive=immersive)
+    return render_template("museum.html", worlds=localize(worlds), comics=localize(comics), selected=slug, total=len(comics), available=sum(bool(c["image"]) for c in comics), legends=localize(legends), immersive=immersive)
 
 @app.get("/api/edition-dossier/<series>/<number>")
 def edition_dossier_api(series,number):
@@ -853,7 +848,7 @@ def edition_dossier_api(series,number):
     row=next((c for c in museum_catalog() if c["series"]==series and str(c["number"])==number),None)
     if row is None:
         abort(404)
-    return jsonify(dossier(row))
+    return jsonify(localize(dossier(row)))
 
 @app.get("/api/catalog-quality")
 def catalog_quality_api():
@@ -889,7 +884,7 @@ def museum_api():
 
 @app.route("/api/catalog")
 def catalog_api():
-    return jsonify([{k:c[k] for k in ("series","series_name","number","title","image")} for c in get_all_comics()])
+    return jsonify(localize([{k:c[k] for k in ("series","series_name","number","title","image")} for c in get_all_comics()]))
 
 
 @app.route("/cover-quality")
@@ -918,7 +913,7 @@ def cover_quality():
     candidate_reference_records=sum(len(row["dossier"]["candidates"]) for row in rows)
     candidate_reference_dossiers=sum(bool(row["dossier"]["candidates"]) for row in rows)
     legacy_source_count=sum(bool(row.get("legacy_source")) for row in rows)
-    return render_template("cover_quality.html", rows=rows, counts=counts, categories=categories,
+    return render_template("cover_quality.html", rows=localize(rows), counts=counts, categories=categories,
                            edition_records=edition_records, edition_records_with_sources=edition_records_with_sources,
                            candidate_reference_records=candidate_reference_records,
                            candidate_reference_dossiers=candidate_reference_dossiers,

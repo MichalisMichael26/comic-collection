@@ -1,6 +1,6 @@
 {% from 'vault_icons.html' import ico %}
 <!DOCTYPE html>
-<html lang="el">
+<html lang="{{ cv_language }}">
 
 <head>
 
@@ -11,7 +11,7 @@
         content="width=device-width, initial-scale=1, viewport-fit=cover"
     >
 
-    <title>Μου λείπουν - Comic Vault</title>
+    <title>{{ t("Μου λείπουν - Comic Vault") }}</title>
 
 
     <style>
@@ -458,8 +458,8 @@
 
     </style>
 
-<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=1"></script><script defer src="{{ url_for('static', filename='vault.js') }}"></script>
-<script defer src="{{ url_for('static', filename='vault-interactions.js') }}"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en1"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en1"></script>
 <link rel="stylesheet" href="{{ url_for('static',filename='comic-identity.css') }}?v=1"><link rel="stylesheet" href="{{ url_for('static',filename='comic-geek.css') }}?v=1">{% include 'comicverse_brand_head.html' %}</head>
 
 
@@ -472,7 +472,7 @@
 <div class="container">
 
 
-    <section class="hero missing-hero"><div><span class="vault-overline">COLLECTOR HQ / COMIC HUNT</span><h1>Το επόμενο απόκτημα.</h1><p>Βρες τα τεύχη που σου λείπουν και ενημέρωσε τη συλλογή σου άμεσα.</p><div class="hunt-stats"><button class="hunt-stat" data-hunt-mode="all" type="button"><strong id="hunt-total">—</strong>Όλα όσα λείπουν</button><button class="hunt-stat" data-hunt-mode="wish" type="button"><strong id="hunt-wish">—</strong>Wishlist</button><button class="hunt-stat" data-hunt-mode="nocover" type="button"><strong id="hunt-nocover">—</strong>Χωρίς εξώφυλλο</button></div></div><div class="hunt-art" aria-hidden="true">{{ ico('target') }}</div></section><div class="vault-toolbar"><input id="hunt-query" type="search" placeholder="Αναζήτηση τίτλου ή τεύχους" aria-label="Αναζήτηση ελλείψεων"><select id="hunt-series" aria-label="Σειρά"><option value="">Όλες οι σειρές</option>{% for c in categories %}<option value="{{ c.slug }}">{{ c.name }}</option>{% endfor %}</select><select id="hunt-mode" aria-label="Φίλτρο"><option value="all">Όσα λείπουν</option><option value="wish">Wishlist</option><option value="nocover">Χωρίς εξώφυλλο</option></select><button type="button" class="vault-control" id="hunt-reset">Καθαρισμός</button><button type="button" class="vault-control" id="hunt-export">{{ ico('download') }} Λίστα CSV</button><output id="hunt-shown"></output></div><div id="hunt-empty" class="vault-panel" hidden>Δεν υπάρχουν τεύχη που ταιριάζουν στα φίλτρα.</div>
+    <section class="hero missing-hero"><div><span class="vault-overline">COLLECTOR HQ / COMIC HUNT</span><h1>{{ t("Το επόμενο απόκτημα.") }}</h1><p>{{ t("Βρες τα τεύχη που σου λείπουν και ενημέρωσε τη συλλογή σου άμεσα.") }}</p><div class="hunt-stats"><button class="hunt-stat" data-hunt-mode="all" type="button"><strong id="hunt-total">—</strong>{{ t("Όλα όσα λείπουν") }}</button><button class="hunt-stat" data-hunt-mode="wish" type="button"><strong id="hunt-wish">—</strong>Wishlist</button><button class="hunt-stat" data-hunt-mode="nocover" type="button"><strong id="hunt-nocover">—</strong>{{ t("Χωρίς εξώφυλλο") }}</button></div></div><div class="hunt-art" aria-hidden="true">{{ ico('target') }}</div></section><div class="vault-toolbar"><input id="hunt-query" type="search" placeholder="{{ t('Αναζήτηση τίτλου ή τεύχους') }}" aria-label="{{ t('Αναζήτηση ελλείψεων') }}"><select id="hunt-series" aria-label="{{ t('Σειρά') }}"><option value="">{{ t("Όλες οι σειρές") }}</option>{% for c in categories %}<option value="{{ c.slug }}">{{ t(c.name) }}</option>{% endfor %}</select><select id="hunt-mode" aria-label="{{ t('Φίλτρο') }}"><option value="all">{{ t("Όσα λείπουν") }}</option><option value="wish">Wishlist</option><option value="nocover">{{ t("Χωρίς εξώφυλλο") }}</option></select><button type="button" class="vault-control" id="hunt-reset">{{ t("Καθαρισμός") }}</button><button type="button" class="vault-control" id="hunt-export">{{ ico('download') }} {{ t("Λίστα CSV") }}</button><output id="hunt-shown"></output></div><div id="hunt-empty" class="vault-panel" hidden>{{ t("Δεν υπάρχουν τεύχη που ταιριάζουν στα φίλτρα.") }}</div>
 
 
     {% for group in groups %}
@@ -489,7 +489,7 @@
 
                 <h2>
 
-                    {{ group.category.name }}
+                    {{ t(group.category.name) }}
 
                 </h2>
 
@@ -565,7 +565,7 @@
 
                                 {% else %}
 
-                                    ΤΕΥΧΟΣ #{{ comic.number }}
+                                    {{ t("ΤΕΥΧΟΣ #") }}{{ comic.number }}
 
                                 {% endif %}
 
@@ -579,7 +579,7 @@
                             </div>
 
 
-                            <div class="hunt-card-actions"><button type="button" class="vault-control" data-hunt-action="acquire">{{ ico('check') }} Το απέκτησα</button><button type="button" class="vault-control" data-hunt-action="wish" aria-pressed="false">{{ ico('heart') }} Wishlist</button><a class="hunt-detail-link" href="/category/{{ group.category.slug }}#comic-{{ comic.number }}">Πληροφορίες ›</a></div><div class="wishlist-badge">
+                            <div class="hunt-card-actions"><button type="button" class="vault-control" data-hunt-action="acquire">{{ ico('check') }} {{ t("Το απέκτησα") }}</button><button type="button" class="vault-control" data-hunt-action="wish" aria-pressed="false">{{ ico('heart') }} Wishlist</button><a class="hunt-detail-link" href="/category/{{ group.category.slug }}#comic-{{ comic.number }}">{{ t("Πληροφορίες ›") }}</a></div><div class="wishlist-badge">
 
                                 {{ ico('heart') }} WISHLIST
 
@@ -603,7 +603,7 @@
                 id="complete-{{ group.category.slug }}"
             >
 
-                {{ ico('check') }} Έχεις ολοκληρώσει αυτή την κατηγορία!
+                {{ ico('check') }} {{ t("Έχεις ολοκληρώσει αυτή την κατηγορία!") }}
 
             </div>
 
@@ -759,7 +759,7 @@ function updateMissing() {
             document.getElementById(
                 "count-" + series
             ).textContent =
-                count + " μου λείπουν";
+                count + cvT(" μου λείπουν");
 
 
             const grid =
@@ -827,7 +827,7 @@ document.addEventListener('error',function(e){
   if(!parent)return;
   img.style.display="none";
   const label=document.createElement('span');
-  label.textContent='Δεν φορτώθηκε το εξώφυλλο';
+  label.textContent=cvT('Δεν φορτώθηκε το εξώφυλλο');
   label.style.cssText='display:block;text-align:center;padding:12px;font-weight:bold';
   parent.appendChild(label);
 },true);
@@ -838,7 +838,7 @@ document.addEventListener('click',function(e){
   dialog.style.cssText='max-width:95vw;max-height:95vh;padding:8px;border:3px solid #111';
   const picture=new Image();picture.src=img.src;picture.alt=img.alt;
   picture.style.cssText='display:block;max-width:85vw;max-height:82vh;object-fit:contain';
-  const close=document.createElement('button');close.textContent='Κλείσιμο';
+  const close=document.createElement('button');close.textContent=cvT('Κλείσιμο');
   close.onclick=()=>dialog.close();dialog.append(close,picture);
   dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
 });

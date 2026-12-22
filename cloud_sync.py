@@ -1,10 +1,12 @@
 """Private, explicitly paired device sync. No cloud database means local-only."""
 import os,re,hashlib,hmac
 from flask import request,jsonify
-from release_catalog import SCOPE
+# Every series of the collection; static/cloud-sync.js lists the same ones.
+SCOPE="asterix|lucky-luke|rantanplan|idefix|arkas|iznogoud|sherlock-holmes|zelda|dc-comics|marvel|marvel-graphic-novel".split("|")
 TOKEN=re.compile(r"^[A-Za-z0-9_-]{43}$")
-KEY=re.compile(r"^(asterix|lucky-luke|rantanplan|idefix|arkas)-(?:[1-9][0-9]{0,5}|SPECIAL)$")
+KEY=re.compile("^("+"|".join(SCOPE)+r")-(?:[1-9][0-9]{0,5}|SPECIAL)$")
 MAX_BYTES=2_000_000
+MAX_COLLECTIONS=200  # Anyone can create a key, so keep the shared disk safe.
 def valid_collection(value):
     if not isinstance(value,dict) or len(value)>2000:return False
     return all(isinstance(k,str) and KEY.fullmatch(k) and isinstance(v,dict) and len(v)<=30 for k,v in value.items())
@@ -36,6 +38,8 @@ def install_sync(app):
                 with conn.cursor() as cur:
                     cur.execute("CREATE TABLE IF NOT EXISTS comic_private_sync (token_hash text PRIMARY KEY, version bigint NOT NULL, collection jsonb NOT NULL)")
                     if request.method=="POST":
+                        cur.execute("SELECT count(*) FROM comic_private_sync")
+                        if cur.fetchone()[0]>=MAX_COLLECTIONS:return response({"error":"full"},507)
                         cur.execute("INSERT INTO comic_private_sync(token_hash,version,collection) VALUES (%s,1,%s) ON CONFLICT DO NOTHING RETURNING version,collection",(digest,Jsonb(payload["collection"])))
                     elif request.method=="PUT":
                         v=payload.get("version")

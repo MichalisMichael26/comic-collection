@@ -11,6 +11,6 @@ class AutomationTests(unittest.TestCase):
     def test_scope(self):
         self.assertEqual(len(SCOPE),5)
         self.assertTrue(valid_collection({"arkas-27":{"owned":True}}))
-        self.assertFalse(valid_collection({"marvel-1":{"owned":True}}))
+        self.assertTrue(valid_collection({"marvel-1":{"owned":True}}))
         self.assertFalse(allowed("https://mamouthcomix.gr.evil.example/product/test","asterix"))
 if __name__=="__main__":unittest.main()

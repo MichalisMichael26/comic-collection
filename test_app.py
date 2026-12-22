@@ -440,6 +440,17 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(self.client.get("/api/releases").status_code,200)
         self.assertEqual(self.client.get("/api/sync/status").status_code,200)
         self.assertIn(b"release-status",self.client.get("/vault").data)
+    def test_sync_covers_every_catalogue_series(self):
+        import cloud_sync
+        from pathlib import Path
+        with app.test_request_context():
+            comics=get_all_comics()
+        keys={f"{c['series']}-{c['number']}":{"owned":True} for c in comics}
+        self.assertTrue(cloud_sync.valid_collection(keys))
+        self.assertEqual(set(cloud_sync.SCOPE),{c["series"] for c in comics})
+        script=(Path(__file__).parent/"static"/"cloud-sync.js").read_text(encoding="utf-8")
+        self.assertIn("SCOPE=/^("+"|".join(cloud_sync.SCOPE)+")-",script)
+        self.assertFalse(cloud_sync.valid_collection({"unknown-1":{"owned":True}}))
     def test_public_museum_is_read_only(self):
         for url in ("/museum?classic=1","/museum/asterix"):
             r=self.client.get(url)

@@ -250,8 +250,11 @@ class ComicTests(unittest.TestCase):
                     self.assertIn(edition["publisher"],("Marvel","DC Comics"))
                 self.assertFalse(data["exact_copy_confirmed"])
         quality=self.client.get("/api/catalog-quality").get_json()
-        self.assertEqual(quality["totals"]["documented_edition_records"],55)
-        self.assertEqual(quality["totals"]["documented_editions"],28)
+        # Per series, so that new editions of other series do not break this test.
+        by_series={row["series"]:row for row in quality["series"]}
+        for series,(records,editions) in {"marvel":(11,6),"dc-comics":(12,7)}.items():
+            self.assertEqual(by_series[series]["documented_edition_records"],records)
+            self.assertEqual(by_series[series]["documented_editions"],editions)
 
     def test_zelda_publisher_edition_dossiers(self):
         for number in range(1,5):
@@ -267,8 +270,16 @@ class ComicTests(unittest.TestCase):
                 self.assertEqual(sum(int(ch)*(1 if i%2==0 else 3) for i,ch in enumerate(isbn))%10,0)
                 self.assertFalse(data["exact_copy_confirmed"])
         quality=self.client.get("/api/catalog-quality").get_json()
-        self.assertEqual(quality["totals"]["documented_edition_records"],55)
-        self.assertEqual(quality["totals"]["documented_editions"],28)
+        # Per series, so that new editions of other series do not break this test.
+        by_series={row["series"]:row for row in quality["series"]}
+        for series,(records,editions) in {"zelda":(4,4)}.items():
+            self.assertEqual(by_series[series]["documented_edition_records"],records)
+            self.assertEqual(by_series[series]["documented_editions"],editions)
+
+    def test_every_asterix_title_has_a_documented_edition(self):
+        quality=self.client.get("/api/catalog-quality").get_json()
+        row=next(r for r in quality["series"] if r["series"]=="asterix")
+        self.assertEqual(row["documented_editions"],row["records"])
 
     def test_manifest_source_is_exposed_without_claiming_exact_edition(self):
         rows=self.client.get("/api/museum").get_json()

@@ -28,6 +28,16 @@ def run():
                     page.locator("#vault-search-button").click()
                     assert page.locator("#vault-search").evaluate("(d)=>d.open")
                     page.locator("#vault-search-close").click()
+                    if path!="/vault":
+                        gap=page.evaluate("""() => {const t=document.querySelector('.vault-toolbar');let n=t.nextElementSibling;while(n&&!n.getBoundingClientRect().height)n=n.nextElementSibling;return n.getBoundingClientRect().top-t.getBoundingClientRect().bottom}""")
+                        if gap<0:errors.append(f"{w}x{h} {path}: filters cover the content by {-gap}px")
+                        filters=page.locator(".vault-filters-toggle")
+                        assert filters.is_visible()==(w<=600)
+                        if w<=600:
+                            assert page.locator(".vault-toolbar select:visible").count()==0
+                            filters.click()
+                            assert filters.get_attribute("aria-expanded")=="true"
+                            assert page.locator(".vault-toolbar select:visible").count()>0
                     if path=="/cover-quality":
                         page.locator("#quality-status").select_option("representative")
                         assert page.locator(".quality-card:visible").count()==3

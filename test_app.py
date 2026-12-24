@@ -706,7 +706,10 @@ class NewsstandTests(unittest.TestCase):
         self.assertIn("Greek newsstand issues",page);self.assertIn('id="vault-run"',page);self.assertIn('data-run="Flash (Modern Times, 1996)"',page)
         self.assertNotIn('id="vault-run"',self.client.get("/category/marvel").get_data(as_text=True))
         missing=self.client.get("/missing").get_data(as_text=True)
-        self.assertEqual(missing.count('<details class="hunt-run">'),len({c["run"] for c in self.rows}));self.assertEqual(missing.count("<details"),missing.count("</details>"))
+        self.assertNotIn("greek-newsstand-10003",missing)  # The cards are loaded on demand.
+        cards=self.client.get("/missing?cards=greek-newsstand").get_data(as_text=True)
+        self.assertEqual(cards.count('class="comic-card"'),len(self.rows));self.assertIn("missing-greek-newsstand-10003",cards)
+        self.assertEqual(missing.count('<details class="hunt-run"'),len({c["run"] for c in self.rows}));self.assertEqual(missing.count("<details"),missing.count("</details>"))
         self.assertEqual(self.client.get("/museum/greek-newsstand").status_code,200)
 
 if __name__=="__main__":

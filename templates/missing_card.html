@@ -1,0 +1,77 @@
+{% from 'vault_icons.html' import ico %}
+                    <div
+                        class="comic-card"
+                        id="missing-{{ slug }}-{{ comic.number }}"
+                        data-series="{{ slug }}"
+                        data-number="{{ comic.number }}"
+                    >
+
+
+                        <div class="comic-cover">
+
+
+                            {% if comic.image %}
+
+                                <img
+                                    src="{{ comic.image }}"
+                                    alt="{{ comic.title }}" loading="lazy" decoding="async"
+                                >
+
+                            {% else %}
+
+                                <div class="no-cover">
+
+                                    <div class="no-cover-icon">
+
+                                        {{ ico('book') }}
+
+                                    </div>
+
+                                    {{ comic.title }}
+
+                                </div>
+
+                            {% endif %}
+
+
+                        </div>
+
+
+                        <div class="comic-info">
+
+
+                            <div class="comic-number">
+
+                                {% if comic.number == "SPECIAL" %}
+
+                                    SPECIAL
+
+                                {% else %}
+
+                                    {{ t("ΤΕΥΧΟΣ #") }}{{ comic.issue or comic.number }}
+
+                                {% endif %}
+
+                            </div>
+
+
+                            <div class="comic-title">
+
+                                {{ comic.title }}
+
+                            </div>
+
+                            {% if comic.language or comic.publisher %}<p class="comic-edition">{{ [comic.publisher, comic.year, t(comic.language or "")]|select|join(" · ") }}</p>{% endif %}
+
+
+                            <div class="hunt-card-actions"><button type="button" class="vault-control" data-hunt-action="acquire">{{ ico('check') }} {{ t("Το απέκτησα") }}</button><button type="button" class="vault-control" data-hunt-action="wish" aria-pressed="false">{{ ico('heart') }} Wishlist</button><a class="hunt-detail-link" href="/category/{{ slug }}#comic-{{ comic.number }}">{{ t("Πληροφορίες ›") }}</a></div><div class="wishlist-badge">
+
+                                {{ ico('heart') }} WISHLIST
+
+                            </div>
+
+
+                        </div>
+
+
+                    </div>

@@ -592,6 +592,15 @@ def get_all_comics():
 # GROUPS
 # ============================================================
 
+def comic_runs(comics):
+    """Newsstand issues by magazine title; empty for every other series."""
+    runs = {}
+    for c in comics:
+        if c.get("run"):
+            runs.setdefault(c["run"], []).append(c)
+    return [{"name": name, "comics": items, "numbers": [c["number"] for c in items]} for name, items in runs.items()]
+
+
 def get_comic_groups():
 
     groups = []
@@ -676,6 +685,12 @@ def dashboard():
 )
 def missing():
 
+    # Same endpoint as the page, so the optional vault password covers it too.
+    if request.args.get("cards") == newsstand.SLUG:
+        return render_template("missing_runs.html", slug=newsstand.SLUG, runs=comic_runs(get_comics(newsstand.SLUG)))
+
+    groups = [dict(g, runs=comic_runs(g["comics"])) for g in get_comic_groups()]
+
     return render_template(
         "missing.html",
 
@@ -683,7 +698,7 @@ def missing():
             categories,
 
         groups=
-            get_comic_groups(),
+            groups,
 
         all_comics=
             get_all_comics(),

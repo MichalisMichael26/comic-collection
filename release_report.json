@@ -1,21 +1,41 @@
 {
-  "checked_at": "2026-12-24T05:47:04.730643+00:00",
+  "checked_at": "2026-12-24T05:58:41.704354+00:00",
   "sources": {
     "asterix": {
-      "status": "ok",
-      "products": 9
+      "status": "incomplete",
+      "products": 40,
+      "highest": 40,
+      "reason": "shop: no products extracted; highest issue seen is 40, catalogue already has 41"
     },
     "lucky-luke": {
-      "status": "ok",
-      "products": 9
+      "status": "incomplete",
+      "products": 90,
+      "highest": 89,
+      "reason": "shop: no products extracted; highest issue seen is 89, catalogue already has 91"
     },
     "rantanplan": {
-      "status": "ok",
-      "products": 9
+      "status": "incomplete",
+      "products": 16,
+      "highest": 16,
+      "reason": "shop: no products extracted; highest issue seen is 16, catalogue already has 17"
     },
     "idefix": {
-      "status": "ok",
-      "products": 1
+      "status": "incomplete",
+      "products": 1,
+      "highest": 1,
+      "reason": "shop: no products extracted; highest issue seen is 1, catalogue already has 2"
+    },
+    "iznogoud": {
+      "status": "incomplete",
+      "products": 29,
+      "highest": 29,
+      "reason": "shop: no products extracted; highest issue seen is 29, catalogue already has 30"
+    },
+    "sherlock-holmes": {
+      "status": "incomplete",
+      "products": 4,
+      "highest": 4,
+      "reason": "shop: no products extracted; highest issue seen is 4, catalogue already has 5"
     },
     "arkas": {
       "status": "error",

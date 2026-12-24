@@ -470,6 +470,14 @@ class ComicTests(unittest.TestCase):
         script=(Path(__file__).parent/"static"/"cloud-sync.js").read_text(encoding="utf-8")
         self.assertIn("SCOPE=/^("+"|".join(cloud_sync.SCOPE)+")-",script)
         self.assertFalse(cloud_sync.valid_collection({"unknown-1":{"owned":True}}))
+    def test_sync_has_room_for_a_large_collection(self):
+        import cloud_sync,json
+        entry=lambda:{"owned":True,"wishlist":False,"duplicate":False,"read":True,"favorite":False,"rating":4,"price":12.5,"acquired":"2026-01-01","edition":"","notes":""}
+        for size in (2001,5000,cloud_sync.MAX_ENTRIES):
+            keys={f"marvel-{n}":entry() for n in range(1,size+1)}
+            self.assertTrue(cloud_sync.valid_collection(keys),size)
+            self.assertLess(len(json.dumps({"version":1,"collection":keys})),cloud_sync.MAX_BYTES,size)
+        self.assertFalse(cloud_sync.valid_collection({f"marvel-{n}":{} for n in range(1,cloud_sync.MAX_ENTRIES+2)}))
     def test_public_museum_is_read_only(self):
         for url in ("/museum?classic=1","/museum/asterix"):
             r=self.client.get(url)
@@ -654,6 +662,12 @@ class CollectedEditionsTests(unittest.TestCase):
         for c in self.rows:
             self.assertTrue(c["source"].startswith("https://"));self.assertIn(c["language"],("Ελληνικά","Αγγλικά"))
             if c["language"]=="Αγγλικά":self.assertTrue(c.get("isbn") and c.get("publisher"),c["title"])
+    def test_first_entries_show_only_a_confirmed_edition(self):
+        with app.test_request_context():
+            shown={(s,c["number"]):(c.get("language"),c.get("publisher")) for s,n in (("marvel",14),("dc-comics",16)) for c in get_comics(s)[:n]}
+        self.assertEqual({k for k,v in shown.items() if v[0]},{("marvel",2),("marvel",3),("marvel",5),("marvel",12),("dc-comics",4),("dc-comics",5),("dc-comics",6),("dc-comics",11),("dc-comics",15)})
+        self.assertEqual(shown["marvel",12],("Ελληνικά","Οξύ"));self.assertEqual(shown["dc-comics",4],("Ελληνικά",None))
+        self.assertEqual(shown["marvel",6],(None,None))
     def test_filters_follow_the_page_language(self):
         page=self.client.get("/category/marvel?lang=en").get_data(as_text=True)
         self.assertIn('<option value="Αγγλικά">English</option>',page);self.assertIn('id="vault-publisher"',page)

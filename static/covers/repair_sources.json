@@ -5389,7 +5389,7 @@
   "dc-comics/278": {
     "series": "dc-comics",
     "number": "278",
-    "title": "100 Bullets Vol. 7: Samurai",
+    "title": "100 Bullets: Samurai",
     "source": "https://openlibrary.org/books/OL23043071M",
     "image_url": "https://images.penguinrandomhouse.com/cover/9781401201890",
     "path": "dc-comics/verified/278.jpg"
@@ -5429,7 +5429,7 @@
   "dc-comics/283": {
     "series": "dc-comics",
     "number": "283",
-    "title": "100 Bullets Vol. 13: Wilt",
+    "title": "100 Bullets: Wilt",
     "source": "https://openlibrary.org/books/OL26917219M",
     "image_url": "https://images.penguinrandomhouse.com/cover/9781401222871",
     "path": "dc-comics/verified/283.jpg"
@@ -5533,7 +5533,7 @@
   "dc-comics/296": {
     "series": "dc-comics",
     "number": "296",
-    "title": "Batman and Robin Vol. 6: The Hunt for Robin",
+    "title": "Batman and Robin: The Hunt for Robin",
     "source": "https://openlibrary.org/books/OL27183111M",
     "image_url": "https://images.penguinrandomhouse.com/cover/9781401253349",
     "path": "dc-comics/verified/296.jpg"
@@ -9465,5 +9465,3797 @@
     "source": "https://openlibrary.org/books/OL50620075M",
     "image_url": "https://images.penguinrandomhouse.com/cover/9781779524638",
     "path": "dc-comics/verified/579.jpg"
+  },
+  "dc-comics/580": {
+    "series": "dc-comics",
+    "number": "580",
+    "title": "Teen Titans Vol. 4: The Future Is Now",
+    "source": "https://openlibrary.org/books/OL8367320M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401204754",
+    "path": "dc-comics/verified/580.jpg"
+  },
+  "dc-comics/581": {
+    "series": "dc-comics",
+    "number": "581",
+    "title": "Teen Titans Vol. 5: Life and Death",
+    "source": "https://openlibrary.org/books/OL8367685M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209780",
+    "path": "dc-comics/verified/581.jpg"
+  },
+  "dc-comics/582": {
+    "series": "dc-comics",
+    "number": "582",
+    "title": "Teen Titans Vol. 6: Titans Around the World",
+    "source": "https://openlibrary.org/books/OL8367841M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401212179",
+    "path": "dc-comics/verified/582.jpg"
+  },
+  "dc-comics/583": {
+    "series": "dc-comics",
+    "number": "583",
+    "title": "Teen Titans Vol. 9: On the Clock",
+    "source": "https://openlibrary.org/books/OL25304022M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401219710",
+    "path": "dc-comics/verified/583.jpg"
+  },
+  "dc-comics/584": {
+    "series": "dc-comics",
+    "number": "584",
+    "title": "Teen Titans Vol. 13: The Hunt for Raven",
+    "source": "https://openlibrary.org/books/OL25230616M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401230388",
+    "path": "dc-comics/verified/584.jpg"
+  },
+  "dc-comics/585": {
+    "series": "dc-comics",
+    "number": "585",
+    "title": "Teen Titans: Team Building",
+    "source": "https://openlibrary.org/books/OL25244103M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232566",
+    "path": "dc-comics/verified/585.jpg"
+  },
+  "dc-comics/586": {
+    "series": "dc-comics",
+    "number": "586",
+    "title": "Wonder Woman: Who Is Wonder Woman?",
+    "source": "https://openlibrary.org/books/OL9745638M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401212339",
+    "path": "dc-comics/verified/586.jpg"
+  },
+  "dc-comics/587": {
+    "series": "dc-comics",
+    "number": "587",
+    "title": "Wonder Woman: The Circle",
+    "source": "https://openlibrary.org/books/OL23100456M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401219321",
+    "path": "dc-comics/verified/587.jpg"
+  },
+  "dc-comics/588": {
+    "series": "dc-comics",
+    "number": "588",
+    "title": "Wonder Woman: Land of the Dead",
+    "source": "https://openlibrary.org/books/OL8367650M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209384",
+    "path": "dc-comics/verified/588.jpg"
+  },
+  "dc-comics/589": {
+    "series": "dc-comics",
+    "number": "589",
+    "title": "Wonder Woman: Love and Murder",
+    "source": "https://openlibrary.org/books/OL9739223M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401214876",
+    "path": "dc-comics/verified/589.jpg"
+  },
+  "dc-comics/590": {
+    "series": "dc-comics",
+    "number": "590",
+    "title": "Wonder Woman Vol. 3: Beauty and the Beasts",
+    "source": "https://openlibrary.org/books/OL8367327M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401204846",
+    "path": "dc-comics/verified/590.jpg"
+  },
+  "dc-comics/591": {
+    "series": "dc-comics",
+    "number": "591",
+    "title": "Wonder Woman Vol. 4: Destiny Calling",
+    "source": "https://openlibrary.org/books/OL8367655M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209438",
+    "path": "dc-comics/verified/591.jpg"
+  },
+  "dc-comics/592": {
+    "series": "dc-comics",
+    "number": "592",
+    "title": "Wonder Woman: Odyssey Vol. 2",
+    "source": "https://openlibrary.org/books/OL25308866M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234317",
+    "path": "dc-comics/verified/592.jpg"
+  },
+  "dc-comics/593": {
+    "series": "dc-comics",
+    "number": "593",
+    "title": "Wonder Woman: Odyssey Vol. 1",
+    "source": "https://openlibrary.org/books/OL24827634M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401230777",
+    "path": "dc-comics/verified/593.jpg"
+  },
+  "dc-comics/594": {
+    "series": "dc-comics",
+    "number": "594",
+    "title": "Wonder Woman: Black and Gold",
+    "source": "https://openlibrary.org/books/OL38061821M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779516589",
+    "path": "dc-comics/verified/594.jpg"
+  },
+  "marvel/453": {
+    "series": "marvel",
+    "number": "453",
+    "title": "Avengers by Jason Aaron Vol. 6: Starbrand Reborn",
+    "source": "https://openlibrary.org/books/OL29470169M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302920944",
+    "path": "marvel/verified/453.jpg"
+  },
+  "marvel/454": {
+    "series": "marvel",
+    "number": "454",
+    "title": "Avengers by Jason Aaron Vol. 7: The Age of Khonshu",
+    "source": "https://openlibrary.org/books/OL29539319M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302924867",
+    "path": "marvel/verified/454.jpg"
+  },
+  "marvel/455": {
+    "series": "marvel",
+    "number": "455",
+    "title": "Avengers by Jason Aaron Vol. 8",
+    "source": "https://openlibrary.org/books/OL29507642M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302924874",
+    "path": "marvel/verified/455.jpg"
+  },
+  "marvel/456": {
+    "series": "marvel",
+    "number": "456",
+    "title": "Avengers by Jason Aaron Vol. 9",
+    "source": "https://openlibrary.org/books/OL34174790M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302924881",
+    "path": "marvel/verified/456.jpg"
+  },
+  "marvel/457": {
+    "series": "marvel",
+    "number": "457",
+    "title": "Avengers by Jason Aaron Vol. 10",
+    "source": "https://openlibrary.org/books/OL36411062M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302926281",
+    "path": "marvel/verified/457.jpg"
+  },
+  "marvel/458": {
+    "series": "marvel",
+    "number": "458",
+    "title": "Avengers by Jason Aaron Vol. 11",
+    "source": "https://openlibrary.org/books/OL38062177M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302928858",
+    "path": "marvel/verified/458.jpg"
+  },
+  "marvel/459": {
+    "series": "marvel",
+    "number": "459",
+    "title": "Captain America by Ed Brubaker Vol. 3",
+    "source": "https://openlibrary.org/books/OL28486675M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785160755",
+    "path": "marvel/verified/459.jpg"
+  },
+  "marvel/460": {
+    "series": "marvel",
+    "number": "460",
+    "title": "Captain America by Ed Brubaker Vol. 4",
+    "source": "https://openlibrary.org/books/OL28503419M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785160786",
+    "path": "marvel/verified/460.jpg"
+  },
+  "marvel/461": {
+    "series": "marvel",
+    "number": "461",
+    "title": "Captain America Epic Collection: The Bloodstone Hunt",
+    "source": "https://openlibrary.org/books/OL34194735M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302933913",
+    "path": "marvel/verified/461.jpg"
+  },
+  "marvel/462": {
+    "series": "marvel",
+    "number": "462",
+    "title": "Captain America Epic Collection: The Captain",
+    "source": "https://openlibrary.org/books/OL34709577M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302930707",
+    "path": "marvel/verified/462.jpg"
+  },
+  "marvel/463": {
+    "series": "marvel",
+    "number": "463",
+    "title": "Captain America Epic Collection: The Man Who Sold the United States",
+    "source": "https://openlibrary.org/books/OL50733472M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302955205",
+    "path": "marvel/verified/463.jpg"
+  },
+  "marvel/464": {
+    "series": "marvel",
+    "number": "464",
+    "title": "Captain America Epic Collection: The Secret Empire",
+    "source": "https://openlibrary.org/books/OL42769634M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302948733",
+    "path": "marvel/verified/464.jpg"
+  },
+  "marvel/465": {
+    "series": "marvel",
+    "number": "465",
+    "title": "Civil War: Amazing Spider-Man",
+    "source": "https://openlibrary.org/books/OL8099278M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785122371",
+    "path": "marvel/verified/465.jpg"
+  },
+  "marvel/466": {
+    "series": "marvel",
+    "number": "466",
+    "title": "Daredevil Epic Collection: Last Rites",
+    "source": "https://openlibrary.org/books/OL29539325M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302925635",
+    "path": "marvel/verified/466.jpg"
+  },
+  "marvel/467": {
+    "series": "marvel",
+    "number": "467",
+    "title": "Daredevil Epic Collection: Root of Evil",
+    "source": "https://openlibrary.org/books/OL51581065M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957919",
+    "path": "marvel/verified/467.jpg"
+  },
+  "marvel/468": {
+    "series": "marvel",
+    "number": "468",
+    "title": "Deadpool by Alyssa Wong Vol. 1",
+    "source": "https://openlibrary.org/books/OL42828626M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302930288",
+    "path": "marvel/verified/468.jpg"
+  },
+  "marvel/469": {
+    "series": "marvel",
+    "number": "469",
+    "title": "Deadpool by Alyssa Wong Vol. 2",
+    "source": "https://openlibrary.org/books/OL48251648M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302930295",
+    "path": "marvel/verified/469.jpg"
+  },
+  "marvel/470": {
+    "series": "marvel",
+    "number": "470",
+    "title": "Deadpool: Dead Presidents",
+    "source": "https://openlibrary.org/books/OL27148527M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785166801",
+    "path": "marvel/verified/470.jpg"
+  },
+  "marvel/471": {
+    "series": "marvel",
+    "number": "471",
+    "title": "Deadpool: All Good Things",
+    "source": "https://openlibrary.org/books/OL27182336M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192442",
+    "path": "marvel/verified/471.jpg"
+  },
+  "marvel/472": {
+    "series": "marvel",
+    "number": "472",
+    "title": "Deadpool: Back in Black",
+    "source": "https://openlibrary.org/books/OL27228957M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302901882",
+    "path": "marvel/verified/472.jpg"
+  },
+  "marvel/473": {
+    "series": "marvel",
+    "number": "473",
+    "title": "Deadpool: Merc with a Mouth - Head Trip",
+    "source": "https://openlibrary.org/books/OL28440964M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785144076",
+    "path": "marvel/verified/473.jpg"
+  },
+  "marvel/474": {
+    "series": "marvel",
+    "number": "474",
+    "title": "Deadpool: World's Greatest - Deadpool Does Shakespeare",
+    "source": "https://openlibrary.org/books/OL26924593M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905422",
+    "path": "marvel/verified/474.jpg"
+  },
+  "marvel/475": {
+    "series": "marvel",
+    "number": "475",
+    "title": "Deadpool: World's Greatest - Patience: Zero",
+    "source": "https://openlibrary.org/books/OL26924592M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302902438",
+    "path": "marvel/verified/475.jpg"
+  },
+  "marvel/476": {
+    "series": "marvel",
+    "number": "476",
+    "title": "Deadpool: World's Greatest - 'Til Death Do Us...",
+    "source": "https://openlibrary.org/books/OL26926708M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905439",
+    "path": "marvel/verified/476.jpg"
+  },
+  "marvel/477": {
+    "series": "marvel",
+    "number": "477",
+    "title": "Deadpool by Daniel Way: The Complete Collection Vol. 3",
+    "source": "https://openlibrary.org/books/OL28520238M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785188889",
+    "path": "marvel/verified/477.jpg"
+  },
+  "marvel/478": {
+    "series": "marvel",
+    "number": "478",
+    "title": "Deadpool Classic Vol. 10",
+    "source": "https://openlibrary.org/books/OL28544368M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190462",
+    "path": "marvel/verified/478.jpg"
+  },
+  "marvel/479": {
+    "series": "marvel",
+    "number": "479",
+    "title": "Deadpool Classic Vol. 8",
+    "source": "https://openlibrary.org/books/OL28495862M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785167327",
+    "path": "marvel/verified/479.jpg"
+  },
+  "marvel/480": {
+    "series": "marvel",
+    "number": "480",
+    "title": "Deadpool by Joe Kelly: The Complete Collection Vol. 1",
+    "source": "https://openlibrary.org/books/OL28902060M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302920616",
+    "path": "marvel/verified/480.jpg"
+  },
+  "marvel/481": {
+    "series": "marvel",
+    "number": "481",
+    "title": "Deadpool Epic Collection: Mission Improbable",
+    "source": "https://openlibrary.org/books/OL38065753M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302948177",
+    "path": "marvel/verified/481.jpg"
+  },
+  "marvel/482": {
+    "series": "marvel",
+    "number": "482",
+    "title": "Deadpool Epic Collection: The Circle Chase",
+    "source": "https://openlibrary.org/books/OL33923953M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302932053",
+    "path": "marvel/verified/482.jpg"
+  },
+  "marvel/483": {
+    "series": "marvel",
+    "number": "483",
+    "title": "Death of Wolverine: The Weapon X Program",
+    "source": "https://openlibrary.org/books/OL28554831M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192602",
+    "path": "marvel/verified/483.jpg"
+  },
+  "marvel/484": {
+    "series": "marvel",
+    "number": "484",
+    "title": "Doctor Strange: Blood in the Aether",
+    "source": "https://openlibrary.org/books/OL27231301M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302902995",
+    "path": "marvel/verified/484.jpg"
+  },
+  "marvel/485": {
+    "series": "marvel",
+    "number": "485",
+    "title": "Doctor Strange Vol. 4: Mr. Misery",
+    "source": "https://openlibrary.org/books/OL28640506M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905866",
+    "path": "marvel/verified/485.jpg"
+  },
+  "marvel/486": {
+    "series": "marvel",
+    "number": "486",
+    "title": "Doctor Strange Vol. 5: Secret Empire",
+    "source": "https://openlibrary.org/books/OL30586636M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905897",
+    "path": "marvel/verified/486.jpg"
+  },
+  "marvel/487": {
+    "series": "marvel",
+    "number": "487",
+    "title": "Doctor Strange by Mark Waid Vol. 1",
+    "source": "https://openlibrary.org/books/OL48274731M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302952877",
+    "path": "marvel/verified/487.jpg"
+  },
+  "marvel/488": {
+    "series": "marvel",
+    "number": "488",
+    "title": "Doctor Strange by Jed MacKay Vol. 3: Blood Hunt",
+    "source": "https://openlibrary.org/books/OL52232165M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302954802",
+    "path": "marvel/verified/488.jpg"
+  },
+  "marvel/489": {
+    "series": "marvel",
+    "number": "489",
+    "title": "Doctor Strange Epic Collection: Infinity War",
+    "source": "https://openlibrary.org/books/OL36841244M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302945374",
+    "path": "marvel/verified/489.jpg"
+  },
+  "marvel/490": {
+    "series": "marvel",
+    "number": "490",
+    "title": "Strange Vol. 2: The Doctor Strange of Death",
+    "source": "https://openlibrary.org/books/OL42828690M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302946746",
+    "path": "marvel/verified/490.jpg"
+  },
+  "marvel/491": {
+    "series": "marvel",
+    "number": "491",
+    "title": "Fantastic Four Epic Collection: The Name Is Doom",
+    "source": "https://openlibrary.org/books/OL29470254M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302922030",
+    "path": "marvel/verified/491.jpg"
+  },
+  "marvel/492": {
+    "series": "marvel",
+    "number": "492",
+    "title": "Fantastic Four Epic Collection: This Flame, This Fury",
+    "source": "https://openlibrary.org/books/OL33918974M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302932367",
+    "path": "marvel/verified/492.jpg"
+  },
+  "marvel/493": {
+    "series": "marvel",
+    "number": "493",
+    "title": "Fantastic Four Epic Collection: Battle of the Behemoths",
+    "source": "https://openlibrary.org/books/OL33918954M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302929138",
+    "path": "marvel/verified/493.jpg"
+  },
+  "marvel/494": {
+    "series": "marvel",
+    "number": "494",
+    "title": "Fantastic Four Epic Collection: The New Fantastic Four",
+    "source": "https://openlibrary.org/books/OL36421122M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302946845",
+    "path": "marvel/verified/494.jpg"
+  },
+  "marvel/495": {
+    "series": "marvel",
+    "number": "495",
+    "title": "Fantastic Four Epic Collection: The Coming of Galactus",
+    "source": "https://openlibrary.org/books/OL42769335M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302950415",
+    "path": "marvel/verified/495.jpg"
+  },
+  "marvel/496": {
+    "series": "marvel",
+    "number": "496",
+    "title": "Fantastic Four Epic Collection: Four No More",
+    "source": "https://openlibrary.org/books/OL57517299M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302960551",
+    "path": "marvel/verified/496.jpg"
+  },
+  "marvel/497": {
+    "series": "marvel",
+    "number": "497",
+    "title": "Fantastic Four Epic Collection: Counter-Earth Must Die",
+    "source": "https://openlibrary.org/books/OL51810049M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302955441",
+    "path": "marvel/verified/497.jpg"
+  },
+  "marvel/498": {
+    "series": "marvel",
+    "number": "498",
+    "title": "Fantastic Four Epic Collection: Atlantis Rising",
+    "source": "https://openlibrary.org/books/OL50636077M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302956394",
+    "path": "marvel/verified/498.jpg"
+  },
+  "marvel/499": {
+    "series": "marvel",
+    "number": "499",
+    "title": "Fantastic Four Epic Collection: The Possession of Franklin Richards",
+    "source": "https://openlibrary.org/books/OL60833980M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302960568",
+    "path": "marvel/verified/499.jpg"
+  },
+  "marvel/500": {
+    "series": "marvel",
+    "number": "500",
+    "title": "Fear Itself",
+    "source": "https://openlibrary.org/books/OL27138235M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785156635",
+    "path": "marvel/verified/500.jpg"
+  },
+  "marvel/501": {
+    "series": "marvel",
+    "number": "501",
+    "title": "Incredible Hulk Epic Collection: Ghosts of the Past",
+    "source": "https://openlibrary.org/books/OL28571201M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192992",
+    "path": "marvel/verified/501.jpg"
+  },
+  "marvel/502": {
+    "series": "marvel",
+    "number": "502",
+    "title": "Incredible Hulk Epic Collection: And Now... the Wolverine",
+    "source": "https://openlibrary.org/books/OL38065758M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302933609",
+    "path": "marvel/verified/502.jpg"
+  },
+  "marvel/503": {
+    "series": "marvel",
+    "number": "503",
+    "title": "Invincible Iron Man: Reboot",
+    "source": "https://openlibrary.org/books/OL27204580M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785195207",
+    "path": "marvel/verified/503.jpg"
+  },
+  "marvel/504": {
+    "series": "marvel",
+    "number": "504",
+    "title": "Invincible Iron Man: The War Machines",
+    "source": "https://openlibrary.org/books/OL27219479M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785195214",
+    "path": "marvel/verified/504.jpg"
+  },
+  "marvel/505": {
+    "series": "marvel",
+    "number": "505",
+    "title": "Invincible Iron Man by Gerry Duggan Vol. 2",
+    "source": "https://openlibrary.org/books/OL48259711M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302947590",
+    "path": "marvel/verified/505.jpg"
+  },
+  "marvel/506": {
+    "series": "marvel",
+    "number": "506",
+    "title": "Invincible Iron Man Vol. 4: Stark Disassembled",
+    "source": "https://openlibrary.org/books/OL28462341M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785136866",
+    "path": "marvel/verified/506.jpg"
+  },
+  "marvel/507": {
+    "series": "marvel",
+    "number": "507",
+    "title": "Invincible Iron Man Vol. 10: Long Way Down",
+    "source": "https://openlibrary.org/books/OL28486674M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785160489",
+    "path": "marvel/verified/507.jpg"
+  },
+  "marvel/508": {
+    "series": "marvel",
+    "number": "508",
+    "title": "Invincible Iron Man: Stark Resilient",
+    "source": "https://openlibrary.org/books/OL28463385M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785145561",
+    "path": "marvel/verified/508.jpg"
+  },
+  "marvel/509": {
+    "series": "marvel",
+    "number": "509",
+    "title": "Invincible Iron Man: The Future",
+    "source": "https://openlibrary.org/books/OL28503407M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785165224",
+    "path": "marvel/verified/509.jpg"
+  },
+  "marvel/510": {
+    "series": "marvel",
+    "number": "510",
+    "title": "Invincible Iron Man: World's Most Wanted",
+    "source": "https://openlibrary.org/books/OL28443387M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785136859",
+    "path": "marvel/verified/510.jpg"
+  },
+  "marvel/511": {
+    "series": "marvel",
+    "number": "511",
+    "title": "Invincible Iron Man: The Five Nightmares",
+    "source": "https://openlibrary.org/books/OL27124219M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785134121",
+    "path": "marvel/verified/511.jpg"
+  },
+  "marvel/512": {
+    "series": "marvel",
+    "number": "512",
+    "title": "Invincible Iron Man: Ironheart - Choices",
+    "source": "https://openlibrary.org/books/OL26960112M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302906740",
+    "path": "marvel/verified/512.jpg"
+  },
+  "marvel/513": {
+    "series": "marvel",
+    "number": "513",
+    "title": "Invincible Iron Man: Ironheart - Riri Williams",
+    "source": "https://openlibrary.org/books/OL26925218M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302906719",
+    "path": "marvel/verified/513.jpg"
+  },
+  "marvel/514": {
+    "series": "marvel",
+    "number": "514",
+    "title": "Iron Man: Iron Metropolitan",
+    "source": "https://openlibrary.org/books/OL27157385M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785189428",
+    "path": "marvel/verified/514.jpg"
+  },
+  "marvel/515": {
+    "series": "marvel",
+    "number": "515",
+    "title": "Tony Stark: Iron Man Vol. 3",
+    "source": "https://openlibrary.org/books/OL28726419M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302914431",
+    "path": "marvel/verified/515.jpg"
+  },
+  "marvel/516": {
+    "series": "marvel",
+    "number": "516",
+    "title": "Iron Man Epic Collection: Age of Innocence",
+    "source": "https://openlibrary.org/books/OL51798345M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302959586",
+    "path": "marvel/verified/516.jpg"
+  },
+  "marvel/517": {
+    "series": "marvel",
+    "number": "517",
+    "title": "Iron Man Epic Collection: Battle Royal",
+    "source": "https://openlibrary.org/books/OL36143180M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302933616",
+    "path": "marvel/verified/517.jpg"
+  },
+  "marvel/518": {
+    "series": "marvel",
+    "number": "518",
+    "title": "Iron Man Epic Collection: Doom",
+    "source": "https://openlibrary.org/books/OL42690810M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302950446",
+    "path": "marvel/verified/518.jpg"
+  },
+  "marvel/519": {
+    "series": "marvel",
+    "number": "519",
+    "title": "Iron Man Epic Collection: Duel of Iron",
+    "source": "https://openlibrary.org/books/OL28584705M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785195061",
+    "path": "marvel/verified/519.jpg"
+  },
+  "marvel/520": {
+    "series": "marvel",
+    "number": "520",
+    "title": "Iron Man Epic Collection: Stark Wars",
+    "source": "https://openlibrary.org/books/OL28554853M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192909",
+    "path": "marvel/verified/520.jpg"
+  },
+  "marvel/521": {
+    "series": "marvel",
+    "number": "521",
+    "title": "Iron Man Epic Collection: Ten Rings to Rule the World",
+    "source": "https://openlibrary.org/books/OL57569901M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302960599",
+    "path": "marvel/verified/521.jpg"
+  },
+  "marvel/522": {
+    "series": "marvel",
+    "number": "522",
+    "title": "Iron Man Epic Collection: The Fury of the Firebrand",
+    "source": "https://openlibrary.org/books/OL29483337M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302922078",
+    "path": "marvel/verified/522.jpg"
+  },
+  "marvel/523": {
+    "series": "marvel",
+    "number": "523",
+    "title": "Iron Man Epic Collection: The Golden Avenger",
+    "source": "https://openlibrary.org/books/OL28544370M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785188636",
+    "path": "marvel/verified/523.jpg"
+  },
+  "marvel/524": {
+    "series": "marvel",
+    "number": "524",
+    "title": "Iron Man Epic Collection: War Machine",
+    "source": "https://openlibrary.org/books/OL29455859M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302923518",
+    "path": "marvel/verified/524.jpg"
+  },
+  "marvel/525": {
+    "series": "marvel",
+    "number": "525",
+    "title": "Mighty Avengers: Family Bonding",
+    "source": "https://openlibrary.org/books/OL27178470M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785188759",
+    "path": "marvel/verified/525.jpg"
+  },
+  "marvel/526": {
+    "series": "marvel",
+    "number": "526",
+    "title": "Mighty Avengers: No Single Hero",
+    "source": "https://openlibrary.org/books/OL27178469M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785188742",
+    "path": "marvel/verified/526.jpg"
+  },
+  "marvel/527": {
+    "series": "marvel",
+    "number": "527",
+    "title": "New Avengers Vol. 5: Civil War",
+    "source": "https://openlibrary.org/books/OL9454145M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785124467",
+    "path": "marvel/verified/527.jpg"
+  },
+  "marvel/528": {
+    "series": "marvel",
+    "number": "528",
+    "title": "Spider-Man/Deadpool Modern Era Epic Collection: Isn't It Bromantic",
+    "source": "https://openlibrary.org/books/OL46656508M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302951641",
+    "path": "marvel/verified/528.jpg"
+  },
+  "marvel/529": {
+    "series": "marvel",
+    "number": "529",
+    "title": "Spider-Man/Doctor Strange: The Way to Dusty Death",
+    "source": "https://openlibrary.org/books/OL28630492M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302907013",
+    "path": "marvel/verified/529.jpg"
+  },
+  "marvel/530": {
+    "series": "marvel",
+    "number": "530",
+    "title": "Thor by Donny Cates Vol. 1: The Devourer King",
+    "source": "https://openlibrary.org/books/OL29539313M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302920869",
+    "path": "marvel/verified/530.jpg"
+  },
+  "marvel/531": {
+    "series": "marvel",
+    "number": "531",
+    "title": "King Thor",
+    "source": "https://openlibrary.org/books/OL29454844M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921026",
+    "path": "marvel/verified/531.jpg"
+  },
+  "marvel/532": {
+    "series": "marvel",
+    "number": "532",
+    "title": "Thor Epic Collection: Blood and Thunder",
+    "source": "https://openlibrary.org/books/OL38065760M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302948269",
+    "path": "marvel/verified/532.jpg"
+  },
+  "marvel/533": {
+    "series": "marvel",
+    "number": "533",
+    "title": "Thor Epic Collection: The Final Gauntlet",
+    "source": "https://openlibrary.org/books/OL34701967M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302930882",
+    "path": "marvel/verified/533.jpg"
+  },
+  "marvel/534": {
+    "series": "marvel",
+    "number": "534",
+    "title": "Thor Epic Collection: To Wake the Mangog",
+    "source": "https://openlibrary.org/books/OL28554855M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785191735",
+    "path": "marvel/verified/534.jpg"
+  },
+  "marvel/535": {
+    "series": "marvel",
+    "number": "535",
+    "title": "Thor Epic Collection: War of the Gods",
+    "source": "https://openlibrary.org/books/OL34988907M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302933647",
+    "path": "marvel/verified/535.jpg"
+  },
+  "marvel/536": {
+    "series": "marvel",
+    "number": "536",
+    "title": "Ultimate Comics Spider-Man by Brian Michael Bendis Vol. 4",
+    "source": "https://openlibrary.org/books/OL28520259M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785165040",
+    "path": "marvel/verified/536.jpg"
+  },
+  "marvel/537": {
+    "series": "marvel",
+    "number": "537",
+    "title": "Ultimate Fantastic Four Vol. 7: God War",
+    "source": "https://openlibrary.org/books/OL9838314M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785121749",
+    "path": "marvel/verified/537.jpg"
+  },
+  "marvel/538": {
+    "series": "marvel",
+    "number": "538",
+    "title": "Ultimate Fantastic Four Vol. 8: Devils",
+    "source": "https://openlibrary.org/books/OL9388257M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785124504",
+    "path": "marvel/verified/538.jpg"
+  },
+  "marvel/539": {
+    "series": "marvel",
+    "number": "539",
+    "title": "Uncanny Avengers: Civil War II",
+    "source": "https://openlibrary.org/books/OL26934111M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302902346",
+    "path": "marvel/verified/539.jpg"
+  },
+  "marvel/540": {
+    "series": "marvel",
+    "number": "540",
+    "title": "X-Force by Benjamin Percy Vol. 1",
+    "source": "https://openlibrary.org/books/OL29455930M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302919887",
+    "path": "marvel/verified/540.jpg"
+  },
+  "marvel/541": {
+    "series": "marvel",
+    "number": "541",
+    "title": "X-Force by Benjamin Percy Vol. 2",
+    "source": "https://openlibrary.org/books/OL40123570M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302950026",
+    "path": "marvel/verified/541.jpg"
+  },
+  "marvel/542": {
+    "series": "marvel",
+    "number": "542",
+    "title": "X-Force by Benjamin Percy Vol. 3",
+    "source": "https://openlibrary.org/books/OL34709542M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927219",
+    "path": "marvel/verified/542.jpg"
+  },
+  "marvel/543": {
+    "series": "marvel",
+    "number": "543",
+    "title": "X-Force by Benjamin Percy Vol. 4",
+    "source": "https://openlibrary.org/books/OL34184758M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927226",
+    "path": "marvel/verified/543.jpg"
+  },
+  "marvel/544": {
+    "series": "marvel",
+    "number": "544",
+    "title": "X-Force by Benjamin Percy Vol. 5",
+    "source": "https://openlibrary.org/books/OL38071685M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302932664",
+    "path": "marvel/verified/544.jpg"
+  },
+  "marvel/545": {
+    "series": "marvel",
+    "number": "545",
+    "title": "X-Force by Benjamin Percy Vol. 6",
+    "source": "https://openlibrary.org/books/OL42730118M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302947675",
+    "path": "marvel/verified/545.jpg"
+  },
+  "marvel/546": {
+    "series": "marvel",
+    "number": "546",
+    "title": "X-Force by Benjamin Percy Vol. 7",
+    "source": "https://openlibrary.org/books/OL46810589M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302947682",
+    "path": "marvel/verified/546.jpg"
+  },
+  "marvel/547": {
+    "series": "marvel",
+    "number": "547",
+    "title": "X-Force by Benjamin Percy Vol. 8",
+    "source": "https://openlibrary.org/books/OL48273862M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302951542",
+    "path": "marvel/verified/547.jpg"
+  },
+  "marvel/548": {
+    "series": "marvel",
+    "number": "548",
+    "title": "X-Force by Benjamin Percy Vol. 9",
+    "source": "https://openlibrary.org/books/OL51111685M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302954741",
+    "path": "marvel/verified/548.jpg"
+  },
+  "marvel/549": {
+    "series": "marvel",
+    "number": "549",
+    "title": "X-Force by Craig Kyle and Chris Yost: The Complete Collection Vol. 2",
+    "source": "https://openlibrary.org/books/OL28539468M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190004",
+    "path": "marvel/verified/549.jpg"
+  },
+  "dc-comics/595": {
+    "series": "dc-comics",
+    "number": "595",
+    "title": "Aquaman: The Trench",
+    "source": "https://openlibrary.org/books/OL25307915M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235512",
+    "path": "dc-comics/verified/595.jpg"
+  },
+  "dc-comics/596": {
+    "series": "dc-comics",
+    "number": "596",
+    "title": "Aquaman: The Others",
+    "source": "https://openlibrary.org/books/OL27146212M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401240165",
+    "path": "dc-comics/verified/596.jpg"
+  },
+  "dc-comics/597": {
+    "series": "dc-comics",
+    "number": "597",
+    "title": "Aquaman Vol. 1: Unspoken Water",
+    "source": "https://openlibrary.org/books/OL28940429M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779501431",
+    "path": "dc-comics/verified/597.jpg"
+  },
+  "dc-comics/598": {
+    "series": "dc-comics",
+    "number": "598",
+    "title": "Aquaman: Andromeda",
+    "source": "https://openlibrary.org/books/OL38467073M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779517333",
+    "path": "dc-comics/verified/598.jpg"
+  },
+  "dc-comics/599": {
+    "series": "dc-comics",
+    "number": "599",
+    "title": "Astro City: Life in the Big City",
+    "source": "https://openlibrary.org/books/OL25318084M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232610",
+    "path": "dc-comics/verified/599.jpg"
+  },
+  "dc-comics/600": {
+    "series": "dc-comics",
+    "number": "600",
+    "title": "Astro City: Local Heroes",
+    "source": "https://openlibrary.org/books/OL8367177M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202842",
+    "path": "dc-comics/verified/600.jpg"
+  },
+  "dc-comics/601": {
+    "series": "dc-comics",
+    "number": "601",
+    "title": "Astro City Vol. 2: Confession",
+    "source": "https://openlibrary.org/books/OL30393923M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401258306",
+    "path": "dc-comics/verified/601.jpg"
+  },
+  "dc-comics/602": {
+    "series": "dc-comics",
+    "number": "602",
+    "title": "Batman: White Knight Presents: Harley Quinn",
+    "source": "https://openlibrary.org/books/OL34366123M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779514912",
+    "path": "dc-comics/verified/602.jpg"
+  },
+  "dc-comics/603": {
+    "series": "dc-comics",
+    "number": "603",
+    "title": "Batman Beyond: 10,000 Clowns",
+    "source": "https://openlibrary.org/books/OL27147961M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401240349",
+    "path": "dc-comics/verified/603.jpg"
+  },
+  "dc-comics/604": {
+    "series": "dc-comics",
+    "number": "604",
+    "title": "Batman Beyond: Industrial Revolution",
+    "source": "https://openlibrary.org/books/OL25291968M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401233747",
+    "path": "dc-comics/verified/604.jpg"
+  },
+  "dc-comics/605": {
+    "series": "dc-comics",
+    "number": "605",
+    "title": "Batman Beyond Vol. 1: Brave New Worlds",
+    "source": "https://openlibrary.org/books/OL27311482M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401261917",
+    "path": "dc-comics/verified/605.jpg"
+  },
+  "dc-comics/606": {
+    "series": "dc-comics",
+    "number": "606",
+    "title": "Batman Beyond Vol. 2: City of Yesterday",
+    "source": "https://openlibrary.org/books/OL27311492M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401264703",
+    "path": "dc-comics/verified/606.jpg"
+  },
+  "dc-comics/607": {
+    "series": "dc-comics",
+    "number": "607",
+    "title": "Batman Beyond Vol. 6: Divide, Conquer, and Kill",
+    "source": "https://openlibrary.org/books/OL28088666M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401295479",
+    "path": "dc-comics/verified/607.jpg"
+  },
+  "dc-comics/608": {
+    "series": "dc-comics",
+    "number": "608",
+    "title": "Batman Beyond Vol. 7: First Flight",
+    "source": "https://openlibrary.org/books/OL29848004M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779502872",
+    "path": "dc-comics/verified/608.jpg"
+  },
+  "dc-comics/609": {
+    "series": "dc-comics",
+    "number": "609",
+    "title": "Batman Beyond Vol. 8: The Eradication Agenda",
+    "source": "https://openlibrary.org/books/OL29884170M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779505736",
+    "path": "dc-comics/verified/609.jpg"
+  },
+  "dc-comics/610": {
+    "series": "dc-comics",
+    "number": "610",
+    "title": "Batman Beyond: Neo-Year",
+    "source": "https://openlibrary.org/books/OL38410458M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779517562",
+    "path": "dc-comics/verified/610.jpg"
+  },
+  "dc-comics/611": {
+    "series": "dc-comics",
+    "number": "611",
+    "title": "Batman Beyond: Neo-Gothic",
+    "source": "https://openlibrary.org/books/OL51039314M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779525154",
+    "path": "dc-comics/verified/611.jpg"
+  },
+  "dc-comics/612": {
+    "series": "dc-comics",
+    "number": "612",
+    "title": "Batman: Detective Comics Vol. 2: Arkham Knight",
+    "source": "https://openlibrary.org/books/OL28927520M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779501646",
+    "path": "dc-comics/verified/612.jpg"
+  },
+  "dc-comics/613": {
+    "series": "dc-comics",
+    "number": "613",
+    "title": "Batman: Detective Comics Vol. 3: Arkham Rising",
+    "source": "https://openlibrary.org/books/OL38407426M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779518057",
+    "path": "dc-comics/verified/613.jpg"
+  },
+  "dc-comics/614": {
+    "series": "dc-comics",
+    "number": "614",
+    "title": "Batman: The Dark Knight: Golden Dawn",
+    "source": "https://openlibrary.org/books/OL25284437M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232153",
+    "path": "dc-comics/verified/614.jpg"
+  },
+  "dc-comics/615": {
+    "series": "dc-comics",
+    "number": "615",
+    "title": "Batman: The Dark Knight: Knight Terrors",
+    "source": "https://openlibrary.org/books/OL25347599M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235437",
+    "path": "dc-comics/verified/615.jpg"
+  },
+  "dc-comics/616": {
+    "series": "dc-comics",
+    "number": "616",
+    "title": "Batman: The Dark Knight: Clay",
+    "source": "https://openlibrary.org/books/OL27163147M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401246204",
+    "path": "dc-comics/verified/616.jpg"
+  },
+  "dc-comics/617": {
+    "series": "dc-comics",
+    "number": "617",
+    "title": "Batman: The Dark Knight: Master Race",
+    "source": "https://openlibrary.org/books/OL26928708M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401265137",
+    "path": "dc-comics/verified/617.jpg"
+  },
+  "dc-comics/618": {
+    "series": "dc-comics",
+    "number": "618",
+    "title": "Batman: Joker's Asylum",
+    "source": "https://openlibrary.org/books/OL39649087M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779516374",
+    "path": "dc-comics/verified/618.jpg"
+  },
+  "dc-comics/619": {
+    "series": "dc-comics",
+    "number": "619",
+    "title": "Batman: Under the Red Hood",
+    "source": "https://openlibrary.org/books/OL25224582M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401231453",
+    "path": "dc-comics/verified/619.jpg"
+  },
+  "dc-comics/620": {
+    "series": "dc-comics",
+    "number": "620",
+    "title": "Batman Arkham: Catwoman",
+    "source": "https://openlibrary.org/books/OL35561789M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401299804",
+    "path": "dc-comics/verified/620.jpg"
+  },
+  "dc-comics/621": {
+    "series": "dc-comics",
+    "number": "621",
+    "title": "Batman Arkham: Poison Ivy",
+    "source": "https://openlibrary.org/books/OL26542892M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401264451",
+    "path": "dc-comics/verified/621.jpg"
+  },
+  "dc-comics/622": {
+    "series": "dc-comics",
+    "number": "622",
+    "title": "Batman Arkham: Joker's Daughter",
+    "source": "https://openlibrary.org/books/OL26751228M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401275013",
+    "path": "dc-comics/verified/622.jpg"
+  },
+  "dc-comics/623": {
+    "series": "dc-comics",
+    "number": "623",
+    "title": "Batwoman Vol. 1: Hydrology",
+    "source": "https://openlibrary.org/books/OL25190139M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234652",
+    "path": "dc-comics/verified/623.jpg"
+  },
+  "dc-comics/624": {
+    "series": "dc-comics",
+    "number": "624",
+    "title": "Batwoman: World's Finest",
+    "source": "https://openlibrary.org/books/OL27151772M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401242466",
+    "path": "dc-comics/verified/624.jpg"
+  },
+  "dc-comics/625": {
+    "series": "dc-comics",
+    "number": "625",
+    "title": "Batwoman: To Drown the World",
+    "source": "https://openlibrary.org/books/OL27140679M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401237905",
+    "path": "dc-comics/verified/625.jpg"
+  },
+  "dc-comics/626": {
+    "series": "dc-comics",
+    "number": "626",
+    "title": "Batwoman: This Blood Is Thick",
+    "source": "https://openlibrary.org/books/OL27155734M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401246211",
+    "path": "dc-comics/verified/626.jpg"
+  },
+  "dc-comics/627": {
+    "series": "dc-comics",
+    "number": "627",
+    "title": "Batwoman Vol. 5: Webs",
+    "source": "https://openlibrary.org/books/OL27167935M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401250829",
+    "path": "dc-comics/verified/627.jpg"
+  },
+  "dc-comics/628": {
+    "series": "dc-comics",
+    "number": "628",
+    "title": "Batwoman: The Many Arms of Death",
+    "source": "https://openlibrary.org/books/OL26942157M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401274306",
+    "path": "dc-comics/verified/628.jpg"
+  },
+  "dc-comics/629": {
+    "series": "dc-comics",
+    "number": "629",
+    "title": "Birds of Prey: Of Like Minds",
+    "source": "https://openlibrary.org/books/OL3437890M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401201920",
+    "path": "dc-comics/verified/629.jpg"
+  },
+  "dc-comics/630": {
+    "series": "dc-comics",
+    "number": "630",
+    "title": "Birds of Prey Vol. 3: Between Dark & Dawn",
+    "source": "https://openlibrary.org/books/OL8367652M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209407",
+    "path": "dc-comics/verified/630.jpg"
+  },
+  "dc-comics/631": {
+    "series": "dc-comics",
+    "number": "631",
+    "title": "Birds of Prey Vol. 4: The Battle Within",
+    "source": "https://openlibrary.org/books/OL8367768M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401210960",
+    "path": "dc-comics/verified/631.jpg"
+  },
+  "dc-comics/632": {
+    "series": "dc-comics",
+    "number": "632",
+    "title": "Birds of Prey Vol. 5: Perfect Pitch",
+    "source": "https://openlibrary.org/books/OL8367818M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401211912",
+    "path": "dc-comics/verified/632.jpg"
+  },
+  "dc-comics/633": {
+    "series": "dc-comics",
+    "number": "633",
+    "title": "Birds of Prey Vol. 3: Bird Undercover",
+    "source": "https://openlibrary.org/books/OL57746617M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781799501190",
+    "path": "dc-comics/verified/633.jpg"
+  },
+  "dc-comics/634": {
+    "series": "dc-comics",
+    "number": "634",
+    "title": "Black Adam Vol. 1: Theogony",
+    "source": "https://openlibrary.org/books/OL39733634M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779520098",
+    "path": "dc-comics/verified/634.jpg"
+  },
+  "dc-comics/635": {
+    "series": "dc-comics",
+    "number": "635",
+    "title": "Black Adam Vol. 2: East of Egypt",
+    "source": "https://openlibrary.org/books/OL48837070M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779520890",
+    "path": "dc-comics/verified/635.jpg"
+  },
+  "dc-comics/636": {
+    "series": "dc-comics",
+    "number": "636",
+    "title": "Blue Beetle Vol. 1: Shellshocked",
+    "source": "https://openlibrary.org/books/OL8367672M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209650",
+    "path": "dc-comics/verified/636.jpg"
+  },
+  "dc-comics/637": {
+    "series": "dc-comics",
+    "number": "637",
+    "title": "Blue Beetle Vol. 2: Road Trip",
+    "source": "https://openlibrary.org/books/OL9730491M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401213619",
+    "path": "dc-comics/verified/637.jpg"
+  },
+  "dc-comics/638": {
+    "series": "dc-comics",
+    "number": "638",
+    "title": "Blue Beetle Vol. 3: Reach for the Stars",
+    "source": "https://openlibrary.org/books/OL11590884M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401216429",
+    "path": "dc-comics/verified/638.jpg"
+  },
+  "dc-comics/639": {
+    "series": "dc-comics",
+    "number": "639",
+    "title": "Blue Beetle Vol. 1: Metamorphosis",
+    "source": "https://openlibrary.org/books/OL25347954M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401237134",
+    "path": "dc-comics/verified/639.jpg"
+  },
+  "dc-comics/640": {
+    "series": "dc-comics",
+    "number": "640",
+    "title": "Blue Beetle Vol. 1: Scarab War!",
+    "source": "https://openlibrary.org/books/OL51636510M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779527059",
+    "path": "dc-comics/verified/640.jpg"
+  },
+  "dc-comics/641": {
+    "series": "dc-comics",
+    "number": "641",
+    "title": "Blue Beetle Vol. 2: Forever Blue",
+    "source": "https://openlibrary.org/books/OL57516258M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779528599",
+    "path": "dc-comics/verified/641.jpg"
+  },
+  "dc-comics/642": {
+    "series": "dc-comics",
+    "number": "642",
+    "title": "Booster Gold: 52 Pick-Up",
+    "source": "https://openlibrary.org/books/OL11590962M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401217877",
+    "path": "dc-comics/verified/642.jpg"
+  },
+  "dc-comics/643": {
+    "series": "dc-comics",
+    "number": "643",
+    "title": "Countdown to Final Crisis Vol. 2",
+    "source": "https://openlibrary.org/books/OL11590987M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401218249",
+    "path": "dc-comics/verified/643.jpg"
+  },
+  "dc-comics/644": {
+    "series": "dc-comics",
+    "number": "644",
+    "title": "Deathstroke Vol. 1: Legacy",
+    "source": "https://openlibrary.org/books/OL25283478M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234812",
+    "path": "dc-comics/verified/644.jpg"
+  },
+  "dc-comics/645": {
+    "series": "dc-comics",
+    "number": "645",
+    "title": "Deathstroke Inc. Vol. 1: King of the Super-Villains",
+    "source": "https://openlibrary.org/books/OL42732145M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779520371",
+    "path": "dc-comics/verified/645.jpg"
+  },
+  "dc-comics/646": {
+    "series": "dc-comics",
+    "number": "646",
+    "title": "Deathstroke Inc. Vol. 2: Year One",
+    "source": "https://openlibrary.org/books/OL39386162M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779519825",
+    "path": "dc-comics/verified/646.jpg"
+  },
+  "dc-comics/647": {
+    "series": "dc-comics",
+    "number": "647",
+    "title": "Ex Machina: The First Hundred Days",
+    "source": "https://openlibrary.org/books/OL25429067M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401206123",
+    "path": "dc-comics/verified/647.jpg"
+  },
+  "dc-comics/648": {
+    "series": "dc-comics",
+    "number": "648",
+    "title": "Ex Machina Vol. 3: Fact v. Fiction",
+    "source": "https://openlibrary.org/books/OL8367692M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209889",
+    "path": "dc-comics/verified/648.jpg"
+  },
+  "dc-comics/649": {
+    "series": "dc-comics",
+    "number": "649",
+    "title": "Ex Machina Vol. 4: March to War",
+    "source": "https://openlibrary.org/books/OL8367698M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209971",
+    "path": "dc-comics/verified/649.jpg"
+  },
+  "dc-comics/650": {
+    "series": "dc-comics",
+    "number": "650",
+    "title": "Ex Machina Vol. 5: Smoke, Smoke",
+    "source": "https://openlibrary.org/books/OL8367870M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401213220",
+    "path": "dc-comics/verified/650.jpg"
+  },
+  "dc-comics/651": {
+    "series": "dc-comics",
+    "number": "651",
+    "title": "Ex Machina Vol. 6: Power Down",
+    "source": "https://openlibrary.org/books/OL9606782M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401214982",
+    "path": "dc-comics/verified/651.jpg"
+  },
+  "dc-comics/652": {
+    "series": "dc-comics",
+    "number": "652",
+    "title": "Ex Machina Vol. 7: Ex Cathedra",
+    "source": "https://openlibrary.org/books/OL11591003M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401218591",
+    "path": "dc-comics/verified/652.jpg"
+  },
+  "dc-comics/653": {
+    "series": "dc-comics",
+    "number": "653",
+    "title": "Ex Machina Vol. 8: Dirty Tricks",
+    "source": "https://openlibrary.org/books/OL25434301M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401225193",
+    "path": "dc-comics/verified/653.jpg"
+  },
+  "dc-comics/654": {
+    "series": "dc-comics",
+    "number": "654",
+    "title": "Ex Machina Vol. 9: Ring Out the Old",
+    "source": "https://openlibrary.org/books/OL24241309M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401226947",
+    "path": "dc-comics/verified/654.jpg"
+  },
+  "dc-comics/655": {
+    "series": "dc-comics",
+    "number": "655",
+    "title": "Ex Machina Vol. 10: Term Limits",
+    "source": "https://openlibrary.org/books/OL25434303M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401228361",
+    "path": "dc-comics/verified/655.jpg"
+  },
+  "dc-comics/656": {
+    "series": "dc-comics",
+    "number": "656",
+    "title": "The Flash Vol. 7: Savage World",
+    "source": "https://openlibrary.org/books/OL27724345M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401263652",
+    "path": "dc-comics/verified/656.jpg"
+  },
+  "dc-comics/657": {
+    "series": "dc-comics",
+    "number": "657",
+    "title": "The Flash Vol. 18: The Search for Barry Allen",
+    "source": "https://openlibrary.org/books/OL40142884M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779520173",
+    "path": "dc-comics/verified/657.jpg"
+  },
+  "dc-comics/658": {
+    "series": "dc-comics",
+    "number": "658",
+    "title": "The Flash Vol. 6: The Secret of Barry Allen",
+    "source": "https://openlibrary.org/books/OL8367495M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401207236",
+    "path": "dc-comics/verified/658.jpg"
+  },
+  "dc-comics/659": {
+    "series": "dc-comics",
+    "number": "659",
+    "title": "The Flash Vol. 7: Rogue War",
+    "source": "https://openlibrary.org/books/OL8367638M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209247",
+    "path": "dc-comics/verified/659.jpg"
+  },
+  "dc-comics/660": {
+    "series": "dc-comics",
+    "number": "660",
+    "title": "The World of Flashpoint: Featuring Batman",
+    "source": "https://openlibrary.org/books/OL25308867M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234058",
+    "path": "dc-comics/verified/660.jpg"
+  },
+  "dc-comics/661": {
+    "series": "dc-comics",
+    "number": "661",
+    "title": "The World of Flashpoint: Featuring Green Lantern",
+    "source": "https://openlibrary.org/books/OL26106675M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234065",
+    "path": "dc-comics/verified/661.jpg"
+  },
+  "dc-comics/662": {
+    "series": "dc-comics",
+    "number": "662",
+    "title": "The World of Flashpoint: Featuring Superman",
+    "source": "https://openlibrary.org/books/OL25308869M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234348",
+    "path": "dc-comics/verified/662.jpg"
+  },
+  "dc-comics/663": {
+    "series": "dc-comics",
+    "number": "663",
+    "title": "The World of Flashpoint: Featuring The Flash",
+    "source": "https://openlibrary.org/books/OL26116024M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234089",
+    "path": "dc-comics/verified/663.jpg"
+  },
+  "dc-comics/664": {
+    "series": "dc-comics",
+    "number": "664",
+    "title": "The World of Flashpoint: Featuring Wonder Woman",
+    "source": "https://openlibrary.org/books/OL25308868M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234102",
+    "path": "dc-comics/verified/664.jpg"
+  },
+  "dc-comics/665": {
+    "series": "dc-comics",
+    "number": "665",
+    "title": "Green Arrow Vol. 1: The Midas Touch",
+    "source": "https://openlibrary.org/books/OL25151266M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234867",
+    "path": "dc-comics/verified/665.jpg"
+  },
+  "dc-comics/666": {
+    "series": "dc-comics",
+    "number": "666",
+    "title": "Green Arrow: Triple Threat",
+    "source": "https://openlibrary.org/books/OL27206772M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401238421",
+    "path": "dc-comics/verified/666.jpg"
+  },
+  "dc-comics/667": {
+    "series": "dc-comics",
+    "number": "667",
+    "title": "Green Arrow Vol. 7: Kingdom",
+    "source": "https://openlibrary.org/books/OL27191924M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401257620",
+    "path": "dc-comics/verified/667.jpg"
+  },
+  "dc-comics/668": {
+    "series": "dc-comics",
+    "number": "668",
+    "title": "Green Arrow Vol. 8: The End of the Road",
+    "source": "https://openlibrary.org/books/OL28088656M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401298999",
+    "path": "dc-comics/verified/668.jpg"
+  },
+  "dc-comics/669": {
+    "series": "dc-comics",
+    "number": "669",
+    "title": "Green Arrow Vol. 1: Reunion",
+    "source": "https://openlibrary.org/books/OL51054087M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779524744",
+    "path": "dc-comics/verified/669.jpg"
+  },
+  "dc-comics/670": {
+    "series": "dc-comics",
+    "number": "670",
+    "title": "Green Arrow Vol. 4: Fresh Water Kills",
+    "source": "https://openlibrary.org/books/OL60858696M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781799505174",
+    "path": "dc-comics/verified/670.jpg"
+  },
+  "dc-comics/671": {
+    "series": "dc-comics",
+    "number": "671",
+    "title": "Green Lantern: Revenge of the Green Lanterns",
+    "source": "https://openlibrary.org/books/OL23972692M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209605",
+    "path": "dc-comics/verified/671.jpg"
+  },
+  "dc-comics/672": {
+    "series": "dc-comics",
+    "number": "672",
+    "title": "Green Lantern: War of the Green Lanterns",
+    "source": "https://openlibrary.org/books/OL25291959M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232344",
+    "path": "dc-comics/verified/672.jpg"
+  },
+  "dc-comics/673": {
+    "series": "dc-comics",
+    "number": "673",
+    "title": "War of the Green Lanterns: Aftermath",
+    "source": "https://openlibrary.org/books/OL25284426M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401233433",
+    "path": "dc-comics/verified/673.jpg"
+  },
+  "dc-comics/674": {
+    "series": "dc-comics",
+    "number": "674",
+    "title": "Green Lantern Corps: Edge of Oblivion",
+    "source": "https://openlibrary.org/books/OL27223176M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401265502",
+    "path": "dc-comics/verified/674.jpg"
+  },
+  "dc-comics/675": {
+    "series": "dc-comics",
+    "number": "675",
+    "title": "Green Lantern Corps: The Lost Army",
+    "source": "https://openlibrary.org/books/OL27215142M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401261269",
+    "path": "dc-comics/verified/675.jpg"
+  },
+  "dc-comics/676": {
+    "series": "dc-comics",
+    "number": "676",
+    "title": "Green Lantern: Tales of the Sinestro Corps",
+    "source": "https://openlibrary.org/books/OL26137157M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401223267",
+    "path": "dc-comics/verified/676.jpg"
+  },
+  "dc-comics/677": {
+    "series": "dc-comics",
+    "number": "677",
+    "title": "Green Lantern: New Guardians: The Ring Bearer",
+    "source": "https://openlibrary.org/books/OL25347583M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401237073",
+    "path": "dc-comics/verified/677.jpg"
+  },
+  "dc-comics/678": {
+    "series": "dc-comics",
+    "number": "678",
+    "title": "Green Lantern: New Guardians Vol. 2: Beyond Hope",
+    "source": "https://openlibrary.org/books/OL27162340M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401242930",
+    "path": "dc-comics/verified/678.jpg"
+  },
+  "dc-comics/679": {
+    "series": "dc-comics",
+    "number": "679",
+    "title": "Green Lantern: New Guardians Vol. 6: Storming the Gates",
+    "source": "https://openlibrary.org/books/OL27186139M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401254773",
+    "path": "dc-comics/verified/679.jpg"
+  },
+  "dc-comics/680": {
+    "series": "dc-comics",
+    "number": "680",
+    "title": "Green Lantern: Emerald Warriors",
+    "source": "https://openlibrary.org/books/OL25291962M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401230791",
+    "path": "dc-comics/verified/680.jpg"
+  },
+  "dc-comics/681": {
+    "series": "dc-comics",
+    "number": "681",
+    "title": "Green Lanterns Vol. 1: Rage Planet",
+    "source": "https://openlibrary.org/books/OL27227383M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401267759",
+    "path": "dc-comics/verified/681.jpg"
+  },
+  "dc-comics/682": {
+    "series": "dc-comics",
+    "number": "682",
+    "title": "Green Lanterns Vol. 4: The First Ring",
+    "source": "https://openlibrary.org/books/OL26937933M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401275051",
+    "path": "dc-comics/verified/682.jpg"
+  },
+  "dc-comics/683": {
+    "series": "dc-comics",
+    "number": "683",
+    "title": "Harley Quinn Vol. 3: Kiss Kiss Bang Stab",
+    "source": "https://openlibrary.org/books/OL27196739M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401257644",
+    "path": "dc-comics/verified/683.jpg"
+  },
+  "dc-comics/684": {
+    "series": "dc-comics",
+    "number": "684",
+    "title": "Harley Quinn Vol. 1: Harley vs. Apokolips",
+    "source": "https://openlibrary.org/books/OL28691991M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401285074",
+    "path": "dc-comics/verified/684.jpg"
+  },
+  "dc-comics/685": {
+    "series": "dc-comics",
+    "number": "685",
+    "title": "Harley Quinn Vol. 1: No Good Deed",
+    "source": "https://openlibrary.org/books/OL36836857M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779514233",
+    "path": "dc-comics/verified/685.jpg"
+  },
+  "dc-comics/686": {
+    "series": "dc-comics",
+    "number": "686",
+    "title": "Harley Quinn Vol. 2: Keepsake",
+    "source": "https://openlibrary.org/books/OL39694503M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779521163",
+    "path": "dc-comics/verified/686.jpg"
+  },
+  "dc-comics/687": {
+    "series": "dc-comics",
+    "number": "687",
+    "title": "Harley Quinn Vol. 4: Task Force XX",
+    "source": "https://openlibrary.org/books/OL48784678M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779521187",
+    "path": "dc-comics/verified/687.jpg"
+  },
+  "dc-comics/688": {
+    "series": "dc-comics",
+    "number": "688",
+    "title": "Harley Quinn Vol. 5: Hollywood or Die",
+    "source": "https://openlibrary.org/books/OL29848065M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779503091",
+    "path": "dc-comics/verified/688.jpg"
+  },
+  "dc-comics/689": {
+    "series": "dc-comics",
+    "number": "689",
+    "title": "Harley Quinn Vol. 1: Girl in a Crisis",
+    "source": "https://openlibrary.org/books/OL51116031M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779528230",
+    "path": "dc-comics/verified/689.jpg"
+  },
+  "dc-comics/690": {
+    "series": "dc-comics",
+    "number": "690",
+    "title": "Harley Quinn Vol. 5: Who Killed Harley Quinn?",
+    "source": "https://openlibrary.org/books/OL50658028M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779524799",
+    "path": "dc-comics/verified/690.jpg"
+  },
+  "dc-comics/691": {
+    "series": "dc-comics",
+    "number": "691",
+    "title": "Injustice: Gods Among Us: Year Two: The Complete Collection",
+    "source": "https://openlibrary.org/books/OL27416021M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401265601",
+    "path": "dc-comics/verified/691.jpg"
+  },
+  "dc-comics/692": {
+    "series": "dc-comics",
+    "number": "692",
+    "title": "Injustice: Gods Among Us: Year Three: The Complete Collection",
+    "source": "https://openlibrary.org/books/OL27380306M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401275242",
+    "path": "dc-comics/verified/692.jpg"
+  },
+  "dc-comics/693": {
+    "series": "dc-comics",
+    "number": "693",
+    "title": "Injustice: Gods Among Us: Year Four: The Complete Collection",
+    "source": "https://openlibrary.org/books/OL27341526M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401285807",
+    "path": "dc-comics/verified/693.jpg"
+  },
+  "dc-comics/694": {
+    "series": "dc-comics",
+    "number": "694",
+    "title": "Injustice 2",
+    "source": "https://openlibrary.org/books/OL28717224M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401292263",
+    "path": "dc-comics/verified/694.jpg"
+  },
+  "dc-comics/695": {
+    "series": "dc-comics",
+    "number": "695",
+    "title": "Injustice 2 Vol. 2",
+    "source": "https://openlibrary.org/books/OL30591161M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401278410",
+    "path": "dc-comics/verified/695.jpg"
+  },
+  "dc-comics/696": {
+    "series": "dc-comics",
+    "number": "696",
+    "title": "Injustice 2 Vol. 6",
+    "source": "https://openlibrary.org/books/OL28933249M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401295141",
+    "path": "dc-comics/verified/696.jpg"
+  },
+  "dc-comics/697": {
+    "series": "dc-comics",
+    "number": "697",
+    "title": "Jack of Fables Vol. 1: The (Nearly) Great Escape",
+    "source": "https://openlibrary.org/books/OL8367845M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401212223",
+    "path": "dc-comics/verified/697.jpg"
+  },
+  "dc-comics/698": {
+    "series": "dc-comics",
+    "number": "698",
+    "title": "Jack of Fables: Jack of Hearts",
+    "source": "https://openlibrary.org/books/OL9697459M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401214555",
+    "path": "dc-comics/verified/698.jpg"
+  },
+  "dc-comics/699": {
+    "series": "dc-comics",
+    "number": "699",
+    "title": "Jack of Fables: Turning Pages",
+    "source": "https://openlibrary.org/books/OL26011089M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401221386",
+    "path": "dc-comics/verified/699.jpg"
+  },
+  "dc-comics/700": {
+    "series": "dc-comics",
+    "number": "700",
+    "title": "The Human Target Vol. 1",
+    "source": "https://openlibrary.org/books/OL38019951M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779516701",
+    "path": "dc-comics/verified/700.jpg"
+  },
+  "dc-comics/701": {
+    "series": "dc-comics",
+    "number": "701",
+    "title": "The Human Target Vol. 2",
+    "source": "https://openlibrary.org/books/OL51093418M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779525284",
+    "path": "dc-comics/verified/701.jpg"
+  },
+  "dc-comics/702": {
+    "series": "dc-comics",
+    "number": "702",
+    "title": "JSA Vol. 7: Princes of Darkness",
+    "source": "https://openlibrary.org/books/OL8367315M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401204693",
+    "path": "dc-comics/verified/702.jpg"
+  },
+  "dc-comics/703": {
+    "series": "dc-comics",
+    "number": "703",
+    "title": "JSA: Savage Times",
+    "source": "https://openlibrary.org/books/OL3436333M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202538",
+    "path": "dc-comics/verified/703.jpg"
+  },
+  "dc-comics/704": {
+    "series": "dc-comics",
+    "number": "704",
+    "title": "Justice Society of America: Thy Kingdom Come Part 1",
+    "source": "https://openlibrary.org/books/OL11590925M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401216900",
+    "path": "dc-comics/verified/704.jpg"
+  },
+  "dc-comics/705": {
+    "series": "dc-comics",
+    "number": "705",
+    "title": "Justice Society of America: Thy Kingdom Come Part 2",
+    "source": "https://openlibrary.org/books/OL24535116M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401219147",
+    "path": "dc-comics/verified/705.jpg"
+  },
+  "dc-comics/706": {
+    "series": "dc-comics",
+    "number": "706",
+    "title": "Justice Society Vol. 1",
+    "source": "https://openlibrary.org/books/OL8367677M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209704",
+    "path": "dc-comics/verified/706.jpg"
+  },
+  "dc-comics/707": {
+    "series": "dc-comics",
+    "number": "707",
+    "title": "Justice Society of America Vol. 1: The New Golden Age",
+    "source": "https://openlibrary.org/books/OL50620102M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779524683",
+    "path": "dc-comics/verified/707.jpg"
+  },
+  "dc-comics/708": {
+    "series": "dc-comics",
+    "number": "708",
+    "title": "Justice League: Injustice League",
+    "source": "https://openlibrary.org/books/OL27185124M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401252366",
+    "path": "dc-comics/verified/708.jpg"
+  },
+  "dc-comics/709": {
+    "series": "dc-comics",
+    "number": "709",
+    "title": "Justice League/Aquaman: Drowned Earth",
+    "source": "https://openlibrary.org/books/OL28921086M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401295554",
+    "path": "dc-comics/verified/709.jpg"
+  },
+  "dc-comics/710": {
+    "series": "dc-comics",
+    "number": "710",
+    "title": "Justice League of America Vol. 1",
+    "source": "https://openlibrary.org/books/OL9864860M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401213497",
+    "path": "dc-comics/verified/710.jpg"
+  },
+  "dc-comics/711": {
+    "series": "dc-comics",
+    "number": "711",
+    "title": "Justice League of America Vol. 2: The Lightning Saga",
+    "source": "https://openlibrary.org/books/OL11590894M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401216528",
+    "path": "dc-comics/verified/711.jpg"
+  },
+  "dc-comics/712": {
+    "series": "dc-comics",
+    "number": "712",
+    "title": "Justice League of America Vol. 3: The Injustice League",
+    "source": "https://openlibrary.org/books/OL11590974M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401218027",
+    "path": "dc-comics/verified/712.jpg"
+  },
+  "dc-comics/713": {
+    "series": "dc-comics",
+    "number": "713",
+    "title": "Justice League of America: Sanctuary",
+    "source": "https://openlibrary.org/books/OL24033835M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401219925",
+    "path": "dc-comics/verified/713.jpg"
+  },
+  "dc-comics/714": {
+    "series": "dc-comics",
+    "number": "714",
+    "title": "Justice League of America: Omega",
+    "source": "https://openlibrary.org/books/OL25277438M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232436",
+    "path": "dc-comics/verified/714.jpg"
+  },
+  "dc-comics/715": {
+    "series": "dc-comics",
+    "number": "715",
+    "title": "Justice League International Vol. 1: The Signal Masters",
+    "source": "https://openlibrary.org/books/OL25151288M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235345",
+    "path": "dc-comics/verified/715.jpg"
+  },
+  "dc-comics/716": {
+    "series": "dc-comics",
+    "number": "716",
+    "title": "The League of Extraordinary Gentlemen: The Black Dossier",
+    "source": "https://openlibrary.org/books/OL8367190M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401203061",
+    "path": "dc-comics/verified/716.jpg"
+  },
+  "dc-comics/717": {
+    "series": "dc-comics",
+    "number": "717",
+    "title": "Planetary: Leaving the 20th Century",
+    "source": "https://openlibrary.org/books/OL3378903M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202934",
+    "path": "dc-comics/verified/717.jpg"
+  },
+  "dc-comics/718": {
+    "series": "dc-comics",
+    "number": "718",
+    "title": "Poison Ivy Vol. 2: Unethical Consumption",
+    "source": "https://openlibrary.org/books/OL51631236M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779527882",
+    "path": "dc-comics/verified/718.jpg"
+  },
+  "dc-comics/719": {
+    "series": "dc-comics",
+    "number": "719",
+    "title": "Poison Ivy Vol. 3: Mourning Sickness",
+    "source": "https://openlibrary.org/books/OL51631636M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779529411",
+    "path": "dc-comics/verified/719.jpg"
+  },
+  "dc-comics/720": {
+    "series": "dc-comics",
+    "number": "720",
+    "title": "Poison Ivy Vol. 5: Human Botany",
+    "source": "https://openlibrary.org/books/OL57582751M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781799502050",
+    "path": "dc-comics/verified/720.jpg"
+  },
+  "dc-comics/721": {
+    "series": "dc-comics",
+    "number": "721",
+    "title": "Promethea Book 2",
+    "source": "https://openlibrary.org/books/OL8645488M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563899577",
+    "path": "dc-comics/verified/721.jpg"
+  },
+  "dc-comics/722": {
+    "series": "dc-comics",
+    "number": "722",
+    "title": "Promethea Book 3",
+    "source": "https://openlibrary.org/books/OL8367064M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401200947",
+    "path": "dc-comics/verified/722.jpg"
+  },
+  "dc-comics/723": {
+    "series": "dc-comics",
+    "number": "723",
+    "title": "Promethea Book 4",
+    "source": "https://openlibrary.org/books/OL8367032M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401200312",
+    "path": "dc-comics/verified/723.jpg"
+  },
+  "dc-comics/724": {
+    "series": "dc-comics",
+    "number": "724",
+    "title": "Red Hood and the Outlaws Vol. 1: Redemption",
+    "source": "https://openlibrary.org/books/OL25347949M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401237127",
+    "path": "dc-comics/verified/724.jpg"
+  },
+  "dc-comics/725": {
+    "series": "dc-comics",
+    "number": "725",
+    "title": "Red Hood and the Outlaws: League of Assassins",
+    "source": "https://openlibrary.org/books/OL27160439M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401246365",
+    "path": "dc-comics/verified/725.jpg"
+  },
+  "dc-comics/726": {
+    "series": "dc-comics",
+    "number": "726",
+    "title": "Red Hood: Outlaw Vol. 2: Prince of Gotham",
+    "source": "https://openlibrary.org/books/OL28727496M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401295103",
+    "path": "dc-comics/verified/726.jpg"
+  },
+  "dc-comics/727": {
+    "series": "dc-comics",
+    "number": "727",
+    "title": "Sandman Mystery Theatre Vol. 5: Dr. Death and the Night of the Butcher",
+    "source": "https://openlibrary.org/books/OL8367850M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401212377",
+    "path": "dc-comics/verified/727.jpg"
+  },
+  "dc-comics/728": {
+    "series": "dc-comics",
+    "number": "728",
+    "title": "Sandman Mystery Theatre Vol. 6: The Hourman and the Python",
+    "source": "https://openlibrary.org/books/OL11590912M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401216771",
+    "path": "dc-comics/verified/728.jpg"
+  },
+  "dc-comics/729": {
+    "series": "dc-comics",
+    "number": "729",
+    "title": "Shazam!: Origins",
+    "source": "https://openlibrary.org/books/OL27341593M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401287894",
+    "path": "dc-comics/verified/729.jpg"
+  },
+  "dc-comics/730": {
+    "series": "dc-comics",
+    "number": "730",
+    "title": "Shazam!: The Monster Society of Evil",
+    "source": "https://openlibrary.org/books/OL24003255M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209742",
+    "path": "dc-comics/verified/730.jpg"
+  },
+  "dc-comics/731": {
+    "series": "dc-comics",
+    "number": "731",
+    "title": "Shazam! Vol. 1: Meet the Captain",
+    "source": "https://openlibrary.org/books/OL51057500M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779525116",
+    "path": "dc-comics/verified/731.jpg"
+  },
+  "dc-comics/732": {
+    "series": "dc-comics",
+    "number": "732",
+    "title": "Shazam! Vol. 3",
+    "source": "https://openlibrary.org/books/OL57761565M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781799502111",
+    "path": "dc-comics/verified/732.jpg"
+  },
+  "dc-comics/733": {
+    "series": "dc-comics",
+    "number": "733",
+    "title": "Superboy Vol. 1: Incubation",
+    "source": "https://openlibrary.org/books/OL25283481M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234850",
+    "path": "dc-comics/verified/733.jpg"
+  },
+  "dc-comics/734": {
+    "series": "dc-comics",
+    "number": "734",
+    "title": "Superboy: Smallville Attacks",
+    "source": "https://openlibrary.org/books/OL25297126M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232511",
+    "path": "dc-comics/verified/734.jpg"
+  },
+  "dc-comics/735": {
+    "series": "dc-comics",
+    "number": "735",
+    "title": "Supergirl Vol. 1: Last Daughter of Krypton",
+    "source": "https://openlibrary.org/books/OL27324455M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401236809",
+    "path": "dc-comics/verified/735.jpg"
+  },
+  "dc-comics/736": {
+    "series": "dc-comics",
+    "number": "736",
+    "title": "Supergirl Vol. 2: Girl in the World",
+    "source": "https://openlibrary.org/books/OL27148525M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401240875",
+    "path": "dc-comics/verified/736.jpg"
+  },
+  "dc-comics/737": {
+    "series": "dc-comics",
+    "number": "737",
+    "title": "Supergirl Vol. 3: Sanctuary",
+    "source": "https://openlibrary.org/books/OL26920326M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401243180",
+    "path": "dc-comics/verified/737.jpg"
+  },
+  "dc-comics/738": {
+    "series": "dc-comics",
+    "number": "738",
+    "title": "Supergirl Vol. 4: Out of the Past",
+    "source": "https://openlibrary.org/books/OL27162769M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401247003",
+    "path": "dc-comics/verified/738.jpg"
+  },
+  "dc-comics/739": {
+    "series": "dc-comics",
+    "number": "739",
+    "title": "Supergirl Vol. 5: Red Daughter of Krypton",
+    "source": "https://openlibrary.org/books/OL27172113M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401250515",
+    "path": "dc-comics/verified/739.jpg"
+  },
+  "dc-comics/740": {
+    "series": "dc-comics",
+    "number": "740",
+    "title": "Supergirl Vol. 2: Candor",
+    "source": "https://openlibrary.org/books/OL8367847M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401212261",
+    "path": "dc-comics/verified/740.jpg"
+  },
+  "dc-comics/741": {
+    "series": "dc-comics",
+    "number": "741",
+    "title": "Supergirl: Way of the World",
+    "source": "https://openlibrary.org/books/OL23688515M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401221294",
+    "path": "dc-comics/verified/741.jpg"
+  },
+  "dc-comics/742": {
+    "series": "dc-comics",
+    "number": "742",
+    "title": "Supergirl: Beyond Good and Evil",
+    "source": "https://openlibrary.org/books/OL23954568M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401218508",
+    "path": "dc-comics/verified/742.jpg"
+  },
+  "dc-comics/743": {
+    "series": "dc-comics",
+    "number": "743",
+    "title": "Supergirl: Who Is Superwoman?",
+    "source": "https://openlibrary.org/books/OL27227007M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401270148",
+    "path": "dc-comics/verified/743.jpg"
+  },
+  "dc-comics/744": {
+    "series": "dc-comics",
+    "number": "744",
+    "title": "Supergirl: Bizarrogirl",
+    "source": "https://openlibrary.org/books/OL25308863M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401231699",
+    "path": "dc-comics/verified/744.jpg"
+  },
+  "dc-comics/745": {
+    "series": "dc-comics",
+    "number": "745",
+    "title": "Supergirl Vol. 3: Infectious",
+    "source": "https://openlibrary.org/books/OL29884162M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779505705",
+    "path": "dc-comics/verified/745.jpg"
+  },
+  "dc-comics/746": {
+    "series": "dc-comics",
+    "number": "746",
+    "title": "Supergirl and the Legion of Super-Heroes Vol. 3: Strange Visitor From Another Century",
+    "source": "https://openlibrary.org/books/OL8367630M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209162",
+    "path": "dc-comics/verified/746.jpg"
+  },
+  "dc-comics/747": {
+    "series": "dc-comics",
+    "number": "747",
+    "title": "Supergirl and the Legion of Super-Heroes",
+    "source": "https://openlibrary.org/books/OL23113576M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401214425",
+    "path": "dc-comics/verified/747.jpg"
+  },
+  "dc-comics/748": {
+    "series": "dc-comics",
+    "number": "748",
+    "title": "Superman: Camelot Falls",
+    "source": "https://openlibrary.org/books/OL25332288M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401212056",
+    "path": "dc-comics/verified/748.jpg"
+  },
+  "dc-comics/749": {
+    "series": "dc-comics",
+    "number": "749",
+    "title": "Superman: New Krypton Vol. 1",
+    "source": "https://openlibrary.org/books/OL24111190M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401223298",
+    "path": "dc-comics/verified/749.jpg"
+  },
+  "dc-comics/750": {
+    "series": "dc-comics",
+    "number": "750",
+    "title": "Superman: New Krypton Vol. 3",
+    "source": "https://openlibrary.org/books/OL25161153M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401226367",
+    "path": "dc-comics/verified/750.jpg"
+  },
+  "dc-comics/751": {
+    "series": "dc-comics",
+    "number": "751",
+    "title": "Superman: New Krypton Vol. 4",
+    "source": "https://openlibrary.org/books/OL25065262M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401227746",
+    "path": "dc-comics/verified/751.jpg"
+  },
+  "dc-comics/752": {
+    "series": "dc-comics",
+    "number": "752",
+    "title": "Superman: Mon-El",
+    "source": "https://openlibrary.org/books/OL25024749M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401226350",
+    "path": "dc-comics/verified/752.jpg"
+  },
+  "dc-comics/753": {
+    "series": "dc-comics",
+    "number": "753",
+    "title": "Superman: Savage Dawn",
+    "source": "https://openlibrary.org/books/OL27220449M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401270049",
+    "path": "dc-comics/verified/753.jpg"
+  },
+  "dc-comics/754": {
+    "series": "dc-comics",
+    "number": "754",
+    "title": "Superman: The Final Days of Superman",
+    "source": "https://openlibrary.org/books/OL27225651M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401267223",
+    "path": "dc-comics/verified/754.jpg"
+  },
+  "dc-comics/755": {
+    "series": "dc-comics",
+    "number": "755",
+    "title": "Superman: The Men of Tomorrow",
+    "source": "https://openlibrary.org/books/OL30392758M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401252397",
+    "path": "dc-comics/verified/755.jpg"
+  },
+  "dc-comics/756": {
+    "series": "dc-comics",
+    "number": "756",
+    "title": "Superman: Final Crisis - Legion of Three Worlds: The Deluxe Edition",
+    "source": "https://openlibrary.org/books/OL57530175M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781799501329",
+    "path": "dc-comics/verified/756.jpg"
+  },
+  "dc-comics/757": {
+    "series": "dc-comics",
+    "number": "757",
+    "title": "Superman vs. Shazam!",
+    "source": "https://openlibrary.org/books/OL29909743M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779509093",
+    "path": "dc-comics/verified/757.jpg"
+  },
+  "dc-comics/758": {
+    "series": "dc-comics",
+    "number": "758",
+    "title": "Superman/Batman Vol. 6: Torment",
+    "source": "https://openlibrary.org/books/OL11590933M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401217006",
+    "path": "dc-comics/verified/758.jpg"
+  },
+  "dc-comics/759": {
+    "series": "dc-comics",
+    "number": "759",
+    "title": "Superman/Batman: Big Noise",
+    "source": "https://openlibrary.org/books/OL25279976M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401229146",
+    "path": "dc-comics/verified/759.jpg"
+  },
+  "dc-comics/760": {
+    "series": "dc-comics",
+    "number": "760",
+    "title": "Superman/Batman: Finest Worlds",
+    "source": "https://openlibrary.org/books/OL23966532M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401223311",
+    "path": "dc-comics/verified/760.jpg"
+  },
+  "dc-comics/761": {
+    "series": "dc-comics",
+    "number": "761",
+    "title": "Superman/Batman: The Search for Kryptonite",
+    "source": "https://openlibrary.org/books/OL24104021M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401219338",
+    "path": "dc-comics/verified/761.jpg"
+  },
+  "dc-comics/762": {
+    "series": "dc-comics",
+    "number": "762",
+    "title": "Superman/Batman: Sorcerer Kings",
+    "source": "https://openlibrary.org/books/OL25224620M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232665",
+    "path": "dc-comics/verified/762.jpg"
+  },
+  "dc-comics/763": {
+    "series": "dc-comics",
+    "number": "763",
+    "title": "Teen Titans: Titans of Tomorrow",
+    "source": "https://openlibrary.org/books/OL11590976M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401218072",
+    "path": "dc-comics/verified/763.jpg"
+  },
+  "dc-comics/764": {
+    "series": "dc-comics",
+    "number": "764",
+    "title": "Teen Titans Academy Vol. 1: X Marks the Spot",
+    "source": "https://openlibrary.org/books/OL36363716M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779512819",
+    "path": "dc-comics/verified/764.jpg"
+  },
+  "dc-comics/765": {
+    "series": "dc-comics",
+    "number": "765",
+    "title": "Teen Titans Academy Vol. 2: Exit Wounds",
+    "source": "https://openlibrary.org/books/OL40148255M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779520142",
+    "path": "dc-comics/verified/765.jpg"
+  },
+  "dc-comics/766": {
+    "series": "dc-comics",
+    "number": "766",
+    "title": "Young Justice Vol. 2: Lost in the Multiverse",
+    "source": "https://openlibrary.org/books/OL36345152M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779504579",
+    "path": "dc-comics/verified/766.jpg"
+  },
+  "dc-comics/767": {
+    "series": "dc-comics",
+    "number": "767",
+    "title": "Young Justice Vol. 3: Warriors and Warlords",
+    "source": "https://openlibrary.org/books/OL34116126M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779504586",
+    "path": "dc-comics/verified/767.jpg"
+  },
+  "dc-comics/768": {
+    "series": "dc-comics",
+    "number": "768",
+    "title": "Dark Crisis: Young Justice",
+    "source": "https://openlibrary.org/books/OL40128269M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779518569",
+    "path": "dc-comics/verified/768.jpg"
+  },
+  "dc-comics/769": {
+    "series": "dc-comics",
+    "number": "769",
+    "title": "Tales from Dark Crisis",
+    "source": "https://openlibrary.org/books/OL50714733M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779525192",
+    "path": "dc-comics/verified/769.jpg"
+  },
+  "dc-comics/770": {
+    "series": "dc-comics",
+    "number": "770",
+    "title": "Final Crisis Aftermath: Escape",
+    "source": "https://openlibrary.org/books/OL25300911M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401226084",
+    "path": "dc-comics/verified/770.jpg"
+  },
+  "dc-comics/771": {
+    "series": "dc-comics",
+    "number": "771",
+    "title": "Final Crisis Aftermath: Run!",
+    "source": "https://openlibrary.org/books/OL25291956M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401226060",
+    "path": "dc-comics/verified/771.jpg"
+  },
+  "dc-comics/772": {
+    "series": "dc-comics",
+    "number": "772",
+    "title": "Final Crisis Aftermath: Dance",
+    "source": "https://openlibrary.org/books/OL25318045M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401226053",
+    "path": "dc-comics/verified/772.jpg"
+  },
+  "dc-comics/773": {
+    "series": "dc-comics",
+    "number": "773",
+    "title": "Blackest Night: Tales of the Corps",
+    "source": "https://openlibrary.org/books/OL25291958M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401227906",
+    "path": "dc-comics/verified/773.jpg"
+  },
+  "marvel/550": {
+    "series": "marvel",
+    "number": "550",
+    "title": "All-New Guardians of the Galaxy: Communication Breakdown",
+    "source": "https://openlibrary.org/books/OL26938466M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905446",
+    "path": "marvel/verified/550.jpg"
+  },
+  "marvel/551": {
+    "series": "marvel",
+    "number": "551",
+    "title": "All-New Inhumans Vol. 1: Global Outreach",
+    "source": "https://openlibrary.org/books/OL28590906M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785196389",
+    "path": "marvel/verified/551.jpg"
+  },
+  "marvel/552": {
+    "series": "marvel",
+    "number": "552",
+    "title": "Amazing Spider-Man Epic Collection: Maximum Carnage",
+    "source": "https://openlibrary.org/books/OL42749675M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302950460",
+    "path": "marvel/verified/552.jpg"
+  },
+  "marvel/553": {
+    "series": "marvel",
+    "number": "553",
+    "title": "Avengers West Coast Epic Collection: California Screaming",
+    "source": "https://openlibrary.org/books/OL42710495M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302951016",
+    "path": "marvel/verified/553.jpg"
+  },
+  "marvel/554": {
+    "series": "marvel",
+    "number": "554",
+    "title": "Avengers West Coast Epic Collection: Darker Than Scarlet",
+    "source": "https://openlibrary.org/books/OL34778240M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302931988",
+    "path": "marvel/verified/554.jpg"
+  },
+  "marvel/555": {
+    "series": "marvel",
+    "number": "555",
+    "title": "Avengers West Coast Epic Collection: How the West Was Won",
+    "source": "https://openlibrary.org/books/OL34687957M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302928193",
+    "path": "marvel/verified/555.jpg"
+  },
+  "marvel/556": {
+    "series": "marvel",
+    "number": "556",
+    "title": "Avengers West Coast Epic Collection: Lost in Space-Time",
+    "source": "https://openlibrary.org/books/OL28908171M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302919719",
+    "path": "marvel/verified/556.jpg"
+  },
+  "marvel/557": {
+    "series": "marvel",
+    "number": "557",
+    "title": "Avengers West Coast Epic Collection: Ultron Unbound",
+    "source": "https://openlibrary.org/books/OL50721818M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302956448",
+    "path": "marvel/verified/557.jpg"
+  },
+  "marvel/558": {
+    "series": "marvel",
+    "number": "558",
+    "title": "Ben Reilly: The Scarlet Spider: Back in the Hood",
+    "source": "https://openlibrary.org/books/OL26937761M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785194583",
+    "path": "marvel/verified/558.jpg"
+  },
+  "marvel/559": {
+    "series": "marvel",
+    "number": "559",
+    "title": "Black Panther Book 6: The Intergalactic Empire of Wakanda Part 1",
+    "source": "https://openlibrary.org/books/OL28693529M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302912932",
+    "path": "marvel/verified/559.jpg"
+  },
+  "marvel/560": {
+    "series": "marvel",
+    "number": "560",
+    "title": "Black Panther Book 7: The Intergalactic Empire of Wakanda Part 2",
+    "source": "https://openlibrary.org/books/OL27292454M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302912949",
+    "path": "marvel/verified/560.jpg"
+  },
+  "marvel/561": {
+    "series": "marvel",
+    "number": "561",
+    "title": "Black Panther Book 9: The Intergalactic Empire of Wakanda Part 4",
+    "source": "https://openlibrary.org/books/OL29476746M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921101",
+    "path": "marvel/verified/561.jpg"
+  },
+  "marvel/562": {
+    "series": "marvel",
+    "number": "562",
+    "title": "Black Panther by John Ridley Vol. 2: Range Wars",
+    "source": "https://openlibrary.org/books/OL38060341M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302928834",
+    "path": "marvel/verified/562.jpg"
+  },
+  "marvel/563": {
+    "series": "marvel",
+    "number": "563",
+    "title": "Black Panther by John Ridley Vol. 3",
+    "source": "https://openlibrary.org/books/OL42769343M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302947651",
+    "path": "marvel/verified/563.jpg"
+  },
+  "marvel/564": {
+    "series": "marvel",
+    "number": "564",
+    "title": "Black Panther by Eve L. Ewing: Reign at Dusk Vol. 2",
+    "source": "https://openlibrary.org/books/OL50730108M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302948849",
+    "path": "marvel/verified/564.jpg"
+  },
+  "marvel/565": {
+    "series": "marvel",
+    "number": "565",
+    "title": "Black Panther and the Agents of Wakanda Vol. 1: Eye of the Storm",
+    "source": "https://openlibrary.org/books/OL29454846M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302920081",
+    "path": "marvel/verified/565.jpg"
+  },
+  "marvel/566": {
+    "series": "marvel",
+    "number": "566",
+    "title": "Black Panther: World of Wakanda",
+    "source": "https://openlibrary.org/books/OL27236511M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302906504",
+    "path": "marvel/verified/566.jpg"
+  },
+  "marvel/567": {
+    "series": "marvel",
+    "number": "567",
+    "title": "Black Widow by Kelly Thompson Vol. 2: I Am the Black Widow",
+    "source": "https://openlibrary.org/books/OL33918946M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302930134",
+    "path": "marvel/verified/567.jpg"
+  },
+  "marvel/568": {
+    "series": "marvel",
+    "number": "568",
+    "title": "Black Widow by Kelly Thompson Vol. 3",
+    "source": "https://openlibrary.org/books/OL34134920M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302932541",
+    "path": "marvel/verified/568.jpg"
+  },
+  "marvel/569": {
+    "series": "marvel",
+    "number": "569",
+    "title": "Blade Vol. 1: Mother of Evil",
+    "source": "https://openlibrary.org/books/OL50635524M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302952105",
+    "path": "marvel/verified/569.jpg"
+  },
+  "marvel/570": {
+    "series": "marvel",
+    "number": "570",
+    "title": "Blade Vol. 2: Evil Against Evil",
+    "source": "https://openlibrary.org/books/OL51804546M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302952112",
+    "path": "marvel/verified/570.jpg"
+  },
+  "marvel/571": {
+    "series": "marvel",
+    "number": "571",
+    "title": "Cable & Deadpool Vol. 1: If Looks Could Kill",
+    "source": "https://openlibrary.org/books/OL8098744M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785113744",
+    "path": "marvel/verified/571.jpg"
+  },
+  "marvel/572": {
+    "series": "marvel",
+    "number": "572",
+    "title": "Cable by Gerry Duggan Vol. 1",
+    "source": "https://openlibrary.org/books/OL34988833M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302933968",
+    "path": "marvel/verified/572.jpg"
+  },
+  "marvel/573": {
+    "series": "marvel",
+    "number": "573",
+    "title": "Cable by Gerry Duggan Vol. 2",
+    "source": "https://openlibrary.org/books/OL33918992M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921798",
+    "path": "marvel/verified/573.jpg"
+  },
+  "marvel/574": {
+    "series": "marvel",
+    "number": "574",
+    "title": "Captain Marvel: Stay Fly",
+    "source": "https://openlibrary.org/books/OL27179918M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190141",
+    "path": "marvel/verified/574.jpg"
+  },
+  "marvel/575": {
+    "series": "marvel",
+    "number": "575",
+    "title": "Captain Marvel: Alis Volate Propriis",
+    "source": "https://openlibrary.org/books/OL27195321M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785198413",
+    "path": "marvel/verified/575.jpg"
+  },
+  "marvel/576": {
+    "series": "marvel",
+    "number": "576",
+    "title": "Captain Marvel Vol. 7",
+    "source": "https://openlibrary.org/books/OL34125017M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302928841",
+    "path": "marvel/verified/576.jpg"
+  },
+  "marvel/577": {
+    "series": "marvel",
+    "number": "577",
+    "title": "Captain Marvel Vol. 8: The Trials",
+    "source": "https://openlibrary.org/books/OL38058880M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302932640",
+    "path": "marvel/verified/577.jpg"
+  },
+  "marvel/578": {
+    "series": "marvel",
+    "number": "578",
+    "title": "Captain Marvel Vol. 9: Revenge of the Brood Part 1",
+    "source": "https://openlibrary.org/books/OL42710320M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302947620",
+    "path": "marvel/verified/578.jpg"
+  },
+  "marvel/579": {
+    "series": "marvel",
+    "number": "579",
+    "title": "Captain Marvel by Alyssa Wong Vol. 2: The Undone",
+    "source": "https://openlibrary.org/books/OL52206226M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957063",
+    "path": "marvel/verified/579.jpg"
+  },
+  "marvel/580": {
+    "series": "marvel",
+    "number": "580",
+    "title": "Captain Marvel: Earth's Mightiest Hero",
+    "source": "https://openlibrary.org/books/OL27213349M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302901271",
+    "path": "marvel/verified/580.jpg"
+  },
+  "marvel/581": {
+    "series": "marvel",
+    "number": "581",
+    "title": "Carnage Vol. 2: Carnage in Hell",
+    "source": "https://openlibrary.org/books/OL42809068M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302934613",
+    "path": "marvel/verified/581.jpg"
+  },
+  "marvel/582": {
+    "series": "marvel",
+    "number": "582",
+    "title": "Carnage Vol. 1: Born Again",
+    "source": "https://openlibrary.org/books/OL50706508M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302955014",
+    "path": "marvel/verified/582.jpg"
+  },
+  "marvel/583": {
+    "series": "marvel",
+    "number": "583",
+    "title": "Carnage Vol. 2: Symbiosis Necrosis",
+    "source": "https://openlibrary.org/books/OL51795730M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302955021",
+    "path": "marvel/verified/583.jpg"
+  },
+  "marvel/584": {
+    "series": "marvel",
+    "number": "584",
+    "title": "Eddie Brock: Carnage Vol. 1: Killing Me",
+    "source": "https://openlibrary.org/books/OL60828575M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302962760",
+    "path": "marvel/verified/584.jpg"
+  },
+  "marvel/585": {
+    "series": "marvel",
+    "number": "585",
+    "title": "Carnage Epic Collection: Born in Blood",
+    "source": "https://openlibrary.org/books/OL36484512M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302946623",
+    "path": "marvel/verified/585.jpg"
+  },
+  "marvel/586": {
+    "series": "marvel",
+    "number": "586",
+    "title": "Carnage Epic Collection: The Monster Inside",
+    "source": "https://openlibrary.org/books/OL50625473M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302956363",
+    "path": "marvel/verified/586.jpg"
+  },
+  "marvel/587": {
+    "series": "marvel",
+    "number": "587",
+    "title": "Carnage Epic Collection: Web of Carnage",
+    "source": "https://openlibrary.org/books/OL39455369M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302951092",
+    "path": "marvel/verified/587.jpg"
+  },
+  "marvel/588": {
+    "series": "marvel",
+    "number": "588",
+    "title": "Carnage: Family Feud",
+    "source": "https://openlibrary.org/books/OL28476540M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785151135",
+    "path": "marvel/verified/588.jpg"
+  },
+  "marvel/589": {
+    "series": "marvel",
+    "number": "589",
+    "title": "Carnage: Minimum Carnage",
+    "source": "https://openlibrary.org/books/OL27142321M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785167266",
+    "path": "marvel/verified/589.jpg"
+  },
+  "marvel/590": {
+    "series": "marvel",
+    "number": "590",
+    "title": "Carnage: The One That Got Away",
+    "source": "https://openlibrary.org/books/OL27212763M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785196341",
+    "path": "marvel/verified/590.jpg"
+  },
+  "marvel/591": {
+    "series": "marvel",
+    "number": "591",
+    "title": "Carnage, U.S.A.",
+    "source": "https://openlibrary.org/books/OL28486938M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785160748",
+    "path": "marvel/verified/591.jpg"
+  },
+  "marvel/592": {
+    "series": "marvel",
+    "number": "592",
+    "title": "Champions by Jim Zub Vol. 2",
+    "source": "https://openlibrary.org/books/OL28933556M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302916725",
+    "path": "marvel/verified/592.jpg"
+  },
+  "marvel/593": {
+    "series": "marvel",
+    "number": "593",
+    "title": "Champions Vol. 2: Killer App",
+    "source": "https://openlibrary.org/books/OL34122267M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302930165",
+    "path": "marvel/verified/593.jpg"
+  },
+  "marvel/594": {
+    "series": "marvel",
+    "number": "594",
+    "title": "Civil War: Iron Man",
+    "source": "https://openlibrary.org/books/OL8099312M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785123149",
+    "path": "marvel/verified/594.jpg"
+  },
+  "marvel/595": {
+    "series": "marvel",
+    "number": "595",
+    "title": "Deadpool: Original Sin",
+    "source": "https://openlibrary.org/books/OL27169586M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785189343",
+    "path": "marvel/verified/595.jpg"
+  },
+  "marvel/596": {
+    "series": "marvel",
+    "number": "596",
+    "title": "Deadpool: Axis",
+    "source": "https://openlibrary.org/books/OL27175850M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192435",
+    "path": "marvel/verified/596.jpg"
+  },
+  "marvel/597": {
+    "series": "marvel",
+    "number": "597",
+    "title": "Deadpool: Deadpool vs. S.H.I.E.L.D.",
+    "source": "https://openlibrary.org/books/OL27159080M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785189329",
+    "path": "marvel/verified/597.jpg"
+  },
+  "marvel/598": {
+    "series": "marvel",
+    "number": "598",
+    "title": "Deadpool: Secret Empire",
+    "source": "https://openlibrary.org/books/OL26933385M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302907617",
+    "path": "marvel/verified/598.jpg"
+  },
+  "marvel/599": {
+    "series": "marvel",
+    "number": "599",
+    "title": "Deadpool v Gambit: The \"V\" Is for \"Vs.\"",
+    "source": "https://openlibrary.org/books/OL27219079M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302901790",
+    "path": "marvel/verified/599.jpg"
+  },
+  "marvel/600": {
+    "series": "marvel",
+    "number": "600",
+    "title": "Deadpool vs. Old Man Logan",
+    "source": "https://openlibrary.org/books/OL26950660M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302909178",
+    "path": "marvel/verified/600.jpg"
+  },
+  "marvel/601": {
+    "series": "marvel",
+    "number": "601",
+    "title": "King Deadpool Vol. 2",
+    "source": "https://openlibrary.org/books/OL29507655M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921040",
+    "path": "marvel/verified/601.jpg"
+  },
+  "marvel/602": {
+    "series": "marvel",
+    "number": "602",
+    "title": "Eternals",
+    "source": "https://openlibrary.org/books/OL9814982M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785121770",
+    "path": "marvel/verified/602.jpg"
+  },
+  "marvel/603": {
+    "series": "marvel",
+    "number": "603",
+    "title": "Eternals Vol. 2: Hail Thanos",
+    "source": "https://openlibrary.org/books/OL36441703M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302925482",
+    "path": "marvel/verified/603.jpg"
+  },
+  "marvel/604": {
+    "series": "marvel",
+    "number": "604",
+    "title": "Excalibur by Tini Howard Vol. 1",
+    "source": "https://openlibrary.org/books/OL29455954M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302919917",
+    "path": "marvel/verified/604.jpg"
+  },
+  "marvel/605": {
+    "series": "marvel",
+    "number": "605",
+    "title": "Excalibur by Tini Howard Vol. 2",
+    "source": "https://openlibrary.org/books/OL29539323M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921460",
+    "path": "marvel/verified/605.jpg"
+  },
+  "marvel/606": {
+    "series": "marvel",
+    "number": "606",
+    "title": "Excalibur by Tini Howard Vol. 3",
+    "source": "https://openlibrary.org/books/OL34690677M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302924843",
+    "path": "marvel/verified/606.jpg"
+  },
+  "marvel/607": {
+    "series": "marvel",
+    "number": "607",
+    "title": "Excalibur by Tini Howard Vol. 4",
+    "source": "https://openlibrary.org/books/OL34194732M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927905",
+    "path": "marvel/verified/607.jpg"
+  },
+  "marvel/608": {
+    "series": "marvel",
+    "number": "608",
+    "title": "Falcon & Winter Soldier Vol. 1",
+    "source": "https://openlibrary.org/books/OL29483387M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302923099",
+    "path": "marvel/verified/608.jpg"
+  },
+  "marvel/609": {
+    "series": "marvel",
+    "number": "609",
+    "title": "Fantastic Four Epic Collection: Annihilus Revealed",
+    "source": "https://openlibrary.org/books/OL36841116M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302933593",
+    "path": "marvel/verified/609.jpg"
+  },
+  "marvel/610": {
+    "series": "marvel",
+    "number": "610",
+    "title": "Fantastic Four Epic Collection: The Mystery of the Black Panther",
+    "source": "https://openlibrary.org/books/OL36841242M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302947088",
+    "path": "marvel/verified/610.jpg"
+  },
+  "marvel/611": {
+    "series": "marvel",
+    "number": "611",
+    "title": "Fear Itself: Invincible Iron Man",
+    "source": "https://openlibrary.org/books/OL25884218M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785157731",
+    "path": "marvel/verified/611.jpg"
+  },
+  "marvel/612": {
+    "series": "marvel",
+    "number": "612",
+    "title": "Ghost Rider Vol. 1: King of Hell",
+    "source": "https://openlibrary.org/books/OL29455877M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302920050",
+    "path": "marvel/verified/612.jpg"
+  },
+  "marvel/613": {
+    "series": "marvel",
+    "number": "613",
+    "title": "Ghost Rider Vol. 2: Hearts of Darkness II",
+    "source": "https://openlibrary.org/books/OL29503946M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302920067",
+    "path": "marvel/verified/613.jpg"
+  },
+  "marvel/614": {
+    "series": "marvel",
+    "number": "614",
+    "title": "Ghost Rider Vol. 2: Shadow Country",
+    "source": "https://openlibrary.org/books/OL42729954M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302947972",
+    "path": "marvel/verified/614.jpg"
+  },
+  "marvel/615": {
+    "series": "marvel",
+    "number": "615",
+    "title": "Ghost Rider Vol. 3",
+    "source": "https://openlibrary.org/books/OL46781996M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302948627",
+    "path": "marvel/verified/615.jpg"
+  },
+  "marvel/616": {
+    "series": "marvel",
+    "number": "616",
+    "title": "Ghost Rider Vol. 4: Rite of Passage",
+    "source": "https://openlibrary.org/books/OL50625506M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302952358",
+    "path": "marvel/verified/616.jpg"
+  },
+  "marvel/617": {
+    "series": "marvel",
+    "number": "617",
+    "title": "Ghost Rider: Danny Ketch Epic Collection: Siege of Darkness",
+    "source": "https://openlibrary.org/books/OL57542652M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302964085",
+    "path": "marvel/verified/617.jpg"
+  },
+  "marvel/618": {
+    "series": "marvel",
+    "number": "618",
+    "title": "Guardians of the Galaxy Vol. 4: Original Sin",
+    "source": "https://openlibrary.org/books/OL28576287M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192466",
+    "path": "marvel/verified/618.jpg"
+  },
+  "marvel/619": {
+    "series": "marvel",
+    "number": "619",
+    "title": "Hawkeye Vol. 6: Hawkeyes",
+    "source": "https://openlibrary.org/books/OL27213037M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785199465",
+    "path": "marvel/verified/619.jpg"
+  },
+  "marvel/620": {
+    "series": "marvel",
+    "number": "620",
+    "title": "Hawkeye: Anchor Points",
+    "source": "https://openlibrary.org/books/OL27239080M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905149",
+    "path": "marvel/verified/620.jpg"
+  },
+  "marvel/621": {
+    "series": "marvel",
+    "number": "621",
+    "title": "Hawkeye: Kate Bishop: Masks",
+    "source": "https://openlibrary.org/books/OL26943768M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905156",
+    "path": "marvel/verified/621.jpg"
+  },
+  "marvel/622": {
+    "series": "marvel",
+    "number": "622",
+    "title": "Iron Fist: The Living Weapon Vol. 2: Redemption",
+    "source": "https://openlibrary.org/books/OL28561602M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785154365",
+    "path": "marvel/verified/622.jpg"
+  },
+  "marvel/623": {
+    "series": "marvel",
+    "number": "623",
+    "title": "Incredible Hulk Visionaries - Peter David Vol. 1",
+    "source": "https://openlibrary.org/books/OL8098845M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785115410",
+    "path": "marvel/verified/623.jpg"
+  },
+  "marvel/624": {
+    "series": "marvel",
+    "number": "624",
+    "title": "Incredible Hulk Visionaries - Peter David Vol. 3",
+    "source": "https://openlibrary.org/books/OL8099211M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785120957",
+    "path": "marvel/verified/624.jpg"
+  },
+  "marvel/625": {
+    "series": "marvel",
+    "number": "625",
+    "title": "Incredible Hulk Visionaries - Peter David Vol. 4",
+    "source": "https://openlibrary.org/books/OL9542073M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785120964",
+    "path": "marvel/verified/625.jpg"
+  },
+  "marvel/626": {
+    "series": "marvel",
+    "number": "626",
+    "title": "Incredible Hulk Visionaries - Peter David Vol. 5",
+    "source": "https://openlibrary.org/books/OL11033885M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785127574",
+    "path": "marvel/verified/626.jpg"
+  },
+  "marvel/627": {
+    "series": "marvel",
+    "number": "627",
+    "title": "Infinity Countdown",
+    "source": "https://openlibrary.org/books/OL28904347M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302911201",
+    "path": "marvel/verified/627.jpg"
+  },
+  "marvel/628": {
+    "series": "marvel",
+    "number": "628",
+    "title": "Inhuman Vol. 2: Axis",
+    "source": "https://openlibrary.org/books/OL28561566M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785187806",
+    "path": "marvel/verified/628.jpg"
+  },
+  "marvel/629": {
+    "series": "marvel",
+    "number": "629",
+    "title": "Inhuman Vol. 3: Lineage",
+    "source": "https://openlibrary.org/books/OL28565526M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785198048",
+    "path": "marvel/verified/629.jpg"
+  },
+  "marvel/630": {
+    "series": "marvel",
+    "number": "630",
+    "title": "Inhumans vs. X-Men",
+    "source": "https://openlibrary.org/books/OL26943770M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302906900",
+    "path": "marvel/verified/630.jpg"
+  },
+  "marvel/631": {
+    "series": "marvel",
+    "number": "631",
+    "title": "Journey into Mystery by Kieron Gillen: The Complete Collection Vol. 1",
+    "source": "https://openlibrary.org/books/OL28520219M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785185574",
+    "path": "marvel/verified/631.jpg"
+  },
+  "marvel/632": {
+    "series": "marvel",
+    "number": "632",
+    "title": "Legendary Star-Lord: Face It, I Rule",
+    "source": "https://openlibrary.org/books/OL27182354M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785191599",
+    "path": "marvel/verified/632.jpg"
+  },
+  "marvel/633": {
+    "series": "marvel",
+    "number": "633",
+    "title": "Magnificent Ms. Marvel Vol. 1: Destined",
+    "source": "https://openlibrary.org/books/OL32012710M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302918293",
+    "path": "marvel/verified/633.jpg"
+  },
+  "marvel/634": {
+    "series": "marvel",
+    "number": "634",
+    "title": "Ms. Marvel Vol. 5",
+    "source": "https://openlibrary.org/books/OL28716894M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302917357",
+    "path": "marvel/verified/634.jpg"
+  },
+  "marvel/635": {
+    "series": "marvel",
+    "number": "635",
+    "title": "Marauders by Gerry Duggan Vol. 1",
+    "source": "https://openlibrary.org/books/OL34709605M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302929756",
+    "path": "marvel/verified/635.jpg"
+  },
+  "marvel/636": {
+    "series": "marvel",
+    "number": "636",
+    "title": "Marauders by Gerry Duggan Vol. 2",
+    "source": "https://openlibrary.org/books/OL29539326M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921477",
+    "path": "marvel/verified/636.jpg"
+  },
+  "marvel/637": {
+    "series": "marvel",
+    "number": "637",
+    "title": "Marauders by Gerry Duggan Vol. 3",
+    "source": "https://openlibrary.org/books/OL34709579M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927189",
+    "path": "marvel/verified/637.jpg"
+  },
+  "marvel/638": {
+    "series": "marvel",
+    "number": "638",
+    "title": "Marauders by Gerry Duggan Vol. 4",
+    "source": "https://openlibrary.org/books/OL34184760M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927196",
+    "path": "marvel/verified/638.jpg"
+  },
+  "marvel/639": {
+    "series": "marvel",
+    "number": "639",
+    "title": "Marauders by Steve Orlando Vol. 1",
+    "source": "https://openlibrary.org/books/OL38060330M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927202",
+    "path": "marvel/verified/639.jpg"
+  },
+  "marvel/640": {
+    "series": "marvel",
+    "number": "640",
+    "title": "Marauders by Steve Orlando Vol. 2",
+    "source": "https://openlibrary.org/books/OL42749771M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302934880",
+    "path": "marvel/verified/640.jpg"
+  },
+  "marvel/641": {
+    "series": "marvel",
+    "number": "641",
+    "title": "Mighty Avengers: Original Sin - Not Your Father's Avengers",
+    "source": "https://openlibrary.org/books/OL27178471M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190721",
+    "path": "marvel/verified/641.jpg"
+  },
+  "marvel/642": {
+    "series": "marvel",
+    "number": "642",
+    "title": "Miles Morales Vol. 5: The Clone Saga",
+    "source": "https://openlibrary.org/books/OL34709584M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302926014",
+    "path": "marvel/verified/642.jpg"
+  },
+  "marvel/643": {
+    "series": "marvel",
+    "number": "643",
+    "title": "Moon Girl and Devil Dinosaur Vol. 7",
+    "source": "https://openlibrary.org/books/OL28715862M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302914363",
+    "path": "marvel/verified/643.jpg"
+  },
+  "marvel/644": {
+    "series": "marvel",
+    "number": "644",
+    "title": "Moon Girl and Devil Dinosaur Vol. 8",
+    "source": "https://openlibrary.org/books/OL28902238M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302914370",
+    "path": "marvel/verified/644.jpg"
+  },
+  "marvel/645": {
+    "series": "marvel",
+    "number": "645",
+    "title": "Vengeance of the Moon Knight Vol. 1",
+    "source": "https://openlibrary.org/books/OL50867247M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957391",
+    "path": "marvel/verified/645.jpg"
+  },
+  "marvel/646": {
+    "series": "marvel",
+    "number": "646",
+    "title": "Vengeance of the Moon Knight Vol. 2: It's Alive",
+    "source": "https://openlibrary.org/books/OL52617099M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957407",
+    "path": "marvel/verified/646.jpg"
+  },
+  "marvel/647": {
+    "series": "marvel",
+    "number": "647",
+    "title": "Moon Knight: Fist of Khonshu Vol. 1: Leave Home",
+    "source": "https://openlibrary.org/books/OL57567818M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302959210",
+    "path": "marvel/verified/647.jpg"
+  },
+  "marvel/648": {
+    "series": "marvel",
+    "number": "648",
+    "title": "Moon Knight: Fist of Khonshu Vol. 2: Subterranean Jungle",
+    "source": "https://openlibrary.org/books/OL60834394M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302959227",
+    "path": "marvel/verified/648.jpg"
+  },
+  "marvel/649": {
+    "series": "marvel",
+    "number": "649",
+    "title": "New Mutants by Jonathan Hickman Vol. 1",
+    "source": "https://openlibrary.org/books/OL29456003M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302919924",
+    "path": "marvel/verified/649.jpg"
+  },
+  "marvel/650": {
+    "series": "marvel",
+    "number": "650",
+    "title": "New Mutants by Vita Ayala Vol. 1",
+    "source": "https://openlibrary.org/books/OL34709573M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927875",
+    "path": "marvel/verified/650.jpg"
+  },
+  "marvel/651": {
+    "series": "marvel",
+    "number": "651",
+    "title": "New Mutants by Vita Ayala Vol. 2",
+    "source": "https://openlibrary.org/books/OL34194730M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302931193",
+    "path": "marvel/verified/651.jpg"
+  },
+  "marvel/652": {
+    "series": "marvel",
+    "number": "652",
+    "title": "New Mutants by Vita Ayala Vol. 3",
+    "source": "https://openlibrary.org/books/OL36143161M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302931209",
+    "path": "marvel/verified/652.jpg"
+  },
+  "marvel/653": {
+    "series": "marvel",
+    "number": "653",
+    "title": "New Mutants by Danny Lore Vol. 1",
+    "source": "https://openlibrary.org/books/OL39432613M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302932763",
+    "path": "marvel/verified/653.jpg"
+  },
+  "marvel/654": {
+    "series": "marvel",
+    "number": "654",
+    "title": "New Mutants Classic Vol. 2",
+    "source": "https://openlibrary.org/books/OL8099260M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785121954",
+    "path": "marvel/verified/654.jpg"
+  },
+  "marvel/655": {
+    "series": "marvel",
+    "number": "655",
+    "title": "Runaways by Rainbow Rowell Vol. 6: Come Away with Me",
+    "source": "https://openlibrary.org/books/OL33794837M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302925567",
+    "path": "marvel/verified/655.jpg"
+  },
+  "marvel/656": {
+    "series": "marvel",
+    "number": "656",
+    "title": "Runaways: The Complete Collection Vol. 4",
+    "source": "https://openlibrary.org/books/OL28561607M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785189053",
+    "path": "marvel/verified/656.jpg"
+  },
+  "marvel/657": {
+    "series": "marvel",
+    "number": "657",
+    "title": "Scarlet Witch Vol. 1",
+    "source": "https://openlibrary.org/books/OL46258629M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785194743",
+    "path": "marvel/verified/657.jpg"
+  },
+  "marvel/658": {
+    "series": "marvel",
+    "number": "658",
+    "title": "Scarlet Witch by Steve Orlando Vol. 2: Magnum Opus",
+    "source": "https://openlibrary.org/books/OL50647088M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302954895",
+    "path": "marvel/verified/658.jpg"
+  },
+  "marvel/659": {
+    "series": "marvel",
+    "number": "659",
+    "title": "Scarlet Witch by Steve Orlando Vol. 4: Queen of Chaos",
+    "source": "https://openlibrary.org/books/OL57536443M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957476",
+    "path": "marvel/verified/659.jpg"
+  },
+  "marvel/660": {
+    "series": "marvel",
+    "number": "660",
+    "title": "Scarlet Witch by Steve Orlando Vol. 5: Amaranth Rising",
+    "source": "https://openlibrary.org/books/OL57573303M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302961039",
+    "path": "marvel/verified/660.jpg"
+  },
+  "marvel/661": {
+    "series": "marvel",
+    "number": "661",
+    "title": "Scarlet Witch: The Final Hex",
+    "source": "https://openlibrary.org/books/OL27233854M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302902667",
+    "path": "marvel/verified/661.jpg"
+  },
+  "marvel/662": {
+    "series": "marvel",
+    "number": "662",
+    "title": "Scream Vol. 1: Curse of Carnage",
+    "source": "https://openlibrary.org/books/OL29470237M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921002",
+    "path": "marvel/verified/662.jpg"
+  },
+  "marvel/663": {
+    "series": "marvel",
+    "number": "663",
+    "title": "Secret Avengers: Let's Have a Problem",
+    "source": "https://openlibrary.org/books/OL28537602M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190523",
+    "path": "marvel/verified/663.jpg"
+  },
+  "marvel/664": {
+    "series": "marvel",
+    "number": "664",
+    "title": "Secret Invasion: Runaways/Young Avengers",
+    "source": "https://openlibrary.org/books/OL28439757M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785132660",
+    "path": "marvel/verified/664.jpg"
+  },
+  "marvel/665": {
+    "series": "marvel",
+    "number": "665",
+    "title": "She-Hulk by Rainbow Rowell Vol. 1",
+    "source": "https://openlibrary.org/books/OL36143189M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302929077",
+    "path": "marvel/verified/665.jpg"
+  },
+  "marvel/666": {
+    "series": "marvel",
+    "number": "666",
+    "title": "She-Hulk by Rainbow Rowell Vol. 2: Jen of Hearts",
+    "source": "https://openlibrary.org/books/OL42710300M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302947965",
+    "path": "marvel/verified/666.jpg"
+  },
+  "marvel/667": {
+    "series": "marvel",
+    "number": "667",
+    "title": "She-Hulk by Rainbow Rowell Vol. 3: Girl Can't Help It",
+    "source": "https://openlibrary.org/books/OL48251489M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302952402",
+    "path": "marvel/verified/667.jpg"
+  },
+  "marvel/668": {
+    "series": "marvel",
+    "number": "668",
+    "title": "She-Hulk by Rainbow Rowell Vol. 4: Jen-sational",
+    "source": "https://openlibrary.org/books/OL50641557M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957117",
+    "path": "marvel/verified/668.jpg"
+  },
+  "marvel/669": {
+    "series": "marvel",
+    "number": "669",
+    "title": "She-Hulk by Rainbow Rowell Vol. 5: All In",
+    "source": "https://openlibrary.org/books/OL51807374M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957124",
+    "path": "marvel/verified/669.jpg"
+  },
+  "marvel/670": {
+    "series": "marvel",
+    "number": "670",
+    "title": "She-Hulk: Deconstructed",
+    "source": "https://openlibrary.org/books/OL26925220M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905675",
+    "path": "marvel/verified/670.jpg"
+  },
+  "marvel/671": {
+    "series": "marvel",
+    "number": "671",
+    "title": "She-Hulk Epic Collection: Breaking the Fourth Wall",
+    "source": "https://openlibrary.org/books/OL36023177M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302945916",
+    "path": "marvel/verified/671.jpg"
+  },
+  "marvel/672": {
+    "series": "marvel",
+    "number": "672",
+    "title": "She-Hulk Epic Collection: The Cosmic Squish Principle",
+    "source": "https://openlibrary.org/books/OL42749650M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302951634",
+    "path": "marvel/verified/672.jpg"
+  },
+  "marvel/673": {
+    "series": "marvel",
+    "number": "673",
+    "title": "Shuri: The Search for Black Panther",
+    "source": "https://openlibrary.org/books/OL27309811M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302915230",
+    "path": "marvel/verified/673.jpg"
+  },
+  "marvel/674": {
+    "series": "marvel",
+    "number": "674",
+    "title": "Silk Vol. 1: Threats and Menaces",
+    "source": "https://openlibrary.org/books/OL33923965M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302924393",
+    "path": "marvel/verified/674.jpg"
+  },
+  "marvel/675": {
+    "series": "marvel",
+    "number": "675",
+    "title": "Silk Vol. 2: Age of the Witch",
+    "source": "https://openlibrary.org/books/OL36431418M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302932794",
+    "path": "marvel/verified/675.jpg"
+  },
+  "marvel/676": {
+    "series": "marvel",
+    "number": "676",
+    "title": "Silk Vol. 3: Nightmare Boulevard",
+    "source": "https://openlibrary.org/books/OL48763337M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302949525",
+    "path": "marvel/verified/676.jpg"
+  },
+  "marvel/677": {
+    "series": "marvel",
+    "number": "677",
+    "title": "Silver Surfer Epic Collection: When Calls Galactus",
+    "source": "https://openlibrary.org/books/OL26805307M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190028",
+    "path": "marvel/verified/677.jpg"
+  },
+  "marvel/678": {
+    "series": "marvel",
+    "number": "678",
+    "title": "Spider-Man 2099 Vol. 2: Spider-Verse",
+    "source": "https://openlibrary.org/books/OL28561570M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190806",
+    "path": "marvel/verified/678.jpg"
+  },
+  "marvel/679": {
+    "series": "marvel",
+    "number": "679",
+    "title": "Spider-Man 2099 Vol. 3: Smack to the Future",
+    "source": "https://openlibrary.org/books/OL27700427M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785199632",
+    "path": "marvel/verified/679.jpg"
+  },
+  "marvel/680": {
+    "series": "marvel",
+    "number": "680",
+    "title": "Spider-Man 2099: Apocalypse Soon",
+    "source": "https://openlibrary.org/books/OL26926721M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302902827",
+    "path": "marvel/verified/680.jpg"
+  },
+  "marvel/681": {
+    "series": "marvel",
+    "number": "681",
+    "title": "Spider-Man 2099: Exodus",
+    "source": "https://openlibrary.org/books/OL38004841M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785194774",
+    "path": "marvel/verified/681.jpg"
+  },
+  "marvel/682": {
+    "series": "marvel",
+    "number": "682",
+    "title": "Spider-Man Noir: Punisher Noir",
+    "source": "https://openlibrary.org/books/OL27146397M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785183860",
+    "path": "marvel/verified/682.jpg"
+  },
+  "marvel/683": {
+    "series": "marvel",
+    "number": "683",
+    "title": "Spider-Man: The Complete Clone Saga Epic Book 1",
+    "source": "https://openlibrary.org/books/OL28617105M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302903183",
+    "path": "marvel/verified/683.jpg"
+  },
+  "marvel/684": {
+    "series": "marvel",
+    "number": "684",
+    "title": "Spider-Man: The Complete Clone Saga Epic Book 2",
+    "source": "https://openlibrary.org/books/OL28614609M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302903664",
+    "path": "marvel/verified/684.jpg"
+  },
+  "marvel/685": {
+    "series": "marvel",
+    "number": "685",
+    "title": "Spider-Man: The Complete Clone Saga Epic Book 4",
+    "source": "https://openlibrary.org/books/OL28632631M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302903688",
+    "path": "marvel/verified/685.jpg"
+  },
+  "marvel/686": {
+    "series": "marvel",
+    "number": "686",
+    "title": "Spider-Man: The Complete Ben Reilly Epic Book 6",
+    "source": "https://openlibrary.org/books/OL28486940M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785165521",
+    "path": "marvel/verified/686.jpg"
+  },
+  "marvel/687": {
+    "series": "marvel",
+    "number": "687",
+    "title": "Spider-Man: The Many Hosts of Carnage",
+    "source": "https://openlibrary.org/books/OL28901879M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302919641",
+    "path": "marvel/verified/687.jpg"
+  },
+  "marvel/688": {
+    "series": "marvel",
+    "number": "688",
+    "title": "Spider-Woman Vol. 1: Bad Blood",
+    "source": "https://openlibrary.org/books/OL29503970M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921866",
+    "path": "marvel/verified/688.jpg"
+  },
+  "marvel/689": {
+    "series": "marvel",
+    "number": "689",
+    "title": "Spider-Woman Vol. 2: King in Black",
+    "source": "https://openlibrary.org/books/OL34701990M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927523",
+    "path": "marvel/verified/689.jpg"
+  },
+  "marvel/690": {
+    "series": "marvel",
+    "number": "690",
+    "title": "Spider-Woman Vol. 3: Back to Basics",
+    "source": "https://openlibrary.org/books/OL34778237M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302929053",
+    "path": "marvel/verified/690.jpg"
+  },
+  "marvel/691": {
+    "series": "marvel",
+    "number": "691",
+    "title": "Spider-Woman Vol. 4",
+    "source": "https://openlibrary.org/books/OL36143147M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302934644",
+    "path": "marvel/verified/691.jpg"
+  },
+  "marvel/692": {
+    "series": "marvel",
+    "number": "692",
+    "title": "Spider-Woman by Steve Foxe Vol. 1: Gang War",
+    "source": "https://openlibrary.org/books/OL51098188M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957131",
+    "path": "marvel/verified/692.jpg"
+  },
+  "marvel/693": {
+    "series": "marvel",
+    "number": "693",
+    "title": "Spider-Woman by Steve Foxe Vol. 2: The Assembly",
+    "source": "https://openlibrary.org/books/OL52613055M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302958886",
+    "path": "marvel/verified/693.jpg"
+  },
+  "marvel/694": {
+    "series": "marvel",
+    "number": "694",
+    "title": "Superior Spider-Man Vol. 1: Supernova",
+    "source": "https://openlibrary.org/books/OL50725923M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302955939",
+    "path": "marvel/verified/694.jpg"
+  },
+  "marvel/695": {
+    "series": "marvel",
+    "number": "695",
+    "title": "Thanos: Infinity Abyss",
+    "source": "https://openlibrary.org/books/OL27155105M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785185123",
+    "path": "marvel/verified/695.jpg"
+  },
+  "marvel/696": {
+    "series": "marvel",
+    "number": "696",
+    "title": "Thanos: The Infinity Ending",
+    "source": "https://openlibrary.org/books/OL28895514M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302908164",
+    "path": "marvel/verified/696.jpg"
+  },
+  "marvel/697": {
+    "series": "marvel",
+    "number": "697",
+    "title": "Thor Epic Collection: The Eternals Saga",
+    "source": "https://openlibrary.org/books/OL53266931M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302955540",
+    "path": "marvel/verified/697.jpg"
+  },
+  "marvel/698": {
+    "series": "marvel",
+    "number": "698",
+    "title": "The Totally Awesome Hulk",
+    "source": "https://openlibrary.org/books/OL27217224M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785196099",
+    "path": "marvel/verified/698.jpg"
+  },
+  "marvel/699": {
+    "series": "marvel",
+    "number": "699",
+    "title": "Ultimate Black Panther Vol. 1",
+    "source": "https://openlibrary.org/books/OL50708313M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302957308",
+    "path": "marvel/verified/699.jpg"
+  },
+  "marvel/700": {
+    "series": "marvel",
+    "number": "700",
+    "title": "Ultimate Black Panther by Bryan Hill Vol. 2: Gods and Kings",
+    "source": "https://openlibrary.org/books/OL57548891M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302958237",
+    "path": "marvel/verified/700.jpg"
+  },
+  "marvel/701": {
+    "series": "marvel",
+    "number": "701",
+    "title": "Ultimate Fantastic Four Vol. 9: Silver Surfer",
+    "source": "https://openlibrary.org/books/OL11033825M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785125471",
+    "path": "marvel/verified/701.jpg"
+  },
+  "marvel/702": {
+    "series": "marvel",
+    "number": "702",
+    "title": "Ultimate Spider-Man Vol. 17: Clone Saga",
+    "source": "https://openlibrary.org/books/OL8099121M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785119289",
+    "path": "marvel/verified/702.jpg"
+  },
+  "marvel/703": {
+    "series": "marvel",
+    "number": "703",
+    "title": "Ultimate X-Men Vol. 8: New Mutants",
+    "source": "https://openlibrary.org/books/OL22145891M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785111610",
+    "path": "marvel/verified/703.jpg"
+  },
+  "marvel/704": {
+    "series": "marvel",
+    "number": "704",
+    "title": "Ultimate X-Men Vol. 16: Cable",
+    "source": "https://openlibrary.org/books/OL9553587M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785125488",
+    "path": "marvel/verified/704.jpg"
+  },
+  "marvel/705": {
+    "series": "marvel",
+    "number": "705",
+    "title": "Uncanny Avengers: Counter-Evolutionary",
+    "source": "https://openlibrary.org/books/OL27189586M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192374",
+    "path": "marvel/verified/705.jpg"
+  },
+  "marvel/706": {
+    "series": "marvel",
+    "number": "706",
+    "title": "Uncanny X-Men: Revolution",
+    "source": "https://openlibrary.org/books/OL27148097M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785168461",
+    "path": "marvel/verified/706.jpg"
+  },
+  "marvel/707": {
+    "series": "marvel",
+    "number": "707",
+    "title": "Uncanny X-Men: The Good, the Bad, the Inhuman",
+    "source": "https://openlibrary.org/books/OL27163795M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785154310",
+    "path": "marvel/verified/707.jpg"
+  },
+  "marvel/708": {
+    "series": "marvel",
+    "number": "708",
+    "title": "Venom vs. Carnage",
+    "source": "https://openlibrary.org/books/OL33817472M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302928476",
+    "path": "marvel/verified/708.jpg"
+  },
+  "marvel/709": {
+    "series": "marvel",
+    "number": "709",
+    "title": "Venom Epic Collection: Carnage Unleashed",
+    "source": "https://openlibrary.org/books/OL38065831M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302948252",
+    "path": "marvel/verified/709.jpg"
+  },
+  "marvel/710": {
+    "series": "marvel",
+    "number": "710",
+    "title": "War of the Realms: Amazing Spider-Man/Daredevil",
+    "source": "https://openlibrary.org/books/OL28723715M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302919283",
+    "path": "marvel/verified/710.jpg"
+  },
+  "marvel/711": {
+    "series": "marvel",
+    "number": "711",
+    "title": "War of the Realms: Journey into Mystery",
+    "source": "https://openlibrary.org/books/OL28720042M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302918347",
+    "path": "marvel/verified/711.jpg"
+  },
+  "marvel/712": {
+    "series": "marvel",
+    "number": "712",
+    "title": "War of the Realms: Strikeforce",
+    "source": "https://openlibrary.org/books/OL28723738M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302918552",
+    "path": "marvel/verified/712.jpg"
+  },
+  "marvel/713": {
+    "series": "marvel",
+    "number": "713",
+    "title": "War of the Realms: The Punisher",
+    "source": "https://openlibrary.org/books/OL28723726M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302919054",
+    "path": "marvel/verified/713.jpg"
+  },
+  "marvel/714": {
+    "series": "marvel",
+    "number": "714",
+    "title": "War of the Realms: Uncanny X-Men",
+    "source": "https://openlibrary.org/books/OL28723728M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302919191",
+    "path": "marvel/verified/714.jpg"
+  },
+  "marvel/715": {
+    "series": "marvel",
+    "number": "715",
+    "title": "West Coast Avengers Vol. 1: The Gospel of Ultron",
+    "source": "https://openlibrary.org/books/OL57582845M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302960339",
+    "path": "marvel/verified/715.jpg"
+  },
+  "marvel/716": {
+    "series": "marvel",
+    "number": "716",
+    "title": "West Coast Avengers Vol. 2: War of Ultron",
+    "source": "https://openlibrary.org/books/OL60858794M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302962869",
+    "path": "marvel/verified/716.jpg"
+  },
+  "marvel/717": {
+    "series": "marvel",
+    "number": "717",
+    "title": "What If? Classic Vol. 7",
+    "source": "https://openlibrary.org/books/OL28462339M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785153115",
+    "path": "marvel/verified/717.jpg"
+  },
+  "marvel/718": {
+    "series": "marvel",
+    "number": "718",
+    "title": "Wolverine: Hunting Season",
+    "source": "https://openlibrary.org/books/OL28509708M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785183969",
+    "path": "marvel/verified/718.jpg"
+  },
+  "marvel/719": {
+    "series": "marvel",
+    "number": "719",
+    "title": "Wolverine and Nick Fury: Scorpio",
+    "source": "https://openlibrary.org/books/OL28477970M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785153481",
+    "path": "marvel/verified/719.jpg"
+  },
+  "marvel/720": {
+    "series": "marvel",
+    "number": "720",
+    "title": "Wolverine: Legacies",
+    "source": "https://openlibrary.org/books/OL28503414M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785184300",
+    "path": "marvel/verified/720.jpg"
+  },
+  "marvel/721": {
+    "series": "marvel",
+    "number": "721",
+    "title": "Savage Wolverine: Wrath",
+    "source": "https://openlibrary.org/books/OL28554833M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785189640",
+    "path": "marvel/verified/721.jpg"
+  },
+  "marvel/722": {
+    "series": "marvel",
+    "number": "722",
+    "title": "X-Factor Visionaries - Peter David Vol. 1",
+    "source": "https://openlibrary.org/books/OL8099086M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785118725",
+    "path": "marvel/verified/722.jpg"
+  },
+  "marvel/723": {
+    "series": "marvel",
+    "number": "723",
+    "title": "X-Factor Visionaries - Peter David Vol. 2",
+    "source": "https://openlibrary.org/books/OL8099358M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785124566",
+    "path": "marvel/verified/723.jpg"
+  },
+  "marvel/724": {
+    "series": "marvel",
+    "number": "724",
+    "title": "X-Factor Visionaries - Peter David Vol. 4",
+    "source": "https://openlibrary.org/books/OL11033881M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785127451",
+    "path": "marvel/verified/724.jpg"
+  },
+  "marvel/725": {
+    "series": "marvel",
+    "number": "725",
+    "title": "X-Factor by Leah Williams Vol. 2",
+    "source": "https://openlibrary.org/books/OL34709559M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921859",
+    "path": "marvel/verified/725.jpg"
+  },
+  "marvel/726": {
+    "series": "marvel",
+    "number": "726",
+    "title": "X-Factor Vol. 2: Know Your Enemy",
+    "source": "https://openlibrary.org/books/OL60844088M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302960223",
+    "path": "marvel/verified/726.jpg"
+  },
+  "marvel/727": {
+    "series": "marvel",
+    "number": "727",
+    "title": "X-Force by Geoffrey Thorne Vol. 1: Fractures",
+    "source": "https://openlibrary.org/books/OL57548387M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302959340",
+    "path": "marvel/verified/727.jpg"
+  },
+  "marvel/728": {
+    "series": "marvel",
+    "number": "728",
+    "title": "X-Force by Geoffrey Thorne Vol. 2: The Solution",
+    "source": "https://openlibrary.org/books/OL60833988M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302959357",
+    "path": "marvel/verified/728.jpg"
+  },
+  "marvel/729": {
+    "series": "marvel",
+    "number": "729",
+    "title": "X-Force Vol. 3: Ends/Means",
+    "source": "https://openlibrary.org/books/OL28561591M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785193913",
+    "path": "marvel/verified/729.jpg"
+  },
+  "marvel/730": {
+    "series": "marvel",
+    "number": "730",
+    "title": "Young Avengers: Style > Substance",
+    "source": "https://openlibrary.org/books/OL27148532M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785167082",
+    "path": "marvel/verified/730.jpg"
+  },
+  "marvel/731": {
+    "series": "marvel",
+    "number": "731",
+    "title": "Young Avengers: Mic-Drop at the Edge of Time and Space",
+    "source": "https://openlibrary.org/books/OL26923328M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785185307",
+    "path": "marvel/verified/731.jpg"
+  },
+  "marvel/732": {
+    "series": "marvel",
+    "number": "732",
+    "title": "Young Avengers: The Children's Crusade",
+    "source": "https://openlibrary.org/books/OL26926691M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302908751",
+    "path": "marvel/verified/732.jpg"
   }
 }

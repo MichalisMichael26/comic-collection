@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T14:52:15.647877+00:00",
+  "checked_at": "2026-12-24T15:34:03.015461+00:00",
   "sources": {
     "asterix": {
       "status": "ok",
@@ -34,6 +34,10 @@
     "arkas": {
       "status": "error",
       "reason": "publisher: 403 Client Error: Forbidden for url: https://www.patakis.gr/person/person-16239/; shop read instead: 38 products, new ones need confirmation"
+    },
+    "marvel-dc": {
+      "status": "ok",
+      "products": 161
     }
   },
   "added": [],

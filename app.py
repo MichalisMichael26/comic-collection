@@ -64,6 +64,7 @@ from dc_comics_data import (
     as load_dc_comics
 )
 
+import newsstand
 from collected_editions import FIELDS as EDITION_FIELDS, with_collected_editions
 from marvel_data import (
     get_marvel_comics
@@ -162,6 +163,11 @@ categories = [
     {
         "name": "Marvel Graphic Novel",
         "slug": "marvel-graphic-novel",
+    },
+
+    {
+        "name": "Τεύχη περιπτέρου Marvel & DC",
+        "slug": newsstand.SLUG,
     },
 
 ]
@@ -523,6 +529,10 @@ def get_base_comics(
             get_marvel_graphic_novels()
         )
 
+    if slug == newsstand.SLUG:
+
+        return build_comics(newsstand.load(), slug)
+
     return []
 
 
@@ -718,6 +728,9 @@ def category(
         publishers=
             sorted({c["publisher"] for c in comics if c.get("publisher")}, key=str.casefold),
 
+        runs=
+            list(dict.fromkeys(c["run"] for c in comics if c.get("run"))),
+
         category=
             selected_category,
 
@@ -749,7 +762,7 @@ def museum_catalog():
     result=[]
     for c in get_all_comics():
         row={k:c[k] for k in ("series","series_name","number","title","image")}
-        row.update({k:c[k] for k in ("language","publisher","year") if c.get(k)})
+        row.update({k:c[k] for k in ("language","publisher","year","issue") if c.get(k)})
         cover_result=inspect_cover(c["series"],c["number"])
         row["cover_status"]=cover_result["status"]
         release=release_ids.get((c["series"],str(c["number"])),{})
@@ -895,7 +908,7 @@ def museum_api():
 @app.route("/api/catalog")
 def catalog_api():
     fields=("series","series_name","number","title","image")
-    extra=("language","publisher","isbn","year")
+    extra=("language","publisher","isbn","year","issue")
     return jsonify(localize([{k:c[k] for k in (*fields,*(e for e in extra if c.get(e)))} for c in get_all_comics()]))
 
 

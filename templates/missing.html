@@ -458,8 +458,8 @@
 
     </style>
 
-<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}?v=3"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en3"></script>
-<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en3"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}?v=4"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en4"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en4"></script>
 <link rel="stylesheet" href="{{ url_for('static',filename='comic-identity.css') }}?v=1"><link rel="stylesheet" href="{{ url_for('static',filename='comic-geek.css') }}?v=1">{% include 'comicverse_brand_head.html' %}</head>
 
 
@@ -513,7 +513,7 @@
             >
 
 
-                {% for comic in group.comics %}
+                {% for comic in group.comics %}{% if comic.run and (loop.first or comic.run != loop.previtem.run) %}<details class="hunt-run"><summary><strong>{{ comic.run }}</strong> <span class="hunt-run-count"></span></summary><div class="comics-grid">{% endif %}
 
 
                     <div
@@ -565,7 +565,7 @@
 
                                 {% else %}
 
-                                    {{ t("ΤΕΥΧΟΣ #") }}{{ comic.number }}
+                                    {{ t("ΤΕΥΧΟΣ #") }}{{ comic.issue or comic.number }}
 
                                 {% endif %}
 
@@ -594,7 +594,7 @@
                     </div>
 
 
-                {% endfor %}
+                {% if comic.run and (loop.last or comic.run != loop.nextitem.run) %}</div></details>{% endif %}{% endfor %}
 
 
             </div>

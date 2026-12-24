@@ -1,3 +1,4 @@
+import json
 import re,unittest
 from pathlib import Path
 from urllib.parse import unquote
@@ -232,7 +233,8 @@ class ComicTests(unittest.TestCase):
             self.assertTrue(row["source"].startswith("https://"))
         quality=self.client.get("/api/catalog-quality").get_json()
         self.assertEqual(quality["totals"]["representative_covers"],3)
-        self.assertEqual(quality["totals"]["with_cover"],quality["totals"]["records"]-2)
+        newsstand=next(g for g in quality["series"] if g["series"]=="greek-newsstand")  # No covers yet.
+        self.assertEqual(quality["totals"]["with_cover"]-newsstand["with_cover"],quality["totals"]["records"]-newsstand["records"]-2)
         self.assertEqual(quality["duplicate_catalogue_keys"],[])
         self.assertEqual(len(quality["series"]),len(categories))
 
@@ -294,7 +296,8 @@ class ComicTests(unittest.TestCase):
                 self.assertFalse(row.get("exact_copy_confirmed",False))
         quality=self.client.get("/api/catalog-quality").get_json()
         self.assertGreater(quality["totals"]["recorded_cover_source"],21)
-        self.assertEqual(quality["totals"]["with_cover"],quality["totals"]["records"]-2)
+        newsstand=next(g for g in quality["series"] if g["series"]=="greek-newsstand")  # No covers yet.
+        self.assertEqual(quality["totals"]["with_cover"]-newsstand["with_cover"],quality["totals"]["records"]-newsstand["records"]-2)
 
     def test_every_catalogue_entry_has_its_own_working_cover(self):
         rows=self.client.get("/api/catalog").get_json()
@@ -493,7 +496,7 @@ class ComicTests(unittest.TestCase):
         rows=self.client.get("/api/museum").get_json()
         self.assertTrue(rows)
         allowed={"series","series_name","number","title","image","cover_status","isbn","source","new"}
-        self.assertTrue(all(set(c)-{"language","publisher","year"} in (allowed,allowed|{"subseries","entry_kind"}) for c in rows))
+        self.assertTrue(all(set(c)-{"language","publisher","year","issue"} in (allowed,allowed|{"subseries","entry_kind"}) for c in rows))
         groups=[c for c in rows if c.get("entry_kind")=="series"]
         self.assertEqual({str(c["number"]) for c in groups},{"24","25","26"})
         self.assertTrue(all(c["series"]=="arkas" and c["subseries"]["items"] for c in groups))
@@ -676,6 +679,35 @@ class CollectedEditionsTests(unittest.TestCase):
     def test_search_data_has_the_edition(self):
         found=next(c for c in self.client.get("/api/catalog?lang=en").get_json() if c.get("isbn")=="9789606230608")
         self.assertEqual((found["title"],found["publisher"],found["year"],found["language"]),("Joker","Anubis",2018,"Greek"))
+
+class NewsstandTests(unittest.TestCase):
+    def setUp(self):
+        self.client=app.test_client()
+        with app.test_request_context():self.rows=get_comics("greek-newsstand")
+    def test_ownership_keys_are_stable_and_can_sync(self):
+        from cloud_sync import KEY
+        from newsstand import FILE
+        runs=json.loads(FILE.read_text(encoding="utf-8"))
+        # A run id is part of stored ownership keys: append runs, never change these.
+        self.assertEqual({r["id"]:(r["name"],r["publisher"]) for r in runs if r["id"] in (1,10,22,35)},
+            {1:("Σούπερμαν","Anglo-Hellenic Agency"),10:("Flash","Modern Times"),22:("Ultimate X-Men","Anubis"),35:("Έξτρα Σουπερήρωες","Μαμούθ Κόμιξ")})
+        numbers=[c["number"] for c in self.rows]
+        self.assertEqual(numbers,sorted(set(numbers)));self.assertEqual(len({r["id"] for r in runs}),len(runs))
+        for run in runs:
+            self.assertTrue(all(0<int(n)<1000 for n in run["issues"]));self.assertTrue(run["source"].startswith("https://"))
+        for c in self.rows:
+            self.assertRegex(f"greek-newsstand-{c['number']}",KEY);self.assertFalse(c["owned"]);self.assertEqual(c["number"]%1000,c["issue"])
+    def test_every_issue_names_its_title_and_can_be_found(self):
+        self.assertEqual(len({(c["run"],c["issue"]) for c in self.rows}),len(self.rows))
+        found=next(c for c in self.client.get("/api/catalog?lang=el").get_json() if c["series"]=="greek-newsstand" and c["number"]==10003)
+        self.assertEqual((found["title"],found["issue"],found["publisher"]),("Flash #3: Στο Άντρο Του Υπόκοσμου",3,"Modern Times"))
+    def test_pages_group_the_issues_by_title(self):
+        page=self.client.get("/category/greek-newsstand?lang=en").get_data(as_text=True)
+        self.assertIn("Greek newsstand issues",page);self.assertIn('id="vault-run"',page);self.assertIn('data-run="Flash (Modern Times, 1996)"',page)
+        self.assertNotIn('id="vault-run"',self.client.get("/category/marvel").get_data(as_text=True))
+        missing=self.client.get("/missing").get_data(as_text=True)
+        self.assertEqual(missing.count('<details class="hunt-run">'),len({c["run"] for c in self.rows}));self.assertEqual(missing.count("<details"),missing.count("</details>"))
+        self.assertEqual(self.client.get("/museum/greek-newsstand").status_code,200)
 
 if __name__=="__main__":
     unittest.main()

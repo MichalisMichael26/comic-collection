@@ -75,5 +75,12 @@
     "description": "Μια ξεχωριστή αίθουσα αφιερωμένη στις καταχωρισμένες εκδόσεις της συλλογής Marvel Graphic Novels.",
     "source": "",
     "source_label": ""
+  },
+  "greek-newsstand": {
+    "theme": "marvel",
+    "label": "Ελληνικά τεύχη περιπτέρου",
+    "description": "Ελληνικά τεύχη Marvel και DC που κυκλοφόρησαν στα περίπτερα, ανά σειρά και εκδότη.",
+    "source": "https://www.greekcomics.gr/",
+    "source_label": "Λίστες κυκλοφορίας GreekComics"
   }
 }

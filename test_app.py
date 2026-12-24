@@ -1,4 +1,6 @@
-import unittest
+import re,unittest
+from pathlib import Path
+from urllib.parse import unquote
 from app import app, categories, get_all_comics
 from cover_quality import inspect_cover, key
 class ComicTests(unittest.TestCase):
@@ -603,5 +605,28 @@ class ComicTests(unittest.TestCase):
     def test_key(self):
         self.assertEqual(key("001"),"1")
         self.assertEqual(key("special"),"SPECIAL")
+
+class OwnCopiesTests(unittest.TestCase):
+    """Pages must work without files from other hosts."""
+    def test_3d_library_is_served_here(self):
+        client=app.test_client()
+        source=client.get("/static/museum-3d.mjs").get_data(as_text=True)
+        path=re.search(r'import\("\./([^"]+)"\)',source)[1]
+        for name in (path,path.replace("three.module","three.core")):
+            r=client.get("/static/"+name);self.assertEqual(r.status_code,200,name);self.assertIn("javascript",r.mimetype)
+        self.assertIn(b"MIT License",client.get("/static/"+path.rsplit("/",1)[0]+"/LICENSE").data)
+    def test_no_outside_scripts_styles_or_images(self):
+        root=Path(app.root_path)
+        for f in [*root.glob("templates/*.html"),*root.glob("static/*.css"),*root.glob("static/*.js"),*root.glob("static/*.mjs")]:
+            text=f.read_text(encoding="utf-8")
+            self.assertNotRegex(text,r'<(?:script|img|iframe|source)\b[^>]*\bsrc=["\']https?://',f.name)
+            self.assertNotRegex(text,r'<link\b[^>]*rel=["\'](?:stylesheet|preload|modulepreload)["\'][^>]*href=["\']https?://',f.name)
+            self.assertNotRegex(text,r'url\(["\']?https?://|@import\s+["\']https?://|(?:import|from)\s*\(?["\']https?://',f.name)
+    def test_every_catalogue_cover_is_local(self):
+        with app.test_request_context():comics=get_all_comics()
+        for c in comics:
+            self.assertTrue(c["image"].startswith("/static/covers/"),c["title"])
+            self.assertTrue((Path(app.root_path)/unquote(c["image"].split("?")[0]).lstrip("/")).is_file(),c["title"])
+
 if __name__=="__main__":
     unittest.main()

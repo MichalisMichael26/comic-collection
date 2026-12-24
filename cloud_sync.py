@@ -5,10 +5,12 @@ from flask import request,jsonify
 SCOPE="asterix|lucky-luke|rantanplan|idefix|arkas|iznogoud|sherlock-holmes|zelda|dc-comics|marvel|marvel-graphic-novel".split("|")
 TOKEN=re.compile(r"^[A-Za-z0-9_-]{43}$")
 KEY=re.compile("^("+"|".join(SCOPE)+r")-(?:[1-9][0-9]{0,5}|SPECIAL)$")
-MAX_BYTES=2_000_000
+# Room for several thousand books, most without notes. One collection is a single jsonb value.
+MAX_ENTRIES=10_000
+MAX_BYTES=4_000_000
 MAX_COLLECTIONS=200  # Anyone can create a key, so keep the shared disk safe.
 def valid_collection(value):
-    if not isinstance(value,dict) or len(value)>2000:return False
+    if not isinstance(value,dict) or len(value)>MAX_ENTRIES:return False
     return all(isinstance(k,str) and KEY.fullmatch(k) and isinstance(v,dict) and len(v)<=30 for k,v in value.items())
 def install_sync(app):
     def enabled():return bool(os.getenv("COMIC_DATABASE_URL"))
@@ -45,8 +47,12 @@ def install_sync(app):
                         v=payload.get("version")
                         if type(v) is not int or v<1:return response({"error":"invalid_version"},400)
                         cur.execute("UPDATE comic_private_sync SET collection=%s,version=version+1 WHERE token_hash=%s AND version=%s RETURNING version,collection",(Jsonb(payload["collection"]),digest,v))
-                    else:cur.execute("SELECT version,collection FROM comic_private_sync WHERE token_hash=%s",(digest,))
+                    else:
+                        # A device that already holds this version does not download everything again.
+                        known=request.args.get("known",0,type=int)
+                        cur.execute("SELECT version,CASE WHEN version=%s THEN NULL ELSE collection END FROM comic_private_sync WHERE token_hash=%s",(known,digest))
                     row=cur.fetchone()
+                    if row and row[1] is None:return response({"version":row[0],"unchanged":True})
                     if row:return response({"version":row[0],"collection":row[1]})
                     if request.method!="GET":
                         cur.execute("SELECT version,collection FROM comic_private_sync WHERE token_hash=%s",(digest,));row=cur.fetchone()

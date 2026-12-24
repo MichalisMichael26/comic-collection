@@ -10,4 +10,4 @@
 {% for c in categories %}<a href="/category/{{ c.slug }}" data-vault-nav><span class="vault-nav-icon">{{ ico(icons.get(c.slug,'book')) }}</span><span class="vault-nav-text">{{ t(c.name) }}</span><span class="vault-nav-arrow">›</span></a>{% endfor %}
 <div class="vault-sidebar-footer"><b>MM Apps Studio</b><p>{{ t("Αποθήκευση σε αυτή τη συσκευή") }}</p><small>MM Apps Studio · Comic Vault 2.0</small></div></aside><button class="vault-scrim" id="vault-scrim" aria-label="{{ t('Κλείσιμο μενού') }}" hidden></button>
 <dialog id="vault-search" class="vault-dialog"><div class="vault-dialog-head"><strong>{{ ico('search') }} {{ t("Αναζήτηση στο Multiverse") }}</strong><button type="button" id="vault-search-close" class="vault-control" aria-label="{{ t('Κλείσιμο') }}">{{ ico('close') }}</button></div><input id="vault-search-input" type="search" placeholder="{{ t('Τίτλος, σειρά ή αριθμός τεύχους...') }}" autocomplete="off"><div id="vault-search-results" aria-live="polite"></div></dialog>
-<script defer src="{{ url_for('static',filename='cloud-sync.js') }}?v=en3"></script>
+<script defer src="{{ url_for('static',filename='cloud-sync.js') }}?v=en4"></script>

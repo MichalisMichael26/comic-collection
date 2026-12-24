@@ -268,3 +268,6 @@ html[data-vault-theme] .vault-missing-page .missing-hero{display:grid;grid-templ
  .vault-toolbar.has-filters-toggle input[type=search]{flex:1 1 0;width:0}
  .vault-toolbar.has-filters-toggle:not(.filters-open)>:not(input[type=search],.vault-filters-toggle,output){display:none!important}
 }
+/* Long lists: the browser draws a card only when it comes near the screen. Search, filters and links still see every card. */
+.comic-grid .comic-card,.comics-grid .comic-card{content-visibility:auto;contain-intrinsic-size:auto 610px}
+.comics-grid .comic-card{contain-intrinsic-size:auto 505px}

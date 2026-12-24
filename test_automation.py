@@ -62,8 +62,8 @@ NAMES={"asterix":("Αστερίξ",41),"lucky-luke":("Λούκυ Λουκ",91),"
        "idefix":("Ο Ιντεφίξ και οι Ανυπότακτοι",2),"iznogoud":("Ιζνογκούντ",30),"sherlock-holmes":("Σέρλοκ Χολμς",5)}
 class FakeSite:
     """Publisher listings: nine albums a page, oldest first, without a "next" link."""
-    def __init__(self,extra=(),shop=(),shop_down=False,arkas=()):
-        self.shop_down=shop_down;self.shop=[];self.arkas=["Ημερολόγιο 2027 Αρκάς","Λουκρητία Η Διαχρονική",*arkas];self.products={};self.lists={}
+    def __init__(self,extra=(),shop=(),shop_down=False,arkas=(),heroes=()):
+        self.shop_down=shop_down;self.shop=[];self.arkas=["Ημερολόγιο 2027 Αρκάς","Λουκρητία Η Διαχρονική",*arkas];self.heroes=["Batman Hush",*heroes];self.products={};self.lists={}
         for s,(name,last) in NAMES.items():
             self.lists[release_tracker.BASES[s]]=[self.add("mamouthcomix.gr",f"{name} {n:02d}") for n in range(1,last+1)]
         for s,label in extra:self.lists[release_tracker.BASES[s]].append(self.add("mamouthcomix.gr",label))
@@ -72,7 +72,8 @@ class FakeSite:
             self.shop.append((label,self.add("comicon-shop.gr",label)))
     def feed(self,category,i):
         if self.shop_down:raise requests.ConnectionError("shop down")
-        rows=[(x,f"https://comicon-shop.gr/shop/arkas-{n}") for n,x in enumerate(self.arkas)] if category==release_tracker.SHOP_CATEGORY["arkas"] else self.shop
+        own={release_tracker.SHOP_CATEGORY[k]:[(x,f"https://comicon-shop.gr/shop/{k}-{n}") for n,x in enumerate(v)] for k,v in (("arkas",self.arkas),("marvel-dc",self.heroes))}
+        rows=own.get(category,self.shop)
         return [{"name":x,"permalink":u} for x,u in rows[(i-1)*100:i*100]],len(rows)
     def add(self,host,label):
         url=f"https://{host}/product/p{len(self.products)}/";self.products[url]=label;return url
@@ -146,4 +147,10 @@ class ReleaseCheckTests(unittest.TestCase):
             report=self.run_check(FakeSite(arkas=["Δοκιμαστικός Τίτλος","Ο Κόκκορας","Ημερολόγιο 2028 Αρκάς"]))
             self.assertEqual([r["title"] for r in report["review"]],["Δοκιμαστικός Τίτλος"])
             self.assertEqual((report["added"],report["sources"]["arkas"]["status"]),([],"error"))
+    def test_new_superhero_book_is_only_reported(self):
+        self.assertEqual(self.run_check(FakeSite())["review"],[])
+        report=self.run_check(FakeSite(heroes=["Superman: Δοκιμή","Batman, φιγούρα"]))
+        self.assertEqual([(r["series"],r["title"]) for r in report["review"]],[("marvel-dc","Superman: Δοκιμή")])
+        self.assertEqual((report["added"],report["sources"]["marvel-dc"]),([],{"status":"ok","products":3}))
+        self.assertEqual(self.run_check(FakeSite(shop_down=True))["sources"]["marvel-dc"]["status"],"error")
 if __name__=="__main__":unittest.main()

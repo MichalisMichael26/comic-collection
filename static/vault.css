@@ -258,3 +258,5 @@ html[data-vault-theme] .vault-missing-page .missing-hero{display:grid;grid-templ
 
 /* The card layout must not override the search filter. */
 .category-card[hidden]{display:none!important}
+
+.comic-edition{margin:4px 0 8px;font-size:12px;line-height:1.45;color:var(--v-muted,#666);overflow-wrap:anywhere}

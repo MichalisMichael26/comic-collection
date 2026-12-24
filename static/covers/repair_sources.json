@@ -1473,5 +1473,3901 @@
     "image_url": "https://comicon-shop.gr/wp-content/uploads/2024/03/14796-1.jpg",
     "path": "arkas/verified/25.jpg",
     "representative_title": "Ο Ιεροεξεταστής του Αρκά 1 Μη εισενέγκης ημάς"
+  },
+  "dc-comics/17": {
+    "series": "dc-comics",
+    "number": "17",
+    "title": "Batman HUSH: Σιωπηλά Αινίγματα - Τόμος Β' (έκδοση 2006)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-hush:-siwphla-ainigmata-tomos-b",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-hush:-siwphla-ainigmata-tomos-b.png",
+    "path": "dc-comics/verified/17.jpg"
+  },
+  "dc-comics/18": {
+    "series": "dc-comics",
+    "number": "18",
+    "title": "Superman Birthright (Τόμος Α)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman-birthright-(tomos-a)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman-birthright-(tomos-a).png",
+    "path": "dc-comics/verified/18.jpg"
+  },
+  "dc-comics/19": {
+    "series": "dc-comics",
+    "number": "19",
+    "title": "Superman Birthright (Τόμος Β)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman-birthright-(tomos-b)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman-birthright-(tomos-b).png",
+    "path": "dc-comics/verified/19.jpg"
+  },
+  "dc-comics/20": {
+    "series": "dc-comics",
+    "number": "20",
+    "title": "The Sandman: Οι κυνηγοί των Ονείρων",
+    "source": "https://comicstrip.gr/el-gr/comics/fantasias-182/the-sandman:-oi-kynhgoi-twn-oneirwn",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-sandman:-oi-kynhgoi-twn-oneirwn.png",
+    "path": "dc-comics/verified/20.jpg"
+  },
+  "marvel/15": {
+    "series": "marvel",
+    "number": "15",
+    "title": "X-Men: Αυτοκρατορική Εισβολή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/x-men:-aytokratorikh-eisbolh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/x-men:-aytokratorikh-eisbolh.png",
+    "path": "marvel/verified/15.jpg"
+  },
+  "marvel/16": {
+    "series": "marvel",
+    "number": "16",
+    "title": "X-Men: Ε όπως Εξάλειψη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/x-men:-e-opws-e3aleipsh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/x-men:-e-opws-e3aleipsh.png",
+    "path": "marvel/verified/16.jpg"
+  },
+  "marvel/17": {
+    "series": "marvel",
+    "number": "17",
+    "title": "Ultimates Deluxe: Υπεράνθρωποι - Τόμος Α'",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimates-deluxe:-yperan8rwpoi-tomos-a",
+    "image_url": "https://comicstrip.gr/image//catalog/product/ultimates-deluxe:-yperan8rwpoi-tomos-a.png",
+    "path": "marvel/verified/17.jpg"
+  },
+  "marvel/18": {
+    "series": "marvel",
+    "number": "18",
+    "title": "Marvels: Η Εποχή των Θαυμάτων",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/marvels:-h-epoxh-twn-8aymatwn",
+    "image_url": "https://comicstrip.gr/image//catalog/product/marvels:-h-epoxh-twn-8aymatwn.png",
+    "path": "marvel/verified/18.jpg"
+  },
+  "dc-comics/21": {
+    "series": "dc-comics",
+    "number": "21",
+    "title": "Superman/Batman: Supergirl",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/supermanbatman:-supergirl",
+    "image_url": "https://comicstrip.gr/image//catalog/product/supermanbatman:-supergirl.png",
+    "path": "dc-comics/verified/21.jpg"
+  },
+  "dc-comics/22": {
+    "series": "dc-comics",
+    "number": "22",
+    "title": "Superman: Τι Απέγινε ο Άνθρωπος του Αύριο;",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman:-ti-apegine-o-an8rwpos-toy-ayrio;",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman:-ti-apegine-o-an8rwpos-toy-ayrio;.png#0",
+    "path": "dc-comics/verified/22.jpg"
+  },
+  "marvel/19": {
+    "series": "marvel",
+    "number": "19",
+    "title": "Ultimates Deluxe: Εθνική Ασφάλεια - Τόμος Β'",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimates-deluxe:-e8nikh-asfaleia-tomos-b",
+    "image_url": "https://comicstrip.gr/image//catalog/product/ultimates-deluxe:-e8nikh-asfaleia-tomos-b.png",
+    "path": "marvel/verified/19.jpg"
+  },
+  "dc-comics/23": {
+    "series": "dc-comics",
+    "number": "23",
+    "title": "Batman: Year One - Η Αρχή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-year-one-h-arxh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-year-one-h-arxh.png",
+    "path": "dc-comics/verified/23.jpg"
+  },
+  "marvel/20": {
+    "series": "marvel",
+    "number": "20",
+    "title": "The Amazing Spider-Man: Τέλος Εποχής",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-amazing-spider-man:-telos-epoxhs",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-amazing-spider-man:-telos-epoxhs.png",
+    "path": "marvel/verified/20.jpg"
+  },
+  "marvel/21": {
+    "series": "marvel",
+    "number": "21",
+    "title": "The Invincible Iron Man: Οι Πέντε Εφιάλτες",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-invincible-iron-man:-oi-pente-efialtes",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-invincible-iron-man:-oi-pente-efialtes.png",
+    "path": "marvel/verified/21.jpg"
+  },
+  "marvel/22": {
+    "series": "marvel",
+    "number": "22",
+    "title": "Ultimate Spider-Man: Ultimatum: Παράπλευρες Απώλειες",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimate-spider-man:-ultimatum:-parapleyres-apwleies",
+    "image_url": "https://comicstrip.gr/image//catalog/product/ultimate-spider-man:-ultimatum:-parapleyres-apwleies.png",
+    "path": "marvel/verified/22.jpg"
+  },
+  "dc-comics/24": {
+    "series": "dc-comics",
+    "number": "24",
+    "title": "Batman: Ο Σκοτεινός Ιππότης Ξαναχτυπά",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-o-skoteinos-ippoths-3anaxtypa",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-o-skoteinos-ippoths-3anaxtypa.png",
+    "path": "dc-comics/verified/24.jpg"
+  },
+  "marvel/23": {
+    "series": "marvel",
+    "number": "23",
+    "title": "Captain America: Η Αρχή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/captain-america:-h-arxh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/captain-america:-h-arxh.png",
+    "path": "marvel/verified/23.jpg"
+  },
+  "dc-comics/25": {
+    "series": "dc-comics",
+    "number": "25",
+    "title": "Green Lantern: Πέρα από το Φόβο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/green-lantern:-pera-apo-to-fobo",
+    "image_url": "https://comicstrip.gr/image//catalog/product/green-lantern:-pera-apo-to-fobo.png",
+    "path": "dc-comics/verified/25.jpg"
+  },
+  "marvel/24": {
+    "series": "marvel",
+    "number": "24",
+    "title": "Siege: Πολιορκία",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/siege:-poliorkia",
+    "image_url": "https://comicstrip.gr/image//catalog/product/siege:-poliorkia.png",
+    "path": "marvel/verified/24.jpg"
+  },
+  "marvel/25": {
+    "series": "marvel",
+    "number": "25",
+    "title": "Ultimatum Requiem: Μετά την Καταστροφή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimatum-requiem:-meta-thn-katastrofh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/ultimatum-requiem:-meta-thn-katastrofh.png",
+    "path": "marvel/verified/25.jpg"
+  },
+  "dc-comics/26": {
+    "series": "dc-comics",
+    "number": "26",
+    "title": "Alan Moore: Ιστορίες από το Σύμπαν της DC Comics",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/alan-moore:-istories-apo-to-sympan-ths-dc-comics",
+    "image_url": "https://comicstrip.gr/image//catalog/product/alan-moore:-istories-apo-to-sympan-ths-dc-comics.png",
+    "path": "dc-comics/verified/26.jpg"
+  },
+  "dc-comics/27": {
+    "series": "dc-comics",
+    "number": "27",
+    "title": "Batman: Arkham Asylum",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-arkham-asylum",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-arkham-asylum-1.png",
+    "path": "dc-comics/verified/27.jpg"
+  },
+  "marvel/26": {
+    "series": "marvel",
+    "number": "26",
+    "title": "Marvel: 1602",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/marvel:-1602",
+    "image_url": "https://comicstrip.gr/image//catalog/product/marvel:-1602-2.png",
+    "path": "marvel/verified/26.jpg"
+  },
+  "marvel/27": {
+    "series": "marvel",
+    "number": "27",
+    "title": "Spider-Man: Πρώτες Περιπέτειες",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spiderman:-prwtes-peripeteies",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spiderman:-prwtes-peripeteies.png",
+    "path": "marvel/verified/27.jpg"
+  },
+  "marvel/28": {
+    "series": "marvel",
+    "number": "28",
+    "title": "The Avengers: Κόκκινη Ζώνη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-avengers:-kokkinh-zwnh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-avengers:-kokkinh-zwnh.png",
+    "path": "marvel/verified/28.jpg"
+  },
+  "dc-comics/28": {
+    "series": "dc-comics",
+    "number": "28",
+    "title": "The Flash: Αναγέννηση",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-flash:-anagennhsh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-flash:-anagennhsh.png",
+    "path": "dc-comics/verified/28.jpg"
+  },
+  "dc-comics/29": {
+    "series": "dc-comics",
+    "number": "29",
+    "title": "Batman: Ιστορίες από το Παρελθόν",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-istories-apo-to-parel8on",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-istories-apo-to-parel8on-2.png",
+    "path": "dc-comics/verified/29.jpg"
+  },
+  "marvel/29": {
+    "series": "marvel",
+    "number": "29",
+    "title": "Iron Man: Πρώτες Περιπέτειες",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/iron-man:-prwtes-peripeteies",
+    "image_url": "https://comicstrip.gr/image//catalog/product/iron-man:-prwtes-peripeteies.png",
+    "path": "marvel/verified/29.jpg"
+  },
+  "dc-comics/30": {
+    "series": "dc-comics",
+    "number": "30",
+    "title": "Superman εναντίον Zod",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman-enantion-zod",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman-enantion-zod.png",
+    "path": "dc-comics/verified/30.jpg"
+  },
+  "marvel/30": {
+    "series": "marvel",
+    "number": "30",
+    "title": "Wolverine: Πρώτες περιπέτειες",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wolverine:-prwtes-peripeteies",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wolverine:-prwtes-peripeteies.png",
+    "path": "marvel/verified/30.jpg"
+  },
+  "dc-comics/31": {
+    "series": "dc-comics",
+    "number": "31",
+    "title": "Ο Σούπερμαν και οι Άνθρωποι από Ατσάλι",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/o-soyperman-kai-oi-an8rwpoi-apo-atsali",
+    "image_url": "https://comicstrip.gr/image//catalog/product/o-soyperman-kai-oi-an8rwpoi-apo-atsali.png",
+    "path": "dc-comics/verified/31.jpg"
+  },
+  "dc-comics/32": {
+    "series": "dc-comics",
+    "number": "32",
+    "title": "Kingdom Come: Σύγκρουση Τιτάνων",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/kingdom-come:-sygkroysh-titanwn",
+    "image_url": "https://comicstrip.gr/image//catalog/product/kingdom-come:-sygkroysh-titanwn.png",
+    "path": "dc-comics/verified/32.jpg"
+  },
+  "dc-comics/33": {
+    "series": "dc-comics",
+    "number": "33",
+    "title": "Ο θάνατος του Superman",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/o-8anatos-toy-superman",
+    "image_url": "https://comicstrip.gr/image//catalog/product/o-8anatos-toy-superman.png",
+    "path": "dc-comics/verified/33.jpg"
+  },
+  "dc-comics/34": {
+    "series": "dc-comics",
+    "number": "34",
+    "title": "Batman: Άνιση Μάχη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-anish-maxh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-anish-maxh.png",
+    "path": "dc-comics/verified/34.jpg"
+  },
+  "marvel/31": {
+    "series": "marvel",
+    "number": "31",
+    "title": "Doctor Strange: Ο Όρκος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/doctor-strange:-o-orkos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/doctor-strange:-o-orkos.png",
+    "path": "marvel/verified/31.jpg"
+  },
+  "marvel/32": {
+    "series": "marvel",
+    "number": "32",
+    "title": "Spider-Man: Το τελευταίο κυνήγι του Κρέιβεν",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-man:-to-teleytaio-kynhgi-toy-kreiben",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man:-to-teleytaio-kynhgi-toy-kreiben.png",
+    "path": "marvel/verified/32.jpg"
+  },
+  "marvel/33": {
+    "series": "marvel",
+    "number": "33",
+    "title": "Strange: Αναγέννηση (Ο Υπέρτατος Μάγος)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/strange:-anagennhsh-(o-ypertatos-magos)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/strange:-anagennhsh-(o-ypertatos-magos).png",
+    "path": "marvel/verified/33.jpg"
+  },
+  "marvel/34": {
+    "series": "marvel",
+    "number": "34",
+    "title": "1985",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/1985",
+    "image_url": "https://comicstrip.gr/image//catalog/product/1985.png",
+    "path": "marvel/verified/34.jpg"
+  },
+  "marvel/35": {
+    "series": "marvel",
+    "number": "35",
+    "title": "Avengers Prime",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/avengers-prime",
+    "image_url": "https://comicstrip.gr/image//catalog/product/avengers-prime.png",
+    "path": "marvel/verified/35.jpg"
+  },
+  "dc-comics/35": {
+    "series": "dc-comics",
+    "number": "35",
+    "title": "Batman Vol. 1: Σύγκρουση στο Γκόθαμ",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-vol.-1:-sygkroysh-sto-gko8am",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-vol.-1:-sygkroysh-sto-gko8am.png",
+    "path": "dc-comics/verified/35.jpg"
+  },
+  "dc-comics/36": {
+    "series": "dc-comics",
+    "number": "36",
+    "title": "DC Super Hero Girls: Διακοπές στον Όλυμπο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/dc-super-hero-girls:-diakopes-ston-olympo",
+    "image_url": "https://comicstrip.gr/image//catalog/product/dc-super-hero-girls:-diakopes-ston-olympo.png",
+    "path": "dc-comics/verified/36.jpg"
+  },
+  "marvel/36": {
+    "series": "marvel",
+    "number": "36",
+    "title": "Daredevil",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/daredevil",
+    "image_url": "https://comicstrip.gr/image//catalog/product/daredevil.png",
+    "path": "marvel/verified/36.jpg"
+  },
+  "marvel/37": {
+    "series": "marvel",
+    "number": "37",
+    "title": "Daredevil: Ο ατρόμητος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/daredevil:-o-atromhtos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/daredevil:-o-atromhtos.png",
+    "path": "marvel/verified/37.jpg"
+  },
+  "marvel/38": {
+    "series": "marvel",
+    "number": "38",
+    "title": "Deadpool: Οι αυτόχειρες βασιλιάδες",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/deadpool:-oi-aytoxeires-basiliades",
+    "image_url": "https://comicstrip.gr/image//catalog/product/deadpool:-oi-aytoxeires-basiliades.png",
+    "path": "marvel/verified/38.jpg"
+  },
+  "dc-comics/37": {
+    "series": "dc-comics",
+    "number": "37",
+    "title": "Preacher - Η αρχή",
+    "source": "https://comicstrip.gr/el-gr/comics/peripeteia/preacher-h-arxh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/preacher-h-arxh.png",
+    "path": "dc-comics/verified/37.jpg"
+  },
+  "dc-comics/38": {
+    "series": "dc-comics",
+    "number": "38",
+    "title": "The Sandman: Αιώνιες Νύχτες",
+    "source": "https://comicstrip.gr/el-gr/comics/metafrasmena/the-sandman:-aiwnies-nyxtes",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-sandman:-aiwnies-nyxtes.png",
+    "path": "dc-comics/verified/38.jpg"
+  },
+  "marvel/39": {
+    "series": "marvel",
+    "number": "39",
+    "title": "Wolverine: Όπλο Χ",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wolverine:-oplo-x",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wolverine:-oplo-x.png",
+    "path": "marvel/verified/39.jpg"
+  },
+  "marvel/40": {
+    "series": "marvel",
+    "number": "40",
+    "title": "Ο πανίσχυρος Θορ",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/o-panisxyros-8or",
+    "image_url": "https://comicstrip.gr/image//catalog/product/o-panisxyros-8or.png",
+    "path": "marvel/verified/40.jpg"
+  },
+  "dc-comics/39": {
+    "series": "dc-comics",
+    "number": "39",
+    "title": "Aquaman: Μάχη για το θρόνο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/aquaman:-maxh-gia-to-8rono",
+    "image_url": "https://comicstrip.gr/image//catalog/product/aquaman:-maxh-gia-to-8rono.png",
+    "path": "dc-comics/verified/39.jpg"
+  },
+  "marvel/41": {
+    "series": "marvel",
+    "number": "41",
+    "title": "Black panther: Ποιος είναι ο μαύρος πάνθηρας;",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/black-panther:-poios-einai-o-mayros-pan8hras;",
+    "image_url": "https://comicstrip.gr/image//catalog/product/black-panther:-poios-einai-o-mayros-pan8hras;.png#0",
+    "path": "marvel/verified/41.jpg"
+  },
+  "marvel/42": {
+    "series": "marvel",
+    "number": "42",
+    "title": "Deadpool: Βεντέτα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/deadpool:-benteta",
+    "image_url": "https://comicstrip.gr/image//catalog/product/deadpool:-benteta.png",
+    "path": "marvel/verified/42.jpg"
+  },
+  "marvel/43": {
+    "series": "marvel",
+    "number": "43",
+    "title": "Fantastic Four: Οι οραματιστές",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/fantastic-four:-oi-oramatistes",
+    "image_url": "https://comicstrip.gr/image//catalog/product/fantastic-four:-oi-oramatistes.png",
+    "path": "marvel/verified/43.jpg"
+  },
+  "marvel/44": {
+    "series": "marvel",
+    "number": "44",
+    "title": "Iron Man: Ο πόλεμος των Άιρον Μεν",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/iron-man:-o-polemos-twn-airon-men",
+    "image_url": "https://comicstrip.gr/image//catalog/product/iron-man:-o-polemos-twn-airon-men.png",
+    "path": "marvel/verified/44.jpg"
+  },
+  "dc-comics/40": {
+    "series": "dc-comics",
+    "number": "40",
+    "title": "Joker",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/joker",
+    "image_url": "https://comicstrip.gr/image//catalog/product/joker.png",
+    "path": "dc-comics/verified/40.jpg"
+  },
+  "dc-comics/41": {
+    "series": "dc-comics",
+    "number": "41",
+    "title": "Justice League: Επιδημία",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/justice-league:-epidhmia",
+    "image_url": "https://comicstrip.gr/image//catalog/product/justice-league:-epidhmia.png",
+    "path": "dc-comics/verified/41.jpg"
+  },
+  "marvel/45": {
+    "series": "marvel",
+    "number": "45",
+    "title": "Spider-Man and the Black Cat: Το κακό που κάνουν οι άνθρωποι",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-man-and-the-black-cat:-to-kako-poy-kanoyn-oi-an8rwpoi",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man-and-the-black-cat:-to-kako-poy-kanoyn-oi-an8rwpoi.png",
+    "path": "marvel/verified/45.jpg"
+  },
+  "marvel/46": {
+    "series": "marvel",
+    "number": "46",
+    "title": "The Punisher: Οι δουλέμποροι",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-punisher:-oi-doylemporoi",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-punisher:-oi-doylemporoi.png",
+    "path": "marvel/verified/46.jpg"
+  },
+  "marvel/47": {
+    "series": "marvel",
+    "number": "47",
+    "title": "Venom",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/venom",
+    "image_url": "https://comicstrip.gr/image//catalog/product/venom.png",
+    "path": "marvel/verified/47.jpg"
+  },
+  "marvel/48": {
+    "series": "marvel",
+    "number": "48",
+    "title": "Venom: Σκοτεινό Παρελθόν",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/venom:-skoteino-parel8on",
+    "image_url": "https://comicstrip.gr/image//catalog/product/venom:-skoteino-parel8on.png",
+    "path": "marvel/verified/48.jpg"
+  },
+  "dc-comics/42": {
+    "series": "dc-comics",
+    "number": "42",
+    "title": "Watchmen",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/watchmen",
+    "image_url": "https://comicstrip.gr/image//catalog/product/watchmen.png",
+    "path": "dc-comics/verified/42.jpg"
+  },
+  "marvel/49": {
+    "series": "marvel",
+    "number": "49",
+    "title": "X-Men: Το έπος του μαύρου φοίνικα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/x-men:-to-epos-toy-mayroy-foinika",
+    "image_url": "https://comicstrip.gr/image//catalog/product/x-men:-to-epos-toy-mayroy-foinika.png",
+    "path": "marvel/verified/49.jpg"
+  },
+  "marvel/50": {
+    "series": "marvel",
+    "number": "50",
+    "title": "Avengers: Το πρόσωπο του φόβου",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/avengers:-to-proswpo-toy-foboy",
+    "image_url": "https://comicstrip.gr/image//catalog/product/avengers:-to-proswpo-toy-foboy.png",
+    "path": "marvel/verified/50.jpg"
+  },
+  "dc-comics/43": {
+    "series": "dc-comics",
+    "number": "43",
+    "title": "Batman: Λευκός Ιππότης",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-leykos-ippoths",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-leykos-ippoths.png",
+    "path": "dc-comics/verified/43.jpg"
+  },
+  "marvel/51": {
+    "series": "marvel",
+    "number": "51",
+    "title": "Captain America: Super soldier",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/captain-america:-super-soldier",
+    "image_url": "https://comicstrip.gr/image//catalog/product/captain-america:-super-soldier.png",
+    "path": "marvel/verified/51.jpg"
+  },
+  "marvel/52": {
+    "series": "marvel",
+    "number": "52",
+    "title": "Captain Marvel: Επανεκκίνηση",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/captain-marvel:-epanekkinhsh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/captain-marvel:-epanekkinhsh.png",
+    "path": "marvel/verified/52.jpg"
+  },
+  "marvel/53": {
+    "series": "marvel",
+    "number": "53",
+    "title": "Civil War II (Εμφύλιος Πόλεμος 2) - Πρώτο Μέρος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/civil-war-ii-(emfylios-polemos-2)-prwto-meros",
+    "image_url": "https://comicstrip.gr/image//catalog/product/civil-war-ii-(emfylios-polemos-2)-prwto-meros.png",
+    "path": "marvel/verified/53.jpg"
+  },
+  "dc-comics/44": {
+    "series": "dc-comics",
+    "number": "44",
+    "title": "Justice",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/justice",
+    "image_url": "https://comicstrip.gr/image//catalog/product/justice.png",
+    "path": "dc-comics/verified/44.jpg"
+  },
+  "marvel/54": {
+    "series": "marvel",
+    "number": "54",
+    "title": "Ms. Marvel: Μετάλλαξη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ms.-marvel:-metalla3h",
+    "image_url": "https://comicstrip.gr/image//catalog/product/ms.-marvel:-metalla3h.png",
+    "path": "marvel/verified/54.jpg"
+  },
+  "marvel/55": {
+    "series": "marvel",
+    "number": "55",
+    "title": "Original Sin: Ποιος σκότωσε τον Παρατηρητή;",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/original-sin:-poios-skotwse-ton-parathrhth;",
+    "image_url": "https://comicstrip.gr/image//catalog/product/original-sin:-poios-skotwse-ton-parathrhth;.png#0",
+    "path": "marvel/verified/55.jpg"
+  },
+  "marvel/56": {
+    "series": "marvel",
+    "number": "56",
+    "title": "Phoenix: Αναγέννηση",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/phoenix:-anagennhsh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/phoenix:-anagennhsh.png",
+    "path": "marvel/verified/56.jpg"
+  },
+  "dc-comics/45": {
+    "series": "dc-comics",
+    "number": "45",
+    "title": "Shazam!",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/shazam!",
+    "image_url": "https://comicstrip.gr/image//catalog/product/shazam!.png",
+    "path": "dc-comics/verified/45.jpg"
+  },
+  "dc-comics/46": {
+    "series": "dc-comics",
+    "number": "46",
+    "title": "Superman: American alien",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman:-american-alien",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman:-american-alien.png",
+    "path": "dc-comics/verified/46.jpg"
+  },
+  "marvel/57": {
+    "series": "marvel",
+    "number": "57",
+    "title": "The Amazing Spider-Man: Venom Inc",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-amazing-spider-man:-venom-inc",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-amazing-spider-man:-venom-inc.png",
+    "path": "marvel/verified/57.jpg"
+  },
+  "marvel/58": {
+    "series": "marvel",
+    "number": "58",
+    "title": "The Amazing Spider-Man: Μάχη Επιβίωσης",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-amazing-spider-man:-maxh-epibiwshs",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-amazing-spider-man:-maxh-epibiwshs.png",
+    "path": "marvel/verified/58.jpg"
+  },
+  "marvel/59": {
+    "series": "marvel",
+    "number": "59",
+    "title": "The Amazing Spider-Man: Οικογενειακή Υπόθεση",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-amazing-spider-man:-oikogeneiakh-ypo8esh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-amazing-spider-man:-oikogeneiakh-ypo8esh.png",
+    "path": "marvel/verified/59.jpg"
+  },
+  "marvel/60": {
+    "series": "marvel",
+    "number": "60",
+    "title": "The Infinity war",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-infinity-war",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-infinity-war.png",
+    "path": "marvel/verified/60.jpg"
+  },
+  "marvel/61": {
+    "series": "marvel",
+    "number": "61",
+    "title": "Wolverine: Δημόσιος Κίνδυνος - Μέρος Δεύτερο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wolverine:-dhmosios-kindynos-meros-deytero",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wolverine:-dhmosios-kindynos-meros-deytero.png",
+    "path": "marvel/verified/61.jpg"
+  },
+  "marvel/62": {
+    "series": "marvel",
+    "number": "62",
+    "title": "Wolverine: Δημόσιος Κίνδυνος - Μέρος Πρώτο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wolverine:-dhmosios-kindynos-meros-prwto",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wolverine:-dhmosios-kindynos-meros-prwto.png",
+    "path": "marvel/verified/62.jpg"
+  },
+  "marvel/63": {
+    "series": "marvel",
+    "number": "63",
+    "title": "Wolverine: Εξέλιξη - Τόμος Α'",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wolverine:-e3eli3h-tomos-a",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wolverine:-e3eli3h-tomos-a.png",
+    "path": "marvel/verified/63.jpg"
+  },
+  "marvel/64": {
+    "series": "marvel",
+    "number": "64",
+    "title": "Wolverine: Εξέλιξη - Τόμος Β'",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wolverine:-e3eli3h-tomos-b",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wolverine:-e3eli3h-tomos-b.png",
+    "path": "marvel/verified/64.jpg"
+  },
+  "marvel/65": {
+    "series": "marvel",
+    "number": "65",
+    "title": "Wolverine: Εξέλιξη - Τόμος Γ'",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wolverine:-e3eli3h-tomos-g",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wolverine:-e3eli3h-tomos-g.png",
+    "path": "marvel/verified/65.jpg"
+  },
+  "marvel/66": {
+    "series": "marvel",
+    "number": "66",
+    "title": "X-Men: Όχι άλλοι άνθρωποι",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/x-men:-oxi-alloi-an8rwpoi",
+    "image_url": "https://comicstrip.gr/image//catalog/product/x-men:-oxi-alloi-an8rwpoi.png",
+    "path": "marvel/verified/66.jpg"
+  },
+  "dc-comics/47": {
+    "series": "dc-comics",
+    "number": "47",
+    "title": "Μπάτμαν: Ο Γελαστός Άντρας",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/mpatman:-o-gelastos-antras",
+    "image_url": "https://comicstrip.gr/image//catalog/product/mpatman:-o-gelastos-antras.png",
+    "path": "dc-comics/verified/47.jpg"
+  },
+  "marvel/67": {
+    "series": "marvel",
+    "number": "67",
+    "title": "Ο ανάξιος Thor",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/o-ana3ios-thor",
+    "image_url": "https://comicstrip.gr/image//catalog/product/o-ana3ios-thor.png",
+    "path": "marvel/verified/67.jpg"
+  },
+  "dc-comics/48": {
+    "series": "dc-comics",
+    "number": "48",
+    "title": "Οι Γενναίοι και Οι Τολμηροί: Μπάτμαν και η Γουόντερ Γούμαν",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/oi-gennaioi-kai-oi-tolmhroi:-mpatman-kai-h-goyonter-goyman",
+    "image_url": "https://comicstrip.gr/image//catalog/product/oi-gennaioi-kai-oi-tolmhroi:-mpatman-kai-h-goyonter-goyman.png",
+    "path": "dc-comics/verified/48.jpg"
+  },
+  "dc-comics/49": {
+    "series": "dc-comics",
+    "number": "49",
+    "title": "Batman: Καταραμένος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-kataramenos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-kataramenos.png",
+    "path": "dc-comics/verified/49.jpg"
+  },
+  "marvel/68": {
+    "series": "marvel",
+    "number": "68",
+    "title": "Black Widow: Μια Μικρή Αράχνη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/black-widow:-mia-mikrh-araxnh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/black-widow:-mia-mikrh-araxnh.png",
+    "path": "marvel/verified/68.jpg"
+  },
+  "marvel/69": {
+    "series": "marvel",
+    "number": "69",
+    "title": "Civil War II (Εμφύλιος Πόλεμος 2) - Δεύτερο Μέρος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/civil-war-ii-(emfylios-polemos-2)-deytero-meros",
+    "image_url": "https://comicstrip.gr/image//catalog/product/civil-war-ii-(emfylios-polemos-2)-deytero-meros.png",
+    "path": "marvel/verified/69.jpg"
+  },
+  "dc-comics/50": {
+    "series": "dc-comics",
+    "number": "50",
+    "title": "Dark Nights: Metal: Deluxe Edition",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/dark-nights:-metal:-deluxe-edition",
+    "image_url": "https://comicstrip.gr/image//catalog/product/dark-nights:-metal:-deluxe-edition.png",
+    "path": "dc-comics/verified/50.jpg"
+  },
+  "marvel/70": {
+    "series": "marvel",
+    "number": "70",
+    "title": "Defenders: Τα διαμάντια είναι παντοτινά",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/defenders:-ta-diamantia-einai-pantotina",
+    "image_url": "https://comicstrip.gr/image//catalog/product/defenders:-ta-diamantia-einai-pantotina.png",
+    "path": "marvel/verified/70.jpg"
+  },
+  "dc-comics/51": {
+    "series": "dc-comics",
+    "number": "51",
+    "title": "Doomsday Clock: Ώρα Μηδέν - Μέρος 1ο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/doomsday-clock:-wra-mhden-meros-1o",
+    "image_url": "https://comicstrip.gr/image//catalog/product/doomsday-clock:-wra-mhden-meros-1o.png",
+    "path": "dc-comics/verified/51.jpg"
+  },
+  "marvel/71": {
+    "series": "marvel",
+    "number": "71",
+    "title": "Eternals: Το Ξύπνημα των Θεών",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/eternals:-to-3ypnhma-twn-8ewn",
+    "image_url": "https://comicstrip.gr/image//catalog/product/eternals:-to-3ypnhma-twn-8ewn.png",
+    "path": "marvel/verified/71.jpg"
+  },
+  "dc-comics/52": {
+    "series": "dc-comics",
+    "number": "52",
+    "title": "Superman: Year One – Η Αρχή",
+    "source": "https://comicstrip.gr/el-gr/comics/metafrasmena/superman:-year-one-–-h-arxh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman:-year-one-–-h-arxh.png",
+    "path": "dc-comics/verified/52.jpg"
+  },
+  "marvel/72": {
+    "series": "marvel",
+    "number": "72",
+    "title": "The Avengers: Η τελευταία στρατιά",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-avengers:-h-teleytaia-stratia",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-avengers:-h-teleytaia-stratia.png",
+    "path": "marvel/verified/72.jpg"
+  },
+  "marvel/73": {
+    "series": "marvel",
+    "number": "73",
+    "title": "Tony Stark – Iron Man: Νέα Αρχή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/tony-stark-–-iron-man:-nea-arxh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/tony-stark-–-iron-man:-nea-arxh.png",
+    "path": "marvel/verified/73.jpg"
+  },
+  "dc-comics/53": {
+    "series": "dc-comics",
+    "number": "53",
+    "title": "Wonder Woman και Justice League Dark: Η Ώρα Της Μαγείας",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wonder-woman-kai-justice-league-dark:-h-wra-ths-mageias",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wonder-woman-kai-justice-league-dark:-h-wra-ths-mageias.png",
+    "path": "dc-comics/verified/53.jpg"
+  },
+  "marvel/74": {
+    "series": "marvel",
+    "number": "74",
+    "title": "Μαύρη Χήρα: Θανάσιμο ξεκίνημα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/mayrh-xhra:-8anasimo-3ekinhma",
+    "image_url": "https://comicstrip.gr/image//catalog/product/mayrh-xhra:-8anasimo-3ekinhma.png",
+    "path": "marvel/verified/74.jpg"
+  },
+  "dc-comics/54": {
+    "series": "dc-comics",
+    "number": "54",
+    "title": "All-Star Batman Vol. 1: Ο Χειρότερος Εχθρός Μου",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/all-star-batman-vol.-1:-o-xeiroteros-ex8ros-moy",
+    "image_url": "https://comicstrip.gr/image//catalog/product/all-star-batman-vol.-1:-o-xeiroteros-ex8ros-moy.png",
+    "path": "dc-comics/verified/54.jpg"
+  },
+  "dc-comics/55": {
+    "series": "dc-comics",
+    "number": "55",
+    "title": "All-Star Batman Vol. 2: Στα Πέρατα της Γης",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/all-star-batman-vol.-2:-sta-perata-ths-ghs",
+    "image_url": "https://comicstrip.gr/image//catalog/product/all-star-batman-vol.-2:-sta-perata-ths-ghs.png",
+    "path": "dc-comics/verified/55.jpg"
+  },
+  "dc-comics/56": {
+    "series": "dc-comics",
+    "number": "56",
+    "title": "Batman HUSH: Σιωπηλά Αινίγματα - Τόμος Α' (έκδοση 2021)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-hush:-siwphla-ainigmata-(tomos-a-)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-hush:-siwphla-ainigmata-(tomos-a-).png",
+    "path": "dc-comics/verified/56.jpg"
+  },
+  "dc-comics/57": {
+    "series": "dc-comics",
+    "number": "57",
+    "title": "Batman HUSH: Σιωπηλά Αινίγματα - Τόμος Β' (έκδοση 2021)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-hush:-siwphla-ainigmata-(tomos-b-)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-hush:-siwphla-ainigmata-(tomos-b-).png",
+    "path": "dc-comics/verified/57.jpg"
+  },
+  "dc-comics/58": {
+    "series": "dc-comics",
+    "number": "58",
+    "title": "Doomsday Clock: Ώρα Μηδέν - Μέρος 2ο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/doomsday-clock:-wra-mhden-meros-2o",
+    "image_url": "https://comicstrip.gr/image//catalog/product/doomsday-clock:-wra-mhden-meros-2o.png",
+    "path": "dc-comics/verified/58.jpg"
+  },
+  "dc-comics/59": {
+    "series": "dc-comics",
+    "number": "59",
+    "title": "Harleen",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/harleen",
+    "image_url": "https://comicstrip.gr/image//catalog/product/harleen.png",
+    "path": "dc-comics/verified/59.jpg"
+  },
+  "marvel/75": {
+    "series": "marvel",
+    "number": "75",
+    "title": "Hawkeye: Η ζωή μου ως όπλο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/hawkeye:-h-zwh-moy-ws-oplo",
+    "image_url": "https://comicstrip.gr/image//catalog/product/hawkeye:-h-zwh-moy-ws-oplo.png",
+    "path": "marvel/verified/75.jpg"
+  },
+  "dc-comics/60": {
+    "series": "dc-comics",
+    "number": "60",
+    "title": "Justice League Vol. 1: Η Ολότητα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/justice-leage-vol.1:-h-olothta",
+    "image_url": "https://comicstrip.gr/image//catalog/product/justice-leage-vol.1:-h-olothta.png",
+    "path": "dc-comics/verified/60.jpg"
+  },
+  "marvel/76": {
+    "series": "marvel",
+    "number": "76",
+    "title": "Marvel Action Avengers #1: Νέος Κίνδυνος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/marvel-action-avengers-1:-neos-kindynos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/marvel-action-avengers-1:-neos-kindynos.png",
+    "path": "marvel/verified/76.jpg"
+  },
+  "marvel/77": {
+    "series": "marvel",
+    "number": "77",
+    "title": "Marvel Action Avengers #2 – Μαγική Απειλή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/marvel-action-avengers-2-–-magikh-apeilh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/marvel-action-avengers-2-–-magikh-apeilh.png",
+    "path": "marvel/verified/77.jpg"
+  },
+  "marvel/78": {
+    "series": "marvel",
+    "number": "78",
+    "title": "Marvel Action Spider-Man: Μια Νέα Αρχή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/marvel-action-spider-man:-mia-nea-arxh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/marvel-action-spider-man:-mia-nea-arxh.png",
+    "path": "marvel/verified/78.jpg"
+  },
+  "marvel/79": {
+    "series": "marvel",
+    "number": "79",
+    "title": "Spider-Man: Η Ζωή Μου",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-man:-h-zwh-moy",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man:-h-zwh-moy.png",
+    "path": "marvel/verified/79.jpg"
+  },
+  "marvel/80": {
+    "series": "marvel",
+    "number": "80",
+    "title": "Spider-Man: Το Μυστικό Του Κρυστάλλου",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-man:-to-mystiko-toy-krystalloy",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man:-to-mystiko-toy-krystalloy.png",
+    "path": "marvel/verified/80.jpg"
+  },
+  "dc-comics/61": {
+    "series": "dc-comics",
+    "number": "61",
+    "title": "The Sandman: Πρελούδια και Νυχτωδίες (Βιβλίο 1)",
+    "source": "https://comicstrip.gr/el-gr/comics/peripeteia/the-sandman:-preloydia-kai-nyxtwdies-(biblio1)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-sandman:-preloydia-kai-nyxtwdies-(biblio1).png",
+    "path": "dc-comics/verified/61.jpg"
+  },
+  "marvel/81": {
+    "series": "marvel",
+    "number": "81",
+    "title": "Οίκος του Χ (1ος Τόμος)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/oikos-toy-x-(1os-tomos)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/oikos-toy-x-(1os-tomos).png",
+    "path": "marvel/verified/81.jpg"
+  },
+  "marvel/82": {
+    "series": "marvel",
+    "number": "82",
+    "title": "Οίκος του Χ (2ος Τόμος)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/oikos-toy-x-(2os-tomos)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/oikos-toy-x-(2os-tomos).png",
+    "path": "marvel/verified/82.jpg"
+  },
+  "dc-comics/62": {
+    "series": "dc-comics",
+    "number": "62",
+    "title": "Batman: Η Κατάρα του Λευκού Ιππότη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-h-katara-toy-leykoy-ippoth",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-h-katara-toy-leykoy-ippoth.png",
+    "path": "dc-comics/verified/62.jpg"
+  },
+  "dc-comics/63": {
+    "series": "dc-comics",
+    "number": "63",
+    "title": "DCeased",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/dceased",
+    "image_url": "https://comicstrip.gr/image//catalog/product/dceased.png",
+    "path": "dc-comics/verified/63.jpg"
+  },
+  "marvel/83": {
+    "series": "marvel",
+    "number": "83",
+    "title": "Daredevil & Captain America: Διπλός Θάνατος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/daredevil-captain-america:-diplos-8anatos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/daredevil-captain-america:-diplos-8anatos.png",
+    "path": "marvel/verified/83.jpg"
+  },
+  "marvel/84": {
+    "series": "marvel",
+    "number": "84",
+    "title": "Dark Ages – Η Εποχή του Σκότους",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/dark-ages-–-h-epoxh-toy-skotoys",
+    "image_url": "https://comicstrip.gr/image//catalog/product/dark-ages-–-h-epoxh-toy-skotoys.png",
+    "path": "marvel/verified/84.jpg"
+  },
+  "dc-comics/64": {
+    "series": "dc-comics",
+    "number": "64",
+    "title": "Dark Nights: Death Metal: Deluxe Edition",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/dark-nights:-death-metal:-deluxe-edition",
+    "image_url": "https://comicstrip.gr/image//catalog/product/dark-nights:-death-metal:-deluxe-edition.png",
+    "path": "dc-comics/verified/64.jpg"
+  },
+  "marvel/85": {
+    "series": "marvel",
+    "number": "85",
+    "title": "Fortnite X Marvel: Zero War",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/fortnite-x-marvel:-zero-war",
+    "image_url": "https://comicstrip.gr/image//catalog/product/fortnite-x-marvel:-zero-war.png",
+    "path": "marvel/verified/85.jpg"
+  },
+  "marvel/86": {
+    "series": "marvel",
+    "number": "86",
+    "title": "King Thor",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/king-thor",
+    "image_url": "https://comicstrip.gr/image//catalog/product/king-thor.png",
+    "path": "marvel/verified/86.jpg"
+  },
+  "marvel/87": {
+    "series": "marvel",
+    "number": "87",
+    "title": "Marvel Action Spider-Man Vol.2: Αραχνοκυνηγητό",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/marvel-action-spider-man-vol.2:-araxnokynhghto",
+    "image_url": "https://comicstrip.gr/image//catalog/product/marvel-action-spider-man-vol.2:-araxnokynhghto.jpg",
+    "path": "marvel/verified/87.jpg"
+  },
+  "dc-comics/65": {
+    "series": "dc-comics",
+    "number": "65",
+    "title": "The Sandman: Το Κουκλόσπιτο (Βιβλίο 2)",
+    "source": "https://comicstrip.gr/el-gr/comics/peripeteia/the-sandman:-to-koyklospito-(biblio-2)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-sandman:-to-koyklospito-(biblio-2).png",
+    "path": "dc-comics/verified/65.jpg"
+  },
+  "marvel/88": {
+    "series": "marvel",
+    "number": "88",
+    "title": "The Silver Surfer: Παραβολή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-silver-surfer:-parabolh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-silver-surfer:-parabolh.png",
+    "path": "marvel/verified/88.jpg"
+  },
+  "marvel/89": {
+    "series": "marvel",
+    "number": "89",
+    "title": "The War of the Realms",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-war-of-the-realms",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-war-of-the-realms.png",
+    "path": "marvel/verified/89.jpg"
+  },
+  "marvel/90": {
+    "series": "marvel",
+    "number": "90",
+    "title": "Venom: Η άβυσσος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/venom:-h-abyssos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/venom:-h-abyssos.png",
+    "path": "marvel/verified/90.jpg"
+  },
+  "dc-comics/66": {
+    "series": "dc-comics",
+    "number": "66",
+    "title": "Batman: Η Φονική Γιορτή (Μέρος 1ο)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-h-fonikh-giorth-(meros-1o)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-h-fonikh-giorth-(meros-1o).png",
+    "path": "dc-comics/verified/66.jpg"
+  },
+  "dc-comics/67": {
+    "series": "dc-comics",
+    "number": "67",
+    "title": "Dark Crisis: Σκοτεινή Κρίση (Μέρος 1ο)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/dark-crisis:-skoteinh-krish-(meros-1o)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/dark-crisis:-skoteinh-krish-(meros-1o).png",
+    "path": "dc-comics/verified/67.jpg"
+  },
+  "marvel/91": {
+    "series": "marvel",
+    "number": "91",
+    "title": "Deadpool Samurai: Vol 1",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/deadpool-samurai:-vol-1",
+    "image_url": "https://comicstrip.gr/image//catalog/product/deadpool-samurai:-vol-1.png",
+    "path": "marvel/verified/91.jpg"
+  },
+  "marvel/92": {
+    "series": "marvel",
+    "number": "92",
+    "title": "Deadpool Samurai: Vol 2",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/deadpool-samurai:-vol-2",
+    "image_url": "https://comicstrip.gr/image//catalog/product/deadpool-samurai:-vol-2.png",
+    "path": "marvel/verified/92.jpg"
+  },
+  "marvel/93": {
+    "series": "marvel",
+    "number": "93",
+    "title": "Fantastic Four: Μοιραία Συνάντηση",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/fantastic-four:-moiraia-synanthsh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/fantastic-four:-moiraia-synanthsh.png",
+    "path": "marvel/verified/93.jpg"
+  },
+  "dc-comics/68": {
+    "series": "dc-comics",
+    "number": "68",
+    "title": "Flashpoint: Η Αρχή μιας Νέας Εποχής",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/flashpoint:-h-arxh-mias-neas-epoxhs",
+    "image_url": "https://comicstrip.gr/image//catalog/product/flashpoint:-h-arxh-mias-neas-epoxhs.png",
+    "path": "dc-comics/verified/68.jpg"
+  },
+  "dc-comics/69": {
+    "series": "dc-comics",
+    "number": "69",
+    "title": "Green Lantern Vol. 1: Διαγαλαξιακός Νομοφύλακας",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/green-lantern-vol.1:-diagala3iakos-nomofylakas",
+    "image_url": "https://comicstrip.gr/image//catalog/product/green-lantern-vol.1:-diagala3iakos-nomofylakas.png",
+    "path": "dc-comics/verified/69.jpg"
+  },
+  "marvel/94": {
+    "series": "marvel",
+    "number": "94",
+    "title": "Immortal Hulk",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/immortal-hulk",
+    "image_url": "https://comicstrip.gr/image//catalog/product/immortal-hulk.png",
+    "path": "marvel/verified/94.jpg"
+  },
+  "dc-comics/70": {
+    "series": "dc-comics",
+    "number": "70",
+    "title": "Joker (2η έκδοση)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/joker-(2h-ekdosh)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/joker-(2h-ekdosh).png",
+    "path": "dc-comics/verified/70.jpg"
+  },
+  "marvel/95": {
+    "series": "marvel",
+    "number": "95",
+    "title": "Marvel Action Spider-Man Vol.3: Κακή Τύχη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/marvel-action-spider-man-vol.3:-kakh-tyxh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/marvel-action-spider-man-vol.3:-kakh-tyxh.png",
+    "path": "marvel/verified/95.jpg"
+  },
+  "marvel/96": {
+    "series": "marvel",
+    "number": "96",
+    "title": "Spider-Man: Η Ζωή Μου (έκδοση 2023)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-man-h-zwh-moy-ekdosh-2023",
+    "image_url": "https://comicstrip.gr/image/catalog/product/spider-man-h-zwh-moy.png",
+    "path": "marvel/verified/96.jpg"
+  },
+  "marvel/97": {
+    "series": "marvel",
+    "number": "97",
+    "title": "Spider-Men",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-men",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-men.png",
+    "path": "marvel/verified/97.jpg"
+  },
+  "marvel/98": {
+    "series": "marvel",
+    "number": "98",
+    "title": "Spider-Verse: Το Τέλος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-verse:-to-telos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-verse:-to-telos.png",
+    "path": "marvel/verified/98.jpg"
+  },
+  "dc-comics/71": {
+    "series": "dc-comics",
+    "number": "71",
+    "title": "V for Vendetta",
+    "source": "https://comicstrip.gr/el-gr/comics/metafrasmena/v-for-vendetta",
+    "image_url": "https://comicstrip.gr/image//catalog/product/v-for-vendetta.png",
+    "path": "dc-comics/verified/71.jpg"
+  },
+  "dc-comics/72": {
+    "series": "dc-comics",
+    "number": "72",
+    "title": "Batman & The Joker: Θανάσιμο Δίδυμο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-the-joker:-8anasimo-didymo",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-the-joker:-8anasimo-didymo.png",
+    "path": "dc-comics/verified/72.jpg"
+  },
+  "dc-comics/73": {
+    "series": "dc-comics",
+    "number": "73",
+    "title": "Batman & The Justice League σε Manga (Μέρος 1ο)",
+    "source": "https://comicstrip.gr/el-gr/comics/manga/batman-the-justice-league-se-manga-(meros-1o)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-the-justice-league-se-manga-(meros-1o).png",
+    "path": "dc-comics/verified/73.jpg"
+  },
+  "dc-comics/74": {
+    "series": "dc-comics",
+    "number": "74",
+    "title": "Batman & The Justice League σε Manga (Μέρος 2ο)",
+    "source": "https://comicstrip.gr/el-gr/comics/manga/batman-the-justice-league-se-manga-(meros-2o)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-the-justice-league-se-manga-(meros-2o).png",
+    "path": "dc-comics/verified/74.jpg"
+  },
+  "dc-comics/75": {
+    "series": "dc-comics",
+    "number": "75",
+    "title": "Batman / Dylan Dog - Η Σκιά της Νυχτερίδας",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-dylan-dog-h-skia-ths-nyxteridas",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman-dylan-dog-h-skia-ths-nyxteridas.png",
+    "path": "dc-comics/verified/75.jpg"
+  },
+  "dc-comics/76": {
+    "series": "dc-comics",
+    "number": "76",
+    "title": "Batman: Ένας Σκοτεινός Ιππότης",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-enas-skoteinos-ippoths",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-enas-skoteinos-ippoths.png",
+    "path": "dc-comics/verified/76.jpg"
+  },
+  "dc-comics/77": {
+    "series": "dc-comics",
+    "number": "77",
+    "title": "Batman: Η Φονική Γιορτή (Μέρος 2ο)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-h-fonikh-giorth-(meros-2o)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-h-fonikh-giorth-(meros-2o).png",
+    "path": "dc-comics/verified/77.jpg"
+  },
+  "dc-comics/78": {
+    "series": "dc-comics",
+    "number": "78",
+    "title": "Batman: Ο σκοτεινός πρίγκιπας του Γκόθαμ",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-o-skoteinos-prigkipas-toy-gko8am",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-o-skoteinos-prigkipas-toy-gko8am.png",
+    "path": "dc-comics/verified/78.jpg"
+  },
+  "dc-comics/79": {
+    "series": "dc-comics",
+    "number": "79",
+    "title": "Dark Crisis: Σκοτεινή Κρίση (Μέρος 2ο)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/dark-crisis:-skoteinh-krish-(meros-2o)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/dark-crisis:-skoteinh-krish-(meros-2o).png",
+    "path": "dc-comics/verified/79.jpg"
+  },
+  "marvel/99": {
+    "series": "marvel",
+    "number": "99",
+    "title": "Deadpool: Σούπερ Βεντέτα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/deadpool:-soyper-benteta",
+    "image_url": "https://comicstrip.gr/image//catalog/product/deadpool:-soyper-benteta.png",
+    "path": "marvel/verified/99.jpg"
+  },
+  "dc-comics/80": {
+    "series": "dc-comics",
+    "number": "80",
+    "title": "Flash / Zagor - Το Τσεκούρι Και Η Αστραπή",
+    "source": "https://comicstrip.gr/el-gr/comics/peripeteia/flash-zagor-to-tsekoyri-kai-h-astraph",
+    "image_url": "https://comicstrip.gr/image//catalog/product/flash-zagor-to-tsekoyri-kai-h-astraph.png",
+    "path": "dc-comics/verified/80.jpg"
+  },
+  "dc-comics/81": {
+    "series": "dc-comics",
+    "number": "81",
+    "title": "Joker: Φονικό Χαμόγελο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/joker:-foniko-xamogelo",
+    "image_url": "https://comicstrip.gr/image//catalog/product/joker:-foniko-xamogelo.png",
+    "path": "dc-comics/verified/81.jpg"
+  },
+  "marvel/100": {
+    "series": "marvel",
+    "number": "100",
+    "title": "Marvel Action Spider-Man Vol.4: Venom",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/marvel-action-spider-man-vol.4:-venom",
+    "image_url": "https://comicstrip.gr/image//catalog/product/marvel-action-spider-man-vol.4:-venom.png",
+    "path": "marvel/verified/100.jpg"
+  },
+  "marvel/101": {
+    "series": "marvel",
+    "number": "101",
+    "title": "Silver Surfer: Το Σκοτάδι Πέρα από τα Αστέρια",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/silver-surfer:-to-skotadi-pera-apo-ta-asteria",
+    "image_url": "https://comicstrip.gr/image//catalog/product/silver-surfer:-to-skotadi-pera-apo-ta-asteria.png",
+    "path": "marvel/verified/101.jpg"
+  },
+  "marvel/102": {
+    "series": "marvel",
+    "number": "102",
+    "title": "Spider-Man: Fake Red/Ψεύτικος Ήρωας",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-man:-fake-redpseytikos-hrwas",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man:-fake-redpseytikos-hrwas.png",
+    "path": "marvel/verified/102.jpg"
+  },
+  "dc-comics/82": {
+    "series": "dc-comics",
+    "number": "82",
+    "title": "Superman: Άνθρωπος και Υπεράνθρωπος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman:-an8rwpos-kai-yperan8rwpos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman:-an8rwpos-kai-yperan8rwpos.png",
+    "path": "dc-comics/verified/82.jpg"
+  },
+  "dc-comics/83": {
+    "series": "dc-comics",
+    "number": "83",
+    "title": "Superman: Ψηλά στον Ουρανό",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman:-pshla-ston-oyrano",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman:-pshla-ston-oyrano.png",
+    "path": "dc-comics/verified/83.jpg"
+  },
+  "dc-comics/84": {
+    "series": "dc-comics",
+    "number": "84",
+    "title": "The Sandman: Η Χώρα των Ονείρων (Βιβλίο 3)",
+    "source": "https://comicstrip.gr/el-gr/comics/peripeteia/the-sandman:-h-xwra-twn-oneirwn-(biblio-3)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-sandman:-h-xwra-twn-oneirwn-(biblio-3).png",
+    "path": "dc-comics/verified/84.jpg"
+  },
+  "marvel/103": {
+    "series": "marvel",
+    "number": "103",
+    "title": "Ultimate Invasion: Απόλυτη Εισβολή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimate-invasion:-apolyth-eisbolh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/ultimate-invasion:-apolyth-eisbolh.png",
+    "path": "marvel/verified/103.jpg"
+  },
+  "dc-comics/85": {
+    "series": "dc-comics",
+    "number": "85",
+    "title": "Wonder Woman: Νεκρή Γη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/wonder-woman:-nekrh-gh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/wonder-woman:-nekrh-gh.png",
+    "path": "dc-comics/verified/85.jpg"
+  },
+  "marvel/104": {
+    "series": "marvel",
+    "number": "104",
+    "title": "Avengers: Το Λυκόφως των Ηρώων",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/avengers-to-lykofws-twn-hrwwn",
+    "image_url": "https://comicstrip.gr/image/catalog/product/avengers-to-lykofws-twn-hrwwn.png",
+    "path": "marvel/verified/104.jpg"
+  },
+  "dc-comics/86": {
+    "series": "dc-comics",
+    "number": "86",
+    "title": "Bat-Man: Ο Πρώτος Ιππότης",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/bat-man:-o-prwtos-ippoths",
+    "image_url": "https://comicstrip.gr/image//catalog/product/bat-man:-o-prwtos-ippoths.png",
+    "path": "dc-comics/verified/86.jpg"
+  },
+  "dc-comics/87": {
+    "series": "dc-comics",
+    "number": "87",
+    "title": "Batman/Superman, World's Finest: Υπερφυσική Απειλή",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batmansuperman-world-s-finest:-yperfysikh-apeilh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batmansuperman-world-s-finest:-yperfysikh-apeilh.png",
+    "path": "dc-comics/verified/87.jpg"
+  },
+  "dc-comics/88": {
+    "series": "dc-comics",
+    "number": "88",
+    "title": "Batman: Dark Victory (Μέρος Δεύτερο)",
+    "source": "https://comicon-shop.gr/shop/batman-dark-victory-%ce%bc%ce%ad%cf%81%ce%bf%cf%82-%ce%b4%ce%b5%cf%8d%cf%84%ce%b5%cf%81%ce%bf",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2025/12/Εξώφυλλο-Batman-DarkVictory-2.jpg.webp",
+    "path": "dc-comics/verified/88.jpg"
+  },
+  "dc-comics/89": {
+    "series": "dc-comics",
+    "number": "89",
+    "title": "Batman: Dark Victory (Μέρος Πρώτο)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-dark-victory-(meros-prwto)",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-dark-victory-(meros-prwto).png",
+    "path": "dc-comics/verified/89.jpg"
+  },
+  "dc-comics/90": {
+    "series": "dc-comics",
+    "number": "90",
+    "title": "Batman: Ώρα για Φόνο",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman:-wra-gia-fono",
+    "image_url": "https://comicstrip.gr/image//catalog/product/batman:-wra-gia-fono.png",
+    "path": "dc-comics/verified/90.jpg"
+  },
+  "marvel/105": {
+    "series": "marvel",
+    "number": "105",
+    "title": "Civil War (έκδοση 2025)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/civil-war-ekdosh-2025",
+    "image_url": "https://comicstrip.gr/image/catalog/product/civil-war.png",
+    "path": "marvel/verified/105.jpg"
+  },
+  "dc-comics/91": {
+    "series": "dc-comics",
+    "number": "91",
+    "title": "DC: Απόλυτη Δύναμη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/dc:-apolyth-dynamh",
+    "image_url": "https://comicstrip.gr/image//catalog/product/dc:-apolyth-dynamh.png",
+    "path": "dc-comics/verified/91.jpg"
+  },
+  "marvel/106": {
+    "series": "marvel",
+    "number": "106",
+    "title": "Deadpool: Δολοφόνος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/deadpool:-dolofonos",
+    "image_url": "https://comicstrip.gr/image//catalog/product/deadpool:-dolofonos.png",
+    "path": "marvel/verified/106.jpg"
+  },
+  "marvel/107": {
+    "series": "marvel",
+    "number": "107",
+    "title": "Fantastic Four: Η Ζωή μας",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/fanstastic-four:-h-zwh-mas",
+    "image_url": "https://comicstrip.gr/image//catalog/product/fanstastic-four:-h-zwh-mas.png",
+    "path": "marvel/verified/107.jpg"
+  },
+  "marvel/108": {
+    "series": "marvel",
+    "number": "108",
+    "title": "Spider-Man: Κατοικίδια, Ενωθείτε!",
+    "source": "https://comicstrip.gr/el-gr/comics/katallhla-gia-paidia/spider-man:-katoikidia-enw8eite!",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man:-katoikidia-enw8eite!.png",
+    "path": "marvel/verified/108.jpg"
+  },
+  "dc-comics/92": {
+    "series": "dc-comics",
+    "number": "92",
+    "title": "Superman: Ήρωας για Όλους",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman:-hrwas-gia-oloys",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman:-hrwas-gia-oloys.png",
+    "path": "dc-comics/verified/92.jpg"
+  },
+  "dc-comics/93": {
+    "series": "dc-comics",
+    "number": "93",
+    "title": "Superman: Ο Οίκος του Μπρέινιακ",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman:-o-oikos-toy-mpreiniak",
+    "image_url": "https://comicstrip.gr/image//catalog/product/superman:-o-oikos-toy-mpreiniak.png",
+    "path": "dc-comics/verified/93.jpg"
+  },
+  "marvel/109": {
+    "series": "marvel",
+    "number": "109",
+    "title": "Thor – Ο Μαύρος Χειμώνας",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/thor-–-o-mayros-xeimwnas",
+    "image_url": "https://comicstrip.gr/image//catalog/product/thor-–-o-mayros-xeimwnas.png",
+    "path": "marvel/verified/109.jpg"
+  },
+  "marvel/110": {
+    "series": "marvel",
+    "number": "110",
+    "title": "Ultimate Spider-Man: Νέο Ξεκίνημα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimate-spiderman:-neo-3ekinhma",
+    "image_url": "https://comicstrip.gr/image//catalog/product/ultimate-spiderman:-neo-3ekinhma.png",
+    "path": "marvel/verified/110.jpg"
+  },
+  "dc-comics/94": {
+    "series": "dc-comics",
+    "number": "94",
+    "title": "Ο θάνατος του Superman (έκδοση 2025)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/o-thanatos-toy-superman-ekdosh-2025",
+    "image_url": "https://comicstrip.gr/image/catalog/product/o-thanatos-toy-superman.png",
+    "path": "dc-comics/verified/94.jpg"
+  },
+  "dc-comics/95": {
+    "series": "dc-comics",
+    "number": "95",
+    "title": "Absolute Batman 01 - Ο Ζωολογικός Κήπος",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/absolute-batman-01-o-zwologikos-khpos",
+    "image_url": "https://comicstrip.gr/image/catalog/product/absolute-batman-o-zwologikos-khpos.png",
+    "path": "dc-comics/verified/95.jpg"
+  },
+  "dc-comics/96": {
+    "series": "dc-comics",
+    "number": "96",
+    "title": "Batman/Deadpool: Αλλόκοτη Συνάντηση",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-deadpool-allokoth-synanthsh",
+    "image_url": "https://comicstrip.gr/image/catalog/product/batman-deadpool-allokoth-synanthsh.png",
+    "path": "dc-comics/verified/96.jpg"
+  },
+  "dc-comics/97": {
+    "series": "dc-comics",
+    "number": "97",
+    "title": "Batman/Superman, Αλλόκοσμος Επισκέπτης",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/batman-superman-allokosmos-episkepths",
+    "image_url": "https://comicstrip.gr/image/catalog/product/batman-superman-allokosmos-episkepths.png",
+    "path": "dc-comics/verified/97.jpg"
+  },
+  "marvel/111": {
+    "series": "marvel",
+    "number": "111",
+    "title": "Doctor Doom: Τα Χρονικά του Ντουμ",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/doctor-doom-ta-xronika-toy-ntoym",
+    "image_url": "https://comicstrip.gr/image/catalog/product/doctor-doom-ta-xronika-toy-ntoym.png",
+    "path": "marvel/verified/111.jpg"
+  },
+  "dc-comics/98": {
+    "series": "dc-comics",
+    "number": "98",
+    "title": "Green Lantern: Αναγέννηση",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/green-lantern-anagennhsh",
+    "image_url": "https://comicstrip.gr/image/catalog/product/green-lantern-anagennhsh.png",
+    "path": "dc-comics/verified/98.jpg"
+  },
+  "marvel/112": {
+    "series": "marvel",
+    "number": "112",
+    "title": "Spider-Man: Κβαντική Αποστολή!",
+    "source": "https://comicstrip.gr/el-gr/comics/katallhla-gia-paidia/spider-man:-kbantikh-apostolh!",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man:-kbantikh-apostolh!.png",
+    "path": "marvel/verified/112.jpg"
+  },
+  "marvel/113": {
+    "series": "marvel",
+    "number": "113",
+    "title": "Spider-Man: Κοσμικό Χάος!",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-man:-kosmiko-xaos!",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man:-kosmiko-xaos!.png",
+    "path": "marvel/verified/113.jpg"
+  },
+  "marvel/114": {
+    "series": "marvel",
+    "number": "114",
+    "title": "Spider-Men II",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/spider-man-ii",
+    "image_url": "https://comicstrip.gr/image//catalog/product/spider-man-ii.png",
+    "path": "marvel/verified/114.jpg"
+  },
+  "dc-comics/99": {
+    "series": "dc-comics",
+    "number": "99",
+    "title": "Superman/Spider-Man: Δύναμη & Ευθύνη",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman-spider-man-dynamh-eythynh",
+    "image_url": "https://comicstrip.gr/image/catalog/product/superman-spider-man-dynamh-eythynh.png",
+    "path": "dc-comics/verified/99.jpg"
+  },
+  "dc-comics/100": {
+    "series": "dc-comics",
+    "number": "100",
+    "title": "Superman: Οι Τελευταίες Μέρες του Λεξ Λούθορ",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/superman-oi-teleytaies-meres-toy-leks-loythor",
+    "image_url": "https://comicstrip.gr/image/catalog/product/superman-oi-teleytaies-meres-toy-leks-loythor.png",
+    "path": "dc-comics/verified/100.jpg"
+  },
+  "marvel/115": {
+    "series": "marvel",
+    "number": "115",
+    "title": "Ultimate Spider-Man: Η Εφημερίδα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimate-spider-man-h-efhmerida",
+    "image_url": "https://comicstrip.gr/image/catalog/product/ultimate-spiderman-h-efhmerida.png",
+    "path": "marvel/verified/115.jpg"
+  },
+  "marvel/116": {
+    "series": "marvel",
+    "number": "116",
+    "title": "Ultimate Spider-Man: Οικογενειακοί Δεσμοί",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimate-spider-man-oikogeneiakoi-desmoi",
+    "image_url": "https://comicstrip.gr/image/catalog/product/ultimate-spiderman-oikogeneiakoi-desmoi.png",
+    "path": "marvel/verified/116.jpg"
+  },
+  "marvel/117": {
+    "series": "marvel",
+    "number": "117",
+    "title": "Ultimate Wolverine - Ο Στρατιώτης του Χειμώνα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/ultimate-wolverine-o-stratiwths-toy-xeimwna",
+    "image_url": "https://comicstrip.gr/image/catalog/product/ultimate-wolverine-o-stratiwths-toy-xeimwna.png",
+    "path": "marvel/verified/117.jpg"
+  },
+  "dc-comics/101": {
+    "series": "dc-comics",
+    "number": "101",
+    "title": "Batman: Τι Απέγινε ο Σκοτεινός Ιππότης;",
+    "source": "https://comicon-shop.gr/shop/batman-%cf%84%ce%af-%ce%b1%cf%80%ce%ad%ce%b3%ce%b9%ce%bd%ce%b5-%ce%bf-%cf%83%ce%ba%ce%bf%cf%84%ce%b5%ce%b9%ce%bd%cf%8c%cf%82-%ce%b9%cf%80%cf%80%cf%8c%cf%84%ce%b7%cf%82",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/10/batman-21.jpg",
+    "path": "dc-comics/verified/101.jpg"
+  },
+  "marvel/118": {
+    "series": "marvel",
+    "number": "118",
+    "title": "Immortal Hulk Vol. 2: Η Πράσινη Πόρτα",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/immortal-hulk-vol.-2:-h-prasinh-porta",
+    "image_url": "https://comicstrip.gr/image//catalog/product/immortal-hulk-vol.-2:-h-prasinh-porta.png",
+    "path": "marvel/verified/118.jpg"
+  },
+  "marvel/119": {
+    "series": "marvel",
+    "number": "119",
+    "title": "Iron Man: Extremis",
+    "source": "https://comicon-shop.gr/shop/iron-man-extremis",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/10/iron-man-2.jpg",
+    "path": "marvel/verified/119.jpg"
+  },
+  "dc-comics/102": {
+    "series": "dc-comics",
+    "number": "102",
+    "title": "Justice League εναντίον Suicide Squad",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/justice-league-enantion-suicide-squad",
+    "image_url": "https://comicstrip.gr/image//catalog/product/justice-league-enantion-suicide-squad.png",
+    "path": "dc-comics/verified/102.jpg"
+  },
+  "dc-comics/103": {
+    "series": "dc-comics",
+    "number": "103",
+    "title": "Justice League: Νέα Εποχή",
+    "source": "https://comicon-shop.gr/shop/justice-league-%ce%bd%ce%ad%ce%b1-%ce%b5%cf%80%ce%bf%cf%87%ce%ae",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2021/04/JusticeLeague_NEA_EPOXH_THE_NEW_52.jpg",
+    "path": "dc-comics/verified/103.jpg"
+  },
+  "marvel/120": {
+    "series": "marvel",
+    "number": "120",
+    "title": "Marvel Knights Spider-Man 1: Άνιση Αναμέτρηση",
+    "source": "https://comicon-shop.gr/shop/marvel-knights-spider-man-1-%ce%b1%ce%bd%ce%b9%cf%83%ce%b7-%ce%b1%ce%bd%ce%b1%ce%bc%ce%ad%cf%84%cf%81%ce%b7%cf%83%ce%b7",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/10/ΕΒ-00-644.jpg",
+    "path": "marvel/verified/120.jpg"
+  },
+  "marvel/121": {
+    "series": "marvel",
+    "number": "121",
+    "title": "Marvel Knights Spider-Man 2: Δηλητήριο",
+    "source": "https://comicon-shop.gr/shop/marvel-knights-spider-man-2-%ce%b4%ce%b7%ce%bb%ce%b7%cf%84%ce%ae%cf%81%ce%b9%ce%bf",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/10/ΕΒ-00-645.jpg",
+    "path": "marvel/verified/121.jpg"
+  },
+  "marvel/122": {
+    "series": "marvel",
+    "number": "122",
+    "title": "The Amazing Spider-Man: Back in Black - Σκοτεινή Εκδίκηση",
+    "source": "https://comicon-shop.gr/shop/the-amazing-spider-man-back-in-black-%cf%83%ce%ba%ce%bf%cf%84%ce%b5%ce%b9%ce%bd%ce%ae-%ce%b5%ce%ba%ce%b4%ce%af%ce%ba%ce%b7%cf%83%ce%b7",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/10/spiderman-1.jpg",
+    "path": "marvel/verified/122.jpg"
+  },
+  "marvel/124": {
+    "series": "marvel",
+    "number": "124",
+    "title": "The Amazing Spider-Man: Spider-Verse - Μάχη Επιβίωσης (νέα έκδοση)",
+    "source": "https://comicstrip.gr/el-gr/comics/yperhrwika/the-amazing-spiderman:-spider-verse-maxh-epibiwshs",
+    "image_url": "https://comicstrip.gr/image//catalog/product/the-amazing-spiderman:-spider-verse-maxh-epibiwshs.png",
+    "path": "marvel/verified/124.jpg"
+  },
+  "marvel/125": {
+    "series": "marvel",
+    "number": "125",
+    "title": "The Amazing Spider-Man: The Other - Τόμος Α'",
+    "source": "https://comicon-shop.gr/shop/amazing-spider-man-the-other-%ce%b1-%cf%84%cf%8c%ce%bc%ce%bf%cf%82",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/10/ΕΒ-00-727.jpg",
+    "path": "marvel/verified/125.jpg"
+  },
+  "marvel/126": {
+    "series": "marvel",
+    "number": "126",
+    "title": "The Amazing Spider-Man: The Other - Τόμος Β'",
+    "source": "https://comicon-shop.gr/shop/amazing-spider-man-the-other-%ce%b2-%cf%84%cf%8c%ce%bc%ce%bf%cf%82",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/10/ΕΒ-00-728.jpg",
+    "path": "marvel/verified/126.jpg"
+  },
+  "marvel/127": {
+    "series": "marvel",
+    "number": "127",
+    "title": "The Punisher: Barracuda",
+    "source": "https://comicon-shop.gr/shop/the-punisher-barracuda",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2023/11/Punisher-Barracuda-Cover-GR-Μ-600x909-1.jpg",
+    "path": "marvel/verified/127.jpg"
+  },
+  "marvel/128": {
+    "series": "marvel",
+    "number": "128",
+    "title": "The Road to Civil War",
+    "source": "https://comicon-shop.gr/shop/road-civil-war",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/11/roadto_civil_war.jpg",
+    "path": "marvel/verified/128.jpg"
+  },
+  "marvel/130": {
+    "series": "marvel",
+    "number": "130",
+    "title": "Wolverine: Origin",
+    "source": "https://comicon-shop.gr/shop/wolverine-origin",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2014/11/origin.jpg",
+    "path": "marvel/verified/130.jpg"
+  },
+  "marvel/131": {
+    "series": "marvel",
+    "number": "131",
+    "title": "Γούλβεριν: Η Επιστροφή του",
+    "source": "https://comicon-shop.gr/shop/%ce%b3%ce%bf%cf%8d%ce%bb%ce%b2%ce%b5%cf%81%ce%b9%ce%bd-%ce%b7-%ce%b5%cf%80%ce%b9%cf%83%cf%84%cf%81%ce%bf%cf%86%ce%ae-%cf%84%ce%bf%cf%85",
+    "image_url": "https://comicon-shop.gr/wp-content/uploads/2020/11/H-Epistrofi-tou-Wolverine.jpg",
+    "path": "marvel/verified/131.jpg"
+  },
+  "dc-comics/104": {
+    "series": "dc-comics",
+    "number": "104",
+    "title": "Watchmen",
+    "source": "https://openlibrary.org/books/OL15479330M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780930289232",
+    "path": "dc-comics/verified/104.jpg"
+  },
+  "dc-comics/105": {
+    "series": "dc-comics",
+    "number": "105",
+    "title": "V for Vendetta",
+    "source": "https://openlibrary.org/books/OL24226193M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401208417",
+    "path": "dc-comics/verified/105.jpg"
+  },
+  "dc-comics/106": {
+    "series": "dc-comics",
+    "number": "106",
+    "title": "The Sandman Vol. 1: Preludes & Nocturnes",
+    "source": "https://openlibrary.org/books/OL27358189M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401284770",
+    "path": "dc-comics/verified/106.jpg"
+  },
+  "dc-comics/107": {
+    "series": "dc-comics",
+    "number": "107",
+    "title": "The Sandman Book Two",
+    "source": "https://openlibrary.org/books/OL36484519M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779516435",
+    "path": "dc-comics/verified/107.jpg"
+  },
+  "dc-comics/108": {
+    "series": "dc-comics",
+    "number": "108",
+    "title": "The Sandman Book Three",
+    "source": "https://openlibrary.org/books/OL36484529M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779516442",
+    "path": "dc-comics/verified/108.jpg"
+  },
+  "dc-comics/109": {
+    "series": "dc-comics",
+    "number": "109",
+    "title": "The Sandman Vol. 4: Season of Mists",
+    "source": "https://openlibrary.org/books/OL27341522M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401285814",
+    "path": "dc-comics/verified/109.jpg"
+  },
+  "dc-comics/110": {
+    "series": "dc-comics",
+    "number": "110",
+    "title": "The Sandman Vol. 5: A Game of You",
+    "source": "https://openlibrary.org/books/OL27341597M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401288075",
+    "path": "dc-comics/verified/110.jpg"
+  },
+  "dc-comics/111": {
+    "series": "dc-comics",
+    "number": "111",
+    "title": "The Sandman Vol. 6: Fables & Reflections",
+    "source": "https://openlibrary.org/books/OL27341636M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401288464",
+    "path": "dc-comics/verified/111.jpg"
+  },
+  "dc-comics/112": {
+    "series": "dc-comics",
+    "number": "112",
+    "title": "The Sandman Vol. 7: Brief Lives",
+    "source": "https://openlibrary.org/books/OL27341683M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401289089",
+    "path": "dc-comics/verified/112.jpg"
+  },
+  "dc-comics/113": {
+    "series": "dc-comics",
+    "number": "113",
+    "title": "The Sandman Vol. 8: Worlds' End",
+    "source": "https://openlibrary.org/books/OL23020522M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563891717",
+    "path": "dc-comics/verified/113.jpg"
+  },
+  "dc-comics/114": {
+    "series": "dc-comics",
+    "number": "114",
+    "title": "The Sandman Vol. 9: The Kindly Ones",
+    "source": "https://openlibrary.org/books/OL25362173M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235451",
+    "path": "dc-comics/verified/114.jpg"
+  },
+  "dc-comics/115": {
+    "series": "dc-comics",
+    "number": "115",
+    "title": "The Sandman Vol. 10: The Wake",
+    "source": "https://openlibrary.org/books/OL28725714M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401292034",
+    "path": "dc-comics/verified/115.jpg"
+  },
+  "dc-comics/116": {
+    "series": "dc-comics",
+    "number": "116",
+    "title": "The Sandman: Endless Nights",
+    "source": "https://openlibrary.org/books/OL26082596M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401242336",
+    "path": "dc-comics/verified/116.jpg"
+  },
+  "dc-comics/117": {
+    "series": "dc-comics",
+    "number": "117",
+    "title": "The Sandman: Overture",
+    "source": "https://openlibrary.org/books/OL28727447M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401294526",
+    "path": "dc-comics/verified/117.jpg"
+  },
+  "dc-comics/118": {
+    "series": "dc-comics",
+    "number": "118",
+    "title": "The Sandman: The Dream Hunters",
+    "source": "https://openlibrary.org/books/OL28728802M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401294236",
+    "path": "dc-comics/verified/118.jpg"
+  },
+  "dc-comics/119": {
+    "series": "dc-comics",
+    "number": "119",
+    "title": "Death: The High Cost of Living",
+    "source": "https://openlibrary.org/books/OL1228905M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563891335",
+    "path": "dc-comics/verified/119.jpg"
+  },
+  "dc-comics/120": {
+    "series": "dc-comics",
+    "number": "120",
+    "title": "Death: The Time of Your Life",
+    "source": "https://openlibrary.org/books/OL769718M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563893339",
+    "path": "dc-comics/verified/120.jpg"
+  },
+  "dc-comics/121": {
+    "series": "dc-comics",
+    "number": "121",
+    "title": "Batman: Year One",
+    "source": "https://openlibrary.org/books/OL3469446M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401207526",
+    "path": "dc-comics/verified/121.jpg"
+  },
+  "dc-comics/122": {
+    "series": "dc-comics",
+    "number": "122",
+    "title": "Batman: Black & White Vol. 1",
+    "source": "https://openlibrary.org/books/OL9782283M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401215897",
+    "path": "dc-comics/verified/122.jpg"
+  },
+  "dc-comics/123": {
+    "series": "dc-comics",
+    "number": "123",
+    "title": "Batman: The Long Halloween - The Prequel: Haunted Knight",
+    "source": "https://openlibrary.org/books/OL38932409M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779516381",
+    "path": "dc-comics/verified/123.jpg"
+  },
+  "dc-comics/124": {
+    "series": "dc-comics",
+    "number": "124",
+    "title": "Absolute Batman: Arkham Asylum",
+    "source": "https://openlibrary.org/books/OL28727461M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401294205",
+    "path": "dc-comics/verified/124.jpg"
+  },
+  "dc-comics/125": {
+    "series": "dc-comics",
+    "number": "125",
+    "title": "Batman: Knightfall",
+    "source": "https://openlibrary.org/books/OL22285812M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563891427",
+    "path": "dc-comics/verified/125.jpg"
+  },
+  "dc-comics/126": {
+    "series": "dc-comics",
+    "number": "126",
+    "title": "Batman: The Long Halloween",
+    "source": "https://openlibrary.org/books/OL25914216M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232597",
+    "path": "dc-comics/verified/126.jpg"
+  },
+  "dc-comics/127": {
+    "series": "dc-comics",
+    "number": "127",
+    "title": "Batman: Dark Victory",
+    "source": "https://openlibrary.org/books/OL24644880M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563898686",
+    "path": "dc-comics/verified/127.jpg"
+  },
+  "dc-comics/128": {
+    "series": "dc-comics",
+    "number": "128",
+    "title": "Batman: Hush",
+    "source": "https://openlibrary.org/books/OL24410393M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401223175",
+    "path": "dc-comics/verified/128.jpg"
+  },
+  "dc-comics/129": {
+    "series": "dc-comics",
+    "number": "129",
+    "title": "Batman: Death and the Maidens",
+    "source": "https://openlibrary.org/books/OL3329239M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202347",
+    "path": "dc-comics/verified/129.jpg"
+  },
+  "dc-comics/130": {
+    "series": "dc-comics",
+    "number": "130",
+    "title": "Batman: Gothic",
+    "source": "https://openlibrary.org/books/OL9902462M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401215491",
+    "path": "dc-comics/verified/130.jpg"
+  },
+  "dc-comics/131": {
+    "series": "dc-comics",
+    "number": "131",
+    "title": "Batman: The Cult",
+    "source": "https://openlibrary.org/books/OL1804920M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780930289850",
+    "path": "dc-comics/verified/131.jpg"
+  },
+  "dc-comics/132": {
+    "series": "dc-comics",
+    "number": "132",
+    "title": "Batman: Noël",
+    "source": "https://openlibrary.org/books/OL27131852M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232139",
+    "path": "dc-comics/verified/132.jpg"
+  },
+  "dc-comics/133": {
+    "series": "dc-comics",
+    "number": "133",
+    "title": "Batman: Gotham by Gaslight",
+    "source": "https://openlibrary.org/books/OL8367806M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401211530",
+    "path": "dc-comics/verified/133.jpg"
+  },
+  "dc-comics/134": {
+    "series": "dc-comics",
+    "number": "134",
+    "title": "Batman and Robin: Batman Reborn",
+    "source": "https://openlibrary.org/books/OL24809490M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401229870",
+    "path": "dc-comics/verified/134.jpg"
+  },
+  "dc-comics/135": {
+    "series": "dc-comics",
+    "number": "135",
+    "title": "Batman & Robin: Batman vs. Robin",
+    "source": "https://openlibrary.org/books/OL25360138M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232719",
+    "path": "dc-comics/verified/135.jpg"
+  },
+  "dc-comics/136": {
+    "series": "dc-comics",
+    "number": "136",
+    "title": "Batman & Robin: Batman & Robin Must Die!",
+    "source": "https://openlibrary.org/books/OL25394059M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235086",
+    "path": "dc-comics/verified/136.jpg"
+  },
+  "dc-comics/137": {
+    "series": "dc-comics",
+    "number": "137",
+    "title": "Batman: Whatever Happened to the Caped Crusader?",
+    "source": "https://openlibrary.org/books/OL26986104M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401223038",
+    "path": "dc-comics/verified/137.jpg"
+  },
+  "dc-comics/138": {
+    "series": "dc-comics",
+    "number": "138",
+    "title": "Batman: Earth One Vol. 1",
+    "source": "https://openlibrary.org/books/OL25166379M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232085",
+    "path": "dc-comics/verified/138.jpg"
+  },
+  "dc-comics/139": {
+    "series": "dc-comics",
+    "number": "139",
+    "title": "Batman: Monsters",
+    "source": "https://openlibrary.org/books/OL23951052M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401224943",
+    "path": "dc-comics/verified/139.jpg"
+  },
+  "dc-comics/140": {
+    "series": "dc-comics",
+    "number": "140",
+    "title": "Batman: No Man's Land Vol. 1",
+    "source": "https://openlibrary.org/books/OL6896947M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563895647",
+    "path": "dc-comics/verified/140.jpg"
+  },
+  "dc-comics/141": {
+    "series": "dc-comics",
+    "number": "141",
+    "title": "Batman: Venom",
+    "source": "https://openlibrary.org/books/OL25362111M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401233839",
+    "path": "dc-comics/verified/141.jpg"
+  },
+  "dc-comics/142": {
+    "series": "dc-comics",
+    "number": "142",
+    "title": "Batman R.I.P.",
+    "source": "https://openlibrary.org/books/OL23840980M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401220907",
+    "path": "dc-comics/verified/142.jpg"
+  },
+  "dc-comics/143": {
+    "series": "dc-comics",
+    "number": "143",
+    "title": "Batman: Time and the Batman",
+    "source": "https://openlibrary.org/books/OL25177785M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401229894",
+    "path": "dc-comics/verified/143.jpg"
+  },
+  "dc-comics/144": {
+    "series": "dc-comics",
+    "number": "144",
+    "title": "Batman: Prey",
+    "source": "https://openlibrary.org/books/OL30664136M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235154",
+    "path": "dc-comics/verified/144.jpg"
+  },
+  "dc-comics/145": {
+    "series": "dc-comics",
+    "number": "145",
+    "title": "Batman Vol. 1: The Court of Owls",
+    "source": "https://openlibrary.org/books/OL25151271M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235413",
+    "path": "dc-comics/verified/145.jpg"
+  },
+  "dc-comics/146": {
+    "series": "dc-comics",
+    "number": "146",
+    "title": "Batman Vol. 8: Superheavy",
+    "source": "https://openlibrary.org/books/OL27202934M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401259693",
+    "path": "dc-comics/verified/146.jpg"
+  },
+  "dc-comics/147": {
+    "series": "dc-comics",
+    "number": "147",
+    "title": "Batman: The Black Mirror",
+    "source": "https://openlibrary.org/books/OL25347959M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232078",
+    "path": "dc-comics/verified/147.jpg"
+  },
+  "dc-comics/148": {
+    "series": "dc-comics",
+    "number": "148",
+    "title": "Batman and Son",
+    "source": "https://openlibrary.org/books/OL28511102M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401244026",
+    "path": "dc-comics/verified/148.jpg"
+  },
+  "dc-comics/149": {
+    "series": "dc-comics",
+    "number": "149",
+    "title": "Batman: The Adventures Continue Season Two",
+    "source": "https://openlibrary.org/books/OL37491158M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779514387",
+    "path": "dc-comics/verified/149.jpg"
+  },
+  "dc-comics/150": {
+    "series": "dc-comics",
+    "number": "150",
+    "title": "Batman and Robin Vol. 1: Born to Kill",
+    "source": "https://openlibrary.org/books/OL25247532M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234874",
+    "path": "dc-comics/verified/150.jpg"
+  },
+  "dc-comics/151": {
+    "series": "dc-comics",
+    "number": "151",
+    "title": "Batman and Robin Vol. 2: Pearl",
+    "source": "https://openlibrary.org/books/OL27146211M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401240899",
+    "path": "dc-comics/verified/151.jpg"
+  },
+  "dc-comics/152": {
+    "series": "dc-comics",
+    "number": "152",
+    "title": "Joker",
+    "source": "https://openlibrary.org/books/OL23736656M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401215811",
+    "path": "dc-comics/verified/152.jpg"
+  },
+  "dc-comics/153": {
+    "series": "dc-comics",
+    "number": "153",
+    "title": "Batman: A Death in the Family",
+    "source": "https://openlibrary.org/books/OL25318081M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232740",
+    "path": "dc-comics/verified/153.jpg"
+  },
+  "dc-comics/154": {
+    "series": "dc-comics",
+    "number": "154",
+    "title": "Absolute Batman Vol. 1: The Zoo",
+    "source": "https://openlibrary.org/books/OL59836869M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781799505259",
+    "path": "dc-comics/verified/154.jpg"
+  },
+  "dc-comics/155": {
+    "series": "dc-comics",
+    "number": "155",
+    "title": "Batman: Arkham City",
+    "source": "https://openlibrary.org/books/OL25331594M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234935",
+    "path": "dc-comics/verified/155.jpg"
+  },
+  "dc-comics/156": {
+    "series": "dc-comics",
+    "number": "156",
+    "title": "The Batman Who Laughs",
+    "source": "https://openlibrary.org/books/OL29876671M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779504463",
+    "path": "dc-comics/verified/156.jpg"
+  },
+  "dc-comics/157": {
+    "series": "dc-comics",
+    "number": "157",
+    "title": "Batman: The Return of Bruce Wayne",
+    "source": "https://openlibrary.org/books/OL28475097M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401233822",
+    "path": "dc-comics/verified/157.jpg"
+  },
+  "dc-comics/158": {
+    "series": "dc-comics",
+    "number": "158",
+    "title": "Batman: Jekyll & Hyde",
+    "source": "https://openlibrary.org/books/OL11590971M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401217976",
+    "path": "dc-comics/verified/158.jpg"
+  },
+  "dc-comics/159": {
+    "series": "dc-comics",
+    "number": "159",
+    "title": "Batman: Ego and Other Tails",
+    "source": "https://openlibrary.org/books/OL9529137M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401215293",
+    "path": "dc-comics/verified/159.jpg"
+  },
+  "dc-comics/160": {
+    "series": "dc-comics",
+    "number": "160",
+    "title": "Batman Incorporated",
+    "source": "https://openlibrary.org/books/OL25362915M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232122",
+    "path": "dc-comics/verified/160.jpg"
+  },
+  "dc-comics/161": {
+    "series": "dc-comics",
+    "number": "161",
+    "title": "Batman: The Resurrection of Ra's al Ghul",
+    "source": "https://openlibrary.org/books/OL11590960M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401217853",
+    "path": "dc-comics/verified/161.jpg"
+  },
+  "dc-comics/162": {
+    "series": "dc-comics",
+    "number": "162",
+    "title": "Detective Comics Vol. 1: Faces of Death",
+    "source": "https://openlibrary.org/books/OL25190140M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234669",
+    "path": "dc-comics/verified/162.jpg"
+  },
+  "dc-comics/163": {
+    "series": "dc-comics",
+    "number": "163",
+    "title": "Batman: Gates of Gotham",
+    "source": "https://openlibrary.org/books/OL25362110M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401233419",
+    "path": "dc-comics/verified/163.jpg"
+  },
+  "dc-comics/164": {
+    "series": "dc-comics",
+    "number": "164",
+    "title": "Batman: The Man Who Laughs - The Deluxe Edition",
+    "source": "https://openlibrary.org/books/OL29876680M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779503022",
+    "path": "dc-comics/verified/164.jpg"
+  },
+  "dc-comics/165": {
+    "series": "dc-comics",
+    "number": "165",
+    "title": "Batman: Bruce Wayne - Murderer?",
+    "source": "https://openlibrary.org/books/OL26921335M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401246839",
+    "path": "dc-comics/verified/165.jpg"
+  },
+  "dc-comics/166": {
+    "series": "dc-comics",
+    "number": "166",
+    "title": "Batman: War Games Book One",
+    "source": "https://openlibrary.org/books/OL27199918M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401258139",
+    "path": "dc-comics/verified/166.jpg"
+  },
+  "dc-comics/167": {
+    "series": "dc-comics",
+    "number": "167",
+    "title": "Batman: Through the Looking Glass",
+    "source": "https://openlibrary.org/books/OL25273607M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401225537",
+    "path": "dc-comics/verified/167.jpg"
+  },
+  "dc-comics/168": {
+    "series": "dc-comics",
+    "number": "168",
+    "title": "Batman/Catwoman",
+    "source": "https://openlibrary.org/books/OL39641980M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779517074",
+    "path": "dc-comics/verified/168.jpg"
+  },
+  "dc-comics/169": {
+    "series": "dc-comics",
+    "number": "169",
+    "title": "Batman: Faces",
+    "source": "https://openlibrary.org/books/OL572815M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563891267",
+    "path": "dc-comics/verified/169.jpg"
+  },
+  "dc-comics/170": {
+    "series": "dc-comics",
+    "number": "170",
+    "title": "Batman '89",
+    "source": "https://openlibrary.org/books/OL34170331M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779512680",
+    "path": "dc-comics/verified/170.jpg"
+  },
+  "dc-comics/171": {
+    "series": "dc-comics",
+    "number": "171",
+    "title": "Batman: Long Shadows",
+    "source": "https://openlibrary.org/books/OL25193146M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401227203",
+    "path": "dc-comics/verified/171.jpg"
+  },
+  "dc-comics/172": {
+    "series": "dc-comics",
+    "number": "172",
+    "title": "Batman: The Black Glove",
+    "source": "https://openlibrary.org/books/OL24878670M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401219093",
+    "path": "dc-comics/verified/172.jpg"
+  },
+  "dc-comics/173": {
+    "series": "dc-comics",
+    "number": "173",
+    "title": "Catwoman: Soulstealer",
+    "source": "https://openlibrary.org/books/OL30028547M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401296414",
+    "path": "dc-comics/verified/173.jpg"
+  },
+  "dc-comics/174": {
+    "series": "dc-comics",
+    "number": "174",
+    "title": "Catwoman: When in Rome",
+    "source": "https://openlibrary.org/books/OL9847770M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401207175",
+    "path": "dc-comics/verified/174.jpg"
+  },
+  "dc-comics/175": {
+    "series": "dc-comics",
+    "number": "175",
+    "title": "Catwoman: Trail of the Catwoman",
+    "source": "https://openlibrary.org/books/OL25284429M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401233846",
+    "path": "dc-comics/verified/175.jpg"
+  },
+  "dc-comics/176": {
+    "series": "dc-comics",
+    "number": "176",
+    "title": "Catwoman Vol. 1: The Game",
+    "source": "https://openlibrary.org/books/OL25151225M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234645",
+    "path": "dc-comics/verified/176.jpg"
+  },
+  "dc-comics/177": {
+    "series": "dc-comics",
+    "number": "177",
+    "title": "Batgirl: Year One",
+    "source": "https://openlibrary.org/books/OL46404075M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779516831",
+    "path": "dc-comics/verified/177.jpg"
+  },
+  "dc-comics/178": {
+    "series": "dc-comics",
+    "number": "178",
+    "title": "Batgirl Vol. 1: The Darkest Reflection",
+    "source": "https://openlibrary.org/books/OL25247527M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234751",
+    "path": "dc-comics/verified/178.jpg"
+  },
+  "dc-comics/179": {
+    "series": "dc-comics",
+    "number": "179",
+    "title": "Batgirl Vol. 2: Knightfall Descends",
+    "source": "https://openlibrary.org/books/OL26882497M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401238162",
+    "path": "dc-comics/verified/179.jpg"
+  },
+  "dc-comics/180": {
+    "series": "dc-comics",
+    "number": "180",
+    "title": "Batgirl: The Batgirl of Burnside",
+    "source": "https://openlibrary.org/books/OL26887269M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401253325",
+    "path": "dc-comics/verified/180.jpg"
+  },
+  "dc-comics/181": {
+    "series": "dc-comics",
+    "number": "181",
+    "title": "Batwoman: Elegy",
+    "source": "https://openlibrary.org/books/OL51637794M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779527929",
+    "path": "dc-comics/verified/181.jpg"
+  },
+  "dc-comics/182": {
+    "series": "dc-comics",
+    "number": "182",
+    "title": "Robin: Year One",
+    "source": "https://openlibrary.org/books/OL3379455M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563898051",
+    "path": "dc-comics/verified/182.jpg"
+  },
+  "dc-comics/183": {
+    "series": "dc-comics",
+    "number": "183",
+    "title": "Nightwing Vol. 1: Leaping into the Light",
+    "source": "https://openlibrary.org/books/OL34973083M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779512789",
+    "path": "dc-comics/verified/183.jpg"
+  },
+  "dc-comics/184": {
+    "series": "dc-comics",
+    "number": "184",
+    "title": "Harleen",
+    "source": "https://openlibrary.org/books/OL28088662M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779501110",
+    "path": "dc-comics/verified/184.jpg"
+  },
+  "dc-comics/185": {
+    "series": "dc-comics",
+    "number": "185",
+    "title": "Red Hood: The Lost Days",
+    "source": "https://openlibrary.org/books/OL25271674M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401231644",
+    "path": "dc-comics/verified/185.jpg"
+  },
+  "dc-comics/186": {
+    "series": "dc-comics",
+    "number": "186",
+    "title": "Red Hood and the Outlaws Vol. 2: The Starfire",
+    "source": "https://openlibrary.org/books/OL26920746M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401240905",
+    "path": "dc-comics/verified/186.jpg"
+  },
+  "dc-comics/187": {
+    "series": "dc-comics",
+    "number": "187",
+    "title": "All-Star Superman Vol. 1",
+    "source": "https://openlibrary.org/books/OL24093446M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401211028",
+    "path": "dc-comics/verified/187.jpg"
+  },
+  "dc-comics/188": {
+    "series": "dc-comics",
+    "number": "188",
+    "title": "Superman: Birthright",
+    "source": "https://openlibrary.org/books/OL8367160M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202514",
+    "path": "dc-comics/verified/188.jpg"
+  },
+  "dc-comics/189": {
+    "series": "dc-comics",
+    "number": "189",
+    "title": "Superman: Whatever Happened to the Man of Tomorrow?",
+    "source": "https://openlibrary.org/books/OL24861715M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401227319",
+    "path": "dc-comics/verified/189.jpg"
+  },
+  "dc-comics/190": {
+    "series": "dc-comics",
+    "number": "190",
+    "title": "Superman for All Seasons",
+    "source": "https://openlibrary.org/books/OL30599918M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401281090",
+    "path": "dc-comics/verified/190.jpg"
+  },
+  "dc-comics/191": {
+    "series": "dc-comics",
+    "number": "191",
+    "title": "The Death of Superman",
+    "source": "https://openlibrary.org/books/OL1471476M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563890970",
+    "path": "dc-comics/verified/191.jpg"
+  },
+  "dc-comics/192": {
+    "series": "dc-comics",
+    "number": "192",
+    "title": "Superman: Earth One Vol. 2",
+    "source": "https://openlibrary.org/books/OL25347945M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401231965",
+    "path": "dc-comics/verified/192.jpg"
+  },
+  "dc-comics/193": {
+    "series": "dc-comics",
+    "number": "193",
+    "title": "Superman - Action Comics Vol. 1: Superman and the Men of Steel",
+    "source": "https://openlibrary.org/books/OL25247531M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235468",
+    "path": "dc-comics/verified/193.jpg"
+  },
+  "dc-comics/194": {
+    "series": "dc-comics",
+    "number": "194",
+    "title": "Superman: Kryptonite",
+    "source": "https://openlibrary.org/books/OL9574544M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401214647",
+    "path": "dc-comics/verified/194.jpg"
+  },
+  "dc-comics/195": {
+    "series": "dc-comics",
+    "number": "195",
+    "title": "Superman: Grounded Vol. 2",
+    "source": "https://openlibrary.org/books/OL25224614M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401233167",
+    "path": "dc-comics/verified/195.jpg"
+  },
+  "dc-comics/196": {
+    "series": "dc-comics",
+    "number": "196",
+    "title": "Superman: For Tomorrow",
+    "source": "https://openlibrary.org/books/OL23053084M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401207151",
+    "path": "dc-comics/verified/196.jpg"
+  },
+  "dc-comics/197": {
+    "series": "dc-comics",
+    "number": "197",
+    "title": "Superman Vol. 1: What Price Tomorrow?",
+    "source": "https://openlibrary.org/books/OL25394058M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234683",
+    "path": "dc-comics/verified/197.jpg"
+  },
+  "dc-comics/198": {
+    "series": "dc-comics",
+    "number": "198",
+    "title": "Superman/Batman Vol. 2: Supergirl",
+    "source": "https://openlibrary.org/books/OL8367159M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202507",
+    "path": "dc-comics/verified/198.jpg"
+  },
+  "dc-comics/199": {
+    "series": "dc-comics",
+    "number": "199",
+    "title": "Superman/Batman Vol. 3: Absolute Power",
+    "source": "https://openlibrary.org/books/OL8367488M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401207144",
+    "path": "dc-comics/verified/199.jpg"
+  },
+  "dc-comics/200": {
+    "series": "dc-comics",
+    "number": "200",
+    "title": "Supergirl: Woman of Tomorrow",
+    "source": "https://openlibrary.org/books/OL38057959M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779515681",
+    "path": "dc-comics/verified/200.jpg"
+  },
+  "dc-comics/201": {
+    "series": "dc-comics",
+    "number": "201",
+    "title": "Supergirl Vol. 1: Power",
+    "source": "https://openlibrary.org/books/OL8367629M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401209155",
+    "path": "dc-comics/verified/201.jpg"
+  },
+  "dc-comics/202": {
+    "series": "dc-comics",
+    "number": "202",
+    "title": "Kingdom Come",
+    "source": "https://openlibrary.org/books/OL28453388M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401220341",
+    "path": "dc-comics/verified/202.jpg"
+  },
+  "dc-comics/203": {
+    "series": "dc-comics",
+    "number": "203",
+    "title": "Final Crisis",
+    "source": "https://openlibrary.org/books/OL28702818M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401290955",
+    "path": "dc-comics/verified/203.jpg"
+  },
+  "dc-comics/204": {
+    "series": "dc-comics",
+    "number": "204",
+    "title": "Identity Crisis",
+    "source": "https://openlibrary.org/books/OL8367304M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401204587",
+    "path": "dc-comics/verified/204.jpg"
+  },
+  "dc-comics/205": {
+    "series": "dc-comics",
+    "number": "205",
+    "title": "Infinite Crisis",
+    "source": "https://openlibrary.org/books/OL11590787M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401210601",
+    "path": "dc-comics/verified/205.jpg"
+  },
+  "dc-comics/206": {
+    "series": "dc-comics",
+    "number": "206",
+    "title": "Absolute Crisis on Infinite Earths",
+    "source": "https://openlibrary.org/books/OL8367486M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401207120",
+    "path": "dc-comics/verified/206.jpg"
+  },
+  "dc-comics/207": {
+    "series": "dc-comics",
+    "number": "207",
+    "title": "DC: The New Frontier",
+    "source": "https://openlibrary.org/books/OL3438113M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401203504",
+    "path": "dc-comics/verified/207.jpg"
+  },
+  "dc-comics/208": {
+    "series": "dc-comics",
+    "number": "208",
+    "title": "The Multiversity",
+    "source": "https://openlibrary.org/books/OL27190937M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401256821",
+    "path": "dc-comics/verified/208.jpg"
+  },
+  "dc-comics/209": {
+    "series": "dc-comics",
+    "number": "209",
+    "title": "Justice: The Deluxe Edition",
+    "source": "https://openlibrary.org/books/OL28725732M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401293437",
+    "path": "dc-comics/verified/209.jpg"
+  },
+  "dc-comics/210": {
+    "series": "dc-comics",
+    "number": "210",
+    "title": "Justice League Vol. 1: Origin",
+    "source": "https://openlibrary.org/books/OL25151291M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234614",
+    "path": "dc-comics/verified/210.jpg"
+  },
+  "dc-comics/211": {
+    "series": "dc-comics",
+    "number": "211",
+    "title": "Justice League Dark Vol. 1: In the Dark",
+    "source": "https://openlibrary.org/books/OL25347586M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401237042",
+    "path": "dc-comics/verified/211.jpg"
+  },
+  "dc-comics/212": {
+    "series": "dc-comics",
+    "number": "212",
+    "title": "JLA: Strength in Numbers",
+    "source": "https://openlibrary.org/books/OL74442M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563894350",
+    "path": "dc-comics/verified/212.jpg"
+  },
+  "dc-comics/213": {
+    "series": "dc-comics",
+    "number": "213",
+    "title": "JLA: Earth 2 - The Deluxe Edition",
+    "source": "https://openlibrary.org/books/OL27150731M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401244101",
+    "path": "dc-comics/verified/213.jpg"
+  },
+  "dc-comics/214": {
+    "series": "dc-comics",
+    "number": "214",
+    "title": "DC versus Marvel Comics",
+    "source": "https://openlibrary.org/books/OL760781M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563892943",
+    "path": "dc-comics/verified/214.jpg"
+  },
+  "dc-comics/215": {
+    "series": "dc-comics",
+    "number": "215",
+    "title": "Justice League vs. Suicide Squad",
+    "source": "https://openlibrary.org/books/OL27240143M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401272265",
+    "path": "dc-comics/verified/215.jpg"
+  },
+  "dc-comics/216": {
+    "series": "dc-comics",
+    "number": "216",
+    "title": "DCeased",
+    "source": "https://openlibrary.org/books/OL28940574M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401294403",
+    "path": "dc-comics/verified/216.jpg"
+  },
+  "dc-comics/217": {
+    "series": "dc-comics",
+    "number": "217",
+    "title": "Injustice: Gods Among Us: Year One - The Complete Collection",
+    "source": "https://openlibrary.org/books/OL27708477M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401262792",
+    "path": "dc-comics/verified/217.jpg"
+  },
+  "dc-comics/218": {
+    "series": "dc-comics",
+    "number": "218",
+    "title": "Green Lantern: Secret Origin",
+    "source": "https://openlibrary.org/books/OL23972802M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401219901",
+    "path": "dc-comics/verified/218.jpg"
+  },
+  "dc-comics/219": {
+    "series": "dc-comics",
+    "number": "219",
+    "title": "Green Arrow: Year One",
+    "source": "https://openlibrary.org/books/OL11590922M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401216870",
+    "path": "dc-comics/verified/219.jpg"
+  },
+  "dc-comics/220": {
+    "series": "dc-comics",
+    "number": "220",
+    "title": "Green Arrow: Sounds of Violence",
+    "source": "https://openlibrary.org/books/OL3379462M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401200459",
+    "path": "dc-comics/verified/220.jpg"
+  },
+  "dc-comics/221": {
+    "series": "dc-comics",
+    "number": "221",
+    "title": "The Flash Vol. 1: Move Forward",
+    "source": "https://openlibrary.org/books/OL25347952M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235536",
+    "path": "dc-comics/verified/221.jpg"
+  },
+  "dc-comics/222": {
+    "series": "dc-comics",
+    "number": "222",
+    "title": "The Flash Vol. 2: Rogues Revolution",
+    "source": "https://openlibrary.org/books/OL26886728M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401242732",
+    "path": "dc-comics/verified/222.jpg"
+  },
+  "dc-comics/223": {
+    "series": "dc-comics",
+    "number": "223",
+    "title": "Wonder Woman Vol. 1: Blood",
+    "source": "https://openlibrary.org/books/OL25151272M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235635",
+    "path": "dc-comics/verified/223.jpg"
+  },
+  "dc-comics/224": {
+    "series": "dc-comics",
+    "number": "224",
+    "title": "Wonder Woman Vol. 2: Guts",
+    "source": "https://openlibrary.org/books/OL27140673M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401238094",
+    "path": "dc-comics/verified/224.jpg"
+  },
+  "dc-comics/225": {
+    "series": "dc-comics",
+    "number": "225",
+    "title": "Wonder Woman: Year One",
+    "source": "https://openlibrary.org/books/OL26883385M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401268800",
+    "path": "dc-comics/verified/225.jpg"
+  },
+  "dc-comics/226": {
+    "series": "dc-comics",
+    "number": "226",
+    "title": "Wonder Woman: Dead Earth",
+    "source": "https://openlibrary.org/books/OL29881911M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779502612",
+    "path": "dc-comics/verified/226.jpg"
+  },
+  "dc-comics/227": {
+    "series": "dc-comics",
+    "number": "227",
+    "title": "Wonder Woman: Eyes of the Gorgon",
+    "source": "https://openlibrary.org/books/OL8367557M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401207977",
+    "path": "dc-comics/verified/227.jpg"
+  },
+  "dc-comics/228": {
+    "series": "dc-comics",
+    "number": "228",
+    "title": "The New Teen Titans: The Judas Contract",
+    "source": "https://openlibrary.org/books/OL27405076M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401276911",
+    "path": "dc-comics/verified/228.jpg"
+  },
+  "dc-comics/229": {
+    "series": "dc-comics",
+    "number": "229",
+    "title": "Teen Titans: Earth One Vol. 1",
+    "source": "https://openlibrary.org/books/OL27174157M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401245566",
+    "path": "dc-comics/verified/229.jpg"
+  },
+  "dc-comics/230": {
+    "series": "dc-comics",
+    "number": "230",
+    "title": "Teen Titans: Earth One Vol. 2",
+    "source": "https://openlibrary.org/books/OL26933115M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401271534",
+    "path": "dc-comics/verified/230.jpg"
+  },
+  "dc-comics/231": {
+    "series": "dc-comics",
+    "number": "231",
+    "title": "Teen Titans: Beast Boy Loves Raven",
+    "source": "https://openlibrary.org/books/OL48203730M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779523556",
+    "path": "dc-comics/verified/231.jpg"
+  },
+  "dc-comics/232": {
+    "series": "dc-comics",
+    "number": "232",
+    "title": "Teen Titans: Year One",
+    "source": "https://openlibrary.org/books/OL25277435M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401219277",
+    "path": "dc-comics/verified/232.jpg"
+  },
+  "dc-comics/233": {
+    "series": "dc-comics",
+    "number": "233",
+    "title": "Animal Man Vol. 1: The Hunt",
+    "source": "https://openlibrary.org/books/OL25151296M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401235079",
+    "path": "dc-comics/verified/233.jpg"
+  },
+  "dc-comics/234": {
+    "series": "dc-comics",
+    "number": "234",
+    "title": "Swamp Thing Vol. 1: Raise Them Bones",
+    "source": "https://openlibrary.org/books/OL25283482M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401234621",
+    "path": "dc-comics/verified/234.jpg"
+  },
+  "dc-comics/235": {
+    "series": "dc-comics",
+    "number": "235",
+    "title": "Swamp Thing Vol. 1: Saga of the Swamp Thing",
+    "source": "https://openlibrary.org/books/OL8359640M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780930289225",
+    "path": "dc-comics/verified/235.jpg"
+  },
+  "dc-comics/236": {
+    "series": "dc-comics",
+    "number": "236",
+    "title": "Flex Mentallo: Man of Muscle Mystery",
+    "source": "https://openlibrary.org/books/OL25362897M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232214",
+    "path": "dc-comics/verified/236.jpg"
+  },
+  "dc-comics/237": {
+    "series": "dc-comics",
+    "number": "237",
+    "title": "Mister Miracle",
+    "source": "https://openlibrary.org/books/OL27341579M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401283544",
+    "path": "dc-comics/verified/237.jpg"
+  },
+  "dc-comics/238": {
+    "series": "dc-comics",
+    "number": "238",
+    "title": "Black Orchid",
+    "source": "https://openlibrary.org/books/OL28901909M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401294823",
+    "path": "dc-comics/verified/238.jpg"
+  },
+  "dc-comics/239": {
+    "series": "dc-comics",
+    "number": "239",
+    "title": "We3",
+    "source": "https://openlibrary.org/books/OL51640335M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779527158",
+    "path": "dc-comics/verified/239.jpg"
+  },
+  "dc-comics/240": {
+    "series": "dc-comics",
+    "number": "240",
+    "title": "Pride of Baghdad",
+    "source": "https://openlibrary.org/books/OL11590749M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401203153",
+    "path": "dc-comics/verified/240.jpg"
+  },
+  "dc-comics/241": {
+    "series": "dc-comics",
+    "number": "241",
+    "title": "Daytripper",
+    "source": "https://openlibrary.org/books/OL24611249M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401229696",
+    "path": "dc-comics/verified/241.jpg"
+  },
+  "dc-comics/242": {
+    "series": "dc-comics",
+    "number": "242",
+    "title": "Primer",
+    "source": "https://openlibrary.org/books/OL29481377M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401296575",
+    "path": "dc-comics/verified/242.jpg"
+  },
+  "dc-comics/243": {
+    "series": "dc-comics",
+    "number": "243",
+    "title": "Ronin",
+    "source": "https://openlibrary.org/books/OL2112778M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780930289218",
+    "path": "dc-comics/verified/243.jpg"
+  },
+  "dc-comics/244": {
+    "series": "dc-comics",
+    "number": "244",
+    "title": "Gotham Central Book One: In the Line of Duty",
+    "source": "https://openlibrary.org/books/OL25264079M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401220372",
+    "path": "dc-comics/verified/244.jpg"
+  },
+  "dc-comics/245": {
+    "series": "dc-comics",
+    "number": "245",
+    "title": "Fables Vol. 1: Legends in Exile",
+    "source": "https://openlibrary.org/books/OL22744473M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563899423",
+    "path": "dc-comics/verified/245.jpg"
+  },
+  "dc-comics/246": {
+    "series": "dc-comics",
+    "number": "246",
+    "title": "Fables Vol. 2: Animal Farm",
+    "source": "https://openlibrary.org/books/OL8367057M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401200770",
+    "path": "dc-comics/verified/246.jpg"
+  },
+  "dc-comics/247": {
+    "series": "dc-comics",
+    "number": "247",
+    "title": "Fables Vol. 4: March of the Wooden Soldiers",
+    "source": "https://openlibrary.org/books/OL8367144M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202224",
+    "path": "dc-comics/verified/247.jpg"
+  },
+  "dc-comics/248": {
+    "series": "dc-comics",
+    "number": "248",
+    "title": "Y: The Last Man Vol. 1: Unmanned",
+    "source": "https://openlibrary.org/books/OL8645501M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563899805",
+    "path": "dc-comics/verified/248.jpg"
+  },
+  "dc-comics/249": {
+    "series": "dc-comics",
+    "number": "249",
+    "title": "Y: The Last Man Vol. 2: Cycles",
+    "source": "https://openlibrary.org/books/OL19566899M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401200763",
+    "path": "dc-comics/verified/249.jpg"
+  },
+  "dc-comics/250": {
+    "series": "dc-comics",
+    "number": "250",
+    "title": "Y: The Last Man Vol. 3: One Small Step",
+    "source": "https://openlibrary.org/books/OL22029595M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202019",
+    "path": "dc-comics/verified/250.jpg"
+  },
+  "dc-comics/251": {
+    "series": "dc-comics",
+    "number": "251",
+    "title": "Y: The Last Man Vol. 4: Safeword",
+    "source": "https://openlibrary.org/books/OL8367148M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401202323",
+    "path": "dc-comics/verified/251.jpg"
+  },
+  "dc-comics/252": {
+    "series": "dc-comics",
+    "number": "252",
+    "title": "Y: The Last Man Vol. 5: Ring of Truth",
+    "source": "https://openlibrary.org/books/OL23003375M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401204877",
+    "path": "dc-comics/verified/252.jpg"
+  },
+  "dc-comics/253": {
+    "series": "dc-comics",
+    "number": "253",
+    "title": "Y: The Last Man Vol. 7: Paper Dolls",
+    "source": "https://openlibrary.org/books/OL23074702M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401210090",
+    "path": "dc-comics/verified/253.jpg"
+  },
+  "dc-comics/254": {
+    "series": "dc-comics",
+    "number": "254",
+    "title": "Y: The Last Man Vol. 8: Kimono Dragons",
+    "source": "https://openlibrary.org/books/OL8367711M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401210106",
+    "path": "dc-comics/verified/254.jpg"
+  },
+  "dc-comics/255": {
+    "series": "dc-comics",
+    "number": "255",
+    "title": "Y: The Last Man Vol. 9: Motherland",
+    "source": "https://openlibrary.org/books/OL8367871M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401213510",
+    "path": "dc-comics/verified/255.jpg"
+  },
+  "dc-comics/256": {
+    "series": "dc-comics",
+    "number": "256",
+    "title": "Y: The Last Man Vol. 10: Whys and Wherefores",
+    "source": "https://openlibrary.org/books/OL23126414M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401218133",
+    "path": "dc-comics/verified/256.jpg"
+  },
+  "dc-comics/257": {
+    "series": "dc-comics",
+    "number": "257",
+    "title": "Preacher Vol. 1: Gone to Texas",
+    "source": "https://openlibrary.org/books/OL8645095M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563892615",
+    "path": "dc-comics/verified/257.jpg"
+  },
+  "dc-comics/258": {
+    "series": "dc-comics",
+    "number": "258",
+    "title": "Preacher Vol. 2: Until the End of the World",
+    "source": "https://openlibrary.org/books/OL23049149M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563893124",
+    "path": "dc-comics/verified/258.jpg"
+  },
+  "dc-comics/259": {
+    "series": "dc-comics",
+    "number": "259",
+    "title": "Preacher Vol. 3: Proud Americans",
+    "source": "https://openlibrary.org/books/OL406130M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563893278",
+    "path": "dc-comics/verified/259.jpg"
+  },
+  "dc-comics/260": {
+    "series": "dc-comics",
+    "number": "260",
+    "title": "Preacher Vol. 4: Ancient History",
+    "source": "https://openlibrary.org/books/OL23049134M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563894053",
+    "path": "dc-comics/verified/260.jpg"
+  },
+  "dc-comics/261": {
+    "series": "dc-comics",
+    "number": "261",
+    "title": "Preacher Vol. 5: Dixie Fried",
+    "source": "https://openlibrary.org/books/OL23049138M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563894282",
+    "path": "dc-comics/verified/261.jpg"
+  },
+  "dc-comics/262": {
+    "series": "dc-comics",
+    "number": "262",
+    "title": "Preacher Vol. 6: War in the Sun",
+    "source": "https://openlibrary.org/books/OL23049155M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563894909",
+    "path": "dc-comics/verified/262.jpg"
+  },
+  "dc-comics/263": {
+    "series": "dc-comics",
+    "number": "263",
+    "title": "Preacher Vol. 7: Salvation",
+    "source": "https://openlibrary.org/books/OL23049144M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563895197",
+    "path": "dc-comics/verified/263.jpg"
+  },
+  "dc-comics/264": {
+    "series": "dc-comics",
+    "number": "264",
+    "title": "Preacher Vol. 8: All Hell's A-Coming",
+    "source": "https://openlibrary.org/books/OL23049131M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563896170",
+    "path": "dc-comics/verified/264.jpg"
+  },
+  "dc-comics/265": {
+    "series": "dc-comics",
+    "number": "265",
+    "title": "Preacher Vol. 9: Alamo",
+    "source": "https://openlibrary.org/books/OL23074870M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563897153",
+    "path": "dc-comics/verified/265.jpg"
+  },
+  "dc-comics/266": {
+    "series": "dc-comics",
+    "number": "266",
+    "title": "Sweet Tooth Vol. 1: Out of the Deep Woods",
+    "source": "https://openlibrary.org/books/OL24837981M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401226961",
+    "path": "dc-comics/verified/266.jpg"
+  },
+  "dc-comics/267": {
+    "series": "dc-comics",
+    "number": "267",
+    "title": "Sweet Tooth Vol. 2: In Captivity",
+    "source": "https://openlibrary.org/books/OL24545506M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401228545",
+    "path": "dc-comics/verified/267.jpg"
+  },
+  "dc-comics/268": {
+    "series": "dc-comics",
+    "number": "268",
+    "title": "American Vampire Vol. 1",
+    "source": "https://openlibrary.org/books/OL24371670M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401228309",
+    "path": "dc-comics/verified/268.jpg"
+  },
+  "dc-comics/269": {
+    "series": "dc-comics",
+    "number": "269",
+    "title": "Doom Patrol: Crawling from the Wreckage",
+    "source": "https://openlibrary.org/books/OL8644969M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563890345",
+    "path": "dc-comics/verified/269.jpg"
+  },
+  "dc-comics/270": {
+    "series": "dc-comics",
+    "number": "270",
+    "title": "Lucifer: Devil in the Gateway",
+    "source": "https://openlibrary.org/books/OL3582985M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781563897337",
+    "path": "dc-comics/verified/270.jpg"
+  },
+  "dc-comics/271": {
+    "series": "dc-comics",
+    "number": "271",
+    "title": "DMZ Vol. 1: On the Ground",
+    "source": "https://openlibrary.org/books/OL8367741M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401210625",
+    "path": "dc-comics/verified/271.jpg"
+  },
+  "dc-comics/272": {
+    "series": "dc-comics",
+    "number": "272",
+    "title": "Hellblazer: Dangerous Habits",
+    "source": "https://openlibrary.org/books/OL28493416M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401238025",
+    "path": "dc-comics/verified/272.jpg"
+  },
+  "dc-comics/273": {
+    "series": "dc-comics",
+    "number": "273",
+    "title": "Hellblazer: Original Sins",
+    "source": "https://openlibrary.org/books/OL25173119M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401230067",
+    "path": "dc-comics/verified/273.jpg"
+  },
+  "dc-comics/274": {
+    "series": "dc-comics",
+    "number": "274",
+    "title": "100 Bullets: The Deluxe Edition Book One",
+    "source": "https://openlibrary.org/books/OL25173116M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781401232016",
+    "path": "dc-comics/verified/274.jpg"
+  },
+  "dc-comics/275": {
+    "series": "dc-comics",
+    "number": "275",
+    "title": "The Nice House on the Lake Vol. 1",
+    "source": "https://openlibrary.org/books/OL34984091M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781779514349",
+    "path": "dc-comics/verified/275.jpg"
+  },
+  "marvel/132": {
+    "series": "marvel",
+    "number": "132",
+    "title": "Ultimate Spider-Man Vol. 6: Venom",
+    "source": "https://openlibrary.org/books/OL22145897M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785110941",
+    "path": "marvel/verified/132.jpg"
+  },
+  "marvel/133": {
+    "series": "marvel",
+    "number": "133",
+    "title": "The Amazing Spider-Man: Back in Black",
+    "source": "https://openlibrary.org/books/OL23113572M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785125525",
+    "path": "marvel/verified/133.jpg"
+  },
+  "marvel/134": {
+    "series": "marvel",
+    "number": "134",
+    "title": "Spider-Man: Reign",
+    "source": "https://openlibrary.org/books/OL9677002M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785126652",
+    "path": "marvel/verified/134.jpg"
+  },
+  "marvel/135": {
+    "series": "marvel",
+    "number": "135",
+    "title": "Spider-Man: Blue",
+    "source": "https://openlibrary.org/books/OL8098566M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785110712",
+    "path": "marvel/verified/135.jpg"
+  },
+  "marvel/136": {
+    "series": "marvel",
+    "number": "136",
+    "title": "Spider-Man: Kraven's Last Hunt",
+    "source": "https://openlibrary.org/books/OL28447945M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785134503",
+    "path": "marvel/verified/136.jpg"
+  },
+  "marvel/137": {
+    "series": "marvel",
+    "number": "137",
+    "title": "Spider-Man: Life Story",
+    "source": "https://openlibrary.org/books/OL27636558M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302917333",
+    "path": "marvel/verified/137.jpg"
+  },
+  "marvel/138": {
+    "series": "marvel",
+    "number": "138",
+    "title": "The Amazing Spider-Man: The Death of Gwen Stacy",
+    "source": "https://openlibrary.org/books/OL22130133M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785110262",
+    "path": "marvel/verified/138.jpg"
+  },
+  "marvel/139": {
+    "series": "marvel",
+    "number": "139",
+    "title": "Spider-Man: Birth of Venom",
+    "source": "https://openlibrary.org/books/OL9758190M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785124986",
+    "path": "marvel/verified/139.jpg"
+  },
+  "marvel/140": {
+    "series": "marvel",
+    "number": "140",
+    "title": "Spider-Man 2099",
+    "source": "https://openlibrary.org/books/OL27145273M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785184782",
+    "path": "marvel/verified/140.jpg"
+  },
+  "marvel/141": {
+    "series": "marvel",
+    "number": "141",
+    "title": "Spider-Verse",
+    "source": "https://openlibrary.org/books/OL28554822M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190356",
+    "path": "marvel/verified/141.jpg"
+  },
+  "marvel/142": {
+    "series": "marvel",
+    "number": "142",
+    "title": "Miles Morales: Spider-Man by Saladin Ahmed Omnibus",
+    "source": "https://openlibrary.org/books/OL46830414M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302950781",
+    "path": "marvel/verified/142.jpg"
+  },
+  "marvel/143": {
+    "series": "marvel",
+    "number": "143",
+    "title": "Miles Morales: The Ultimate Spider-Man - Revival",
+    "source": "https://openlibrary.org/books/OL27169394M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785154174",
+    "path": "marvel/verified/143.jpg"
+  },
+  "marvel/144": {
+    "series": "marvel",
+    "number": "144",
+    "title": "Spider-Punk: Battle of the Banned",
+    "source": "https://openlibrary.org/books/OL38060338M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302934620",
+    "path": "marvel/verified/144.jpg"
+  },
+  "marvel/145": {
+    "series": "marvel",
+    "number": "145",
+    "title": "Symbiote Spider-Man: King in Black",
+    "source": "https://openlibrary.org/books/OL34705904M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302927578",
+    "path": "marvel/verified/145.jpg"
+  },
+  "marvel/146": {
+    "series": "marvel",
+    "number": "146",
+    "title": "Spider-Man Loves Mary Jane Vol. 3: The Secret Thing",
+    "source": "https://openlibrary.org/books/OL29483340M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302925376",
+    "path": "marvel/verified/146.jpg"
+  },
+  "marvel/147": {
+    "series": "marvel",
+    "number": "147",
+    "title": "Venom: Homecoming",
+    "source": "https://openlibrary.org/books/OL26925223M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302906023",
+    "path": "marvel/verified/147.jpg"
+  },
+  "marvel/148": {
+    "series": "marvel",
+    "number": "148",
+    "title": "Venom: Lethal Protector - Blood in the Water",
+    "source": "https://openlibrary.org/books/OL26944277M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302906047",
+    "path": "marvel/verified/148.jpg"
+  },
+  "marvel/149": {
+    "series": "marvel",
+    "number": "149",
+    "title": "Spider-Gwen: Unmasked",
+    "source": "https://openlibrary.org/books/OL36841108M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302945251",
+    "path": "marvel/verified/149.jpg"
+  },
+  "marvel/150": {
+    "series": "marvel",
+    "number": "150",
+    "title": "Spider-Gwen: Weapon of Choice",
+    "source": "https://openlibrary.org/books/OL27225272M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785199601",
+    "path": "marvel/verified/150.jpg"
+  },
+  "marvel/151": {
+    "series": "marvel",
+    "number": "151",
+    "title": "Marvel 1602: 10th Anniversary Edition",
+    "source": "https://openlibrary.org/books/OL26805029M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785153689",
+    "path": "marvel/verified/151.jpg"
+  },
+  "marvel/152": {
+    "series": "marvel",
+    "number": "152",
+    "title": "Ms. Marvel Vol. 1: No Normal",
+    "source": "https://openlibrary.org/books/OL26888389M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190219",
+    "path": "marvel/verified/152.jpg"
+  },
+  "marvel/153": {
+    "series": "marvel",
+    "number": "153",
+    "title": "Ms. Marvel: Last Days",
+    "source": "https://openlibrary.org/books/OL26888410M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785197362",
+    "path": "marvel/verified/153.jpg"
+  },
+  "marvel/154": {
+    "series": "marvel",
+    "number": "154",
+    "title": "Ms. Marvel: Civil War II",
+    "source": "https://openlibrary.org/books/OL26888610M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785196129",
+    "path": "marvel/verified/154.jpg"
+  },
+  "marvel/155": {
+    "series": "marvel",
+    "number": "155",
+    "title": "Ms. Marvel: Damage per Second",
+    "source": "https://openlibrary.org/books/OL26882914M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302903053",
+    "path": "marvel/verified/155.jpg"
+  },
+  "marvel/156": {
+    "series": "marvel",
+    "number": "156",
+    "title": "Ms. Marvel: Game Over",
+    "source": "https://openlibrary.org/books/OL34709598M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302929862",
+    "path": "marvel/verified/156.jpg"
+  },
+  "marvel/157": {
+    "series": "marvel",
+    "number": "157",
+    "title": "Daredevil: Born Again",
+    "source": "https://openlibrary.org/books/OL26028468M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785134817",
+    "path": "marvel/verified/157.jpg"
+  },
+  "marvel/158": {
+    "series": "marvel",
+    "number": "158",
+    "title": "Daredevil: Yellow",
+    "source": "https://openlibrary.org/books/OL34709567M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302929671",
+    "path": "marvel/verified/158.jpg"
+  },
+  "marvel/159": {
+    "series": "marvel",
+    "number": "159",
+    "title": "Daredevil: The Man Without Fear",
+    "source": "https://openlibrary.org/books/OL25965507M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785134787",
+    "path": "marvel/verified/159.jpg"
+  },
+  "marvel/160": {
+    "series": "marvel",
+    "number": "160",
+    "title": "Daredevil by Chip Zdarsky Vol. 1",
+    "source": "https://openlibrary.org/books/OL28715831M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302914981",
+    "path": "marvel/verified/160.jpg"
+  },
+  "marvel/161": {
+    "series": "marvel",
+    "number": "161",
+    "title": "Daredevil: Devil at Bay",
+    "source": "https://openlibrary.org/books/OL27167846M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785154112",
+    "path": "marvel/verified/161.jpg"
+  },
+  "marvel/162": {
+    "series": "marvel",
+    "number": "162",
+    "title": "Daredevil: Guardian Devil",
+    "source": "https://openlibrary.org/books/OL26095131M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785141433",
+    "path": "marvel/verified/162.jpg"
+  },
+  "marvel/163": {
+    "series": "marvel",
+    "number": "163",
+    "title": "Secret Wars: Prelude",
+    "source": "https://openlibrary.org/books/OL27186718M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785193999",
+    "path": "marvel/verified/163.jpg"
+  },
+  "marvel/164": {
+    "series": "marvel",
+    "number": "164",
+    "title": "House of M",
+    "source": "https://openlibrary.org/books/OL8098972M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785117216",
+    "path": "marvel/verified/164.jpg"
+  },
+  "marvel/165": {
+    "series": "marvel",
+    "number": "165",
+    "title": "Marvel Zombies",
+    "source": "https://openlibrary.org/books/OL23100679M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785120148",
+    "path": "marvel/verified/165.jpg"
+  },
+  "marvel/166": {
+    "series": "marvel",
+    "number": "166",
+    "title": "Planet Hulk",
+    "source": "https://openlibrary.org/books/OL23104931M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785120124",
+    "path": "marvel/verified/166.jpg"
+  },
+  "marvel/167": {
+    "series": "marvel",
+    "number": "167",
+    "title": "Hulk: Gray",
+    "source": "https://openlibrary.org/books/OL8098731M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785113461",
+    "path": "marvel/verified/167.jpg"
+  },
+  "marvel/168": {
+    "series": "marvel",
+    "number": "168",
+    "title": "Astonishing X-Men",
+    "source": "https://openlibrary.org/books/OL23114959M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785117599",
+    "path": "marvel/verified/168.jpg"
+  },
+  "marvel/169": {
+    "series": "marvel",
+    "number": "169",
+    "title": "X-Men: The Dark Phoenix Saga",
+    "source": "https://openlibrary.org/books/OL42809025M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302950033",
+    "path": "marvel/verified/169.jpg"
+  },
+  "marvel/170": {
+    "series": "marvel",
+    "number": "170",
+    "title": "X-Men: Days of Future Past",
+    "source": "https://openlibrary.org/books/OL28777113M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785164531",
+    "path": "marvel/verified/170.jpg"
+  },
+  "marvel/171": {
+    "series": "marvel",
+    "number": "171",
+    "title": "Ultimate X-Men Vol. 3: World Tour",
+    "source": "https://openlibrary.org/books/OL22145896M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785109617",
+    "path": "marvel/verified/171.jpg"
+  },
+  "marvel/172": {
+    "series": "marvel",
+    "number": "172",
+    "title": "Ultimate X-Men Vol. 10: Cry Wolf",
+    "source": "https://openlibrary.org/books/OL23104814M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785114055",
+    "path": "marvel/verified/172.jpg"
+  },
+  "marvel/173": {
+    "series": "marvel",
+    "number": "173",
+    "title": "X-Men Milestones: Second Coming",
+    "source": "https://openlibrary.org/books/OL29475597M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302923976",
+    "path": "marvel/verified/173.jpg"
+  },
+  "marvel/174": {
+    "series": "marvel",
+    "number": "174",
+    "title": "X-Men: The Complete Age of Apocalypse Epic Book 1",
+    "source": "https://openlibrary.org/books/OL8098969M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785117148",
+    "path": "marvel/verified/174.jpg"
+  },
+  "marvel/175": {
+    "series": "marvel",
+    "number": "175",
+    "title": "X-Men: Deadly Genesis",
+    "source": "https://openlibrary.org/books/OL28435429M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785118305",
+    "path": "marvel/verified/175.jpg"
+  },
+  "marvel/176": {
+    "series": "marvel",
+    "number": "176",
+    "title": "X-Men: Magneto Testament",
+    "source": "https://openlibrary.org/books/OL28829981M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785191728",
+    "path": "marvel/verified/176.jpg"
+  },
+  "marvel/177": {
+    "series": "marvel",
+    "number": "177",
+    "title": "All-New X-Men: Here to Stay",
+    "source": "https://openlibrary.org/books/OL27147577M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785168218",
+    "path": "marvel/verified/177.jpg"
+  },
+  "marvel/178": {
+    "series": "marvel",
+    "number": "178",
+    "title": "Uncanny X-Men: Broken",
+    "source": "https://openlibrary.org/books/OL27152028M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785167853",
+    "path": "marvel/verified/178.jpg"
+  },
+  "marvel/179": {
+    "series": "marvel",
+    "number": "179",
+    "title": "Wolverine and the X-Men",
+    "source": "https://openlibrary.org/books/OL27150841M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785166009",
+    "path": "marvel/verified/179.jpg"
+  },
+  "marvel/180": {
+    "series": "marvel",
+    "number": "180",
+    "title": "Deadpool: The Ones with Deadpool",
+    "source": "https://openlibrary.org/books/OL28554856M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785193395",
+    "path": "marvel/verified/180.jpg"
+  },
+  "marvel/181": {
+    "series": "marvel",
+    "number": "181",
+    "title": "Deadpool & Wolverine",
+    "source": "https://openlibrary.org/books/OL27199078M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302900243",
+    "path": "marvel/verified/181.jpg"
+  },
+  "marvel/182": {
+    "series": "marvel",
+    "number": "182",
+    "title": "Deadpool by Daniel Way: The Complete Collection Vol. 1",
+    "source": "https://openlibrary.org/books/OL28508658M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785185321",
+    "path": "marvel/verified/182.jpg"
+  },
+  "marvel/183": {
+    "series": "marvel",
+    "number": "183",
+    "title": "Deadpool: Soul Hunter",
+    "source": "https://openlibrary.org/books/OL27152205M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785166818",
+    "path": "marvel/verified/183.jpg"
+  },
+  "marvel/184": {
+    "series": "marvel",
+    "number": "184",
+    "title": "The Unbelievable Gwenpool: Believe It",
+    "source": "https://openlibrary.org/books/OL27222250M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302901769",
+    "path": "marvel/verified/184.jpg"
+  },
+  "marvel/185": {
+    "series": "marvel",
+    "number": "185",
+    "title": "Young Avengers: The Complete Collection",
+    "source": "https://openlibrary.org/books/OL27222603M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302905194",
+    "path": "marvel/verified/185.jpg"
+  },
+  "marvel/186": {
+    "series": "marvel",
+    "number": "186",
+    "title": "Loki: Agent of Asgard - The Complete Collection",
+    "source": "https://openlibrary.org/books/OL28895798M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302920739",
+    "path": "marvel/verified/186.jpg"
+  },
+  "marvel/187": {
+    "series": "marvel",
+    "number": "187",
+    "title": "Captain America: The Trial of Captain America Omnibus",
+    "source": "https://openlibrary.org/books/OL28544369M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192725",
+    "path": "marvel/verified/187.jpg"
+  },
+  "marvel/188": {
+    "series": "marvel",
+    "number": "188",
+    "title": "Civil War: Captain America",
+    "source": "https://openlibrary.org/books/OL9353659M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785127987",
+    "path": "marvel/verified/188.jpg"
+  },
+  "marvel/189": {
+    "series": "marvel",
+    "number": "189",
+    "title": "The Death of Captain America: The Complete Collection",
+    "source": "https://openlibrary.org/books/OL26805230M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785183792",
+    "path": "marvel/verified/189.jpg"
+  },
+  "marvel/190": {
+    "series": "marvel",
+    "number": "190",
+    "title": "Captain America: Winter Soldier - Marvel Select Edition",
+    "source": "https://openlibrary.org/books/OL29454857M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302921231",
+    "path": "marvel/verified/190.jpg"
+  },
+  "marvel/191": {
+    "series": "marvel",
+    "number": "191",
+    "title": "All-New Captain America: Fear Him",
+    "source": "https://openlibrary.org/books/OL28561597M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192589",
+    "path": "marvel/verified/191.jpg"
+  },
+  "marvel/192": {
+    "series": "marvel",
+    "number": "192",
+    "title": "Hawkeye Vol. 2: Little Hits",
+    "source": "https://openlibrary.org/books/OL27146560M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785165637",
+    "path": "marvel/verified/192.jpg"
+  },
+  "marvel/193": {
+    "series": "marvel",
+    "number": "193",
+    "title": "Hawkeye Vol. 3: L.A. Woman",
+    "source": "https://openlibrary.org/books/OL27165690M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785183907",
+    "path": "marvel/verified/193.jpg"
+  },
+  "marvel/194": {
+    "series": "marvel",
+    "number": "194",
+    "title": "Hawkeye Vol. 4: Rio Bravo",
+    "source": "https://openlibrary.org/books/OL27170553M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785185314",
+    "path": "marvel/verified/194.jpg"
+  },
+  "marvel/195": {
+    "series": "marvel",
+    "number": "195",
+    "title": "Annihilation Omnibus",
+    "source": "https://openlibrary.org/books/OL27168787M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785188896",
+    "path": "marvel/verified/195.jpg"
+  },
+  "marvel/196": {
+    "series": "marvel",
+    "number": "196",
+    "title": "Annihilation: Conquest Omnibus",
+    "source": "https://openlibrary.org/books/OL28561606M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785192701",
+    "path": "marvel/verified/196.jpg"
+  },
+  "marvel/197": {
+    "series": "marvel",
+    "number": "197",
+    "title": "Avenging Spider-Man: Threats and Menaces",
+    "source": "https://openlibrary.org/books/OL28495869M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785165736",
+    "path": "marvel/verified/197.jpg"
+  },
+  "marvel/198": {
+    "series": "marvel",
+    "number": "198",
+    "title": "Wolverine: Weapon X - Gallery Edition",
+    "source": "https://openlibrary.org/books/OL34164883M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302933951",
+    "path": "marvel/verified/198.jpg"
+  },
+  "marvel/199": {
+    "series": "marvel",
+    "number": "199",
+    "title": "Wolverine: Origin - The Complete Collection",
+    "source": "https://openlibrary.org/books/OL27398058M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302904715",
+    "path": "marvel/verified/199.jpg"
+  },
+  "marvel/200": {
+    "series": "marvel",
+    "number": "200",
+    "title": "Wolverine: Origin II",
+    "source": "https://openlibrary.org/books/OL28530852M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785184812",
+    "path": "marvel/verified/200.jpg"
+  },
+  "marvel/201": {
+    "series": "marvel",
+    "number": "201",
+    "title": "Savage Wolverine: Kill Island",
+    "source": "https://openlibrary.org/books/OL28304665M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785168409",
+    "path": "marvel/verified/201.jpg"
+  },
+  "marvel/202": {
+    "series": "marvel",
+    "number": "202",
+    "title": "Wolverine: The End",
+    "source": "https://openlibrary.org/books/OL8098732M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785113492",
+    "path": "marvel/verified/202.jpg"
+  },
+  "marvel/203": {
+    "series": "marvel",
+    "number": "203",
+    "title": "Iron Man: Demon in a Bottle",
+    "source": "https://openlibrary.org/books/OL8099183M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785120438",
+    "path": "marvel/verified/203.jpg"
+  },
+  "marvel/204": {
+    "series": "marvel",
+    "number": "204",
+    "title": "Iron Man: Extremis - Marvel Select Edition",
+    "source": "https://openlibrary.org/books/OL28726412M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302918903",
+    "path": "marvel/verified/204.jpg"
+  },
+  "marvel/205": {
+    "series": "marvel",
+    "number": "205",
+    "title": "Iron Man: Believe",
+    "source": "https://openlibrary.org/books/OL27148523M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785168331",
+    "path": "marvel/verified/205.jpg"
+  },
+  "marvel/206": {
+    "series": "marvel",
+    "number": "206",
+    "title": "Thanos: The Infinity Relativity",
+    "source": "https://openlibrary.org/books/OL27185803M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785193036",
+    "path": "marvel/verified/206.jpg"
+  },
+  "marvel/207": {
+    "series": "marvel",
+    "number": "207",
+    "title": "Avengers: Prelude to Infinity",
+    "source": "https://openlibrary.org/books/OL27154628M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785168256",
+    "path": "marvel/verified/207.jpg"
+  },
+  "marvel/208": {
+    "series": "marvel",
+    "number": "208",
+    "title": "Avengers: Rage of Ultron",
+    "source": "https://openlibrary.org/books/OL27185755M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190400",
+    "path": "marvel/verified/208.jpg"
+  },
+  "marvel/209": {
+    "series": "marvel",
+    "number": "209",
+    "title": "Avengers: Time Runs Out Vol. 1",
+    "source": "https://openlibrary.org/books/OL27185756M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785193418",
+    "path": "marvel/verified/209.jpg"
+  },
+  "marvel/210": {
+    "series": "marvel",
+    "number": "210",
+    "title": "Avengers: Ultron Forever",
+    "source": "https://openlibrary.org/books/OL28565522M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785197690",
+    "path": "marvel/verified/210.jpg"
+  },
+  "marvel/211": {
+    "series": "marvel",
+    "number": "211",
+    "title": "Guardians of the Galaxy: Angela",
+    "source": "https://openlibrary.org/books/OL26919137M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785168294",
+    "path": "marvel/verified/211.jpg"
+  },
+  "marvel/212": {
+    "series": "marvel",
+    "number": "212",
+    "title": "Guardians of the Galaxy: Guardians Disassembled",
+    "source": "https://openlibrary.org/books/OL27168825M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785154792",
+    "path": "marvel/verified/212.jpg"
+  },
+  "marvel/213": {
+    "series": "marvel",
+    "number": "213",
+    "title": "Guardians of the Galaxy: Cosmic Avengers",
+    "source": "https://openlibrary.org/books/OL27148520M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785168287",
+    "path": "marvel/verified/213.jpg"
+  },
+  "marvel/214": {
+    "series": "marvel",
+    "number": "214",
+    "title": "Jessica Jones: Alias",
+    "source": "https://openlibrary.org/books/OL27199450M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785198550",
+    "path": "marvel/verified/214.jpg"
+  },
+  "marvel/215": {
+    "series": "marvel",
+    "number": "215",
+    "title": "The Punisher: Born",
+    "source": "https://openlibrary.org/books/OL27212775M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302901738",
+    "path": "marvel/verified/215.jpg"
+  },
+  "marvel/216": {
+    "series": "marvel",
+    "number": "216",
+    "title": "The Punisher: Welcome Back, Frank - Marvel Select Edition",
+    "source": "https://openlibrary.org/books/OL34687963M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302928575",
+    "path": "marvel/verified/216.jpg"
+  },
+  "marvel/217": {
+    "series": "marvel",
+    "number": "217",
+    "title": "Punisher MAX Vol. 1",
+    "source": "https://openlibrary.org/books/OL8099060M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785118404",
+    "path": "marvel/verified/217.jpg"
+  },
+  "marvel/218": {
+    "series": "marvel",
+    "number": "218",
+    "title": "The Vision",
+    "source": "https://openlibrary.org/books/OL27368101M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302908539",
+    "path": "marvel/verified/218.jpg"
+  },
+  "marvel/219": {
+    "series": "marvel",
+    "number": "219",
+    "title": "Black Panther: A Nation Under Our Feet Book Three",
+    "source": "https://openlibrary.org/books/OL26883705M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302901912",
+    "path": "marvel/verified/219.jpg"
+  },
+  "marvel/220": {
+    "series": "marvel",
+    "number": "220",
+    "title": "Black Panther: A Nation Under Our Feet Book Two",
+    "source": "https://openlibrary.org/books/OL26888934M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302900540",
+    "path": "marvel/verified/220.jpg"
+  },
+  "marvel/221": {
+    "series": "marvel",
+    "number": "221",
+    "title": "Ultimate Fantastic Four Vol. 1: The Fantastic",
+    "source": "https://openlibrary.org/books/OL8098750M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785113935",
+    "path": "marvel/verified/221.jpg"
+  },
+  "marvel/222": {
+    "series": "marvel",
+    "number": "222",
+    "title": "Marvels: Eye of the Camera",
+    "source": "https://openlibrary.org/books/OL28714150M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302917340",
+    "path": "marvel/verified/222.jpg"
+  },
+  "marvel/223": {
+    "series": "marvel",
+    "number": "223",
+    "title": "Miracleman Book One: A Dream of Flying",
+    "source": "https://openlibrary.org/books/OL27162205M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785154624",
+    "path": "marvel/verified/223.jpg"
+  },
+  "marvel/224": {
+    "series": "marvel",
+    "number": "224",
+    "title": "Miracleman by Gaiman & Buckingham: The Golden Age",
+    "source": "https://openlibrary.org/books/OL38065759M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190561",
+    "path": "marvel/verified/224.jpg"
+  },
+  "marvel/225": {
+    "series": "marvel",
+    "number": "225",
+    "title": "Runaways: The Complete Collection Vol. 3",
+    "source": "https://openlibrary.org/books/OL28554873M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785189176",
+    "path": "marvel/verified/225.jpg"
+  },
+  "marvel/226": {
+    "series": "marvel",
+    "number": "226",
+    "title": "Immortal Iron Fist: The Complete Collection Vol. 1",
+    "source": "https://openlibrary.org/books/OL26805267M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785185420",
+    "path": "marvel/verified/226.jpg"
+  },
+  "marvel/227": {
+    "series": "marvel",
+    "number": "227",
+    "title": "Captain Marvel Vol. 1: Higher, Further, Faster, More",
+    "source": "https://openlibrary.org/books/OL26805308M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190134",
+    "path": "marvel/verified/227.jpg"
+  },
+  "marvel/228": {
+    "series": "marvel",
+    "number": "228",
+    "title": "Mockingbird: I Can Explain",
+    "source": "https://openlibrary.org/books/OL27235091M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302901226",
+    "path": "marvel/verified/228.jpg"
+  },
+  "marvel/229": {
+    "series": "marvel",
+    "number": "229",
+    "title": "She-Hulk Vol. 2: Disorderly Conduct",
+    "source": "https://openlibrary.org/books/OL28554830M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190202",
+    "path": "marvel/verified/229.jpg"
+  },
+  "marvel/230": {
+    "series": "marvel",
+    "number": "230",
+    "title": "Moon Knight Vol. 3: Birth and Death",
+    "source": "https://openlibrary.org/books/OL28640503M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302902889",
+    "path": "marvel/verified/230.jpg"
+  },
+  "marvel/231": {
+    "series": "marvel",
+    "number": "231",
+    "title": "Moon Knight Vol. 1: The Midnight Mission",
+    "source": "https://openlibrary.org/books/OL34785025M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302931100",
+    "path": "marvel/verified/231.jpg"
+  },
+  "marvel/232": {
+    "series": "marvel",
+    "number": "232",
+    "title": "Doctor Strange: Strange Origin",
+    "source": "https://openlibrary.org/books/OL27219529M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785163916",
+    "path": "marvel/verified/232.jpg"
+  },
+  "marvel/233": {
+    "series": "marvel",
+    "number": "233",
+    "title": "Black Widow: The Finely Woven Thread",
+    "source": "https://openlibrary.org/books/OL27174176M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785188193",
+    "path": "marvel/verified/233.jpg"
+  },
+  "marvel/234": {
+    "series": "marvel",
+    "number": "234",
+    "title": "The Unbeatable Squirrel Girl: I Kissed a Squirrel and I Liked It",
+    "source": "https://openlibrary.org/books/OL27226652M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785196273",
+    "path": "marvel/verified/234.jpg"
+  },
+  "marvel/235": {
+    "series": "marvel",
+    "number": "235",
+    "title": "The Unbeatable Squirrel Girl Beats Up the Marvel Universe!",
+    "source": "https://openlibrary.org/books/OL27217225M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302903039",
+    "path": "marvel/verified/235.jpg"
+  },
+  "marvel/236": {
+    "series": "marvel",
+    "number": "236",
+    "title": "Moon Girl and Devil Dinosaur: BFF",
+    "source": "https://openlibrary.org/books/OL27211428M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302900052",
+    "path": "marvel/verified/236.jpg"
+  },
+  "marvel/237": {
+    "series": "marvel",
+    "number": "237",
+    "title": "Black Bolt: Hard Time",
+    "source": "https://openlibrary.org/books/OL26942002M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302907327",
+    "path": "marvel/verified/237.jpg"
+  },
+  "marvel/238": {
+    "series": "marvel",
+    "number": "238",
+    "title": "America: The Life and Times of America Chavez",
+    "source": "https://openlibrary.org/books/OL26941231M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302908812",
+    "path": "marvel/verified/238.jpg"
+  },
+  "marvel/239": {
+    "series": "marvel",
+    "number": "239",
+    "title": "The Sentry",
+    "source": "https://openlibrary.org/books/OL57542704M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302958718",
+    "path": "marvel/verified/239.jpg"
+  },
+  "marvel/240": {
+    "series": "marvel",
+    "number": "240",
+    "title": "The Twelve",
+    "source": "https://openlibrary.org/books/OL28437373M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785123248",
+    "path": "marvel/verified/240.jpg"
+  },
+  "marvel/241": {
+    "series": "marvel",
+    "number": "241",
+    "title": "The Ultimates 2 Vol. 2: Grand Theft America",
+    "source": "https://openlibrary.org/books/OL9895842M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785117902",
+    "path": "marvel/verified/241.jpg"
+  },
+  "marvel/242": {
+    "series": "marvel",
+    "number": "242",
+    "title": "Elektra by Frank Miller Omnibus",
+    "source": "https://openlibrary.org/books/OL28584719M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785195566",
+    "path": "marvel/verified/242.jpg"
+  },
+  "marvel/243": {
+    "series": "marvel",
+    "number": "243",
+    "title": "Original Sin",
+    "source": "https://openlibrary.org/books/OL28537607M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9780785190691",
+    "path": "marvel/verified/243.jpg"
+  },
+  "marvel/244": {
+    "series": "marvel",
+    "number": "244",
+    "title": "House of X/Powers of X",
+    "source": "https://openlibrary.org/books/OL29503920M",
+    "image_url": "https://images.penguinrandomhouse.com/cover/9781302915711",
+    "path": "marvel/verified/244.jpg"
   }
 }

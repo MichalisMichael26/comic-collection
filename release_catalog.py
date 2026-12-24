@@ -1,7 +1,7 @@
 """Publisher-discovered catalogue additions, appended without changing existing IDs."""
 import json
 from pathlib import Path
-SCOPE=frozenset(("asterix","lucky-luke","rantanplan","idefix","arkas"))
+SCOPE=frozenset(("asterix","lucky-luke","rantanplan","idefix","iznogoud","sherlock-holmes","arkas"))
 FILE=Path(__file__).parent/"new_releases.json"
 def load_releases():
     try:rows=json.loads(FILE.read_text(encoding="utf-8"))

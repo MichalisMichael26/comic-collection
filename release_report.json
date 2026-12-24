@@ -1,45 +1,39 @@
 {
-  "checked_at": "2026-12-24T05:58:41.704354+00:00",
+  "checked_at": "2026-12-24T14:52:15.647877+00:00",
   "sources": {
     "asterix": {
-      "status": "incomplete",
-      "products": 40,
-      "highest": 40,
-      "reason": "shop: no products extracted; highest issue seen is 40, catalogue already has 41"
+      "status": "ok",
+      "products": 80,
+      "highest": 41
     },
     "lucky-luke": {
-      "status": "incomplete",
-      "products": 90,
-      "highest": 89,
-      "reason": "shop: no products extracted; highest issue seen is 89, catalogue already has 91"
+      "status": "ok",
+      "products": 180,
+      "highest": 91
     },
     "rantanplan": {
-      "status": "incomplete",
-      "products": 16,
-      "highest": 16,
-      "reason": "shop: no products extracted; highest issue seen is 16, catalogue already has 17"
+      "status": "ok",
+      "products": 33,
+      "highest": 17
     },
     "idefix": {
-      "status": "incomplete",
-      "products": 1,
-      "highest": 1,
-      "reason": "shop: no products extracted; highest issue seen is 1, catalogue already has 2"
+      "status": "ok",
+      "products": 3,
+      "highest": 2
     },
     "iznogoud": {
-      "status": "incomplete",
-      "products": 29,
-      "highest": 29,
-      "reason": "shop: no products extracted; highest issue seen is 29, catalogue already has 30"
+      "status": "ok",
+      "products": 59,
+      "highest": 30
     },
     "sherlock-holmes": {
-      "status": "incomplete",
-      "products": 4,
-      "highest": 4,
-      "reason": "shop: no products extracted; highest issue seen is 4, catalogue already has 5"
+      "status": "ok",
+      "products": 9,
+      "highest": 5
     },
     "arkas": {
       "status": "error",
-      "reason": "403 Client Error: Forbidden for url: https://www.patakis.gr/person/person-16239/"
+      "reason": "publisher: 403 Client Error: Forbidden for url: https://www.patakis.gr/person/person-16239/; shop read instead: 38 products, new ones need confirmation"
     }
   },
   "added": [],

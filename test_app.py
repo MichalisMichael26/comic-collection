@@ -307,7 +307,7 @@ class ComicTests(unittest.TestCase):
         self.assertIn("5",by_series["sherlock-holmes"])
         self.assertIn("5",by_series["zelda"])
         # These two show the placeholder: the shop's picture is of another edition.
-        without={row["title"] for row in rows if not row["image"]}
+        without={row["title"] for row in rows if not row["image"] and row["series"]!="greek-newsstand"}  # Newsstand issues have no covers yet.
         self.assertEqual(without,{"The Amazing Spider-Man: Civil War","Ultimate Iron Man: Τα Πρώτα Βήματα"})
         images=[row["image"] for row in rows if row["image"]]
         self.assertEqual(len(images),len(set(images)))

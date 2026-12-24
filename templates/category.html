@@ -800,9 +800,9 @@
 
     </style>
 
-<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en1"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en2"></script>
 <script defer src="{{ url_for('static', filename='collector.js') }}?v=en1"></script>
-<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en1"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en2"></script>
 <link rel="stylesheet" href="{{ url_for('static',filename='comic-identity.css') }}?v=1"><link rel="stylesheet" href="{{ url_for('static',filename='comic-geek.css') }}?v=1">{% include 'comicverse_brand_head.html' %}</head>
 
 
@@ -921,7 +921,7 @@
 
 
 
-    <div class="series-actions"><button type="button" class="vault-primary" data-series-filter="missing">{{ ico('target') }} {{ t("Αναζήτησε τα επόμενα τεύχη") }}</button><button type="button" class="vault-control" data-series-filter="unread">{{ ico('book') }} {{ t("Αδιάβαστα") }}</button><button type="button" class="vault-control" data-series-filter="favorite">{{ ico('heart') }} {{ t("Αγαπημένα") }}</button><button type="button" class="vault-control" id="series-random">{{ ico('zap') }} {{ t("Τυχαία επιλογή") }}</button><a class="vault-control" href="/cover-quality?series={{ category.slug }}">{{ ico('quality') }} {{ t("Εξώφυλλα") }}</a></div><div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="{{ t('Αναζήτηση στη σειρά') }}"><select id="vault-status" aria-label="{{ t('Κατάσταση') }}"><option value="">{{ t("Όλα") }}</option><option value="owned">{{ t("Έχω") }}</option><option value="missing">{{ t("Μου λείπουν") }}</option><option value="wishlist">Wishlist</option><option value="duplicate">{{ t("Διπλά") }}</option><option value="read">{{ t("Διαβασμένα") }}</option><option value="unread">{{ t("Αδιάβαστα (δικά μου)") }}</option><option value="favorite">{{ t("Αγαπημένα") }}</option><option value="nocover">{{ t("Χωρίς εξώφυλλο") }}</option></select><select id="vault-sort" aria-label="{{ t('Ταξινόμηση') }}"><option value="asc">{{ t("Αριθμός ↑") }}</option><option value="desc">{{ t("Αριθμός ↓") }}</option><option value="title">{{ t("Τίτλος Α–Ω") }}</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} {{ t("Πλέγμα") }}</button><button id="collector-shelf" class="vault-control" type="button" aria-pressed="false">{{ ico('books') }} {{ t("Ράφι") }}</button><button id="series-list" class="vault-control" type="button" aria-pressed="false">{{ ico('layers') }} {{ t("Λίστα") }}</button><button id="series-reset" class="vault-control" type="button">{{ ico('close') }} {{ t("Καθαρισμός") }}</button><output id="vault-shown"></output></div><section class="comic-grid">
+    <div class="series-actions"><button type="button" class="vault-primary" data-series-filter="missing">{{ ico('target') }} {{ t("Αναζήτησε τα επόμενα τεύχη") }}</button><button type="button" class="vault-control" data-series-filter="unread">{{ ico('book') }} {{ t("Αδιάβαστα") }}</button><button type="button" class="vault-control" data-series-filter="favorite">{{ ico('heart') }} {{ t("Αγαπημένα") }}</button><button type="button" class="vault-control" id="series-random">{{ ico('zap') }} {{ t("Τυχαία επιλογή") }}</button><a class="vault-control" href="/cover-quality?series={{ category.slug }}">{{ ico('quality') }} {{ t("Εξώφυλλα") }}</a></div><div class="vault-toolbar"><input id="vault-filter" type="search" placeholder="{{ t('Αναζήτηση στη σειρά') }}"><select id="vault-status" aria-label="{{ t('Κατάσταση') }}"><option value="">{{ t("Όλα") }}</option><option value="owned">{{ t("Έχω") }}</option><option value="missing">{{ t("Μου λείπουν") }}</option><option value="wishlist">Wishlist</option><option value="duplicate">{{ t("Διπλά") }}</option><option value="read">{{ t("Διαβασμένα") }}</option><option value="unread">{{ t("Αδιάβαστα (δικά μου)") }}</option><option value="favorite">{{ t("Αγαπημένα") }}</option><option value="nocover">{{ t("Χωρίς εξώφυλλο") }}</option></select>{% if languages|length > 1 %}<select id="vault-language" aria-label="{{ t('Γλώσσα έκδοσης') }}"><option value="">{{ t("Όλες οι γλώσσες") }}</option>{% for l in languages %}<option value="{{ l }}">{{ t(l) }}</option>{% endfor %}<option value="none">{{ t("Χωρίς καταγεγραμμένη γλώσσα") }}</option></select>{% endif %}{% if publishers|length > 1 %}<select id="vault-publisher" aria-label="{{ t('Εκδότης') }}"><option value="">{{ t("Όλοι οι εκδότες") }}</option>{% for p in publishers %}<option value="{{ p }}">{{ p }}</option>{% endfor %}<option value="none">{{ t("Χωρίς καταγεγραμμένο εκδότη") }}</option></select>{% endif %}<select id="vault-sort" aria-label="{{ t('Ταξινόμηση') }}"><option value="asc">{{ t("Αριθμός ↑") }}</option><option value="desc">{{ t("Αριθμός ↓") }}</option><option value="title">{{ t("Τίτλος Α–Ω") }}</option></select><button id="vault-compact" class="vault-control" type="button">{{ ico('grid') }} {{ t("Πλέγμα") }}</button><button id="collector-shelf" class="vault-control" type="button" aria-pressed="false">{{ ico('books') }} {{ t("Ράφι") }}</button><button id="series-list" class="vault-control" type="button" aria-pressed="false">{{ ico('layers') }} {{ t("Λίστα") }}</button><button id="series-reset" class="vault-control" type="button">{{ ico('close') }} {{ t("Καθαρισμός") }}</button><output id="vault-shown"></output></div><section class="comic-grid">
 
         {% for comic in comics %}
 
@@ -929,6 +929,7 @@
             class="comic-card"
             data-series="{{ category.slug }}"
             data-number="{{ comic.number }}"
+            {% if languages %}data-language="{{ comic.language or 'none' }}" data-publisher="{{ comic.publisher or 'none' }}"{% endif %}
         >
 
             <div class="cover">
@@ -976,6 +977,10 @@
                 <h2 class="comic-title">
                     {{ comic.title }}
                 </h2>
+
+                {% if comic.language or comic.publisher %}
+                <p class="comic-edition">{{ [comic.publisher, comic.year, t(comic.language or "")]|select|join(" · ") }}{% if comic.isbn %}<br>ISBN {{ comic.isbn }}{% endif %}</p>
+                {% endif %}
 
 
                 <button class="collector-detail" type="button">{{ ico('book') }} {{ t("Πληροφορίες τεύχους") }}</button><div class="buttons">

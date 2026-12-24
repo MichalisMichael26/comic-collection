@@ -458,8 +458,8 @@
 
     </style>
 
-<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en1"></script>
-<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en1"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en2"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en2"></script>
 <link rel="stylesheet" href="{{ url_for('static',filename='comic-identity.css') }}?v=1"><link rel="stylesheet" href="{{ url_for('static',filename='comic-geek.css') }}?v=1">{% include 'comicverse_brand_head.html' %}</head>
 
 
@@ -577,6 +577,8 @@
                                 {{ comic.title }}
 
                             </div>
+
+                            {% if comic.language or comic.publisher %}<p class="comic-edition">{{ [comic.publisher, comic.year, t(comic.language or "")]|select|join(" · ") }}</p>{% endif %}
 
 
                             <div class="hunt-card-actions"><button type="button" class="vault-control" data-hunt-action="acquire">{{ ico('check') }} {{ t("Το απέκτησα") }}</button><button type="button" class="vault-control" data-hunt-action="wish" aria-pressed="false">{{ ico('heart') }} Wishlist</button><a class="hunt-detail-link" href="/category/{{ group.category.slug }}#comic-{{ comic.number }}">{{ t("Πληροφορίες ›") }}</a></div><div class="wishlist-badge">

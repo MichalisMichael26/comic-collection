@@ -64,6 +64,7 @@ from dc_comics_data import (
     as load_dc_comics
 )
 
+from collected_editions import FIELDS as EDITION_FIELDS, with_collected_editions
 from marvel_data import (
     get_marvel_comics
     as load_marvel_comics
@@ -281,6 +282,8 @@ def build_comics(
                         "search_title",
                         "",
                     ),
+
+                **{field: comic[field] for field in EDITION_FIELDS if comic.get(field)},
             }
         )
 
@@ -413,7 +416,7 @@ def get_zelda_comics():
 def get_dc_comics():
 
     return build_comics(
-        load_dc_comics(),
+        with_collected_editions("dc-comics", load_dc_comics()),
         "dc-comics",
     )
 
@@ -425,7 +428,7 @@ def get_dc_comics():
 def get_marvel_comics():
 
     return build_comics(
-        load_marvel_comics(),
+        with_collected_editions("marvel", load_marvel_comics()),
         "marvel",
     )
 
@@ -704,16 +707,22 @@ def category(
             404,
         )
 
+    comics = get_comics(slug)
+
     return render_template(
         "category.html",
+
+        languages=
+            sorted({c["language"] for c in comics if c.get("language")}, key="Ελληνικά Αγγλικά".index),
+
+        publishers=
+            sorted({c["publisher"] for c in comics if c.get("publisher")}, key=str.casefold),
 
         category=
             selected_category,
 
         comics=
-            get_comics(
-                slug
-            ),
+            comics,
 
         categories=
             categories,
@@ -740,12 +749,13 @@ def museum_catalog():
     result=[]
     for c in get_all_comics():
         row={k:c[k] for k in ("series","series_name","number","title","image")}
+        row.update({k:c[k] for k in ("language","publisher","year") if c.get(k)})
         cover_result=inspect_cover(c["series"],c["number"])
         row["cover_status"]=cover_result["status"]
         release=release_ids.get((c["series"],str(c["number"])),{})
-        row["isbn"]=release.get("isbn","")
+        row["isbn"]=release.get("isbn","") or c.get("isbn","")
         row["source"]=recorded_source_for_cover(c["series"],c["number"],cover_result["path"]) if row["cover_status"] in ("publisher","representative") else ""
-        row["source"]=row["source"] or release.get("source","")
+        row["source"]=row["source"] or release.get("source","") or c.get("source","")
         row["new"]=bool(release)
         group=subseries.get(c["series"]+"/"+str(c["number"]))
         if group:
@@ -884,7 +894,9 @@ def museum_api():
 
 @app.route("/api/catalog")
 def catalog_api():
-    return jsonify(localize([{k:c[k] for k in ("series","series_name","number","title","image")} for c in get_all_comics()]))
+    fields=("series","series_name","number","title","image")
+    extra=("language","publisher","isbn","year")
+    return jsonify(localize([{k:c[k] for k in (*fields,*(e for e in extra if c.get(e)))} for c in get_all_comics()]))
 
 
 @app.route("/cover-quality")

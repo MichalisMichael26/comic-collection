@@ -1,7 +1,7 @@
 import re,unittest
 from pathlib import Path
 from urllib.parse import unquote
-from app import app, categories, get_all_comics
+from app import app, categories, get_all_comics, get_comics
 from cover_quality import inspect_cover, key
 class ComicTests(unittest.TestCase):
     def setUp(self):
@@ -232,7 +232,7 @@ class ComicTests(unittest.TestCase):
             self.assertTrue(row["source"].startswith("https://"))
         quality=self.client.get("/api/catalog-quality").get_json()
         self.assertEqual(quality["totals"]["representative_covers"],3)
-        self.assertEqual(quality["totals"]["with_cover"],369)
+        self.assertEqual(quality["totals"]["with_cover"],quality["totals"]["records"]-2)
         self.assertEqual(quality["duplicate_catalogue_keys"],[])
         self.assertEqual(len(quality["series"]),len(categories))
 
@@ -294,7 +294,7 @@ class ComicTests(unittest.TestCase):
                 self.assertFalse(row.get("exact_copy_confirmed",False))
         quality=self.client.get("/api/catalog-quality").get_json()
         self.assertGreater(quality["totals"]["recorded_cover_source"],21)
-        self.assertEqual(quality["totals"]["with_cover"],369)
+        self.assertEqual(quality["totals"]["with_cover"],quality["totals"]["records"]-2)
 
     def test_every_catalogue_entry_has_its_own_working_cover(self):
         rows=self.client.get("/api/catalog").get_json()
@@ -303,7 +303,10 @@ class ComicTests(unittest.TestCase):
         self.assertTrue({"90","91"}<=by_series["lucky-luke"])
         self.assertIn("5",by_series["sherlock-holmes"])
         self.assertIn("5",by_series["zelda"])
-        images=[row["image"] for row in rows]
+        # These two show the placeholder: the shop's picture is of another edition.
+        without={row["title"] for row in rows if not row["image"]}
+        self.assertEqual(without,{"The Amazing Spider-Man: Civil War","Ultimate Iron Man: Τα Πρώτα Βήματα"})
+        images=[row["image"] for row in rows if row["image"]]
         self.assertEqual(len(images),len(set(images)))
         for image in images:
             # Local copies only: hotlinked shop images can disappear or be refused.
@@ -482,7 +485,7 @@ class ComicTests(unittest.TestCase):
         rows=self.client.get("/api/museum").get_json()
         self.assertTrue(rows)
         allowed={"series","series_name","number","title","image","cover_status","isbn","source","new"}
-        self.assertTrue(all(set(c)==allowed or set(c)==allowed|{"subseries","entry_kind"} for c in rows))
+        self.assertTrue(all(set(c)-{"language","publisher","year"} in (allowed,allowed|{"subseries","entry_kind"}) for c in rows))
         groups=[c for c in rows if c.get("entry_kind")=="series"]
         self.assertEqual({str(c["number"]) for c in groups},{"24","25","26"})
         self.assertTrue(all(c["series"]=="arkas" and c["subseries"]["items"] for c in groups))
@@ -624,9 +627,41 @@ class OwnCopiesTests(unittest.TestCase):
             self.assertNotRegex(text,r'url\(["\']?https?://|@import\s+["\']https?://|(?:import|from)\s*\(?["\']https?://',f.name)
     def test_every_catalogue_cover_is_local(self):
         with app.test_request_context():comics=get_all_comics()
-        for c in comics:
+        for c in (c for c in comics if c["image"]):
             self.assertTrue(c["image"].startswith("/static/covers/"),c["title"])
             self.assertTrue((Path(app.root_path)/unquote(c["image"].split("?")[0]).lstrip("/")).is_file(),c["title"])
+
+class CollectedEditionsTests(unittest.TestCase):
+    def setUp(self):
+        from edition_dossiers import read_json
+        self.client=app.test_client();self.rows=read_json("collected_editions.json")
+    def test_first_entries_keep_their_numbers(self):
+        from marvel_data import MARVEL_COMICS
+        from dc_comics_data import DC_COMICS
+        with app.test_request_context():
+            for slug,first in (("marvel",MARVEL_COMICS),("dc-comics",DC_COMICS)):
+                shown=get_comics(slug)
+                self.assertEqual([(c["number"],c["title"],c["owned"]) for c in shown[:len(first)]],[(c["number"],c["title"],c["owned"]) for c in first])
+                self.assertEqual([c["number"] for c in shown],list(range(1,len(shown)+1)))
+                self.assertFalse(any(c["owned"] for c in shown[len(first):]))
+    def test_new_entries_are_complete_and_unique(self):
+        isbns=[c["isbn"] for c in self.rows if "isbn" in c]
+        self.assertEqual(len(isbns),len(set(isbns)))
+        for isbn in isbns:
+            self.assertRegex(isbn,r"^97[89]\d{10}$")
+            self.assertEqual(sum(int(d)*(3 if i%2 else 1) for i,d in enumerate(isbn))%10,0,isbn)
+        self.assertEqual(len({(c["series"],c["title"],c["language"]) for c in self.rows}),len(self.rows))
+        for c in self.rows:
+            self.assertTrue(c["source"].startswith("https://"));self.assertIn(c["language"],("Ελληνικά","Αγγλικά"))
+            if c["language"]=="Αγγλικά":self.assertTrue(c.get("isbn") and c.get("publisher"),c["title"])
+    def test_filters_follow_the_page_language(self):
+        page=self.client.get("/category/marvel?lang=en").get_data(as_text=True)
+        self.assertIn('<option value="Αγγλικά">English</option>',page);self.assertIn('id="vault-publisher"',page)
+        self.assertIn('<option value="Αγγλικά">Αγγλικά</option>',self.client.get("/category/dc-comics?lang=el").get_data(as_text=True))
+        self.assertNotIn('id="vault-language"',self.client.get("/category/arkas").get_data(as_text=True))
+    def test_search_data_has_the_edition(self):
+        found=next(c for c in self.client.get("/api/catalog?lang=en").get_json() if c.get("isbn")=="9789606230608")
+        self.assertEqual((found["title"],found["publisher"],found["year"],found["language"]),("Joker","Anubis",2018,"Greek"))
 
 if __name__=="__main__":
     unittest.main()

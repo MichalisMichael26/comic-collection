@@ -25,7 +25,7 @@ SHOP="https://comicon-shop.gr/wp-json/wc/store/v1/products"
 SHOP_HOST="comicon-shop.gr"
 PUBLISHER_HOST="mamouthcomix.gr"
 PATAKIS_HOST="patakis.gr"
-SHOP_CATEGORY={"albums":"μαμούθ-κόμιξ","arkas":"αρκάς"}
+SHOP_CATEGORY={"albums":"μαμούθ-κόμιξ","arkas":"αρκάς","marvel-dc":"super-heroes"}
 MAX_PAGES=60
 PREFIX={"asterix":"αστεριξ","lucky-luke":"λουκυ λουκ","rantanplan":"ραντανπλαν","idefix":"ο ιντεφιξ και οι ανυποτακτοι","iznogoud":"ιζνογκουντ","sherlock-holmes":"σερλοκ χολμσ"}
 # As the shop writes them: "Άγιος Λούκυ Λουκ – Λούκυ Λουκ 91", "Επί Ποδός Πολέμου, Ραν Ταν Πλαν 17".
@@ -144,6 +144,12 @@ def arkas_shop_review(listing,when,titles):
     release_listing.record(listing,SHOP_HOST,"arkas",products,when)
     new=[i for i in release_listing.arrivals(listing,SHOP_HOST,"arkas") if not NOT_ALBUM.search(fold(i["title"])) and title_key(i["title"]) not in titles]
     return len(products),[{"series":"arkas","number":None,"title":i["title"],"source":i["url"],"reason":"seen in shop, not confirmed by publisher"} for i in new]
+def superhero_shop_review(listing,when):
+    """Superhero books the shop started listing after our first read. Reported for review, never added."""
+    products=[(None,url,label) for url,label in shop_products(SHOP_CATEGORY["marvel-dc"]).items()]
+    release_listing.record(listing,SHOP_HOST,"marvel-dc",products,when)
+    new=[i for i in release_listing.arrivals(listing,SHOP_HOST,"marvel-dc") if not NOT_ALBUM.search(fold(i["title"]))]
+    return len(products),[{"series":"marvel-dc","number":None,"title":i["title"],"source":i["url"],"reason":"new superhero book in shop, needs review"} for i in new]
 def main():
     old=load_releases();rows=list(old)
     try:previous=json.loads(REPORT.read_text())
@@ -229,6 +235,10 @@ def main():
                     if isbn:arkas_seen.discard(isbn) # retry ambiguous new items on next run
             if series=="arkas":report["arkas_initialized"]=True
         except Exception as e:report["sources"][series]={"status":"error","reason":str(e)[:600]}
+    try:
+        count,review=superhero_shop_review(listing,when);report["review"]+=review
+        report["sources"]["marvel-dc"]={"status":"ok","products":count}
+    except Exception as e:report["sources"]["marvel-dc"]={"status":"error","reason":failure("shop",e,listing,SHOP_HOST,"marvel-dc")[:600]}
     report["arkas_seen"]=sorted(arkas_seen)
     release_listing.save(listing)
     FILE.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")

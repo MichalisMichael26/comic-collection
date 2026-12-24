@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [repair_covers.py, release_tracker.py, release_catalog.py, cover_quality.py, '.github/workflows/download-covers.yml']
+    paths: [repair_covers.py, release_tracker.py, release_catalog.py, release_listing.py, cover_quality.py, '.github/workflows/download-covers.yml']
   schedule:
     - cron: "0 4 * * 1"
 permissions:
@@ -55,11 +55,12 @@ jobs:
             static/covers/repair_sources.json
             new_releases.json
             release_report.json
+            release_listing.json
       - name: Save repaired covers
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add static/covers/ new_releases.json release_report.json
+          git add static/covers/ new_releases.json release_report.json release_listing.json
           if ! git diff --cached --quiet; then
             git commit -m "Save Greek release catalogue and publisher-matched covers"
             git pull --rebase origin main

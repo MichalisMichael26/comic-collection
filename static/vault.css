@@ -260,3 +260,11 @@ html[data-vault-theme] .vault-missing-page .missing-hero{display:grid;grid-templ
 .category-card[hidden]{display:none!important}
 
 .comic-edition{margin:4px 0 8px;font-size:12px;line-height:1.45;color:var(--v-muted,#666);overflow-wrap:anywhere}
+/* The bar is not sticky on phones and tablets, so the sticky offset must not push it over the cards. */
+@media(max-width:1100px){html body:has(.vault-top) .vault-toolbar{top:auto!important}}
+.vault-filters-toggle{display:none!important}
+@media(max-width:600px){
+ .vault-toolbar .vault-filters-toggle{display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 auto}
+ .vault-toolbar.has-filters-toggle input[type=search]{flex:1 1 0;width:0}
+ .vault-toolbar.has-filters-toggle:not(.filters-open)>:not(input[type=search],.vault-filters-toggle,output){display:none!important}
+}

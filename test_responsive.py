@@ -42,6 +42,29 @@ def run():
                         page.locator("#quality-status").select_option("representative")
                         assert page.locator(".quality-card:visible").count()==3
                         page.locator("#quality-reset").click()
+                # Three comparable sales give a likely value, which the vault then totals.
+                page.goto("http://127.0.0.1:8765/category/asterix",wait_until="domcontentloaded")
+                page.locator(".collector-detail").first.click()
+                page.locator(".collector-research > summary").click()
+                for price in ("12","20","15"):
+                    page.locator('.collector-evidence-form input[type="date"]').fill("2026-01-05")
+                    page.locator('.collector-evidence-form input[type="number"]').fill(price)
+                    page.locator('.collector-evidence-form input[type="text"]').first.fill("VF")
+                    page.locator('.collector-evidence-form input[type="url"]').fill("https://example.com/"+price)
+                    page.locator(".collector-evidence-form button").click()
+                    known=page.locator(".collector-value-known").count()
+                    assert known==(1 if price=="15" else 0)
+                assert "€12.00 – €20.00 · 3 sales · latest 01/2026" in page.locator(".collector-value-known").inner_text()
+                if page.locator(".collector-dialog").evaluate("(d)=>d.scrollWidth-d.clientWidth")>2:errors.append(f"{w}x{h} sales overflow")
+                page.locator('select[name="saleGroup"]').select_option(index=1)
+                page.locator(".collector-form button").click()
+                page.evaluate("""()=>{const d=ComicStore.load(),k=Object.keys(d).find(k=>d[k].saleGroup);d[k].owned=true;ComicStore.save(d)}""")
+                page.goto("http://127.0.0.1:8765/vault",wait_until="domcontentloaded")
+                page.locator(".collector-achievements").wait_for()
+                page.locator('[data-collector-tab="reading"]').click()
+                page.locator("#collector-content .collector-value-known").wait_for()
+                assert "€12.00 – €20.00 (1 / " in page.locator("#collector-content .collector-value-known").inner_text()
+                page.evaluate("localStorage.clear()")
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("body.cv-editorial").count()==1
                 assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav

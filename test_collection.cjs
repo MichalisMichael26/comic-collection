@@ -7,3 +7,18 @@ for(const [item,query,expected] of [[asterix,"Αστερίξ",true],[asterix,"Α
   if(Search.comic(item,query)!==expected)throw new Error("Search failed: "+item.title+" / "+query);
 }
 console.log("Search tests passed");
+
+require("./static/value-estimate.js");
+const Value=globalThis.ComicValue;
+const sale=(price,more={})=>({date:"2026-01-05",price,currency:"EUR",grade:"VF",edition:"Αστερίξ 1",url:"https://example.com/"+price,...more});
+for(const [grade,key] of [["NM","top"],["Near Mint","top"],["VF/NM","top"],["very fine","very"],["Πολύ καλή","very"],["Άριστη","top"],["καλή","mid"],["FN 6.0","mid"],["VG+","mid"],["Μέτρια","low"],["good","low"],["8.5","very"],["9,2","top"],["10","top"],["NM, 2 tears","top"],["CGC 9.4","certified:top"],["CGC 3.5","certified:low"],["όχι καλή","text:ΟΧΙ ΚΑΛΗ"],["1988","text:1988"]])assert.equal(Value.condition(grade).key,key,grade);
+let [g]=Value.groups([sale(20),sale(12)]);assert.equal(g.enough,false);
+[g]=Value.groups([sale(20),sale(12),sale(15,{date:"2026-11-02",grade:"8.0",edition:"ΑΣΤΕΡΙΞ  1"})]);
+assert.deepEqual([g.enough,g.low,g.high,g.count,g.last],[true,12,20,3,"2026-11-02"]);
+[g]=Value.groups([10,11,12,13,500].map(p=>sale(p)));assert.deepEqual([g.low,g.high],[11,13]);
+assert.equal(Value.groups([sale(20),sale(20),sale(20)])[0].count,1);
+assert.equal(Value.groups([sale(1),sale(2,{currency:"USD"}),sale(3,{grade:"NM"}),sale(4,{edition:"Αστερίξ 2"}),sale(5,{grade:"CGC 8.0"})]).length,5);
+assert.deepEqual(Value.groups([null,{},sale(-1),sale("5"),sale(NaN)]),[]);assert.deepEqual(Value.groups(undefined),[]);
+const known={enough:true,currency:"EUR",low:10,high:20};
+assert.deepEqual(Value.total([known,known,undefined,{...known,enough:false},{...known,currency:"USD"}]),[{currency:"EUR",low:20,high:40,count:2},{currency:"USD",low:10,high:20,count:1}]);
+console.log("Value estimate tests passed");

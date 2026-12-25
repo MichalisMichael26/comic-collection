@@ -277,3 +277,4 @@ html[data-vault-theme] .vault-missing-page .missing-hero{display:grid;grid-templ
 .hunt-run summary::before{content:"›";font-weight:700}.hunt-run[open] summary::before{transform:rotate(90deg)}
 .hunt-run summary strong{flex:1;min-width:0;overflow-wrap:anywhere}
 .hunt-run .comics-grid{padding:8px 12px 14px}
+.vault-universe-blank{display:grid;place-items:center;color:var(--series-color)}

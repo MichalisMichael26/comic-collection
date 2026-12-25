@@ -588,7 +588,7 @@
 
     .category-greek-newsstand{background:linear-gradient(135deg,#d5ecd0,#f4e3ab)}</style>
 
-<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}?v=4"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en4"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}?v=5"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en4"></script>
 <script defer src="{{ url_for('static', filename='collector.js') }}?v=en2"></script>
 <script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en4"></script>
 <link rel="stylesheet" href="{{ url_for('static',filename='comic-identity.css') }}?v=1"><link rel="stylesheet" href="{{ url_for('static',filename='comic-geek.css') }}?v=1">{% include 'comicverse_brand_head.html' %}</head>
@@ -760,7 +760,7 @@
                 data-total="{{ all_comics|selectattr('series', 'equalto', category.slug)|list|length }}"
             >
 
-                {% set available=all_comics|selectattr('series','equalto',category.slug)|selectattr('image')|list %}{% if available %}<div class="vault-universe-cover"><img src="{{ available[0].image }}" alt="{{ available[0].title }}" loading="lazy"></div>{% endif %}<div class="category-icon">{% set series_icons={'arkas':'pen','lucky-luke':'hat','asterix':'shield','idefix':'paw','iznogoud':'crown','rantanplan':'dog','sherlock-holmes':'search','zelda':'sword','dc-comics':'bat','marvel':'star','marvel-graphic-novel':'layers','greek-newsstand':'books'} %}{{ ico(series_icons.get(category.slug,'book')) }}</div>
+                {% set available=all_comics|selectattr('series','equalto',category.slug)|selectattr('image')|list %}{% if available %}<div class="vault-universe-cover"><img src="{{ available[0].image }}" alt="{{ available[0].title }}" loading="lazy"></div>{% else %}<div class="vault-universe-cover vault-universe-blank">{{ ico('book') }}</div>{% endif %}<div class="category-icon">{% set series_icons={'arkas':'pen','lucky-luke':'hat','asterix':'shield','idefix':'paw','iznogoud':'crown','rantanplan':'dog','sherlock-holmes':'search','zelda':'sword','dc-comics':'bat','marvel':'star','marvel-graphic-novel':'layers','greek-newsstand':'books'} %}{{ ico(series_icons.get(category.slug,'book')) }}</div>
 
 
                 <div class="category-name">

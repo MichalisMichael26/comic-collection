@@ -90,10 +90,11 @@ def run():
                 assert page.locator(".cw-registry-card").count()>=40
                 page.locator("#cw-registry-missing").click()
                 assert page.locator("#home-missing-only").get_attribute("aria-pressed")=="true"
-                # Newsstand issues have no covers yet; the collected editions lack two.
-                assert page.locator("#home-results .cw-cover-placeholder").count()==24
-                page.locator("#home-series").select_option("marvel")
                 assert page.locator("#home-results .cw-cover-placeholder").count()==2
+                # Newsstand issues have no covers yet: listed only when their series is chosen.
+                page.locator("#home-series").select_option("greek-newsstand")
+                assert page.locator("#home-results .cw-cover-placeholder").count()==24
+                page.locator("#home-series").select_option("")
                 assert not page.locator("#home-empty").is_visible()
                 page.locator('.cv-main-nav a[href="/research"]').click()
                 page.locator("#cw-home-panel").wait_for(state="visible")

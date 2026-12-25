@@ -23,7 +23,7 @@ class ComicTests(unittest.TestCase):
             self.assertEqual(self.client.get(path,headers={"Accept":"image/webp"}).status_code,404)
 
     def test_routes(self):
-        for url in ["/","/vault","/missing","/cover-quality"]+["/category/"+c["slug"] for c in categories]:
+        for url in ["/","/vault","/missing","/rare","/cover-quality"]+["/category/"+c["slug"] for c in categories]:
             with self.subTest(url=url):
                 self.assertEqual(self.client.get(url).status_code,200)
         self.assertEqual(self.client.get("/category/nonexistent").status_code,404)
@@ -441,7 +441,7 @@ class ComicTests(unittest.TestCase):
         self.assertEqual(len(comics),len({(c["series"],str(c["number"])) for c in comics}))
         self.assertTrue(all(c["title"] and c["series_name"] for c in comics))
     def test_vault_shell(self):
-        for url in ("/vault","/missing","/cover-quality","/category/arkas"):
+        for url in ("/vault","/missing","/rare","/cover-quality","/category/arkas"):
             response=self.client.get(url)
             self.assertIn(b"vault-sidebar",response.data)
             self.assertIn(b"vault.js",response.data)

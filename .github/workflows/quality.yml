@@ -35,6 +35,8 @@ jobs:
       - run: node --check static/comic-spatial-lobby.js
       - run: node --check static/legends.js
       - run: node --check static/collector-research.js
+      - run: node --check static/value-estimate.js
+      - run: node --check static/rare.js
       - run: node --check static/comic-book-3d.js
       - run: node --check static/museum-tour.js
       - run: node --check static/museum-immersive.js

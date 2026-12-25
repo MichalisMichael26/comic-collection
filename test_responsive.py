@@ -14,7 +14,7 @@ def run():
             for w,h in [(320,640),(360,800),(390,844),(768,1024),(820,1180),(1024,768),(844,390),(1440,900)]:
                 page=browser.new_page(viewport={"width":w,"height":h},device_scale_factor=1,has_touch=w<=1100)
                 expected_nav=["home","explore","collections","catalog","archive","legends","museum","lab","report","vault"]
-                for path in ["/vault","/category/arkas","/missing","/cover-quality"]:
+                for path in ["/vault","/category/arkas","/missing","/rare","/cover-quality"]:
                     page.goto("http://127.0.0.1:8765"+path,wait_until="domcontentloaded")
                     page.wait_for_timeout(250)
                     assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav
@@ -28,7 +28,7 @@ def run():
                     page.locator("#vault-search-button").click()
                     assert page.locator("#vault-search").evaluate("(d)=>d.open")
                     page.locator("#vault-search-close").click()
-                    if path!="/vault":
+                    if path not in ("/vault","/rare"):  # These two have no filter toolbar.
                         gap=page.evaluate("""() => {const t=document.querySelector('.vault-toolbar');let n=t.nextElementSibling;while(n&&!n.getBoundingClientRect().height)n=n.nextElementSibling;return n.getBoundingClientRect().top-t.getBoundingClientRect().bottom}""")
                         if gap<0:errors.append(f"{w}x{h} {path}: filters cover the content by {-gap}px")
                         filters=page.locator(".vault-filters-toggle")
@@ -42,6 +42,41 @@ def run():
                         page.locator("#quality-status").select_option("representative")
                         assert page.locator(".quality-card:visible").count()==3
                         page.locator("#quality-reset").click()
+                # Three comparable sales give a likely value, which the vault then totals.
+                page.goto("http://127.0.0.1:8765/category/asterix",wait_until="domcontentloaded")
+                page.locator(".collector-detail").first.click()
+                page.locator(".collector-research > summary").click()
+                for price in ("12","20","15"):
+                    page.locator('.collector-evidence-form input[type="date"]').fill("2026-01-05")
+                    page.locator('.collector-evidence-form input[type="number"]').fill(price)
+                    page.locator('.collector-evidence-form input[type="text"]').first.fill("VF")
+                    page.locator('.collector-evidence-form input[type="url"]').fill("https://example.com/"+price)
+                    page.locator(".collector-evidence-form button").click()
+                    known=page.locator(".collector-value-known").count()
+                    assert known==(1 if price=="15" else 0)
+                assert "€12.00 – €20.00 · 3 sales · latest 01/2026" in page.locator(".collector-value-known").inner_text()
+                page.locator(".collector-form label",has_text="Rare").locator("input[type=checkbox]").check()
+                page.locator('select[name="rareReason"]').select_option("first")
+                if page.locator(".collector-dialog").evaluate("(d)=>d.scrollWidth-d.clientWidth")>2:errors.append(f"{w}x{h} sales overflow")
+                page.locator('select[name="saleGroup"]').select_option(index=1)
+                page.locator(".collector-form button").click()
+                page.evaluate("""()=>{const d=ComicStore.load(),k=Object.keys(d).find(k=>d[k].saleGroup);d[k].owned=true;ComicStore.save(d)}""")
+                page.goto("http://127.0.0.1:8765/vault",wait_until="domcontentloaded")
+                page.locator(".collector-achievements").wait_for()
+                page.locator('[data-collector-tab="reading"]').click()
+                page.locator("#collector-content .collector-value-known").wait_for()
+                assert "€12.00 – €20.00 (1 / " in page.locator("#collector-content .collector-value-known").inner_text()
+                page.goto("http://127.0.0.1:8765/rare",wait_until="domcontentloaded")
+                page.locator(".rare-card").wait_for()
+                assert "First edition" in page.locator(".rare-card").inner_text()
+                page.locator('[data-rare-mode="hunt"]').click()
+                assert page.locator(".rare-card").count()==0
+                page.locator('[data-rare-mode="owned"]').click()
+                page.locator(".rare-card .collector-detail").click()
+                page.locator(".collector-form label",has_text="Rare").locator("input[type=checkbox]").uncheck()
+                page.locator(".collector-form button").click()
+                assert page.locator(".rare-card").count()==0
+                page.evaluate("localStorage.clear()")
                 page.goto("http://127.0.0.1:8765/",wait_until="domcontentloaded")
                 assert page.locator("body.cv-editorial").count()==1
                 assert page.locator(".cv-main-nav a").evaluate_all("(a)=>a.map(x=>x.dataset.cvNav)")==expected_nav

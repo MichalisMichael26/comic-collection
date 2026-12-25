@@ -278,3 +278,22 @@ html[data-vault-theme] .vault-missing-page .missing-hero{display:grid;grid-templ
 .hunt-run summary strong{flex:1;min-width:0;overflow-wrap:anywhere}
 .hunt-run .comics-grid{padding:8px 12px 14px}
 .vault-universe-blank{display:grid;place-items:center;color:var(--series-color)}
+
+/* Recorded sales and likely value inside the comic details. */
+.vault-dialog .collector-research{margin-top:18px;padding:12px;border:1px solid var(--v-border);border-radius:8px;min-width:0;overflow-wrap:anywhere}
+.collector-research summary{cursor:pointer;line-height:1.5}
+.collector-research-body,.collector-research-links{display:grid;gap:9px;margin-top:9px}
+.collector-research a{color:inherit}
+.collector-evidence-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:10px;align-items:end}
+.collector-evidence-form label{display:grid;gap:4px;font-size:13px;min-width:0}
+.collector-evidence-form input,.collector-evidence-form select{font:inherit;min-width:0;width:100%;box-sizing:border-box;padding:8px;border:1px solid #718096;border-radius:6px;background:#fff;color:#182332}
+.collector-research button{font:inherit;padding:8px 12px;border:1px solid #718096;border-radius:6px;background:var(--v-panel2);color:var(--v-text);cursor:pointer}
+.collector-evidence-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #7185a066}
+.collector-form select{min-width:0;max-width:100%}
+.collector-value-known{font-weight:bold}
+
+/* Rare issues page. */
+.rare-filter{margin-bottom:16px}
+.rare-filter select{font:inherit;min-height:44px;max-width:100%;padding:8px 12px;border:1px solid var(--v-border);border-radius:9px;background:var(--v-panel);color:var(--v-text)}
+.rare-card .quality-info{display:grid;gap:6px;align-content:start}
+.rare-card .quality-preview{cursor:default}

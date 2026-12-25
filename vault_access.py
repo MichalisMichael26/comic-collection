@@ -13,7 +13,7 @@ def install_vault_access(app):
     @app.before_request
     def guard_vault():
         if not configured:return None
-        if request.endpoint in {"dashboard","missing","category","cover_quality"} and session.get("comic_vault_authenticated") is not True:
+        if request.endpoint in {"dashboard","missing","rare","category","cover_quality"} and session.get("comic_vault_authenticated") is not True:
             return redirect(url_for("vault_login"))
     @app.route("/vault-login",methods=["GET","POST"])
     def vault_login():

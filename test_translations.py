@@ -38,6 +38,7 @@ class TranslationTests(unittest.TestCase):
             ("/museum", "Choose your world", "Διάλεξε τον κόσμο σου"),
             ("/vault", "Total comics", "Σύνολο κόμικς"),
             ("/missing", "Your next find.", "Το επόμενο απόκτημα."),
+            ("/rare", "Every issue you have marked as rare", "Όσα τεύχη έχεις σημειώσει"),
             ("/cover-quality", "Image source recorded", "Καταγεγραμμένη πηγή εικόνας"),
             ("/category/arkas", "COLLECTION PROGRESS", "ΠΡΟΟΔΟΣ ΣΥΛΛΟΓΗΣ"),
         ]:

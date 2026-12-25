@@ -28,7 +28,7 @@ def run():
                     page.locator("#vault-search-button").click()
                     assert page.locator("#vault-search").evaluate("(d)=>d.open")
                     page.locator("#vault-search-close").click()
-                    if path!="/vault":
+                    if path not in ("/vault","/rare"):  # These two have no filter toolbar.
                         gap=page.evaluate("""() => {const t=document.querySelector('.vault-toolbar');let n=t.nextElementSibling;while(n&&!n.getBoundingClientRect().height)n=n.nextElementSibling;return n.getBoundingClientRect().top-t.getBoundingClientRect().bottom}""")
                         if gap<0:errors.append(f"{w}x{h} {path}: filters cover the content by {-gap}px")
                         filters=page.locator(".vault-filters-toggle")

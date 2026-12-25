@@ -290,3 +290,9 @@ html[data-vault-theme] .vault-missing-page .missing-hero{display:grid;grid-templ
 .collector-evidence-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #7185a066}
 .collector-form select{min-width:0;max-width:100%}
 .collector-value-known{font-weight:bold}
+
+/* Rare issues page. */
+.rare-filter{margin-bottom:16px}
+.rare-filter select{font:inherit;min-height:44px;max-width:100%;padding:8px 12px;border:1px solid var(--v-border);border-radius:9px;background:var(--v-panel);color:var(--v-text)}
+.rare-card .quality-info{display:grid;gap:6px;align-content:start}
+.rare-card .quality-preview{cursor:default}

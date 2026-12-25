@@ -705,6 +705,12 @@ def missing():
     )
 
 
+@app.route("/rare")
+def rare():
+    # The marks live in the browser, so rare.js fills the list.
+    return render_template("rare.html", categories=categories)
+
+
 # ============================================================
 # CATEGORY
 # ============================================================

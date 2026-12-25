@@ -458,8 +458,8 @@
 
     </style>
 
-<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}?v=3"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en3"></script>
-<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en3"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}?v=4"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en4"></script>
+<script defer src="{{ url_for('static', filename='vault-interactions.js') }}?v=en4"></script>
 <link rel="stylesheet" href="{{ url_for('static',filename='comic-identity.css') }}?v=1"><link rel="stylesheet" href="{{ url_for('static',filename='comic-geek.css') }}?v=1">{% include 'comicverse_brand_head.html' %}</head>
 
 
@@ -513,88 +513,12 @@
             >
 
 
-                {% for comic in group.comics %}
-
-
-                    <div
-                        class="comic-card"
-                        id="missing-{{ group.category.slug }}-{{ comic.number }}"
-                        data-series="{{ group.category.slug }}"
-                        data-number="{{ comic.number }}"
-                    >
-
-
-                        <div class="comic-cover">
-
-
-                            {% if comic.image %}
-
-                                <img
-                                    src="{{ comic.image }}"
-                                    alt="{{ comic.title }}" loading="lazy" decoding="async"
-                                >
-
-                            {% else %}
-
-                                <div class="no-cover">
-
-                                    <div class="no-cover-icon">
-
-                                        {{ ico('book') }}
-
-                                    </div>
-
-                                    {{ comic.title }}
-
-                                </div>
-
-                            {% endif %}
-
-
-                        </div>
-
-
-                        <div class="comic-info">
-
-
-                            <div class="comic-number">
-
-                                {% if comic.number == "SPECIAL" %}
-
-                                    SPECIAL
-
-                                {% else %}
-
-                                    {{ t("ΤΕΥΧΟΣ #") }}{{ comic.number }}
-
-                                {% endif %}
-
-                            </div>
-
-
-                            <div class="comic-title">
-
-                                {{ comic.title }}
-
-                            </div>
-
-                            {% if comic.language or comic.publisher %}<p class="comic-edition">{{ [comic.publisher, comic.year, t(comic.language or "")]|select|join(" · ") }}</p>{% endif %}
-
-
-                            <div class="hunt-card-actions"><button type="button" class="vault-control" data-hunt-action="acquire">{{ ico('check') }} {{ t("Το απέκτησα") }}</button><button type="button" class="vault-control" data-hunt-action="wish" aria-pressed="false">{{ ico('heart') }} Wishlist</button><a class="hunt-detail-link" href="/category/{{ group.category.slug }}#comic-{{ comic.number }}">{{ t("Πληροφορίες ›") }}</a></div><div class="wishlist-badge">
-
-                                {{ ico('heart') }} WISHLIST
-
-                            </div>
-
-
-                        </div>
-
-
-                    </div>
-
-
+                {% if group.runs %}{# Loaded when opened, searched or filtered, so they do not slow the page. #}
+                {% for run in group.runs %}<details class="hunt-run" data-series="{{ group.category.slug }}" data-numbers="{{ run.numbers|join(' ') }}"><summary><strong>{{ run.name }}</strong> <span class="hunt-run-count"></span></summary><div class="comics-grid"></div></details>
                 {% endfor %}
+                {% else %}
+                {% set slug=group.category.slug %}{% for comic in group.comics %}{% include 'missing_card.html' %}{% endfor %}
+                {% endif %}
 
 
             </div>
@@ -626,7 +550,7 @@
 const defaultCollection = {
 
 
-{% for comic in all_comics %}
+{% for comic in all_comics|rejectattr("run","defined") %}
 
 
     "{{ comic.series }}-{{ comic.number }}": {

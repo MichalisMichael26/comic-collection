@@ -2,7 +2,7 @@
 import os,re,hashlib,hmac
 from flask import request,jsonify
 # Every series of the collection; static/cloud-sync.js lists the same ones.
-SCOPE="asterix|lucky-luke|rantanplan|idefix|arkas|iznogoud|sherlock-holmes|zelda|dc-comics|marvel|marvel-graphic-novel".split("|")
+SCOPE="asterix|lucky-luke|rantanplan|idefix|arkas|iznogoud|sherlock-holmes|zelda|dc-comics|marvel|marvel-graphic-novel|greek-newsstand".split("|")
 TOKEN=re.compile(r"^[A-Za-z0-9_-]{43}$")
 KEY=re.compile("^("+"|".join(SCOPE)+r")-(?:[1-9][0-9]{0,5}|SPECIAL)$")
 # Room for several thousand books, most without notes. One collection is a single jsonb value.

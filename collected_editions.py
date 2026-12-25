@@ -7,7 +7,7 @@ from pathlib import Path
 import json
 
 FILE = Path(__file__).with_name("collected_editions.json")
-FIELDS = ("language", "publisher", "isbn", "year", "source")
+FIELDS = ("language", "publisher", "isbn", "year", "source", "issue", "run")
 GREEK, ENGLISH = "Ελληνικά", "Αγγλικά"
 
 # Edition of the owner's first entries, only where the Greek title, the stored cover or its source

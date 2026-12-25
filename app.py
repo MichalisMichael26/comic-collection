@@ -64,6 +64,7 @@ from dc_comics_data import (
     as load_dc_comics
 )
 
+import newsstand
 from collected_editions import FIELDS as EDITION_FIELDS, with_collected_editions
 from marvel_data import (
     get_marvel_comics
@@ -162,6 +163,11 @@ categories = [
     {
         "name": "Marvel Graphic Novel",
         "slug": "marvel-graphic-novel",
+    },
+
+    {
+        "name": "Τεύχη περιπτέρου Marvel & DC",
+        "slug": newsstand.SLUG,
     },
 
 ]
@@ -523,6 +529,10 @@ def get_base_comics(
             get_marvel_graphic_novels()
         )
 
+    if slug == newsstand.SLUG:
+
+        return build_comics(newsstand.load(), slug)
+
     return []
 
 
@@ -581,6 +591,15 @@ def get_all_comics():
 # ============================================================
 # GROUPS
 # ============================================================
+
+def comic_runs(comics):
+    """Newsstand issues by magazine title; empty for every other series."""
+    runs = {}
+    for c in comics:
+        if c.get("run"):
+            runs.setdefault(c["run"], []).append(c)
+    return [{"name": name, "comics": items, "numbers": [c["number"] for c in items]} for name, items in runs.items()]
+
 
 def get_comic_groups():
 
@@ -666,6 +685,12 @@ def dashboard():
 )
 def missing():
 
+    # Same endpoint as the page, so the optional vault password covers it too.
+    if request.args.get("cards") == newsstand.SLUG:
+        return render_template("missing_runs.html", slug=newsstand.SLUG, runs=comic_runs(get_comics(newsstand.SLUG)))
+
+    groups = [dict(g, runs=comic_runs(g["comics"])) for g in get_comic_groups()]
+
     return render_template(
         "missing.html",
 
@@ -673,7 +698,7 @@ def missing():
             categories,
 
         groups=
-            get_comic_groups(),
+            groups,
 
         all_comics=
             get_all_comics(),
@@ -718,6 +743,9 @@ def category(
         publishers=
             sorted({c["publisher"] for c in comics if c.get("publisher")}, key=str.casefold),
 
+        runs=
+            list(dict.fromkeys(c["run"] for c in comics if c.get("run"))),
+
         category=
             selected_category,
 
@@ -749,7 +777,7 @@ def museum_catalog():
     result=[]
     for c in get_all_comics():
         row={k:c[k] for k in ("series","series_name","number","title","image")}
-        row.update({k:c[k] for k in ("language","publisher","year") if c.get(k)})
+        row.update({k:c[k] for k in ("language","publisher","year","issue") if c.get(k)})
         cover_result=inspect_cover(c["series"],c["number"])
         row["cover_status"]=cover_result["status"]
         release=release_ids.get((c["series"],str(c["number"])),{})
@@ -895,7 +923,7 @@ def museum_api():
 @app.route("/api/catalog")
 def catalog_api():
     fields=("series","series_name","number","title","image")
-    extra=("language","publisher","isbn","year")
+    extra=("language","publisher","isbn","year","issue")
     return jsonify(localize([{k:c[k] for k in (*fields,*(e for e in extra if c.get(e)))} for c in get_all_comics()]))
 
 

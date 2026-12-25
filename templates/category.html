@@ -800,7 +800,7 @@
 
     </style>
 
-<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}?v=6"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en4"></script>
+<link rel="stylesheet" href="{{ url_for('static', filename='vault.css') }}?v=7"><script defer src="{{ url_for('static', filename='comic-search.js') }}?v=en1"></script><script defer src="{{ url_for('static', filename='vault.js') }}?v=en4"></script>
 <script defer src="{{ url_for('static', filename='value-estimate.js') }}?v=1"></script>
 <script defer src="{{ url_for('static', filename='collector-research.js') }}?v=en2"></script>
 <script defer src="{{ url_for('static', filename='collector.js') }}?v=en4"></script>
@@ -919,7 +919,7 @@
             </div>
 
 
-            <div class="hero-covers series-hero-art">{% set images=comics|selectattr('image')|list %}{% for comic in images[:3] %}<button type="button" class="series-cover-link" data-jump-comic="{{ comic.number }}" aria-label="{{ t('Προβολή') }} {{ comic.title }}"><img src="{{ comic.image }}" alt="{{ comic.title }}"></button>{% else %}<div class="hero-cover empty">{{ ico('book') }}</div>{% endfor %}</div></div></section>
+            {% set images=comics|selectattr('image')|list %}{% if images %}<div class="hero-covers series-hero-art">{% for comic in images[:3] %}<button type="button" class="series-cover-link" data-jump-comic="{{ comic.number }}" aria-label="{{ t('Προβολή') }} {{ comic.title }}"><img src="{{ comic.image }}" alt="{{ comic.title }}"></button>{% endfor %}</div>{% endif %}</div></section>
 
 
 

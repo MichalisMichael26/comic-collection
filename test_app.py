@@ -470,8 +470,8 @@ class ComicTests(unittest.TestCase):
         keys={f"{c['series']}-{c['number']}":{"owned":True} for c in comics}
         self.assertTrue(cloud_sync.valid_collection(keys))
         self.assertEqual(set(cloud_sync.SCOPE),{c["series"] for c in comics})
-        script=(Path(__file__).parent/"static"/"cloud-sync.js").read_text(encoding="utf-8")
-        self.assertIn("SCOPE=/^("+"|".join(cloud_sync.SCOPE)+")-",script)
+        script=(Path(__file__).parent/"static"/"collection-store.js").read_text(encoding="utf-8")
+        self.assertIn("KEYS=/^("+"|".join(cloud_sync.SCOPE)+")-",script)
         self.assertFalse(cloud_sync.valid_collection({"unknown-1":{"owned":True}}))
     def test_sync_has_room_for_a_large_collection(self):
         import cloud_sync,json

@@ -62,6 +62,8 @@ def run():
                 page.locator(".collector-form button").click()
                 page.evaluate("""()=>{const d=ComicStore.load(),k=Object.keys(d).find(k=>d[k].saleGroup);d[k].owned=true;ComicStore.save(d)}""")
                 page.goto("http://127.0.0.1:8765/vault",wait_until="domcontentloaded")
+                # The sales are part of the comic's record, so sync and backup include them.
+                assert page.evaluate("Object.values(ComicStore.backupData().collection).filter(v=>v.sales).map(v=>v.sales.length)")==[3]
                 page.locator(".collector-achievements").wait_for()
                 page.locator('[data-collector-tab="reading"]').click()
                 page.locator("#collector-content .collector-value-known").wait_for()

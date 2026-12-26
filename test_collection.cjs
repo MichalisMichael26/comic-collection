@@ -22,3 +22,15 @@ assert.deepEqual(Value.groups([null,{},sale(-1),sale("5"),sale(NaN)]),[]);assert
 const known={enough:true,currency:"EUR",low:10,high:20};
 assert.deepEqual(Value.total([known,known,undefined,{...known,enough:false},{...known,currency:"USD"}]),[{currency:"EUR",low:20,high:40,count:2},{currency:"USD",low:10,high:20,count:1}]);
 console.log("Value estimate tests passed");
+
+// Sales are combined when two devices change them; other differences still ask the user.
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),rec=(sales,more={})=>({owned:true,...more,...(sales.length?{sales}:{})});
+assert.deepEqual(s.mergeSales(rec([1,2]),rec([1,2,3]),rec([2,4]),same),rec([2,3,4]));
+assert.deepEqual(s.mergeSales(undefined,rec([1]),rec([1,2]),same),rec([1,2]));
+assert.deepEqual(s.mergeSales(rec([1]),rec([1,2]),rec([1],{rating:5}),same),rec([1,2],{rating:5}));
+assert.deepEqual(s.mergeSales(rec([1]),rec([]),rec([],{rating:5}),same),rec([],{rating:5}));
+assert.equal(s.mergeSales(rec([1]),rec([1,2],{rating:4}),rec([1],{rating:5}),same),null);
+assert.deepEqual(s.normalize({owned:true,sales:[1]}).sales,[1]);
+assert.equal(s.backupData().other_sales,undefined);
+data.set("comicverse-sales-evidence-v1",'{"legend/x":[1]}');assert.deepEqual(s.backupData().other_sales,{"legend/x":[1]});
+console.log("Sales sync tests passed");

@@ -888,5 +888,7 @@
  "Το έχω": "Owned",
  "Το ψάχνω": "Looking for",
  "Δεν έχεις σημειώσει ακόμη σπάνια τεύχη. Άνοιξε μια σειρά, πάτησε «Πληροφορίες τεύχους» και διάλεξε «Σπάνιο».": "You have not marked any rare issues yet. Open a series, choose “Issue details” on a comic and tick “Rare”.",
- "Κανένα σπάνιο τεύχος με αυτά τα φίλτρα.": "No rare issues match these filters."
+ "Κανένα σπάνιο τεύχος με αυτά τα φίλτρα.": "No rare issues match these filters.",
+ "Χειροκίνητες καταχωρίσεις μόνο. Αποθηκεύονται με τη συλλογή σου, στο αντίγραφο ασφαλείας και στον συγχρονισμό αν τον έχεις ενεργοποιήσει. Η πιθανή αξία υπολογίζεται μόνο από αυτές και δεν είναι επιβεβαιωμένη τιμή του ComicVerse.": "Manual entries only. They are saved with your collection, in its backup and in device sync if you have turned it on. The likely value is calculated only from them and is not a price confirmed by ComicVerse.",
+ "Οι πωλήσεις που γράφεις εδώ περνούν στη συλλογή σου όταν ανοίξεις το Comic Vault. Εκεί βλέπεις και όσες έχεις ήδη αποθηκεύσει.": "Sales you add here move into your collection when you open Comic Vault. The ones you have already saved are shown there."
 }

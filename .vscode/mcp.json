@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "jetpost": {
+      "type": "http",
+      "url": "https://www.jetpost.com/mcp"
+    }
+  }
+}

@@ -58,6 +58,9 @@ def install_brand(app):
     @app.get("/robots.txt")
     def comicverse_robots():
         return Response("User-agent: *\nDisallow: /api/\nDisallow: /vault\nDisallow: /category/\nDisallow: /missing\nDisallow: /cover-quality\nSitemap: "+PUBLIC_ORIGIN+"/sitemap.xml\n",mimetype="text/plain")
+    @app.get("/llms.txt")
+    def comicverse_llms():
+        return Response("# ComicVerse\n\n> Κόσμοι κόμικς, εκδόσεις, δημιουργοί και συλλεκτικά τεύχη.\n\n## Σύνδεσμοι\n\n- [Αρχική]("+PUBLIC_ORIGIN+"/)\n- [Sitemap]("+PUBLIC_ORIGIN+"/sitemap.xml)\n- [MMVerse](https://mmverse.app/)\n",mimetype="text/plain")
     @app.get("/sitemap.xml")
     def comicverse_sitemap():
         paths=("/", "/?lang=el", "/research", "/museum", "/museum/legends", "/museum/world-archive")
